@@ -43,6 +43,7 @@ const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
           {has(`${base}.mp4`) && <source data-src={`/media/video/${base}.mp4`} type="video/mp4" />}
           {vtt && <track kind="captions" src={`/media/video/${vtt}`} srclang={vttLang} label={v.title} default />}
         </video>
+        <div class="video-wait" aria-hidden="true"><span><span class="knot-load"></span></span></div>
         <div class="video-bar" role="group" aria-label={m.controls} data-time-of={m.timeOf}>
           <button type="button" class="video-play" data-play={m.play} data-pause={m.pause} aria-label={m.play}><Icon name="pause" size={16} class="ico-pause" /><Icon name="play" size={16} class="ico-play" /></button>
           <div class="video-seek" dir="ltr">
@@ -95,6 +96,11 @@ const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
     };
     video.addEventListener('play', () => state('playing'));
     video.addEventListener('pause', () => state('paused'));
+    // Busy (knot loader over the picture) from the first play request until frames actually run, and while buffering.
+    const busy = (on: boolean) => { if (on) box.dataset.busy = ''; else delete box.dataset.busy; };
+    video.addEventListener('waiting', () => { if (!video.paused) busy(true); });
+    video.addEventListener('play', () => { if (video.readyState < 3) busy(true); });
+    for (const ev of ['playing', 'pause', 'canplaythrough', 'error', 'ended']) video.addEventListener(ev, () => busy(false));
     video.addEventListener('timeupdate', show);
     video.addEventListener('loadedmetadata', () => {
       video.playbackRate = video.defaultPlaybackRate = Number(speed.value) || 1;

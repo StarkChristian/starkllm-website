@@ -38,7 +38,29 @@
 @supports not (animation-timeline: scroll()) { .nav { border-bottom-color: var(--line); } }
 .nav-in { display: flex; align-items: center; gap: var(--space-s); min-height: 4rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--fg); font-weight: 680; font-size: 1.12rem; letter-spacing: -0.02em; text-decoration: none; margin-inline-end: auto; }
-.brand img { width: 38px; height: auto; }
+/* Logo F (trefoil band knot), square. Two-tone violet; the lighter pair in dark mode (system setting or the toggle). */
+.brand-mark { flex: none; width: 30px; height: 30px; }
+.brand-mark-dark { display: none; }
+:root[data-theme='dark'] .brand-mark-light { display: none; }
+:root[data-theme='dark'] .brand-mark-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .brand-mark-light { display: none; }
+  :root:not([data-theme='light']) .brand-mark-dark { display: block; }
+}
+
+/* Loading moments: the knot turns by one third (it is three-fold symmetric, so the loop is seamless) while a light
+   sweeps along the band. A CSS mask of the one-colour mark; no script, no dependency. Static with reduced motion. */
+.knot-load { --knot: var(--accent); --knot-hi: color-mix(in oklch, var(--accent) 35%, white); display: inline-block; flex: none; inline-size: var(--knot-size, 1.15em); block-size: var(--knot-size, 1.15em); vertical-align: -0.22em; background: linear-gradient(110deg, var(--knot) 0 38%, var(--knot-hi) 50%, var(--knot) 62% 100%) 100% 0 / 300% 100% var(--knot); -webkit-mask: url('/assets/logo-f-mono.svg?v=11') center / contain no-repeat; mask: url('/assets/logo-f-mono.svg?v=11') center / contain no-repeat; transform-origin: 50% 57.2%; }
+@keyframes knot-sweep { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes knot-turn { from { rotate: 0deg; } to { rotate: 120deg; } }
+@media (prefers-reduced-motion: no-preference) {
+  .knot-load { animation: knot-sweep 1.4s cubic-bezier(0.45, 0, 0.25, 1) infinite, knot-turn 2.8s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+}
+/* Video: shown only while the clip is fetching or buffering, after a short delay so quick starts never flash. */
+.video-wait { position: absolute; inset: 0 0 auto; aspect-ratio: 16 / 10; display: grid; place-items: center; pointer-events: none; opacity: 0; transition: opacity var(--dur-1, 0.2s) ease; }
+.video-wait > span { display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border-radius: 50%; background: color-mix(in oklch, var(--surface) 72%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 6px 24px -8px rgb(0 0 0 / 0.35); }
+.video-wait .knot-load { --knot-size: 2.4rem; }
+.video[data-busy] .video-wait { opacity: 1; transition-delay: 0.35s; }
 .nav-menu { display: flex; align-items: center; gap: 0.15rem; }
 .nav-menu > ul { display: flex; align-items: center; gap: 0.15rem; list-style: none; padding: 0; }
 .nav-menu a.nav-link { display: block; padding: 0.45rem 0.7rem; border-radius: var(--r-sm); color: var(--fg-2); font-size: var(--step--1); font-weight: 520; text-decoration: none; }

@@ -19,7 +19,7 @@ const here = path.replace(/\.html$/, '');
 ---
 <header class="nav">
   <nav class="wrap-wide nav-in" aria-label="Main">
-    <a class="brand" href={localePath(lang, '/')}><img src="/assets/logo-mark.webp?v=10" alt="" width="46" height="26" />StarkLLM</a>
+    <a class="brand" href={localePath(lang, '/')}><img class="brand-mark brand-mark-light" src="/assets/logo-f.svg?v=11" alt="" width="30" height="30" /><img class="brand-mark brand-mark-dark" src="/assets/logo-f-dark.svg?v=11" alt="" width="30" height="30" />StarkLLM</a>
     <div class="nav-menu" id="nav-menu" popover>
       <ul>
         {items.map((i) => (

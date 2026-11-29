@@ -210,7 +210,8 @@ html[data-lucy="off"] .lucy-chip { display: block; }
 .lucy-src { font-size: .85rem; color: var(--c-muted); }
 .lucy-src a, .lucy-links a { color: var(--c-violet-soft); }
 .lucy-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem .9rem; font-size: .9rem; }
-.lucy-wait { font-size: .85rem; color: var(--c-muted); }
+.lucy-wait { display: flex; align-items: center; gap: .5rem; font-size: .85rem; color: var(--c-muted); }
+.lucy-wait .knot-load { --knot-size: 1.35rem; }
 .lucy-sugg { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .8rem; color: var(--c-muted); }
 .lucy-chipbtn { font: inherit; font-size: .82rem; color: var(--c-fg); background: transparent; border: 1px solid var(--c-line); border-radius: 999px; padding: .25rem .7rem; cursor: pointer; }
 .lucy-chipbtn:hover { border-color: var(--c-violet-soft); }
