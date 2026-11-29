@@ -37,9 +37,9 @@
   --step-3:  clamp(1.85rem, 1.5rem + 1.75vw, 2.875rem);
   --step-4:  clamp(2.35rem, 1.75rem + 3vw, 4.125rem);
   --step-5:  clamp(2.7rem, 1.8rem + 4.6vw, 5.5rem);
-  --lh-tight: 1.04;
-  --lh-snug: 1.22;
-  --lh-body: 1.62;
+  --lh-tight: calc(1.04 * var(--lh-scale, 1));
+  --lh-snug: calc(1.22 * var(--lh-scale, 1));
+  --lh-body: calc(1.62 * var(--lh-scale, 1));
   --tracking-tight: -0.035em;
   --measure: 62ch;
 
@@ -126,3 +126,6 @@
 :root:is(:lang(ar), :lang(fa)) :is(h1, h2, h3, h4, .brand, .eyebrow) { letter-spacing: 0; }
 /* the mono font has no Arabic, Persian, Chinese or Japanese letters: mixed fonts broke words ("پیشنما یش") */
 :root:is(:lang(ar), :lang(fa), :lang(zh), :lang(ja)) .eyebrow { font-family: inherit; }
+
+/* Persian and Arabic: 10% more line spacing (owner, 29 Nov 2026). */
+:root:is(:lang(fa), :lang(ar)) { --lh-scale: 1.1; }
