@@ -26,7 +26,7 @@ const vids = m.videos as Record<string, { title: string; caption: string }>;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 ---
 <section class="hero">
-  <div class="wrap hero-grid">
+  <div class="wrap-wide hero-grid">
     <div class="hero-copy">
       {has260 && <a class="news-pill" href={L('/phone')}><b>{c.hero.news}</b>{c.hero.newsText}<Icon name="arrow" size={15} /></a>}
       <h1>{c.hero.h1[0]} <em>{c.hero.h1[1]}</em></h1>
@@ -54,7 +54,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
   </div>
 </section>
 
-<div class="wrap"><TrustBar lang={lang} /></div>
+<div class="wrap-wide"><TrustBar lang={lang} /></div>
 
 <section class="section" id="how" aria-labelledby="how-h">
   <div class="wrap">
@@ -74,7 +74,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
       {c.bento.items.map((t) => (
         <article class:list={['tile reveal', t.size]}>
           <div class="tile-copy"><span class="tag">{t.tag}</span><h3>{t.title}</h3><p>{t.text}</p></div>
-          <div class="tile-media"><AppShot name={t.shot} lang={lang} sizes={t.size === 'w4' ? '(max-width: 640px) 100vw, (max-width: 1023px) 100vw, 860px' : '(max-width: 640px) 100vw, (max-width: 1023px) 50vw, 640px'} ratio="16 / 9" /></div>
+          <div class="tile-media"><AppShot name={t.shot} lang={lang} sizes={t.size === 'w4' ? '(max-width: 1023px) 100vw, (max-width: 1600px) 62vw, 1100px' : '(max-width: 640px) 100vw, (max-width: 1023px) 50vw, (max-width: 1600px) 46vw, 820px'} ratio="16 / 9" /></div>
         </article>
       ))}
     </div>

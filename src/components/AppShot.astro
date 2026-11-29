@@ -20,7 +20,7 @@ interface Props {
   frame?: 'none' | 'window' | 'phone';
   class?: string;
 }
-const { name, lang, sizes = '(max-width: 960px) 100vw, 620px', loading = 'lazy', ratio = '16 / 10', frame = 'none', class: cls } = Astro.props;
+const { name, lang, sizes = '(max-width: 960px) 100vw, (max-width: 1600px) 52vw, 900px', loading = 'lazy', ratio = '16 / 10', frame = 'none', class: cls } = Astro.props;
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/media/*/*.png', { eager: true });
 // the names the test laptop used for the same pictures (MSI §46)
 const ALIAS: Record<string, string> = {

@@ -42,6 +42,10 @@ export default {
     videoPending: 'Video di StarkLLM 2.6.0 in arrivo',
     pause: 'Metti in pausa il video',
     play: 'Riproduci il video',
+    controls: 'Controlli del video',
+    seek: 'Posizione nel video',
+    speed: 'Velocità di riproduzione',
+    timeOf: '{t} di {d}',
     demo: 'Dati dimostrativi con nomi e cifre inventati.',
   },
   cta: {

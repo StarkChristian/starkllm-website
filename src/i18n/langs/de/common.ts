@@ -40,6 +40,10 @@ export default {
     videoPending: 'Video aus StarkLLM 2.6.0 folgt',
     pause: 'Video anhalten',
     play: 'Video abspielen',
+    controls: 'Videosteuerung',
+    seek: 'Position im Video',
+    speed: 'Wiedergabegeschwindigkeit',
+    timeOf: '{t} von {d}',
     demo: 'Demo-Daten mit erfundenen Namen und Zahlen.',
   },
   cta: {

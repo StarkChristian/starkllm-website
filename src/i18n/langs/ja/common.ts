@@ -40,6 +40,10 @@ export default {
     videoPending: 'StarkLLM 2.6.0の動画を準備中です',
     pause: '動画を一時停止',
     play: '動画を再生',
+    controls: '動画のコントロール',
+    seek: '再生位置',
+    speed: '再生速度',
+    timeOf: '{t} / {d}',
     demo: '架空の名前と数字によるデモデータです。',
   },
   cta: {

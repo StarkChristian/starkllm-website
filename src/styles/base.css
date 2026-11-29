@@ -3,6 +3,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
+/* Fluid root size: 100% (the visitor's setting) up to a 1680px window, then up to 112.5% at 2560px. Everything in rem
+   (type, spacing, containers) scales with it, so a wide window is filled instead of showing a small page in the middle. */
+html { font-size: clamp(100%, 76.1% + 0.2273vw, 112.5%); }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; hanging-punctuation: first last; }
 body {
   min-height: 100dvh;
@@ -43,7 +46,9 @@ hr { border: 0; border-top: 1px solid var(--line); }
 /* ---- layout ------------------------------------------------------------------------------------------------------ */
 .wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
 .wrap-wide { width: min(100% - 2 * var(--gutter), var(--wrap-wide)); margin-inline: auto; }
-.wrap-narrow { width: min(100% - 2 * var(--gutter), 760px); margin-inline: auto; }
+.wrap-narrow { width: min(100% - 2 * var(--gutter), var(--wrap-narrow)); margin-inline: auto; }
+/* Reading width: sections and grids widen with the window, running text does not (about 75 characters a line). */
+main p, .prose li, .log-body li { max-inline-size: var(--measure-text); }
 .section { padding-block: var(--space-3xl); }
 .section.tight { padding-block: var(--space-2xl); }
 .section.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
@@ -79,6 +84,6 @@ hr { border: 0; border-top: 1px solid var(--line); }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media print {
-  .nav, .site-foot, .lucy-dock, .theme-toggle, .video-ctl { display: none !important; }
+  .nav, .site-foot, .lucy-dock, .theme-toggle, .video-bar { display: none !important; }
   body { background: #fff; color: #000; }
 }

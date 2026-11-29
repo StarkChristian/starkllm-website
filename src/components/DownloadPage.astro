@@ -109,7 +109,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
     <div class="grid-2" style="gap:var(--space-xl) var(--space-l)">
       {c.walk.steps.filter((s) => s.kind in walkShot).map((s) => (
         <figure class="reveal">
-          <AppShot name={walkShot[s.kind]} lang={lang} frame="window" sizes="(max-width: 860px) 100vw, 560px" />
+          <AppShot name={walkShot[s.kind]} lang={lang} frame="window" sizes="(max-width: 860px) 100vw, (max-width: 1600px) 46vw, 800px" />
           <figcaption class="media-cap"><b>{s.t}.</b> {s.v}</figcaption>
         </figure>
       ))}
