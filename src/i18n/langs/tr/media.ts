@@ -4,10 +4,10 @@
 export default {
   shots: {
     '01-home': 'StarkLLM başlangıç sayfası: mektuplarda bulunan yaklaşan son tarihler ve ödeme tarihleri, her biri tutarı ve sayfasıyla, ayrıca en yeni belgeler',
-    '02-inbox': 'StarkLLM gelen kutusu: mektuplar her gönderen için bir yazışmada toplanmış, en yakın son tarih en üstte, bir mektup olası dolandırıcılık olarak işaretli',
+    '02-inbox': 'StarkLLM gelen kutusu: her mektup için gönderen, tutarlar ve son tarihle bir kart; ödemeden önce kontrol edilmesi gereken mektuplarda bir uyarı',
     '03-chat-sources': 'StarkLLM sohbeti: bir mektupla ilgili soru tutar ve son ödeme tarihiyle yanıtlanıyor, yanıtın altında kaynaklar',
     '04-source-page': 'Kendi sayfasında açılmış bir kaynak; yanıtın dayandığı pasaj işaretli',
-    '05-scam-warning': 'Bir yanıtın üstünde kırmızı uyarı: mektup hediye çekiyle ve bir bağlantı üzerinden ödeme istiyor, ayrıca yapay zekâ asistanlarına gizli bir not içeriyor',
+    '05-scam-warning': 'Bir yanıtın üstünde bir uyarı: mektup yapay zekâ asistanlarına yönelik gizli bir not içeriyor; StarkLLM bu notu dikkate almadı ve ödemeden önce mektubu gönderenle kontrol etmeyi öneriyor',
     '06-book-summary': 'Bölüm özetlerinden oluşturulmuş, bütün bir kitap hakkında bir yanıt ve kapsadığı sayfalar',
     '07-image-question': 'Yapıştırılmış bir ekran görüntüsü hakkında soru; yanıtı bilgisayardaki bir görme modeli veriyor',
     '08-recording': 'Zaman bilgileriyle yazıya dökülmüş bir toplantı kaydı ve onunla ilgili bir soru',
@@ -17,7 +17,7 @@ export default {
     '12-settings-phone': 'Ayarlar, Telefon: “Evden uzaktayken de (aktarıcı üzerinden)” anahtarıyla eşleştirilmiş bir Android telefon',
     '13-privacy-network': 'Ayarlar, Gizlilik ve ağ: zamanı, sunucusu ve amacıyla her bağlantının listesi ve “Tamamen çevrimdışı” anahtarı',
     '14-themes': 'Ayarlar, Görünüm: tema galerisi, bir açık ve bir koyu tema',
-    '15-settings-models': 'Ayarlar, Modeller: bu bilgisayardaki sohbet modeli, embedding modeli ve görme modeli',
+    '15-settings-models': 'Ayarlar, Model ve Üretim: yerel sohbet modeli, bu bilgisayara uyup uymadığı ve üretim ayarları',
     'phone-01-chat': 'Android için StarkLLM uygulaması: bilgisayardan gelen bir yanıt ve altında kaynaklar',
   },
   videos: {
