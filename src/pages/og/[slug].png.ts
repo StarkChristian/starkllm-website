@@ -69,8 +69,8 @@ export const GET: APIRoute = async ({ props }) => {
   <rect width="1200" height="630" fill="#0f0d16"/>
   <rect width="1200" height="630" fill="url(#g)"/>
   <rect width="1200" height="630" fill="url(#h)"/>
-  <image href="data:image/png;base64,${logo}" x="80" y="70" width="64" height="36"/>
-  <text x="158" y="99" font-family="${font}" font-size="30" font-weight="700" fill="#f4f1fb">StarkLLM</text>
+  <image href="data:image/png;base64,${logo}" x="78" y="62" width="56" height="56"/>
+  <text x="146" y="100" font-family="${font}" font-size="30" font-weight="700" fill="#f4f1fb">StarkLLM</text>
   <rect x="${rtl ? 1110 : 80}" y="160" width="10" height="10" rx="2" fill="#d4af37"/>
   ${lines.map((l, i) => `<text ${at} y="${250 + i * 82}" font-family="${font}" font-size="70" font-weight="700"${tight} fill="#f4f1fb">${esc(l)}</text>`).join('\n  ')}
   ${desc.map((l, i) => `<text ${at} y="${250 + (lines.length - 1) * 82 + 62 + i * 36}" font-family="${font}" font-size="26" fill="#bdb6d1">${esc(l)}</text>`).join('\n  ')}

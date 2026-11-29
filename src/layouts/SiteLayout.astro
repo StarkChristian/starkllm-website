@@ -71,9 +71,10 @@ const speculation = JSON.stringify({
       </>
     )}
     {hreflangs.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
-    <link rel="icon" href="/favicon.ico?v=10" sizes="any" />
-    <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=10" />
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=10" />
+    <link rel="icon" href="/favicon.ico?v=11" sizes="16x16 24x24 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png?v=11" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=11" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=11" />
     <link rel="manifest" href="/site.webmanifest" />
     {ld.map((o) => <script type="application/ld+json" set:html={ldJson(o)} />)}
     <script type="speculationrules" set:html={speculation} />

@@ -66,7 +66,7 @@ async function ask(q: string) {
   add({ r: 'u', t: q });
   input.value = '';
   const wait = engine || failed ? null : el('p', 'lucy-wait', ctx.data.chat.loading);
-  if (wait) log.appendChild(wait);
+  if (wait) { const k = el('span', 'knot-load'); k.setAttribute('aria-hidden', 'true'); wait.prepend(k); log.appendChild(wait); }
   await load();
   wait?.remove();
   if (!engine) { add({ r: 'l', k: 'error' }); return; }
