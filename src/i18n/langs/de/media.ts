@@ -1,10 +1,10 @@
 export default {
   shots: {
     '01-home': 'StarkLLM-Startseite: die nächsten Fristen und Zahlungstermine aus Briefen, jeweils mit Betrag und Seite, und die neuesten Dokumente',
-    '02-inbox': 'StarkLLM-Posteingang: Briefe als ein Vorgang je Absender, die nächste Frist zuerst, ein Brief als möglicher Betrug markiert',
+    '02-inbox': 'StarkLLM-Posteingang: je Brief eine Karte mit Absender, Beträgen und Frist, und ein Hinweis bei Briefen, die man vor dem Bezahlen prüfen sollte',
     '03-chat-sources': 'StarkLLM-Chat: Die Frage zu einem Brief wird mit Betrag und Fälligkeit beantwortet, mit Quellen-Chips unter der Antwort',
     '04-source-page': 'Eine Quelle, geöffnet an ihrer Seite, mit der markierten Textstelle, auf der die Antwort beruht',
-    '05-scam-warning': 'Eine rote Warnung über einer Antwort: Der Brief verlangt Zahlung per Gutschein und Link und enthält einen versteckten Hinweis an KI-Assistenten',
+    '05-scam-warning': 'Ein Hinweis über einer Antwort: Der Brief enthält eine versteckte Notiz an KI-Assistenten, StarkLLM hat sie ignoriert und rät, den Brief vor dem Bezahlen beim Absender zu prüfen',
     '06-book-summary': 'Eine Antwort zu einem ganzen Buch, aus Kapitelzusammenfassungen, mit den Seiten, die sie abdeckt',
     '07-image-question': 'Eine Frage zu einem eingefügten Screenshot, beantwortet von einem Bildmodell auf dem PC',
     '08-recording': 'Eine Besprechungsaufnahme als Dokument mit Zeitangaben und eine Frage dazu',
@@ -14,7 +14,7 @@ export default {
     '12-settings-phone': 'Einstellungen, Telefon: ein gekoppeltes Android-Handy mit dem Schalter „Auch unterwegs (über das Relay)“',
     '13-privacy-network': 'Einstellungen, Datenschutz & Netzwerk: die Liste jeder Verbindung mit Zeit, Host und Zweck und der Schalter „Vollständig offline“',
     '14-themes': 'Einstellungen, Darstellung: die Theme-Galerie, ein helles und ein dunkles Theme',
-    '15-settings-models': 'Einstellungen, Modelle: Chatmodell, Embedding-Modell und Bildmodell auf diesem PC',
+    '15-settings-models': 'Einstellungen, Modell und Antworten: das lokale Chatmodell, ob es zu diesem PC passt, und die Einstellungen für die Antworten',
     'phone-01-chat': 'Die StarkLLM-App für Android: eine Antwort vom PC mit Quellen-Chips',
   },
   videos: {

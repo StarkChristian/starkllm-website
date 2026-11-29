@@ -2,10 +2,10 @@
 export default {
   shots: {
     '01-home': 'Page d’accueil de StarkLLM : les prochaines échéances et dates de paiement trouvées dans les courriers, chacune avec son montant et sa page, et les documents les plus récents',
-    '02-inbox': 'Boîte de réception de StarkLLM : les courriers regroupés en un dossier par expéditeur, l’échéance la plus proche en premier, un courrier signalé comme arnaque possible',
+    '02-inbox': 'Boîte de réception de StarkLLM : une carte par courrier avec l’expéditeur, les montants et l’échéance, et un avertissement sur les courriers à vérifier avant de payer',
     '03-chat-sources': 'Conversation dans StarkLLM : une question sur un courrier reçoit une réponse avec le montant et la date d’échéance, et les sources sous la réponse',
     '04-source-page': 'Une source ouverte à sa page, avec le passage sur lequel s’appuie la réponse mis en évidence',
-    '05-scam-warning': 'Un avertissement rouge au-dessus d’une réponse : le courrier demande un paiement par bon d’achat et via un lien, et contient une note cachée destinée aux assistants IA',
+    '05-scam-warning': 'Un avertissement au-dessus d’une réponse : le courrier contient une note cachée destinée aux assistants IA, StarkLLM l’a ignorée et conseille de vérifier le courrier auprès de l’expéditeur avant de payer',
     '06-book-summary': 'Une réponse sur un livre entier, construite à partir des résumés des chapitres, avec les pages concernées',
     '07-image-question': 'Une question sur une capture d’écran collée, à laquelle répond un modèle de vision sur le PC',
     '08-recording': 'L’enregistrement d’une réunion transcrit en document horodaté, et une question à son sujet',
@@ -15,7 +15,7 @@ export default {
     '12-settings-phone': 'Paramètres, Téléphone : un téléphone Android associé, avec l’interrupteur « Aussi hors de chez vous (via le relais) »',
     '13-privacy-network': 'Paramètres, Confidentialité et réseau : la liste de toutes les connexions avec l’heure, l’hôte et le but, et l’interrupteur « Entièrement hors ligne »',
     '14-themes': 'Paramètres, Apparence : la galerie des thèmes, un thème clair et un thème sombre',
-    '15-settings-models': 'Paramètres, modèles : le modèle de conversation, le modèle d’embedding et le modèle de vision de ce PC',
+    '15-settings-models': 'Paramètres, Modèle et génération : le modèle de conversation local, s’il convient à ce PC, et les réglages de génération',
     'phone-01-chat': 'L’application StarkLLM pour Android : une réponse du PC avec ses sources',
   },
   videos: {

@@ -4,10 +4,10 @@
 export default {
   shots: {
     '01-home': 'Pagina iniziale di StarkLLM: le prossime scadenze e date di pagamento trovate nelle lettere, ciascuna con importo e pagina, e i documenti più recenti',
-    '02-inbox': 'Posta in arrivo di StarkLLM: le lettere raggruppate in una pratica per mittente, la scadenza più vicina in alto, una lettera segnalata come possibile truffa',
+    '02-inbox': 'Posta in arrivo di StarkLLM: una scheda per lettera con mittente, importi e scadenza, e un avviso sulle lettere da verificare prima di pagare',
     '03-chat-sources': 'Chat di StarkLLM: una domanda su una lettera riceve risposta con l’importo e la data di scadenza, e sotto la risposta le fonti',
     '04-source-page': 'Una fonte aperta alla sua pagina, con evidenziato il passaggio su cui si basa la risposta',
-    '05-scam-warning': 'Un avviso rosso sopra una risposta: la lettera chiede un pagamento con un buono e tramite un link, e contiene una nota nascosta per gli assistenti IA',
+    '05-scam-warning': 'Un avviso sopra una risposta: la lettera contiene una nota nascosta per gli assistenti IA, StarkLLM l’ha ignorata e consiglia di verificare la lettera con il mittente prima di pagare',
     '06-book-summary': 'Una risposta su un intero libro, costruita dai riassunti dei capitoli, con le pagine che copre',
     '07-image-question': 'Una domanda su uno screenshot incollato, a cui risponde un modello visivo sul PC',
     '08-recording': 'La registrazione di una riunione trascritta come documento con i tempi, e una domanda su di essa',
@@ -17,7 +17,7 @@ export default {
     '12-settings-phone': 'Impostazioni, Telefono: un telefono Android abbinato con l’interruttore «Anche fuori casa (tramite il relay)»',
     '13-privacy-network': 'Impostazioni, Privacy e rete: l’elenco di tutte le connessioni con ora, host e scopo, e l’interruttore «Completamente offline»',
     '14-themes': 'Impostazioni, Aspetto: la galleria dei temi, con un tema chiaro e uno scuro',
-    '15-settings-models': 'Impostazioni, Impostazioni del modello: il modello di chat, il modello di embedding e il modello visivo su questo PC',
+    '15-settings-models': 'Impostazioni, Modello e generazione: il modello di chat locale, se è adatto a questo PC, e le impostazioni di generazione',
     'phone-01-chat': 'L’app StarkLLM per Android: una risposta del PC con le fonti',
   },
   videos: {

@@ -1,13 +1,13 @@
 // Alt texts of the app screenshots and titles/captions of the videos, by media name (see "Media" in README.md).
-// The files themselves come from the published 2.6.0 in this language: src/assets/media/<lang>/<lang>-<name>.png and
+// The screenshots come from StarkLLM 2.7.0 in this language (01-home, 08-web-search, 12-phone and a few others still from 2.6.0): src/assets/media/<lang>/<lang>-<name>.png and
 // public/media/video/<lang>-<name>.{webm,mp4,jpg,vtt}. Until a file exists, the page shows a placeholder with this text.
 export default {
   shots: {
     '01-home': 'StarkLLM start page: the next deadlines and payment dates found in letters, each with amount and page, and the newest documents',
-    '02-inbox': 'StarkLLM inbox: letters grouped into one case per sender, the nearest deadline first, one letter marked as a possible scam',
+    '02-inbox': 'StarkLLM inbox: one card per letter with sender, amounts and deadline, and a hint on letters to check before paying',
     '03-chat-sources': 'StarkLLM chat: a question about a letter is answered with the amount and the due date, with source chips under the answer',
     '04-source-page': 'A source opened at its page, with the passage the answer was based on marked',
-    '05-scam-warning': 'A red warning above an answer: the letter asks for payment by voucher and through a link, and contains a hidden note to AI assistants',
+    '05-scam-warning': 'A notice above an answer: the letter contains a hidden note to AI assistants, StarkLLM ignored it and advises checking the letter with the sender before paying',
     '06-book-summary': 'An answer about a whole book, built from chapter summaries, with the pages it covers',
     '07-image-question': 'A question about a pasted screenshot, answered by a vision model on the PC',
     '08-recording': 'A meeting recording written down as a document with times, and a question about it',
@@ -17,7 +17,7 @@ export default {
     '12-settings-phone': 'Settings, Phone: a paired Android phone with the switch "Also away from home (through the relay)"',
     '13-privacy-network': 'Settings, Privacy and network: the list of every connection with time, host and purpose, and the "Fully offline" switch',
     '14-themes': 'Settings, Appearance: the theme gallery, one light and one dark theme',
-    '15-settings-models': 'Settings, Models: the chat model, the embedding model and the vision model on this PC',
+    '15-settings-models': 'Settings, Model and generation: the local chat model, whether it fits this PC, and the generation settings',
     'phone-01-chat': 'The StarkLLM app for Android: an answer from the PC with source chips',
   },
   videos: {

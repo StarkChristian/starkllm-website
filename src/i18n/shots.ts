@@ -33,7 +33,7 @@ const altBase: Record<'en' | 'de', Record<ShotKey, string>> = {
   en: {
     dashboard: 'StarkLLM start page with upcoming deadlines and payment dates found in letters, and the newest documents',
     inbox: 'StarkLLM inbox grouping letters into cases by sender, with the next deadline and a "suspicious" mark on one letter',
-    chat: 'StarkLLM chat: the question about a tax letter is answered with the amount, the date and the source document and page',
+    chat: 'StarkLLM chat: the question about a letter is answered with the amount, the date and the source document and page',
     sources: 'The passages an answer was based on, shown word for word with a link that opens the document at that page',
     warning: 'A red warning above the answer: the letter asks for payment with gift cards and a link, typical signs of a scam',
     kb: 'StarkLLM Knowledge Base: folders on this PC that are read and kept searchable, with indexed files',
@@ -44,7 +44,7 @@ const altBase: Record<'en' | 'de', Record<ShotKey, string>> = {
   de: {
     dashboard: 'StarkLLM-Startseite mit anstehenden Fristen und Zahlungsterminen aus Briefen und den neuesten Dokumenten',
     inbox: 'StarkLLM-Posteingang: Briefe nach Absender zu Vorgängen gruppiert, mit nächster Frist und einem Verdachtshinweis bei einem Brief',
-    chat: 'StarkLLM-Chat: Die Frage zu einem Steuerbescheid wird mit Betrag, Datum sowie Quelldokument und Seite beantwortet',
+    chat: 'StarkLLM-Chat: Die Frage zu einem Brief wird mit Betrag, Datum sowie Quelldokument und Seite beantwortet',
     sources: 'Die Textstellen, auf denen eine Antwort beruht, wörtlich angezeigt, mit Link zur Seite im Dokument',
     warning: 'Eine rote Warnung über der Antwort: Der Brief verlangt Zahlung per Geschenkkarte und Link, typische Merkmale von Betrug',
     kb: 'StarkLLM-Wissensdatenbank: Ordner auf diesem PC, die gelesen und durchsuchbar gehalten werden, mit indexierten Dateien',

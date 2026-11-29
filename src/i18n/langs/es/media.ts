@@ -1,10 +1,10 @@
 export default {
   shots: {
     '01-home': 'Página de inicio de StarkLLM: los próximos plazos y fechas de pago encontrados en cartas, cada uno con su importe y su página, y los documentos más recientes',
-    '02-inbox': 'Bandeja de entrada de StarkLLM: cartas agrupadas en un expediente por remitente, el plazo más próximo primero, y una carta marcada como posible estafa',
+    '02-inbox': 'Bandeja de entrada de StarkLLM: una tarjeta por carta con remitente, importes y plazo, y un aviso en las cartas que conviene comprobar antes de pagar',
     '03-chat-sources': 'Chat de StarkLLM: una pregunta sobre una carta se responde con el importe y la fecha de vencimiento, con las fuentes debajo de la respuesta',
     '04-source-page': 'Una fuente abierta en su página, con el pasaje en el que se basa la respuesta resaltado',
-    '05-scam-warning': 'Un aviso rojo sobre una respuesta: la carta pide el pago con un vale y a través de un enlace, y contiene una nota oculta para asistentes de IA',
+    '05-scam-warning': 'Un aviso sobre una respuesta: la carta contiene una nota oculta para asistentes de IA, StarkLLM la ha ignorado y aconseja comprobar la carta con el remitente antes de pagar',
     '06-book-summary': 'Una respuesta sobre un libro entero, elaborada a partir de los resúmenes de los capítulos, con las páginas que abarca',
     '07-image-question': 'Una pregunta sobre una captura de pantalla pegada, respondida por un modelo de visión en el PC',
     '08-recording': 'La grabación de una reunión transcrita como documento con marcas de tiempo, y una pregunta sobre ella',
@@ -14,7 +14,7 @@ export default {
     '12-settings-phone': 'Ajustes, Teléfono: un teléfono Android vinculado con el interruptor «También fuera de casa (a través del relé)»',
     '13-privacy-network': 'Ajustes, Privacidad y red: la lista de todas las conexiones con hora, servidor y finalidad, y el interruptor «Totalmente sin conexión»',
     '14-themes': 'Ajustes, Apariencia: la galería de temas, uno claro y uno oscuro',
-    '15-settings-models': 'Ajustes, Modelos: el modelo de chat, el modelo de embedding y el modelo de visión de este PC',
+    '15-settings-models': 'Ajustes, Modelo y generación: el modelo de chat local, si cabe en este PC, y los ajustes de generación',
     'phone-01-chat': 'La app StarkLLM para Android: una respuesta del PC con sus fuentes',
   },
   videos: {
