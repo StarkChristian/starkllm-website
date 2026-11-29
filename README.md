@@ -29,6 +29,7 @@ npm run check-i18n     # build first; checks <html lang>, canonical, hreflang, l
 | `src/components/` | `SiteNav`/`SiteFooter`; the language switcher in the nav lists only the languages a page really exists in. |
 | `src/assets/fonts/` | Self-hosted Geist (latin and latin-ext, the second for Turkish ğ ş İ) and Geist Mono (latin), SIL OFL. Source and version: `src/styles/fonts.css`. |
 | `public/` | Copied as-is: `CNAME`, `.nojekyll`, `robots.txt`, `favicon.ico`, `assets/`. |
+| `public/install.ps1`, `public/install.sh` | The terminal installers, served as https://starkllm.com/install.ps1 (`irm https://starkllm.com/install.ps1 \| iex`) and /install.sh (macOS, says "coming soon" for now). Copies of `scripts/install/` in StarkChristian/StarkLLM, which has the tests and `docs/install-terminal.md`: change them there and copy them here unchanged. After a deploy, purge both URLs in Cloudflare. |
 | `legacy/` | The pre-redesign pages, kept for reference until Phase 3 is done. Not built. |
 | `mockups/` | The three design directions (A was chosen). Not built. |
 | `downloads/` | Gitignored. Installers are on GitHub Releases, not on this site. |

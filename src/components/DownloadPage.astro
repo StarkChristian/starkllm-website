@@ -19,6 +19,11 @@ const n = rel260[lang];
 const [maj, min] = RELEASE.version.split('.').map(Number);
 const has260 = maj > 2 || (maj === 2 && min >= 6);
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
+// Install from the terminal: the same commands in every language (scripts: public/install.ps1, public/install.sh).
+const TERM_WIN = 'irm https://starkllm.com/install.ps1 | iex';
+const TERM_WIN_SAFE = ['irm https://starkllm.com/install.ps1 -OutFile install.ps1', 'notepad install.ps1',
+  '& ([scriptblock]::Create((Get-Content -Raw .\\install.ps1)))'].join('\n');
+const TERM_MAC = 'curl -fsSL https://starkllm.com/install.sh | sh';
 // The walkthrough pictures of the older page, mapped to the 2026 media names (the knowledge-base and tool steps have none).
 const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04-source-page', appearance: '14-themes' };
 ---
@@ -60,6 +65,63 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
 </section>
 
 <div class="wrap"><TrustBar lang={lang} /></div>
+
+<section class="section tight" aria-labelledby="term-h" id="terminal">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="term-h">{c.terminal.h2}</h2><p class="lede">{c.terminal.lede}</p></div>
+    <div class="grid-2" style="align-items:start">
+      <div class="stack term-col" style="--flow:var(--space-s)">
+        <h3>{c.terminal.winH}</h3>
+        <div class="cmd"><pre><code>{TERM_WIN}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_WIN} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>
+        <h4>{c.terminal.safeH}</h4>
+        <p class="small">{c.terminal.safeText}</p>
+        <div class="cmd"><pre><code>{TERM_WIN_SAFE}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_WIN_SAFE} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>
+      </div>
+      <div class="stack term-col" style="--flow:var(--space-s)">
+        <h3>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></h3>
+        <div class="cmd"><pre><code>{TERM_MAC}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>
+        <p class="small">{c.terminal.macText}</p>
+        <p class="small"><a href={GITHUB_URL + '/blob/main/docs/install-terminal.md'} target="_blank" rel="noopener">{c.terminal.docs}</a></p>
+      </div>
+    </div>
+    <p class="sr-only" aria-live="polite" data-copy-status></p>
+  </div>
+</section>
+
+<style>
+  /* Commands read left to right in every language, so the box (and its copy button) is LTR on RTL pages too. */
+  .term-col { min-width: 0; }   /* a long command scrolls inside its box instead of widening the page */
+  .cmd { display: flex; gap: var(--space-2xs, 0.4rem); align-items: flex-start; direction: ltr; }
+  .cmd pre { flex: 1; min-width: 0; margin: 0; text-align: left; white-space: pre; overflow-x: auto; }
+  .cmd-copy { flex: none; padding: 0.35rem 0.8rem; min-height: 0; font-size: var(--step--1); }
+  .soon { display: inline-block; margin-inline-start: 0.4rem; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--fg-2); font-size: var(--step--1); font-weight: 500; vertical-align: middle; }
+</style>
+
+<script>
+  // Copy buttons of "Install from the terminal" (the label comes from the page; no words in this script).
+  for (const btn of document.querySelectorAll<HTMLButtonElement>('.cmd-copy')) {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy ?? '';
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const sel = getSelection();
+        const code = btn.parentElement?.querySelector('code');
+        // No clipboard permission (or an old browser): select the command and try the older copy command;
+        // if that fails too, the selected command can be copied with Ctrl+C.
+        if (sel && code) { const r = document.createRange(); r.selectNodeContents(code); sel.removeAllRanges(); sel.addRange(r); }
+        let copied = false;
+        try { copied = document.execCommand(copy); } catch { /* not supported */ }
+        if (!copied) return;
+      }
+      btn.textContent = btn.dataset.done ?? label;
+      const status = document.querySelector<HTMLElement>('[data-copy-status]');
+      if (status) status.textContent = btn.dataset.done ?? '';
+      setTimeout(() => { btn.textContent = label; }, 1800);
+    });
+  }
+</script>
 
 <section class="section" aria-labelledby="setup-h">
   <div class="wrap">

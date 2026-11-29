@@ -90,5 +90,18 @@ export default {
       ['Dove posso mandare un riscontro o dare il mio contributo?', 'I commenti sono benvenuti. Scriva a info@starkllm.com o apra una issue nel repository GitHub.'],
     ],
   },
+  terminal: {
+    h2: 'Installare dal terminale',
+    lede: 'Una sola riga in PowerShell scarica l’ultima versione da GitHub, ne verifica la somma SHA-256 e la firma (Christian Stark, Certum) e solo allora installa StarkLLM per il Suo utente. Senza diritti di amministratore.',
+    winH: 'Windows (PowerShell)',
+    safeH: 'Più sicuro: scaricare, leggere, poi eseguire',
+    safeText: 'Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version 2.6.1 sceglie una versione precisa.',
+    macH: 'macOS',
+    soon: 'Prossimamente',
+    macText: 'La versione per Mac è in fase di sviluppo. Allora questo comando la installerà allo stesso modo, dopo aver verificato la firma e la notarizzazione di Apple. Fino ad allora segnala soltanto che la versione per Mac è in arrivo.',
+    copy: 'Copia',
+    copied: 'Copiato',
+    docs: 'Che cosa verifica lo script, passo per passo (GitHub)',
+  },
   contribute: { h2: 'Contribuisca e proponga miglioramenti', text: 'StarkLLM è un progetto aperto e in evoluzione. Se trova un bug, ha un\'idea per una funzione o vuole esaminare il codice sorgente:', repo: 'Sfogli il codice sorgente e apra issue.', mail: 'E-mail' },
 };

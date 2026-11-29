@@ -91,5 +91,18 @@ export default {
       ['在哪里提交反馈或参与贡献？', '欢迎您提出反馈。请发送邮件至info@starkllm.com，或在GitHub仓库中提交issue。'],
     ],
   },
+  terminal: {
+    h2: '从终端安装',
+    lede: '在PowerShell中只需一行命令：从GitHub下载最新版本，校验其SHA-256校验和与签名（Christian Stark，Certum），然后才为您的用户安装StarkLLM。无需管理员权限。',
+    winH: 'Windows（PowerShell）',
+    safeH: '更安全的方式：先下载、阅读，再运行',
+    safeText: '先下载脚本并阅读，然后再运行。-NoRun只下载并校验安装程序；-Version 2.6.1可指定某个版本。',
+    macH: 'macOS',
+    soon: '即将推出',
+    macText: 'Mac版正在开发中。届时此命令会以同样的方式安装它，并先校验Apple的签名与公证。在此之前，它只会提示Mac版即将推出。',
+    copy: '复制',
+    copied: '已复制',
+    docs: '脚本会逐步检查哪些内容（GitHub）',
+  },
   contribute: { h2: '参与贡献与提出建议', text: 'StarkLLM是一个开放且不断发展的项目。如果您发现了错误、有新功能的想法，或者想查看源代码：', repo: '浏览源代码并提交issue。', mail: '电子邮件' },
 };
