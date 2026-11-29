@@ -39,7 +39,7 @@ const shot = t.shot ? shotName[t.shot] : undefined;
     </div>
     {shot && (
       <div class="feature-media" style="position:sticky;top:6rem">
-        <figure><AppShot name={shot} lang={lang} frame="window" alt={t.shotAlt} sizes="(max-width: 860px) 100vw, 560px" /></figure>
+        <figure><AppShot name={shot} lang={lang} frame="window" alt={t.shotAlt} sizes="(max-width: 860px) 100vw, (max-width: 1600px) 46vw, 800px" /></figure>
         {pointText && <LucySay class="lucy-point" lang={lang} state="point" side="right" size={96} uid="lucy-shot" text={pointText} />}
       </div>
     )}

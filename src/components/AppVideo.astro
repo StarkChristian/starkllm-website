@@ -1,8 +1,11 @@
 ---
 // A short silent clip of the app, by media name ("v1-letter-answer") and language.
 // Files: public/media/video/<lang>-<name>.webm (AV1) and .mp4 (H.264), a poster <lang>-<name>.jpg and captions
-// <lang>-<name>.vtt; the English files are the fallback (captions in the page's language are preferred).
-// Muted, loops, playsinline; loads only near the viewport (IntersectionObserver) and has a pause button.
+// <lang>-<name>.vtt; the English files are the fallback (captions in the page's language are preferred). The language
+// of the clip actually used is in data-video-lang, so pages and checks can tell where a translated clip is missing.
+// Muted, loops, playsinline; loads only near the viewport (IntersectionObserver). The controls are a bar BELOW the
+// picture (play/pause, position with time and length, speed), so nothing ever covers the captions. Keys: Space or K
+// plays and pauses, the arrow keys go 5 s back or forward (the time line stays left-to-right on ar/fa pages).
 // With prefers-reduced-motion it shows the poster only, until the visitor presses play.
 // Without a video file it renders the same clean placeholder as <AppShot>.
 import fs from 'node:fs';
@@ -32,7 +35,7 @@ const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
 {!base && !showPending ? <AppShot name={STILL[name] ?? '03-chat-sources'} lang={lang} alt={`${v.title}. ${v.caption}`} frame={frame} class={cls} /> : (
 <div class:list={[frame === 'window' && 'window', cls]}>
   {frame === 'window' && <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>StarkLLM</span></div>}
-  <div class="shot-frame video" data-video={base ? '' : undefined} data-state="paused">
+  <div class="shot-frame video" data-video={base ? '' : undefined} data-video-lang={base?.split('-')[0]} data-state="paused">
     {base ? (
       <>
         <video muted loop playsinline preload="none" poster={poster} width="1280" height="800" aria-label={v.title}>
@@ -40,7 +43,17 @@ const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
           {has(`${base}.mp4`) && <source data-src={`/media/video/${base}.mp4`} type="video/mp4" />}
           {vtt && <track kind="captions" src={`/media/video/${vtt}`} srclang={vttLang} label={v.title} default />}
         </video>
-        <button type="button" class="video-ctl" data-play={m.play} data-pause={m.pause} aria-label={m.play}><Icon name="pause" size={18} class="ico-pause" /><Icon name="play" size={18} class="ico-play" /></button>
+        <div class="video-bar" role="group" aria-label={m.controls} data-time-of={m.timeOf}>
+          <button type="button" class="video-play" data-play={m.play} data-pause={m.pause} aria-label={m.play}><Icon name="pause" size={16} class="ico-pause" /><Icon name="play" size={16} class="ico-play" /></button>
+          <div class="video-seek" dir="ltr">
+            <span class="video-time" data-cur aria-hidden="true">0:00</span>
+            <input type="range" class="video-range" min="0" max="0" step="0.1" value="0" aria-label={m.seek} aria-valuetext="0:00" />
+            <span class="video-time" data-dur aria-hidden="true">0:00</span>
+          </div>
+          <select class="video-speed" aria-label={m.speed} title={m.speed} dir="ltr">
+            {[0.5, 0.75, 1, 1.25, 1.5, 2].map((r) => <option value={r} selected={r === 1}>{r}×</option>)}
+          </select>
+        </div>
       </>
     ) : (
       <div class="ph" role="img" aria-label={`${v.title}. ${v.caption}`} style={`--ph-ratio:${ratio}`}><div class="ph-side" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="ph-main" aria-hidden="true"><i></i><i></i><i></i><i></i><p class="ph-label"><span>{m.videoPending}</span><span>{v.title}</span><code>{lang}-{name}.webm</code></p></div></div>
@@ -52,19 +65,59 @@ const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
 <script>
   // One small script for every clip on the page (Astro bundles it once).
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fmt = (t: number) => { const s = Math.max(0, Math.floor(t || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
   for (const box of document.querySelectorAll<HTMLElement>('[data-video]')) {
     const video = box.querySelector('video')!;
-    const btn = box.querySelector<HTMLButtonElement>('.video-ctl')!;
+    const bar = box.querySelector<HTMLElement>('.video-bar')!;
+    const btn = bar.querySelector<HTMLButtonElement>('.video-play')!;
+    const range = bar.querySelector<HTMLInputElement>('.video-range')!;
+    const cur = bar.querySelector<HTMLElement>('[data-cur]')!;
+    const dur = bar.querySelector<HTMLElement>('[data-dur]')!;
+    const speed = bar.querySelector<HTMLSelectElement>('.video-speed')!;
     let loaded = false;
     let userPaused = false;
+    let seeking = false;
+    let pendingTime: number | null = null;
     const state = (s: 'playing' | 'paused') => { box.dataset.state = s; btn.setAttribute('aria-label', (s === 'playing' ? btn.dataset.pause : btn.dataset.play) || ''); };
     const load = () => { if (loaded) return; loaded = true; for (const s of video.querySelectorAll<HTMLSourceElement>('source[data-src]')) s.src = s.dataset.src!; video.load(); };
-    const play = () => { load(); video.play().then(() => state('playing'), () => state('paused')); };
-    btn.addEventListener('click', () => { if (video.paused) { userPaused = false; play(); } else { userPaused = true; video.pause(); state('paused'); } });
+    const play = () => { load(); video.play().catch(() => state('paused')); };
+    const toggle = () => { if (video.paused) { userPaused = false; play(); } else { userPaused = true; video.pause(); } };
+    const show = () => {
+      const d = video.duration || 0, t = video.currentTime || 0;
+      cur.textContent = fmt(t); dur.textContent = fmt(d);
+      range.max = String(d);
+      if (!seeking) range.value = String(t);
+      range.setAttribute('aria-valuetext', (bar.dataset.timeOf || '{t} / {d}').replace('{t}', fmt(t)).replace('{d}', fmt(d)));
+    };
+    const seekTo = (t: number) => {
+      if (!loaded || !video.duration) { pendingTime = t; load(); return; }
+      video.currentTime = Math.min(Math.max(0, t), video.duration); show();
+    };
+    video.addEventListener('play', () => state('playing'));
+    video.addEventListener('pause', () => state('paused'));
+    video.addEventListener('timeupdate', show);
+    video.addEventListener('loadedmetadata', () => {
+      video.playbackRate = video.defaultPlaybackRate = Number(speed.value) || 1;
+      if (pendingTime !== null) { video.currentTime = Math.min(pendingTime, video.duration); pendingTime = null; }
+      show();
+    });
+    video.addEventListener('click', toggle);
+    btn.addEventListener('click', toggle);
+    range.addEventListener('input', () => { seeking = true; seekTo(Number(range.value)); });
+    range.addEventListener('change', () => { seeking = false; show(); });
+    speed.addEventListener('change', () => { video.playbackRate = video.defaultPlaybackRate = Number(speed.value) || 1; });
+    box.addEventListener('keydown', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === speed || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'k' || e.key === 'K' || (e.key === ' ' && t !== btn)) { e.preventDefault(); toggle(); }
+      else if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (t === range || t === btn)) {
+        e.preventDefault(); seekTo((video.currentTime || 0) + (e.key === 'ArrowRight' ? 5 : -5));
+      }
+    });
     if (!reduce) {
       new IntersectionObserver(([e]) => {
         if (e.isIntersecting) { if (!userPaused) play(); }
-        else if (!video.paused) { video.pause(); state('paused'); }
+        else if (!video.paused) video.pause();
       }, { rootMargin: '200px 0px' }).observe(box);
     }
   }

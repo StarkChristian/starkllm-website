@@ -41,6 +41,10 @@ export default {
     videoPending: 'StarkLLM 2.6.0的视频即将补上',
     pause: '暂停视频',
     play: '播放视频',
+    controls: '视频控件',
+    seek: '视频进度',
+    speed: '播放速度',
+    timeOf: '{t} / {d}',
     demo: '演示数据，名称和数字均为虚构。截图为英文界面。',
   },
   cta: {

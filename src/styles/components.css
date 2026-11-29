@@ -169,7 +169,7 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .window-bar i { width: 0.62rem; height: 0.62rem; border-radius: 50%; background: var(--line-strong); }
 .window-bar span { margin-inline: auto; padding-right: 2.2rem; }
 .window .shot-frame { border: 0; border-radius: 0; box-shadow: none; }
-.phone { position: relative; width: min(100%, 300px); margin-inline: auto; aspect-ratio: 9 / 19.5; padding: 10px; border-radius: 44px; background: linear-gradient(160deg, oklch(30% 0.02 290), oklch(14% 0.02 290)); box-shadow: var(--shadow-3), inset 0 0 0 1.5px oklch(45% 0.02 290); }
+.phone { position: relative; width: min(100%, 18.75rem); margin-inline: auto; aspect-ratio: 9 / 19.5; padding: 10px; border-radius: 44px; background: linear-gradient(160deg, oklch(30% 0.02 290), oklch(14% 0.02 290)); box-shadow: var(--shadow-3), inset 0 0 0 1.5px oklch(45% 0.02 290); }
 .phone::before { content: ''; position: absolute; top: 18px; left: 50%; translate: -50% 0; width: 22%; height: 14px; border-radius: 99px; background: oklch(8% 0.01 290); z-index: 2; }
 .phone-screen { height: 100%; overflow: hidden; border-radius: 34px; background: var(--surface); }
 .phone-screen .shot-frame { height: 100%; border: 0; border-radius: 0; box-shadow: none; }
@@ -193,10 +193,22 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 
 .video { position: relative; }
 .video video { width: 100%; height: auto; background: var(--surface-2); }
-.video-ctl { position: absolute; inset-inline-end: 0.75rem; bottom: 0.75rem; display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid color-mix(in oklch, white 30%, transparent); background: oklch(15% 0.02 290 / 0.65); color: white; backdrop-filter: blur(6px); }
-.video-ctl .ico-play { display: none; }
-.video[data-state='paused'] .video-ctl .ico-play { display: block; }
-.video[data-state='paused'] .video-ctl .ico-pause { display: none; }
+.video video { cursor: pointer; }
+/* The control bar sits under the picture, never on it, so the captions are always readable. Flex order mirrors on
+   ar/fa pages; the time line itself stays left-to-right (dir="ltr" in the markup), because time runs that way. */
+.video-bar { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.6rem; background: var(--surface-2); border-top: 1px solid var(--line); font: 500 var(--step--2) / 1 var(--font-mono); color: var(--fg-3); }
+.video-bar :focus-visible { outline-offset: 1px; }
+.video-play { flex: none; display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); transition: border-color var(--dur-1), color var(--dur-1); }
+.video-play:hover { border-color: var(--accent-line); color: var(--accent); }
+.video-play .ico-play { display: none; }
+.video[data-state='paused'] .video-play .ico-play { display: block; }
+.video[data-state='paused'] .video-play .ico-pause { display: none; }
+.video-seek { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 0.5rem; }
+.video-time { flex: none; font-variant-numeric: tabular-nums; }
+.video-range { flex: 1 1 auto; min-width: 2.5rem; height: 2.5rem; margin: 0; accent-color: var(--brand); background: transparent; cursor: pointer; }
+.video-speed { flex: none; min-height: 2.5rem; padding-inline: 0.45rem; border-radius: var(--r-sm); border: 1px solid var(--line-strong); background: var(--surface); color: var(--fg); font: inherit; cursor: pointer; }
+.video-speed:hover { border-color: var(--accent-line); }
+@media (max-width: 420px) { .video-bar { gap: 0.4rem; padding-inline: 0.45rem; } .video-seek { gap: 0.35rem; } }
 
 /* ---- trust bar --------------------------------------------------------------------------------------------------- */
 .trust { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; border-radius: var(--r-lg); overflow: hidden; background: var(--line); border: 1px solid var(--line); }
@@ -380,6 +392,24 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .log-ver .badge { justify-self: start; }
 .news-pill b { white-space: nowrap; }
 
+/* ---- wide windows ----------------------------------------------------------------------------------------------------
+   Containers grow with the window (tokens.css, base.css); here the parts that should use the extra room. Screenshots
+   are 1280px wide and are never shown wider than that (the columns below stay under it up to 2560px). */
+/* Features page: every second feature on a full-bleed band, like the .alt sections of the other pages. The band is a
+   border-image outset, which paints beyond the box without making the page scroll sideways. */
+.feature:nth-of-type(even) { border-top-color: transparent; border-image: linear-gradient(var(--bg-2) 0 0) fill 0 / 0 / 0 100vmax; }
+@media (min-width: 1600px) {
+  .hero-grid { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr); gap: var(--space-2xl); }
+  .hero { padding-block: var(--space-3xl) var(--space-2xl); }
+  .bento, .grid-2, .grid-3 { gap: var(--space-m); }
+  .feature-in { column-gap: var(--space-3xl); }
+  .split { gap: var(--space-3xl); }
+  /* a few more columns where the cards are small */
+  .grid-auto { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-m); }
+  .steps.row { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+  .tech-links { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+}
+
 /* ---- Right-to-left pages (ar, fa) ----------------------------------------------------------------------------------
    Layout uses logical properties (inline-start/end), so it mirrors by itself. Mirrored on purpose: direction icons
    (class ico-dir) and the decorative hero glow. Never mirrored: logos, screenshots, videos, the app-window and phone
@@ -390,5 +420,7 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 [dir='rtl'] pre { text-align: left; }
 [dir='rtl'] :is(.window, .phone, .shot, picture, video) { direction: ltr; }
 [dir='rtl'] :is(.window, .phone) :is(figcaption, .ph-label) { direction: rtl; }
+/* the video control bar and the captions under a picture are page text: they mirror (the time line inside stays ltr) */
+[dir='rtl'] :is(.video-bar, .shot > figcaption) { direction: rtl; }
 /* the names of Arabic and Persian in the language menu of every page */
 .lang-menu a:is(:lang(ar), :lang(fa)) { font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif; }

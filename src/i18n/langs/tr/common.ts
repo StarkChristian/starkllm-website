@@ -42,6 +42,10 @@ export default {
     videoPending: 'StarkLLM 2.6.0’dan video eklenecek',
     pause: 'Videoyu duraklat',
     play: 'Videoyu oynat',
+    controls: 'Video denetimleri',
+    seek: 'Videodaki konum',
+    speed: 'Oynatma hızı',
+    timeOf: '{t} / {d}',
     demo: 'Uydurma adlar ve sayılarla örnek veriler.',
   },
   cta: {

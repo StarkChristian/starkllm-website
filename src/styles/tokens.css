@@ -53,9 +53,14 @@
   --space-xl: 3rem;
   --space-2xl: clamp(3.5rem, 2.6rem + 4vw, 6rem);
   --space-3xl: clamp(4rem, 3rem + 4.5vw, 7rem);
-  --gutter: clamp(1rem, 0.4rem + 3vw, 2.5rem);
-  --wrap: 1240px;
-  --wrap-wide: 1320px;
+  /* Containers in rem, so they grow with the root size on wide screens (base.css). 90rem = 1440px at 16px, about
+     1620px on a 2560px screen; wrap-wide (hero, nav, footer) 100rem. Section bands (.section.alt, hero glow, footer)
+     stay full-bleed. */
+  --gutter: clamp(1rem, 0.4rem + 3vw, 4rem);
+  --wrap: 90rem;
+  --wrap-wide: 100rem;
+  --wrap-narrow: 48rem;
+  --measure-text: 75ch;
 
   /* ---- shape ----------------------------------------------------------------------------------------------------- */
   --r-xs: 6px;
