@@ -8,7 +8,7 @@ import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import LucyGuide from '../components/LucyGuide.astro';
 import { lucyProfile, lucyLangFor } from '../i18n/lucy';
-import { alternatesFor, absoluteUrl, languages, langTag, ui, SITE, dirOf, type Lang } from '../i18n/ui';
+import { alternatesFor, absoluteUrl, languages, langTag, ui, SITE, dirOf, defaultLang, type Lang } from '../i18n/ui';
 import { ogPathFor } from '../lib/pagemeta';
 
 interface Props {
@@ -39,6 +39,20 @@ const ownOg = headExtra.includes('og:title');
 const ogImage = SITE + ogPathFor(lang, path);
 const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const ldJson = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c');
+// First visit: the site opens in the visitor's language. Only the default-language pages carry this, and only a visit that comes from
+// outside is moved: inside the site the visitor has chosen. Nothing is stored and nothing is sent (navigator.languages, document.referrer).
+const langTargets = lang === defaultLang && !contentLang && hreflangs.length > 1
+  ? JSON.stringify(Object.fromEntries(hreflangs.filter((h) => h.hreflang !== 'x-default').map((h) => [h.hreflang.split('-')[0], h.href.replace(SITE, '') || '/'])))
+  : '';
+const langScript = `(function(){try{
+var t=JSON.parse(document.currentScript.getAttribute('data-lang-targets')),l=location,r=document.referrer;
+if(l.hash==='#lang-en')return;
+if(r){var h=new URL(r).hostname;if(h===l.hostname||/(^|[.])starkllm[.]com$/.test(h))return}
+var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().split('-')[0];
+if(c==='en')return;
+if(Object.prototype.hasOwnProperty.call(t,c)){l.replace(t[c]+l.search+l.hash);return}}
+}catch(e){}})()`;
 // Speculation Rules: same-site pages the visitor points at are fetched ahead (no third party, nothing stored).
 const speculation = JSON.stringify({
   prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/*.*' } }] }, eagerness: 'moderate' }],
@@ -49,6 +63,7 @@ const speculation = JSON.stringify({
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {langTargets && <script is:inline data-lang-targets={langTargets} set:html={langScript} />}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f0d16" media="(prefers-color-scheme: dark)" />
@@ -89,6 +104,9 @@ const speculation = JSON.stringify({
     <script is:inline>
       // Theme toggle: flips between light and dark and remembers the choice on this device only (localStorage, try/catch).
       document.addEventListener('click', function (e) {
+        // Choosing English in the switcher keeps it even if the browser sends no referrer (see langScript).
+        var k = e.target.closest && e.target.closest('.lang-menu a[hreflang="en"]');
+        if (k && !k.hash) k.hash = 'lang-en';
         var b = e.target.closest && e.target.closest('[data-theme-toggle]');
         if (!b) return;
         var d = document.documentElement, cur = d.getAttribute('data-theme');
