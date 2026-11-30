@@ -12,17 +12,17 @@ const allLanguages = {
   fr: { name: 'Français', locale: 'fr_FR' },
   it: { name: 'Italiano', locale: 'it_IT' },
   tr: { name: 'Türkçe', locale: 'tr_TR' },
-  ar: { name: 'العربية', locale: 'ar_AR', dir: 'rtl' },
-  fa: { name: 'فارسی', locale: 'fa_IR', dir: 'rtl' },
   zh: { name: '简体中文', locale: 'zh_CN', tag: 'zh-Hans' },
   ja: { name: '日本語', locale: 'ja_JP' },
+  ar: { name: 'العربية', locale: 'ar_AR', dir: 'rtl' },
+  fa: { name: 'فارسی', locale: 'fa_IR', dir: 'rtl' },
 } as const;
 export type Lang = keyof typeof allLanguages;
 /** SITE_LANGS=en,de,es builds only those languages (used while one language is being translated). Default: all. */
 const wanted = (process.env.SITE_LANGS || Object.keys(allLanguages).join(',')).split(',').map((l) => l.trim());
 export const languages = Object.fromEntries(Object.entries(allLanguages).filter(([l]) => wanted.includes(l))) as Record<Lang, (typeof allLanguages)[Lang]>;
 /** Languages whose text was translated with AI assistance and still needs a native-speaker review (they show a notice). */
-export const aiTranslated: Lang[] = ['es', 'fr', 'it', 'tr', 'ar', 'fa', 'zh', 'ja'];
+export const aiTranslated: Lang[] = ['es', 'fr', 'it', 'tr', 'zh', 'ja', 'ar', 'fa'];
 /** The language tag of a site language for <html lang> and hreflang ("zh" -> "zh-Hans"). */
 export const langTag = (l: Lang): string => (allLanguages[l] as { tag?: string }).tag ?? l;
 /** Collects the per-language files src/i18n/langs/<lang>/<name>.ts (import.meta.glob result) into { <lang>: default export }.
