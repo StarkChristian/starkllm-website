@@ -11,7 +11,7 @@
                 <li><a href="#software">5. Logiciels requis</a></li>
                 <li><a href="#models">6. Modèles recommandés</a></li>
                 <li><a href="#installation">7. Présentation de l’installation</a></li>
-                <li><a href="#first-launch">8. Lancer StarkLLM (v2.6.1, application de bureau native)</a></li>
+                <li><a href="#first-launch">8. Lancer StarkLLM (v2.7.0, application de bureau native)</a></li>
                 <li><a href="#first-week">9. Parcours de la première semaine</a></li>
                 <li><a href="#workspaces">10. Créer un espace de travail</a></li>
                 <li><a href="#documents">11. Ajouter des documents et bonnes pratiques</a></li>
@@ -158,7 +158,7 @@
                 <h2>7. Présentation de l’installation</h2>
                 <p>L’installation se fait en trois étapes ; rien n’est à préparer à l’avance :</p>
                 <ol>
-                    <li>Installez <code>StarkLLM-v2.6.1-Setup.exe</code> (recommandé). Le moteur fait partie de l’installeur ; Docker Desktop et WSL2 ne sont pas nécessaires.</li>
+                    <li>Installez <code>StarkLLM-v2.7.0-Setup.exe</code> (recommandé). Le moteur fait partie de l’installeur ; Docker Desktop et WSL2 ne sont pas nécessaires.</li>
                     <li>Lancez StarkLLM. Si Ollama manque, choisissez « Installer Ollama pour moi », ou installez-le vous-même depuis <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Au premier démarrage, l’application télécharge les modèles d’IA (environ 5 Go), affiche la progression, puis affiche StarkLLM dans sa propre fenêtre. Facultatif : récupérez vous-même les modèles par défaut dans un terminal :
                         <div class="code-block">
@@ -172,8 +172,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. Lancer StarkLLM (v2.6.1, application de bureau native)</h2>
-                <p>StarkLLM v2.6.1 fonctionne comme une fenêtre d’application de bureau indépendante et autonome (comme Cursor et Claude Desktop). Choisissez l’option de lancement que vous préférez. Il n’existe plus de version portable depuis la 2.0.13 ; veuillez utiliser l’installeur :</p>
+                <h2>8. Lancer StarkLLM (v2.7.0, application de bureau native)</h2>
+                <p>StarkLLM v2.7.0 fonctionne comme une fenêtre d’application de bureau indépendante et autonome (comme Cursor et Claude Desktop). Choisissez l’option de lancement que vous préférez. Il n’existe plus de version portable depuis la 2.0.13 ; veuillez utiliser l’installeur :</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>Remarque sur le premier lancement :</strong> au premier démarrage, l’application de bureau démarre son moteur intégré et Ollama
@@ -183,12 +183,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Vérifier la signature de l’installeur</h4>
-                    <p>Depuis la v2.1.2, l’installeur, StarkLLM.exe et le programme de désinstallation sont signés par « Open Source Developer Christian Stark » (certificat Certum avec horodatage), afin que Windows puisse vérifier l’éditeur. Pour le vérifier : clic droit sur <code>StarkLLM-v2.6.1-Setup.exe</code>, <strong>« Propriétés »</strong> (Properties), onglet <strong>« Signatures numériques »</strong> (Digital Signatures). Le signataire doit être « Open Source Developer Christian Stark », et <strong>« Détails »</strong> (Details) doit indiquer « Cette signature numérique est valide » (This digital signature is OK). Comparez aussi la somme de contrôle SHA-256 avec celle de la <a href="/fr/download">page de téléchargement</a>.</p>
+                    <p>Depuis la v2.1.2, l’installeur, StarkLLM.exe et le programme de désinstallation sont signés par « Open Source Developer Christian Stark » (certificat Certum avec horodatage), afin que Windows puisse vérifier l’éditeur. Pour le vérifier : clic droit sur <code>StarkLLM-v2.7.0-Setup.exe</code>, <strong>« Propriétés »</strong> (Properties), onglet <strong>« Signatures numériques »</strong> (Digital Signatures). Le signataire doit être « Open Source Developer Christian Stark », et <strong>« Détails »</strong> (Details) doit indiquer « Cette signature numérique est valide » (This digital signature is OK). Comparez aussi la somme de contrôle SHA-256 avec celle de la <a href="/fr/download">page de téléchargement</a>.</p>
                     <p>Si SmartScreen ou Smart App Control affiche quand même un avertissement, ne continuez que si le nom et la somme de contrôle correspondent (dans SmartScreen : <strong>« Informations complémentaires »</strong> (More info) &rarr; <strong>« Exécuter quand même »</strong> (Run anyway)). Sinon, n’exécutez pas le fichier : téléchargez-le de nouveau et écrivez-nous à <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Ne désactivez jamais Smart App Control, SmartScreen ni d’autres réglages de sécurité pour installer StarkLLM.</p>
                 </div>
 
                 <h3>Option 1 &mdash; Installeur de bureau Windows (recommandé)</h3>
-                <p>Exécutez <code>StarkLLM-v2.6.1-Setup.exe</code> pour installer l’application Windows native. Il crée des raccourcis sur le bureau et dans le menu Démarrer. Au lancement, l’application démarre son moteur intégré et Ollama, télécharge les modèles manquants, puis affiche StarkLLM dans sa propre fenêtre. Les données sont stockées dans <code>%APPDATA%\StarkLLM\data</code>, et le dossier de la base de connaissances est <code>Documents\StarkLLM Knowledge Base</code>. Quand vous quittez StarkLLM, le moteur s’arrête aussi.</p>
+                <p>Exécutez <code>StarkLLM-v2.7.0-Setup.exe</code> pour installer l’application Windows native. Il crée des raccourcis sur le bureau et dans le menu Démarrer. Au lancement, l’application démarre son moteur intégré et Ollama, télécharge les modèles manquants, puis affiche StarkLLM dans sa propre fenêtre. Les données sont stockées dans <code>%APPDATA%\StarkLLM\data</code>, et le dossier de la base de connaissances est <code>Documents\StarkLLM Knowledge Base</code>. Quand vous quittez StarkLLM, le moteur s’arrête aussi.</p>
 
                 <h3>Option 2 &mdash; À partir des sources avec Docker Compose (développeurs)</h3>
                 <p>Pour le développement, les environnements sans interface ou les serveurs, démarrez le moteur à partir du code source sur GitHub dans des conteneurs (nécessite Docker) :</p>

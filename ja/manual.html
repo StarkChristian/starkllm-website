@@ -11,7 +11,7 @@
                 <li><a href="#software">5. 必要なソフトウェア</a></li>
                 <li><a href="#models">6. おすすめのモデル</a></li>
                 <li><a href="#installation">7. インストールの概要</a></li>
-                <li><a href="#first-launch">8. StarkLLMの起動（v2.6.1ネイティブデスクトップ版）</a></li>
+                <li><a href="#first-launch">8. StarkLLMの起動（v2.7.0ネイティブデスクトップ版）</a></li>
                 <li><a href="#first-week">9. 最初の1週間の使い方</a></li>
                 <li><a href="#workspaces">10. ワークスペースの作成</a></li>
                 <li><a href="#documents">11. ドキュメントのアップロードとコツ</a></li>
@@ -139,7 +139,7 @@
                 <h2>7. インストールの概要</h2>
                 <p>インストールは3ステップで、事前の準備は必要ありません。</p>
                 <ol>
-                    <li><code>StarkLLM-v2.6.1-Setup.exe</code>をインストールします（推奨）。エンジンはインストーラーに含まれているため、Docker DesktopやWSL2は必要ありません。</li>
+                    <li><code>StarkLLM-v2.7.0-Setup.exe</code>をインストールします（推奨）。エンジンはインストーラーに含まれているため、Docker DesktopやWSL2は必要ありません。</li>
                     <li>StarkLLMを起動します。Ollamaがない場合は「Install Ollama for me」（Ollamaをインストール）を選ぶか、<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>からご自身でインストールします。</li>
                     <li>初回起動時に、アプリはAIモデル（約5 GB）をダウンロードし、進行状況を表示してから、専用のウィンドウにStarkLLMを表示します。必要に応じて、標準モデルをご自身でターミナルから取得することもできます。
                         <div class="code-block">
@@ -153,8 +153,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. StarkLLMの起動（v2.6.1ネイティブデスクトップ版）</h2>
-                <p>StarkLLM v2.6.1は、（CursorやClaude Desktopのような）独立したデスクトップアプリのウィンドウとして動きます。お好みの起動方法を選んでください。2.0.13以降、ポータブル版はありませんので、インストーラーをお使いください。</p>
+                <h2>8. StarkLLMの起動（v2.7.0ネイティブデスクトップ版）</h2>
+                <p>StarkLLM v2.7.0は、（CursorやClaude Desktopのような）独立したデスクトップアプリのウィンドウとして動きます。お好みの起動方法を選んでください。2.0.13以降、ポータブル版はありませんので、インストーラーをお使いください。</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>初回起動時の注意：</strong>初回起動時、デスクトップアプリは内蔵エンジンとOllamaを起動し（Ollamaのインストールも任せられます）、AIモデル（約5 GB）をダウンロードします。各ステップはスプラッシュ画面に表示されます。2回目以降の起動は数秒です。足りない部分がある場合は、それがどれで、どう直せばよいかをウィンドウが表示します（ログ：<code>%APPDATA%\StarkLLM\engine.log</code>と<code>engine-native.log</code>）。
@@ -162,12 +162,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>インストーラーの署名を確認する</h4>
-                    <p>v2.1.2以降、インストーラー、StarkLLM.exe、アンインストーラーには「Open Source Developer Christian Stark」による署名（タイムスタンプ付きのCertum証明書）があり、Windowsが発行元を確認できます。確認するには、<code>StarkLLM-v2.6.1-Setup.exe</code>を右クリックして<strong>Properties</strong>（プロパティ）を選び、<strong>Digital Signatures</strong>（デジタル署名）を開きます。署名者が「Open Source Developer Christian Stark」であり、<strong>Details</strong>（詳細）に「This digital signature is OK」（このデジタル署名は正常です）と表示されている必要があります。あわせて、SHA-256チェックサムを<a href="/ja/download">ダウンロードページ</a>のものと比較してください。</p>
+                    <p>v2.1.2以降、インストーラー、StarkLLM.exe、アンインストーラーには「Open Source Developer Christian Stark」による署名（タイムスタンプ付きのCertum証明書）があり、Windowsが発行元を確認できます。確認するには、<code>StarkLLM-v2.7.0-Setup.exe</code>を右クリックして<strong>Properties</strong>（プロパティ）を選び、<strong>Digital Signatures</strong>（デジタル署名）を開きます。署名者が「Open Source Developer Christian Stark」であり、<strong>Details</strong>（詳細）に「This digital signature is OK」（このデジタル署名は正常です）と表示されている必要があります。あわせて、SHA-256チェックサムを<a href="/ja/download">ダウンロードページ</a>のものと比較してください。</p>
                     <p>それでもSmartScreenやスマートアプリコントロールが警告する場合は、名前とチェックサムが一致するときだけ続行してください（SmartScreenでは<strong>More info</strong>（詳細情報）&rarr;<strong>Run anyway</strong>（実行））。一致しない場合はファイルを実行せず、もう一度ダウンロードして、<a href="mailto:info@starkllm.com">info@starkllm.com</a>までお知らせください。StarkLLMをインストールするために、スマートアプリコントロール、SmartScreen、その他のセキュリティ設定を決してオフにしないでください。</p>
                 </div>
 
                 <h3>オプション1 &mdash; Windowsデスクトップ用インストーラー（推奨）</h3>
-                <p><code>StarkLLM-v2.6.1-Setup.exe</code>を実行して、Windowsネイティブのアプリをインストールします。デスクトップとスタートメニューにショートカットが作成されます。起動すると、内蔵エンジンとOllamaを起動し、足りないモデルをダウンロードしてから、専用のウィンドウにStarkLLMを表示します。データは<code>%APPDATA%\StarkLLM\data</code>に保存され、ナレッジベースのフォルダーは<code>Documents\StarkLLM Knowledge Base</code>です。StarkLLMを終了すると、エンジンも停止します。</p>
+                <p><code>StarkLLM-v2.7.0-Setup.exe</code>を実行して、Windowsネイティブのアプリをインストールします。デスクトップとスタートメニューにショートカットが作成されます。起動すると、内蔵エンジンとOllamaを起動し、足りないモデルをダウンロードしてから、専用のウィンドウにStarkLLMを表示します。データは<code>%APPDATA%\StarkLLM\data</code>に保存され、ナレッジベースのフォルダーは<code>Documents\StarkLLM Knowledge Base</code>です。StarkLLMを終了すると、エンジンも停止します。</p>
 
                 <h3>オプション2 &mdash; Docker Composeでソースから起動（開発者向け）</h3>
                 <p>開発、ヘッドレス環境、サーバー環境では、GitHubのソースコードからコンテナでエンジンを起動します（Dockerが必要です）。</p>

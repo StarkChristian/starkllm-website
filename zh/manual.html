@@ -11,7 +11,7 @@
                 <li><a href="#software">5. 软件要求</a></li>
                 <li><a href="#models">6. 推荐模型</a></li>
                 <li><a href="#installation">7. 安装概览</a></li>
-                <li><a href="#first-launch">8. 启动StarkLLM（v2.6.1 原生桌面版）</a></li>
+                <li><a href="#first-launch">8. 启动StarkLLM（v2.7.0 原生桌面版）</a></li>
                 <li><a href="#first-week">9. 第一周使用路线</a></li>
                 <li><a href="#workspaces">10. 创建工作区</a></li>
                 <li><a href="#documents">11. 上传文档与最佳实践</a></li>
@@ -138,7 +138,7 @@
                 <h2>7. 安装概览</h2>
                 <p>安装只需三步，无需事先做任何准备：</p>
                 <ol>
-                    <li>安装<code>StarkLLM-v2.6.1-Setup.exe</code>（推荐）。引擎包含在安装程序中；不需要Docker Desktop和WSL2。</li>
+                    <li>安装<code>StarkLLM-v2.7.0-Setup.exe</code>（推荐）。引擎包含在安装程序中；不需要Docker Desktop和WSL2。</li>
                     <li>启动StarkLLM。如果缺少Ollama，请选择 “Install Ollama for me”（为我安装Ollama），或者从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行安装。</li>
                     <li>首次启动时，应用会下载AI模型（约5 GB），显示下载进度，然后在自己的窗口中显示StarkLLM。可选：在终端中自行拉取默认模型：
                         <div class="code-block">
@@ -152,8 +152,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. 启动StarkLLM（v2.6.1 原生桌面版）</h2>
-                <p>StarkLLM v2.6.1 作为独立的桌面应用窗口运行（类似于Cursor和Claude Desktop）。请选择您喜欢的启动方式。自2.0.13起不再提供便携版，请使用安装程序：</p>
+                <h2>8. 启动StarkLLM（v2.7.0 原生桌面版）</h2>
+                <p>StarkLLM v2.7.0 作为独立的桌面应用窗口运行（类似于Cursor和Claude Desktop）。请选择您喜欢的启动方式。自2.0.13起不再提供便携版，请使用安装程序：</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>首次启动说明：</strong>首次启动时，桌面应用会启动其内置引擎和Ollama（它可以替您安装Ollama），并下载AI模型（约5 GB）；启动画面会显示每一个步骤。之后的启动只需几秒钟。
@@ -162,12 +162,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>检查安装程序的签名</h4>
-                    <p>自v2.1.2起，安装程序、StarkLLM.exe和卸载程序均由 “Open Source Developer Christian Stark” 签名（带时间戳的Certum证书），因此Windows可以验证发布者。检查方法：右键单击<code>StarkLLM-v2.6.1-Setup.exe</code>，选择<strong>Properties</strong>（属性），然后打开<strong>Digital Signatures</strong>（数字签名）。签名者必须是 “Open Source Developer Christian Stark”，并且<strong>Details</strong>（详细信息）中必须显示 “This digital signature is OK”（此数字签名正常）。另外，请将SHA-256校验和与<a href="/zh/download">下载页面</a>上的进行比对。</p>
+                    <p>自v2.1.2起，安装程序、StarkLLM.exe和卸载程序均由 “Open Source Developer Christian Stark” 签名（带时间戳的Certum证书），因此Windows可以验证发布者。检查方法：右键单击<code>StarkLLM-v2.7.0-Setup.exe</code>，选择<strong>Properties</strong>（属性），然后打开<strong>Digital Signatures</strong>（数字签名）。签名者必须是 “Open Source Developer Christian Stark”，并且<strong>Details</strong>（详细信息）中必须显示 “This digital signature is OK”（此数字签名正常）。另外，请将SHA-256校验和与<a href="/zh/download">下载页面</a>上的进行比对。</p>
                     <p>如果SmartScreen或智能应用控制仍然发出警告，只有在名称和校验和都一致时才继续（在SmartScreen中：<strong>More info</strong>（更多信息）&rarr; <strong>Run anyway</strong>（仍要运行））。否则请不要运行该文件：请重新下载，并发邮件至<a href="mailto:info@starkllm.com">info@starkllm.com</a>告诉我们。为了安装StarkLLM，切勿关闭智能应用控制、SmartScreen或其他安全设置。</p>
                 </div>
 
                 <h3>方式1 &mdash; Windows桌面安装程序（推荐）</h3>
-                <p>运行<code>StarkLLM-v2.6.1-Setup.exe</code>安装原生Windows应用。它会创建桌面和开始菜单快捷方式。启动后，它会启动内置引擎和Ollama，下载缺少的模型，然后在自己的窗口中显示StarkLLM。数据存储在<code>%APPDATA%\StarkLLM\data</code>，知识库文件夹是<code>Documents\StarkLLM Knowledge Base</code>。退出StarkLLM时，引擎也会随之停止。</p>
+                <p>运行<code>StarkLLM-v2.7.0-Setup.exe</code>安装原生Windows应用。它会创建桌面和开始菜单快捷方式。启动后，它会启动内置引擎和Ollama，下载缺少的模型，然后在自己的窗口中显示StarkLLM。数据存储在<code>%APPDATA%\StarkLLM\data</code>，知识库文件夹是<code>Documents\StarkLLM Knowledge Base</code>。退出StarkLLM时，引擎也会随之停止。</p>
 
                 <h3>方式2 &mdash;使用Docker Compose从源代码运行（开发者）</h3>
                 <p>用于开发、无界面或服务器环境：在容器中从GitHub上的源代码启动引擎（需要Docker）：</p>
