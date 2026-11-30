@@ -47,7 +47,7 @@ export default {
       { when: 'Next', title: 'A direct line to your phone', text: 'Phone and PC connect directly when they can, with the relay as the fallback. The encryption stays end to end either way.' },
       { when: 'Next', title: 'The Android app on Google Play', text: 'From the closed test to a public release.' },
       { when: 'Later', title: 'Its own sandbox for code', text: '"Run" on Python code blocks works again without Docker, inside a sandbox of StarkLLM\'s own.' },
-      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all six languages of the app, with screenshots and videos from the app in each language.' },
+      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all ten languages of the app, with screenshots and videos from the app in each language.' },
     ],
   },
   related: {

@@ -33,7 +33,7 @@ export default {
         { k: 'Una pratica per mittente', v: 'Le lettere di uno stesso mittente diventano una pratica, con in alto quella dalla scadenza più vicina. Una lettera arrivata due volte, come foto e come PDF, viene segnalata, e così anche una lettera sostituita.' },
         { k: 'Scadenze nella pagina iniziale', v: 'Scadenze, appuntamenti e date di pagamento con l’importo e la pagina. «Aggiungi al calendario» le salva come file di calendario.' },
       ],
-      limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano e turco vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
+      limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sicurezza', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'Altre lingue', v: 'Aggiunga altre lingue di riconoscimento del testo in Impostazioni › Lettura di foto e scansioni; ognuna è un piccolo file, scaricato una sola volta.' },
         { k: 'Dal Suo telefono', v: 'Fotografi una lettera con l’app Android; il Suo PC la legge, e dopo l’invio la foto viene eliminata dal telefono.' },
       ],
-      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta.',
+      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta. Una lettera fotografata in arabo, persiano, cinese o giapponese viene letta meglio con la lingua di riconoscimento del testo adatta (Impostazioni › Lettura di foto e scansioni); senza di essa, l’elenco delle date può scambiare la data della lettera per una scadenza.',
     },
     {
       id: 'images', icon: 'image', tag: 'Immagini', shot: '07-image-question',
@@ -175,7 +175,7 @@ export default {
       lede: 'Chiari e scuri, sobri e giocosi: da «Indaco mezzanotte» e «Nero assoluto OLED» a «Luce diurna minimale», più temi con motivi come «Chat scarabocchi» e «Notte stellata».',
       points: [
         { k: 'Cambio immediato', v: 'Clicchi sull’icona della tavolozza nella barra laterale e il tema cambia senza riavviare.' },
-        { k: 'Sei lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano e turco.' },
+        { k: 'Dieci lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano, turco, arabo, persiano, cinese e giapponese, con un layout da destra a sinistra per arabo e persiano. L’interfaccia in persiano mostra le date dell’egira solare.' },
       ],
     },
   ],

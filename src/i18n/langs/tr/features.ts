@@ -33,7 +33,7 @@ export default {
         { k: 'Gönderen başına yazışmalar', v: 'Aynı göndericinin mektupları tek bir yazışmada toplanır; en yakın son tarihli yazışma en üstte. Hem fotoğraf hem PDF olarak iki kez gelen bir mektup işaretlenir, yerine yenisi gelen bir mektup da.' },
         { k: 'Başlangıç sayfasında son tarihler', v: 'Mektuplarınızda bulunan son tarihler, randevular ve ödeme tarihleri, tutarı ve sayfasıyla. “Takvime ekle” bunları bir takvim dosyası olarak kaydeder.' },
       ],
-      limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca ve Türkçe mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
+      limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Güvenlik', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'Daha fazla dil', v: 'Ayarlar › Fotoğrafları ve taramaları okuma bölümünden metin tanıma için başka diller ekleyin; her biri bir kez indirilen küçük bir dosyadır.' },
         { k: 'Telefonunuzdan', v: 'Android uygulamasıyla bir mektubun fotoğrafını çekin; bilgisayarınız onu okur ve fotoğraf gönderildikten sonra telefondan silinir.' },
       ],
-      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın.',
+      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın. Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafı, o dil için metin tanıma dili eklendiğinde en iyi okunur (Ayarlar › Fotoğrafları ve taramaları okuma); bu olmadan tarih listesi mektup tarihini son ödeme tarihi sanabilir.',
     },
     {
       id: 'images', icon: 'image', tag: 'Görseller', shot: '07-image-question',
@@ -175,7 +175,7 @@ export default {
       lede: 'Açık ve koyu, sakin ve eğlenceli: Gece Yarısı Çivit ve OLED Zifiri Siyah’tan Minimal Gün Işığı’na, ayrıca Karalama Sohbet ve Yıldızlı Gece gibi desenli temalar.',
       points: [
         { k: 'Anında değişir', v: 'Kenar çubuğundaki palet simgesine tıklayın; tema yeniden başlatmadan değişir.' },
-        { k: 'Altı dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe konuşur.' },
+        { k: 'On dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca konuşur; Arapça ve Farsça için sağdan sola düzen vardır. Farsça arayüz Hicri Şemsi tarihleri gösterir.' },
       ],
     },
   ],

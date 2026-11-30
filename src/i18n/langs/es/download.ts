@@ -96,7 +96,7 @@ export default {
     lede: 'Una sola línea en PowerShell descarga la última versión desde GitHub, comprueba su suma SHA-256 y su firma (Christian Stark, Certum) y solo entonces instala StarkLLM para su usuario. Sin permisos de administrador.',
     winH: 'Windows (PowerShell)',
     safeH: 'Más seguro: descargar, leer y después ejecutar',
-    safeText: 'Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version 2.6.1 elige una versión concreta.',
+    safeText: 'Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version 2.7.0 elige una versión concreta.',
     macH: 'macOS',
     soon: 'Próximamente',
     macText: 'La versión para Mac está en desarrollo. Entonces este comando la instalará del mismo modo, tras comprobar la firma y la notarización de Apple. Hasta entonces solo indica que la versión para Mac está en camino.',

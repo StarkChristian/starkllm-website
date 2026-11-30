@@ -4,8 +4,8 @@ export default {
     description: 'StarkLLM lee sus cartas y documentos en su propio PC con Windows y responde indicando la página en la que encontró la respuesta. Gratuito y de código abierto, sin telemetría. Las funciones en línea, solo cuando usted las activa.',
   },
   hero: {
-    news: 'Novedad en la 2.6.0',
-    newsText: 'Su teléfono, también fuera de casa',
+    news: 'Novedad en la 2.7.0',
+    newsText: 'StarkLLM ya habla diez idiomas',
     h1: ['Pregunte a sus documentos.', 'Guárdelos en su PC.'],
     lede: 'StarkLLM lee sus cartas, contratos y libros en su PC con Windows, encuentra plazos e importes y responde indicando la página en la que los encontró. Los modelos de IA se ejecutan en su PC mediante Ollama. Nada se conecta a internet salvo que usted lo active.',
     cta1: 'Descargar para Windows',
@@ -24,7 +24,7 @@ export default {
     h2: 'Lo que hace por usted.',
     lede: 'Nueve de las cosas que hace StarkLLM, todas ellas en su PC salvo que se indique lo contrario.',
     items: [
-      { tag: 'Bandeja de entrada', title: 'Cartas leídas y archivadas', text: 'Facturas, reclamaciones de pago, notificaciones de Hacienda y contratos en seis idiomas: remitente, importes, cuentas y plazos, cada dato encontrado palabra por palabra en una página. Un expediente por remitente, el plazo más próximo primero.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Bandeja de entrada', title: 'Cartas leídas y archivadas', text: 'Facturas, reclamaciones de pago, notificaciones de Hacienda y contratos en diez idiomas: remitente, importes, cuentas y plazos, cada dato encontrado palabra por palabra en una página. Un expediente por remitente, el plazo más próximo primero.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fuentes', title: 'Fuentes que puede abrir', text: 'Haga clic en una fuente debajo de una respuesta y el documento se abre en esa página, con el pasaje resaltado.', shot: '04-source-page', size: 'w2' },
       { tag: 'Seguridad', title: 'Avisos de cartas falsas', text: 'Un recuadro rojo cuando una carta pide el pago con un vale, a través de un enlace o a una cuenta nueva, o esconde una nota para asistentes de IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libros', title: 'Libros enteros', text: 'Los documentos grandes reciben resúmenes de capítulos en segundo plano, así que «¿Cómo termina?» obtiene respuesta, con las páginas.', shot: '06-book-summary', size: 'w2' },

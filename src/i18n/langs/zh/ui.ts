@@ -19,7 +19,7 @@ export default {
     privacy: '隐私政策（Datenschutz，德文）',
     legalPage: '法律信息',
     aiNote: {
-      text: '本页由AI辅助翻译；StarkLLM应用没有中文界面（菜单为英语、德语、西班牙语、法语、意大利语或土耳其语）。如发现错误，请告诉我们。',
+      text: '本页由AI辅助翻译。如发现错误，请告诉我们。',
       issues: 'GitHub上的Issues',
       contact: '联系',
     },

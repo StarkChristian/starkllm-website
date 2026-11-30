@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">New in 2.7.0</a></li>
                 <li><a href="#new-260">New in 2.6.0</a></li>
                 <li><a href="#new-250">New in 2.5.0</a></li>
                 <li><a href="#what-it-is">1. What StarkLLM is</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>New in 2.7.0</h2>
+                <p>StarkLLM 2.7.0 speaks Arabic, Persian, Chinese and Japanese, reads letters in these languages, has a new look and can be installed from the terminal. Everything new in 2.6.0 and 2.5.0 (below) is still part of the app.</p>
+                <ul>
+                    <li><strong>Four new app languages:</strong> Arabic, Persian, Chinese and Japanese, with a full right-to-left layout for Arabic and Persian (Settings &rsaquo; Language &amp; Locale). Typing direction follows your words, and English names or numbers inside a right-to-left answer stay readable.</li>
+                    <li><strong>Letters in these languages:</strong> due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. A deadline that runs from the day you received the letter is computed from that day. Arabic PDFs keep their names whole.</li>
+                    <li><strong>Solar Hijri dates:</strong> the Persian interface shows Solar Hijri dates, with the Gregorian date next to each deadline. Arabic stays Gregorian. The Android app shows Solar Hijri dates in Persian too.</li>
+                    <li><strong>Scam warnings when you ask about them:</strong> when you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.</li>
+                    <li><strong>New logo and colours:</strong> a violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.</li>
+                    <li><strong>Install from the terminal:</strong> on Windows, <code>install.ps1</code> downloads the installer and checks its SHA-256; <code>SHA256SUMS</code> is attached to the release. A script for macOS is prepared (the Mac version is not out yet). The commands are on the <a href="/download">download page</a>.</li>
+                    <li><strong>Chat:</strong> a rounder input box with one &ldquo;+&rdquo; for files, images and templates, a clear choice for a new chat, and comparing two answers can be turned off. Tool results are answered in the language of your question, and internal markers never show up in an answer.</li>
+                    <li><strong>Tools and connections:</strong> tools are offered for questions about your files, with a confirmation dialog before anything changes. Web tasks stop cleanly, and their window closes with the main window.</li>
+                    <li><strong>Reply letters and the tax package</strong> follow the right year and list what was left out.</li>
+                    <li><strong>Android app:</strong> Solar Hijri dates in Persian, and a question or an upload is never sent twice when the connection breaks.</li>
+                </ul>
+                <p><strong>Known limit:</strong> a photographed letter in Arabic, Persian, Chinese or Japanese is read best with the text-recognition language for it (Settings &rsaquo; Reading photos and scans). Without it, the date list may take the letter date for a due date.</p>
+            </section>
+
             <section id="new-260">
                 <h2>New in 2.6.0</h2>
                 <p>StarkLLM 2.6.0 lets your Android phone reach this PC also away from home, if you allow it for that phone. Everything new in 2.5.0 (below) is still part of the app.</p>
@@ -252,7 +271,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Found by rules, not guessed</h4>
-                    <p>Senders, dates, amounts and bank accounts are found by fixed rules over the text on this PC, so each one is in the letter. The rules know letters in English, German, French, Spanish, Italian and Turkish; a letter in another language is filed without facts. Check the letter before you act on it. StarkLLM explains what a letter says and where; it does not give legal advice.</p>
+                    <p>Senders, dates, amounts and bank accounts are found by fixed rules over the text on this PC, so each one is in the letter. The rules know letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese; a letter in another language is filed without facts. Check the letter before you act on it. StarkLLM explains what a letter says and where; it does not give legal advice.</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-dashboard.webp?v=10" alt="StarkLLM start page with upcoming deadlines and payment dates found in letters, and the newest documents" class="showcase-img zoomable-img">
@@ -467,9 +486,9 @@
             <section id="languages">
                 <h2>25. Languages</h2>
                 <ul>
-                    <li><strong>Interface:</strong> English, German, Spanish, French, Italian and Turkish (since v2.1.2). The language follows your system language (a German Windows shows the German interface) and can be changed in Settings &rarr; Language &amp; Locale.</li>
+                    <li><strong>Interface:</strong> English, German, Spanish, French, Italian and Turkish (since v2.1.2), Arabic, Persian, Chinese and Japanese (since v2.7.0; Arabic and Persian right to left, Persian with Solar Hijri dates). The language follows your system language (a German Windows shows the German interface) and can be changed in Settings &rarr; Language &amp; Locale.</li>
                     <li><strong>Answers:</strong> StarkLLM answers in the language of your question. Answer quality in each language depends on the model you choose; small models are strongest in English and German.</li>
-                    <li><strong>Letters:</strong> the inbox understands letters in English, German, French, Spanish, Italian and Turkish (kinds of letters, senders, amounts, deadlines). Photos and scans are read as English or German text; more text-recognition languages can be added in Settings. Letters in other languages are filed and can be searched, but without deadlines and amounts.</li>
+                    <li><strong>Letters:</strong> the inbox understands letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese (kinds of letters, senders, amounts, deadlines). Photos and scans are read as English or German text; more text-recognition languages can be added in Settings &rsaquo; Reading photos and scans (a photographed Arabic, Persian, Chinese or Japanese letter needs the language for it). Letters in other languages are filed and can be searched, but without deadlines and amounts.</li>
                     <li><strong>Voice output:</strong> local Piper voices for English and German are included.</li>
                 </ul>
             </section>

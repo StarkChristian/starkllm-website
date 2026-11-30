@@ -32,7 +32,7 @@ export default {
         { k: 'Un dossier par expéditeur', v: 'Les courriers d’un même expéditeur forment un seul dossier, celui dont l’échéance est la plus proche en premier. Un courrier arrivé deux fois, en photo et en PDF, est signalé, tout comme un courrier remplacé.' },
         { k: 'Les échéances sur la page d’accueil', v: 'Échéances, rendez-vous et dates de paiement, avec le montant et la page. « Ajouter au calendrier » les enregistre dans un fichier de calendrier.' },
       ],
-      limits: 'Les courriers en anglais, allemand, français, espagnol, italien et turc sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
+      limits: 'Les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sécurité', shot: '05-scam-warning',
@@ -65,7 +65,7 @@ export default {
         { k: 'D’autres langues', v: 'Ajoutez d’autres langues de reconnaissance de texte dans Paramètres › Lecture des photos et des scans ; chacune est un petit fichier, téléchargé une seule fois.' },
         { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre PC le lit, et la photo est supprimée du téléphone après l’envoi.' },
       ],
-      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier.',
+      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier. Un courrier photographié en arabe, persan, chinois ou japonais est mieux lu avec sa langue de reconnaissance de texte (Paramètres › Lecture des photos et des scans) ; sans elle, la liste des échéances et paiements peut prendre la date du courrier pour une date d’échéance.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',
@@ -174,7 +174,7 @@ export default {
       lede: 'Clairs et sombres, sobres et ludiques : d’Indigo minuit et Noir profond OLED à Lumière du jour minimaliste, plus des thèmes à motifs comme Chat gribouillis et Nuit étoilée.',
       points: [
         { k: 'Changés instantanément', v: 'Cliquez sur l’icône de palette dans la barre latérale : le thème change sans redémarrage.' },
-        { k: 'Six langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien et turc.' },
+        { k: 'Dix langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais, de droite à gauche pour l’arabe et le persan. L’interface en persan affiche les dates du calendrier hégirien solaire.' },
       ],
     },
   ],

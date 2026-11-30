@@ -6,7 +6,7 @@
 #
 #   irm https://starkllm.com/install.ps1 -OutFile install.ps1
 #   notepad install.ps1
-#   & ([scriptblock]::Create((Get-Content -Raw .\install.ps1))) -NoRun    # options: -Version 2.6.1 -NoRun -Quiet
+#   & ([scriptblock]::Create((Get-Content -Raw .\install.ps1))) -NoRun    # options: -Version 2.7.0 -NoRun -Quiet
 #
 # What it does: asks the GitHub API (no token) for the latest stable release of StarkChristian/StarkLLM (or -Version),
 # downloads StarkLLM-v<version>-Setup.exe over HTTPS, checks its SHA-256 against the published checksum (SHA256SUMS of
@@ -19,7 +19,7 @@
 #          -NoRun            download and verify only; prints where the checked installer is
 #          -Quiet            print only errors and the result
 # With "irm ... | iex" options cannot be passed; use the environment instead:
-#          $env:STARKLLM_VERSION = '2.6.1'; $env:STARKLLM_NORUN = '1'; $env:STARKLLM_QUIET = '1'
+#          $env:STARKLLM_VERSION = '2.7.0'; $env:STARKLLM_NORUN = '1'; $env:STARKLLM_QUIET = '1'
 #
 # Source and tests: https://github.com/StarkChristian/StarkLLM/tree/main/scripts/install (docs/install-terminal.md).
 # This file is kept ASCII-only on purpose: Windows PowerShell 5.1 reads files without a byte-order mark as ANSI.
@@ -223,7 +223,7 @@ function Install-StarkLLM {
     Write-Host (T "Start it from the Start menu, or run: & '$exe'" "Starten \u00fcber das Startmen\u00fc oder mit: & '$exe'")
 }
 
-# Run. As a file (.\install.ps1 -Version 2.6.1) a failure sets exit code 1; with "irm | iex" or a script block it only
+# Run. As a file (.\install.ps1 -Version 2.7.0) a failure sets exit code 1; with "irm | iex" or a script block it only
 # prints the error, so the PowerShell window the user typed into stays open.
 try {
     Install-StarkLLM @args

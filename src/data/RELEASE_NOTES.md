@@ -1,5 +1,34 @@
 # StarkLLM Release Notes
 
+## Version 2.7.0 — Arabic, Persian, Chinese and Japanese, a new look, and install from the terminal
+
+- **Four new app languages.** StarkLLM now speaks Arabic, Persian, Chinese and Japanese, with a full right-to-left layout for Arabic and Persian. Typing direction follows your words, and English names or numbers inside a right-to-left answer stay readable.
+- **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. A deadline that runs from the day you received the letter is computed from that day. Arabic PDFs keep their names whole.
+- **Solar Hijri dates** in the Persian interface, with the Gregorian date next to each deadline. Arabic stays Gregorian.
+- **Scam warnings when you ask about them.** When you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.
+- **New logo and colours.** A violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.
+- **Install from the terminal** on Windows (`install.ps1`) with a checked SHA-256, and a prepared script for macOS. `SHA256SUMS` is attached to this release.
+- **Chat.** A rounder input box with one "+" for files, images and templates. A clear choice for a new chat. Comparing two answers can be turned off. Tool results are answered in the language of your question. Internal markers never show up in an answer.
+- **Tools and connections.** Tools are offered for questions about your files, with a confirmation dialog before anything changes. Web tasks stop cleanly and their window closes with the main window.
+- **Reply letters and the tax package** follow the right year and list what was left out.
+- **Phone.** The Android app shows Solar Hijri dates in Persian and never sends a question or an upload twice when the connection breaks.
+
+### Known
+- A photographed letter in Arabic, Persian, Chinese or Japanese is read best with the text recognition pack for that language (Settings → Text recognition). Without it, the date list may take the letter date for a due date.
+
+## Version 2.6.1 — Clearer warnings, the right totals, readable light themes
+
+- **Letters with a note to AI assistants.** Such a letter is answered like any bill, as in 2.6.0, and the app's own labels now say the same: a calm "check before paying" note instead of "possible scam", in the chat and in the inbox, with the advice to check the letter with the sender through contact details you already know (not the ones printed in it). Letters with real signs of a scam keep the red warning.
+- **German and Turkish notes are found** also as text recognition reads them from a photo ("fur Kl-Assistenten", "asistanlarina not").
+- **The total of a bill.** The inbox and the deadlines show the labelled total (Total due, Gesamtbetrag, Montant à payer, …) first, and a price per unit (£3.00/m³, 0,32 €/kWh) is no longer taken for an amount to pay.
+- **No hanging questions when Ollama is busy.** A question waits at most 90 seconds for its search step; before, a busy AI runtime (for example used by other programs at the same time) could hold the chat for ten minutes.
+- **No stray "assistant" line** at the start of answers from some models (llama3.1).
+- **Light themes** (Daylight Minimal, Doodle Chat, Flower Meadow): the message box, the source chips and the dashboard cards are light, and the sidebar text is readable (WCAG AA contrast).
+- **Web search hint** names the engines the app uses (DuckDuckGo, Startpage, Mojeek, then Wikipedia).
+- **Signing** reuses the signatures of unchanged files between builds.
+
+**From 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
+
 ## Version 2.6.0 — Your phone, also away from home
 
 - **The phone away from home.** Settings → Phone → "Also away from home (through the relay)" per phone: the Android app then reaches this PC from any network, through the StarkLLM relay. The relay only introduces the two: questions, answers and documents are encrypted end to end between the phone and this PC, and the relay cannot read them. Off by default; at home the phone keeps using the home network directly. The phone shows "Connected · away from home" when it goes through the relay. Pairing the same phone again replaces its earlier entry.

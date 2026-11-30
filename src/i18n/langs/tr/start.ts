@@ -6,8 +6,8 @@ export default {
     description: 'StarkLLM mektuplarınızı ve belgelerinizi kendi Windows bilgisayarınızda okur ve yanıtı bulduğu sayfayla birlikte verir. Ücretsiz ve açık kaynaklı, telemetri yok. Çevrimiçi özellikler yalnızca siz açtığınızda çalışır.',
   },
   hero: {
-    news: '2.6.0’da yeni',
-    newsText: 'Telefonunuz, evden uzaktayken de',
+    news: '2.7.0’da yeni',
+    newsText: 'StarkLLM artık on dil konuşuyor',
     h1: ['Belgelerinize sorun.', 'Onlar bilgisayarınızda kalsın.'],
     lede: 'StarkLLM mektuplarınızı, sözleşmelerinizi ve kitaplarınızı Windows bilgisayarınızda okur, son tarihleri ve tutarları bulur ve yanıtı, bunları bulduğu sayfayla birlikte verir. Yapay zekâ modelleri Ollama aracılığıyla bilgisayarınızda çalışır. Siz açmadıkça hiçbir şey çevrimiçi olmaz.',
     cta1: 'Windows için indirin',
@@ -26,7 +26,7 @@ export default {
     h2: 'Sizin için yaptıkları.',
     lede: 'StarkLLM’in yaptığı işlerden dokuzu; aksi belirtilmedikçe hepsi bilgisayarınızda.',
     items: [
-      { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'Altı dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'On dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
       { tag: 'Kaynaklar', title: 'Açabileceğiniz kaynaklar', text: 'Bir yanıtın altındaki kaynağa tıklayın; belge o sayfada, pasaj işaretlenmiş olarak açılır.', shot: '04-source-page', size: 'w2' },
       { tag: 'Güvenlik', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye çekiyle, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir kutu çıkar.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Kitaplar', title: 'Bütün kitaplar', text: 'Büyük belgeler için arka planda bölüm özetleri yazılır; böylece “Sonu nasıl bitiyor?” sorusu da sayfalarıyla yanıt bulur.', shot: '06-book-summary', size: 'w2' },

@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">Nouveautés de la 2.7.0</a></li>
                 <li><a href="#new-260">Nouveautés de la 2.6.0</a></li>
                 <li><a href="#new-250">Nouveautés de la 2.5.0</a></li>
                 <li><a href="#what-it-is">1. Ce qu’est StarkLLM</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>Nouveautés de la 2.7.0</h2>
+                <p>StarkLLM 2.7.0 parle arabe, persan, chinois et japonais, lit les courriers dans ces langues, a une nouvelle apparence et peut être installé depuis le terminal. Toutes les nouveautés de la 2.6.0 et de la 2.5.0 (ci-dessous) font toujours partie de l’application.</p>
+                <ul>
+                    <li><strong>Quatre nouvelles langues dans l’application :</strong> arabe, persan, chinois et japonais, avec une interface entièrement de droite à gauche pour l’arabe et le persan (Paramètres › Langue et région). Le sens d’écriture suit vos mots, et les noms ou chiffres anglais dans une réponse de droite à gauche restent lisibles.</li>
+                    <li><strong>Courriers dans ces langues :</strong> les dates d’échéance, les montants, les expéditeurs, les délais et les délais de recours sont lus dans les courriers en arabe, persan, chinois et japonais. Les montants écrits avec 万 ou 億 sont comptés correctement. Un délai qui court à partir du jour où vous avez reçu le courrier est calculé à partir de ce jour. Les PDF en arabe gardent leur nom en entier.</li>
+                    <li><strong>Dates du calendrier hégirien solaire :</strong> l’interface en persan affiche les dates du calendrier hégirien solaire, avec la date grégorienne à côté de chaque échéance. L’arabe reste au calendrier grégorien. L’application Android affiche aussi ces dates en persan.</li>
+                    <li><strong>Alertes d’arnaque quand vous posez la question :</strong> quand vous demandez quels courriers sont une arnaque, chaque courrier signalé par la boîte de réception est vérifié ; l’avertissement rouge apparaît donc même si la recherche n’a pas trouvé ce courrier.</li>
+                    <li><strong>Nouveau logo et nouvelles couleurs :</strong> un nœud violet, une animation de chargement plus calme, et le logo dans l’installeur, l’écran de démarrage et l’application Android.</li>
+                    <li><strong>Installation depuis le terminal :</strong> sous Windows, <code>install.ps1</code> télécharge l’installeur et vérifie sa somme SHA-256 ; <code>SHA256SUMS</code> est joint à la version publiée. Un script pour macOS a été préparé (la version Mac n’est pas encore disponible). Les commandes figurent sur la <a href="/fr/download">page de téléchargement</a>.</li>
+                    <li><strong>Discussion :</strong> une zone de saisie plus arrondie avec un seul &laquo;&nbsp;+&nbsp;&raquo; pour les fichiers, les images et les modèles, un choix clair pour une nouvelle conversation, et la comparaison de deux réponses peut être désactivée. Les résultats des outils reçoivent une réponse dans la langue de votre question, et les marqueurs internes n’apparaissent jamais dans une réponse.</li>
+                    <li><strong>Outils et connexions :</strong> des outils sont proposés pour les questions sur vos fichiers, avec une boîte de dialogue de confirmation avant toute modification. Les tâches web s’arrêtent proprement, et leur fenêtre se ferme avec la fenêtre principale.</li>
+                    <li><strong>Les lettres de réponse et le paquet pour le conseiller fiscal</strong> suivent la bonne année et indiquent ce qui a été laissé de côté.</li>
+                    <li><strong>Application Android :</strong> dates du calendrier hégirien solaire en persan, et une question ou un envoi n’est jamais transmis deux fois quand la connexion est coupée.</li>
+                </ul>
+                <p><strong>Limite connue :</strong> un courrier photographié en arabe, persan, chinois ou japonais est mieux lu avec sa langue de reconnaissance de texte (Paramètres › Lecture des photos et des scans). Sans elle, la liste des échéances peut prendre la date du courrier pour une date d’échéance.</p>
+            </section>
+
             <section id="new-260">
                 <h2>Nouveautés de la 2.6.0</h2>
                 <p>Avec StarkLLM 2.6.0, votre téléphone Android joint ce PC aussi hors de chez vous, si vous l’autorisez pour ce téléphone. Toutes les nouveautés de la 2.5.0 (ci-dessous) font toujours partie de l’application.</p>
@@ -250,7 +269,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Trouvé par des règles, pas deviné</h4>
-                    <p>Les expéditeurs, les dates, les montants et les comptes bancaires sont trouvés par des règles fixes appliquées au texte sur ce PC : chacun figure donc bien dans le courrier. Les règles connaissent les courriers en anglais, allemand, français, espagnol, italien et turc ; un courrier dans une autre langue est classé sans informations extraites. Vérifiez le courrier avant d’agir. StarkLLM explique ce que dit un courrier et où ; il ne donne pas de conseil juridique.</p>
+                    <p>Les expéditeurs, les dates, les montants et les comptes bancaires sont trouvés par des règles fixes appliquées au texte sur ce PC : chacun figure donc bien dans le courrier. Les règles connaissent les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais ; un courrier dans une autre langue est classé sans informations extraites. Vérifiez le courrier avant d’agir. StarkLLM explique ce que dit un courrier et où ; il ne donne pas de conseil juridique.</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-dashboard.webp?v=10" alt="Page d’accueil de StarkLLM avec les prochaines échéances et dates de paiement trouvées dans des courriers, et les documents les plus récents (interface en anglais)" class="showcase-img zoomable-img">
@@ -464,9 +483,9 @@
             <section id="languages">
                 <h2>25. Langues</h2>
                 <ul>
-                    <li><strong>Interface :</strong> anglais, allemand, espagnol, français, italien et turc (depuis la v2.1.2). La langue suit celle de votre système (un Windows en allemand affiche l’interface en allemand) et peut être modifiée dans Paramètres &rarr; Langue et région.</li>
+                    <li><strong>Interface :</strong> anglais, allemand, espagnol, français, italien et turc (depuis la v2.1.2), arabe, persan, chinois et japonais (depuis la v2.7.0 ; arabe et persan de droite à gauche, persan avec les dates du calendrier hégirien solaire). La langue suit celle de votre système (un Windows en allemand affiche l’interface en allemand) et peut être modifiée dans Paramètres &rarr; Langue et région.</li>
                     <li><strong>Réponses :</strong> StarkLLM répond dans la langue de votre question. La qualité des réponses dans chaque langue dépend du modèle que vous choisissez ; les petits modèles sont les plus performants en anglais et en allemand.</li>
-                    <li><strong>Courriers :</strong> la boîte de réception comprend les courriers en anglais, allemand, français, espagnol, italien et turc (types de courriers, expéditeurs, montants, échéances). Les photos et les scans sont lus comme du texte anglais ou allemand ; d’autres langues de reconnaissance de texte peuvent être ajoutées dans les Paramètres. Les courriers dans d’autres langues sont classés et peuvent être recherchés, mais sans échéances ni montants.</li>
+                    <li><strong>Courriers :</strong> la boîte de réception comprend les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais (types de courriers, expéditeurs, montants, échéances). Les photos et les scans sont lus comme du texte anglais ou allemand ; d’autres langues de reconnaissance de texte peuvent être ajoutées dans Paramètres › Lecture des photos et des scans (un courrier photographié en arabe, persan, chinois ou japonais a besoin de sa langue). Les courriers dans d’autres langues sont classés et peuvent être recherchés, mais sans échéances ni montants.</li>
                     <li><strong>Sortie vocale :</strong> des voix Piper locales pour l’anglais et l’allemand sont incluses.</li>
                 </ul>
             </section>

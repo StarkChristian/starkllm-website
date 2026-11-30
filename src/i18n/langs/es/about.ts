@@ -44,7 +44,7 @@ export default {
       { when: 'Próximamente', title: 'Una línea directa con su teléfono', text: 'El teléfono y el PC se conectan directamente cuando pueden, con el relé como alternativa. En ambos casos, el cifrado sigue siendo de extremo a extremo.' },
       { when: 'Próximamente', title: 'La app para Android en Google Play', text: 'De la prueba cerrada a una versión pública.' },
       { when: 'Más adelante', title: 'Un sandbox propio para el código', text: '«Ejecutar» en los bloques de código Python vuelve a funcionar sin Docker, dentro de un sandbox propio de StarkLLM.' },
-      { when: 'En curso', title: 'Cada página en cada idioma', text: 'Este sitio web en los seis idiomas de la aplicación, con capturas y vídeos de la aplicación en cada idioma.' },
+      { when: 'En curso', title: 'Cada página en cada idioma', text: 'Este sitio web en los diez idiomas de la aplicación, con capturas y vídeos de la aplicación en cada idioma.' },
     ],
   },
   related: {

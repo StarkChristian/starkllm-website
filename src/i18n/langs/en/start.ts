@@ -6,8 +6,8 @@ export default {
     description: 'StarkLLM reads your letters and documents on your own Windows PC and answers with the page it found the answer on. Free and open source, no telemetry. Online features only when you switch them on.',
   },
   hero: {
-    news: 'New in 2.6.0',
-    newsText: 'Your phone, also away from home',
+    news: 'New in 2.7.0',
+    newsText: 'StarkLLM now speaks ten languages',
     h1: ['Ask your documents.', 'Keep them on your PC.'],
     lede: 'StarkLLM reads your letters, contracts and books on your Windows PC, finds deadlines and amounts, and answers with the page it found them on. The AI models run on your PC through Ollama. Nothing goes online unless you switch it on.',
     cta1: 'Download for Windows',
@@ -26,7 +26,7 @@ export default {
     h2: 'What it does for you.',
     lede: 'Nine of the things StarkLLM does, every one of them on your PC unless it says otherwise.',
     items: [
-      { tag: 'Inbox', title: 'Letters, read and filed', text: 'Bills, reminders, tax notices and contracts in six languages: sender, amounts, accounts and deadlines, each found word for word on a page. One case per sender, the nearest deadline first.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Inbox', title: 'Letters, read and filed', text: 'Bills, reminders, tax notices and contracts in ten languages: sender, amounts, accounts and deadlines, each found word for word on a page. One case per sender, the nearest deadline first.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Sources you can open', text: 'Click a source under an answer and the document opens at that page, with the passage marked.', shot: '04-source-page', size: 'w2' },
       { tag: 'Safety', title: 'Warnings for fake letters', text: 'A red box when a letter wants payment by voucher, through a link or to a new account, or hides a note to AI assistants.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Books', title: 'Whole books', text: 'Large documents get chapter summaries in the background, so "How does it end?" gets an answer, with the pages.', shot: '06-book-summary', size: 'w2' },

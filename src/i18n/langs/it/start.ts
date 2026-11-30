@@ -6,8 +6,8 @@ export default {
     description: 'StarkLLM legge le Sue lettere e i Suoi documenti sul Suo PC Windows e risponde indicando la pagina in cui ha trovato la risposta. Gratuito e open source, senza telemetria. Funzioni online solo quando Lei le attiva.',
   },
   hero: {
-    news: 'Novità della 2.6.0',
-    newsText: 'Il Suo telefono, anche fuori casa',
+    news: 'Novità della 2.7.0',
+    newsText: 'StarkLLM ora parla dieci lingue',
     h1: ['Interroghi i Suoi documenti.', 'Li tenga sul Suo PC.'],
     lede: 'StarkLLM legge lettere, contratti e libri sul Suo PC Windows, trova scadenze e importi e risponde indicando la pagina in cui li ha trovati. I modelli di IA girano sul Suo PC tramite Ollama. Nulla va online se Lei non lo attiva.',
     cta1: 'Scarica per Windows',
@@ -26,7 +26,7 @@ export default {
     h2: 'Che cosa fa per Lei.',
     lede: 'Nove delle cose che StarkLLM sa fare, tutte sul Suo PC, salvo dove è indicato diversamente.',
     items: [
-      { tag: 'Posta in arrivo', title: 'Lettere lette e archiviate', text: 'Bollette, solleciti, avvisi fiscali e contratti in sei lingue: mittente, importi, conti e scadenze, ciascuno trovato parola per parola su una pagina. Una pratica per mittente, la scadenza più vicina in alto.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Posta in arrivo', title: 'Lettere lette e archiviate', text: 'Bollette, solleciti, avvisi fiscali e contratti in dieci lingue: mittente, importi, conti e scadenze, ciascuno trovato parola per parola su una pagina. Una pratica per mittente, la scadenza più vicina in alto.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fonti', title: 'Fonti che può aprire', text: 'Clicchi su una fonte sotto una risposta e il documento si apre a quella pagina, con il passaggio evidenziato.', shot: '04-source-page', size: 'w2' },
       { tag: 'Sicurezza', title: 'Avvisi per le lettere false', text: 'Un riquadro rosso quando una lettera chiede un pagamento con un buono, tramite un link o su un nuovo conto, o nasconde una nota per gli assistenti IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libri', title: 'Libri interi', text: 'I documenti lunghi ricevono in background i riassunti dei capitoli, così anche «Come finisce?» ha una risposta, con le pagine.', shot: '06-book-summary', size: 'w2' },

@@ -30,7 +30,7 @@ export default {
         { k: 'Expedientes por remitente', v: 'Las cartas de un mismo remitente forman un expediente, y el expediente con el plazo más próximo va primero. Una carta que llegó dos veces, como foto y como PDF, se marca, igual que una carta sustituida.' },
         { k: 'Plazos en la página de inicio', v: 'Plazos, citas y fechas de pago con el importe y la página. «Añadir al calendario» los guarda como archivo de calendario.' },
       ],
-      limits: 'Las cartas en inglés, alemán, francés, español, italiano y turco se entienden con sus plazos e importes; las cartas en otros idiomas se archivan y se pueden buscar, pero sin esos datos. Las fechas y los importes se encuentran con reglas fijas, no los adivina un modelo, pero compruebe la carta antes de actuar.',
+      limits: 'Las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés se entienden con sus plazos e importes; las cartas en otros idiomas se archivan y se pueden buscar, pero sin esos datos. Las fechas y los importes se encuentran con reglas fijas, no los adivina un modelo, pero compruebe la carta antes de actuar.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Seguridad', shot: '05-scam-warning',
@@ -63,7 +63,7 @@ export default {
         { k: 'Más idiomas', v: 'Añada más idiomas de reconocimiento de texto en Ajustes › Lectura de fotos y escaneos; cada uno es un archivo pequeño que se descarga una sola vez.' },
         { k: 'Desde su teléfono', v: 'Haga una foto de una carta con la app para Android; su PC la lee, y la foto se elimina del teléfono después de enviarla.' },
       ],
-      limits: 'El texto escrito a mano y las fotos borrosas se leen mal. Compare los importes de una carta fotografiada con el papel.',
+      limits: 'El texto escrito a mano y las fotos borrosas se leen mal. Compare los importes de una carta fotografiada con el papel. Una carta fotografiada en árabe, persa, chino o japonés se lee mejor con su idioma de reconocimiento de texto (Ajustes › Lectura de fotos y escaneos); sin él, la lista de plazos y pagos puede tomar la fecha de la carta por una fecha de vencimiento.',
     },
     {
       id: 'images', icon: 'image', tag: 'Imágenes', shot: '07-image-question',
@@ -172,7 +172,7 @@ export default {
       lede: 'Claros y oscuros, sobrios y divertidos: de Índigo medianoche y Negro puro OLED a Luz de día minimalista, además de temas con dibujos como Chat de garabatos y Noche estrellada.',
       points: [
         { k: 'Cambio al instante', v: 'Haga clic en el icono de la paleta en la barra lateral y el tema cambia sin reiniciar.' },
-        { k: 'Seis idiomas', v: 'La interfaz habla inglés, alemán, español, francés, italiano y turco.' },
+        { k: 'Diez idiomas', v: 'La interfaz habla inglés, alemán, español, francés, italiano, turco, árabe, persa, chino y japonés, de derecha a izquierda en árabe y persa. La interfaz en persa muestra las fechas del calendario solar persa (hégira solar).' },
       ],
     },
   ],

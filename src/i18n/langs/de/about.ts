@@ -44,7 +44,7 @@ export default {
       { when: 'Als Nächstes', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC verbinden sich direkt, wenn sie können, mit dem Relay als Rückfall. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
-      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen sechs Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
+      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
     ],
   },
   related: {

@@ -47,7 +47,7 @@ export default {
       { when: 'Prossimo passo', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e PC si collegheranno direttamente quando possibile, con il relay come riserva. In entrambi i casi la cifratura resta da un capo all’altro.' },
       { when: 'Prossimo passo', title: 'L’app Android su Google Play', text: 'Dal test chiuso a una versione pubblica.' },
       { when: 'Più avanti', title: 'Una sandbox propria per il codice', text: '«Esegui» sui blocchi di codice Python funzionerà di nuovo senza Docker, dentro una sandbox di StarkLLM.' },
-      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le sei lingue dell’app, con screenshot e video dell’app in ciascuna lingua.' },
+      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le dieci lingue dell’app, con screenshot e video dell’app in ciascuna lingua.' },
     ],
   },
   related: {

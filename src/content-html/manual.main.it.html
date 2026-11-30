@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">Novità della 2.7.0</a></li>
                 <li><a href="#new-260">Novità della 2.6.0</a></li>
                 <li><a href="#new-250">Novità della 2.5.0</a></li>
                 <li><a href="#what-it-is">1. Che cos'è StarkLLM</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>Novità della 2.7.0</h2>
+                <p>StarkLLM 2.7.0 parla arabo, persiano, cinese e giapponese, legge le lettere in queste lingue, ha un nuovo aspetto e si può installare dal terminale. Tutte le novità della 2.6.0 e della 2.5.0 (sotto) fanno ancora parte dell’app.</p>
+                <ul>
+                    <li><strong>Quattro nuove lingue dell’app:</strong> arabo, persiano, cinese e giapponese, con un layout completamente da destra a sinistra per arabo e persiano (Impostazioni &rsaquo; Lingua e formati). La direzione di scrittura segue le Sue parole, e i nomi o i numeri in inglese dentro una risposta da destra a sinistra restano leggibili.</li>
+                    <li><strong>Lettere in queste lingue:</strong> scadenze di pagamento, importi, mittenti, termini e termini di opposizione vengono letti dalle lettere in arabo, persiano, cinese e giapponese. Gli importi scritti con 万 o 億 vengono contati correttamente. Un termine che decorre dal giorno in cui Lei ha ricevuto la lettera viene calcolato da quel giorno. I PDF in arabo mantengono intero il loro nome.</li>
+                    <li><strong>Date dell’egira solare:</strong> l’interfaccia in persiano mostra le date dell’egira solare (il calendario persiano), con la data gregoriana accanto a ogni scadenza. L’arabo resta con il calendario gregoriano. Anche l’app Android mostra le date dell’egira solare in persiano.</li>
+                    <li><strong>Avvisi di truffa quando li chiede:</strong> quando Lei chiede quali lettere sono una truffa, viene controllata ogni lettera che l’inbox ha segnalato, così l’avviso rosso compare anche se la ricerca non ha trovato quella lettera.</li>
+                    <li><strong>Nuovo logo e nuovi colori:</strong> un nodo viola, un’animazione di caricamento più calma, e il logo nell’installer, nella schermata di avvio e nell’app Android.</li>
+                    <li><strong>Installazione dal terminale:</strong> su Windows, <code>install.ps1</code> scarica l’installer e ne verifica la somma SHA-256; <code>SHA256SUMS</code> è allegato alla versione su GitHub. Uno script per macOS è stato preparato (la versione per Mac non è ancora disponibile). I comandi sono nella <a href="/it/download">pagina di download</a>.</li>
+                    <li><strong>Chat:</strong> una casella di inserimento più arrotondata con un solo &laquo;+&raquo; per file, immagini e modelli di prompt, una scelta chiara per una nuova chat, e il confronto di due risposte si può disattivare. Le risposte sui risultati degli strumenti sono nella lingua della Sua domanda, e i marcatori interni non compaiono mai in una risposta.</li>
+                    <li><strong>Strumenti e connessioni:</strong> gli strumenti vengono offerti per le domande sui Suoi file, con una finestra di conferma prima che qualcosa cambi. Le attività web si fermano in modo pulito, e la loro finestra si chiude con la finestra principale.</li>
+                    <li><strong>Le lettere di risposta e il pacchetto per il consulente fiscale</strong> usano l’anno giusto ed elencano ciò che è rimasto fuori.</li>
+                    <li><strong>App Android:</strong> date dell’egira solare in persiano, e una domanda o un caricamento non viene mai inviato due volte quando la connessione si interrompe.</li>
+                </ul>
+                <p><strong>Limite noto:</strong> una lettera fotografata in arabo, persiano, cinese o giapponese viene letta meglio con la lingua di riconoscimento del testo adatta (Impostazioni &rsaquo; Lettura di foto e scansioni). Senza di essa, l’elenco delle date può scambiare la data della lettera per una scadenza.</p>
+            </section>
+
             <section id="new-260">
                 <h2>Novità della 2.6.0</h2>
                 <p>Con StarkLLM 2.6.0 il Suo telefono Android raggiunge questo PC anche fuori casa, se Lei lo consente per quel telefono. Tutte le novità della 2.5.0 (sotto) fanno ancora parte dell’app.</p>
@@ -252,7 +271,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Trovato con regole, non indovinato</h4>
-                    <p>Mittenti, date, importi e conti bancari vengono trovati con regole fisse applicate al testo su questo PC, quindi ognuno è presente nella lettera. Le regole conoscono le lettere in inglese, tedesco, francese, spagnolo, italiano e turco; una lettera in un'altra lingua viene archiviata senza fatti. Controlli la lettera prima di agire. StarkLLM spiega che cosa dice una lettera e dove; non dà consulenza legale.</p>
+                    <p>Mittenti, date, importi e conti bancari vengono trovati con regole fisse applicate al testo su questo PC, quindi ognuno è presente nella lettera. Le regole conoscono le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese; una lettera in un'altra lingua viene archiviata senza fatti. Controlli la lettera prima di agire. StarkLLM spiega che cosa dice una lettera e dove; non dà consulenza legale.</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-dashboard.webp?v=10" alt="Pagina iniziale di StarkLLM con le prossime scadenze e le date di pagamento trovate nelle lettere, e i documenti più recenti (interfaccia in inglese)" class="showcase-img zoomable-img">
@@ -466,9 +485,9 @@
             <section id="languages">
                 <h2>25. Lingue</h2>
                 <ul>
-                    <li><strong>Interfaccia:</strong> inglese, tedesco, spagnolo, francese, italiano e turco (dalla v2.1.2). La lingua segue quella del Suo sistema (un Windows in tedesco mostra l'interfaccia in tedesco) e si può cambiare in Impostazioni &rarr; Lingua e formati.</li>
+                    <li><strong>Interfaccia:</strong> inglese, tedesco, spagnolo, francese, italiano e turco (dalla v2.1.2), arabo, persiano, cinese e giapponese (dalla v2.7.0; arabo e persiano da destra a sinistra, persiano con le date dell’egira solare). La lingua segue quella del Suo sistema (un Windows in tedesco mostra l'interfaccia in tedesco) e si può cambiare in Impostazioni &rarr; Lingua e formati.</li>
                     <li><strong>Risposte:</strong> StarkLLM risponde nella lingua della Sua domanda. La qualità delle risposte in ogni lingua dipende dal modello che sceglie; i modelli piccoli sono più forti in inglese e tedesco.</li>
-                    <li><strong>Lettere:</strong> l'inbox comprende le lettere in inglese, tedesco, francese, spagnolo, italiano e turco (tipi di lettera, mittenti, importi, scadenze). Foto e scansioni vengono lette come testo inglese o tedesco; altre lingue per il riconoscimento del testo si possono aggiungere nelle Impostazioni. Le lettere in altre lingue vengono archiviate e si possono cercare, ma senza scadenze e importi.</li>
+                    <li><strong>Lettere:</strong> l'inbox comprende le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese (tipi di lettera, mittenti, importi, scadenze). Foto e scansioni vengono lette come testo inglese o tedesco; altre lingue per il riconoscimento del testo si possono aggiungere in Impostazioni &rsaquo; Lettura di foto e scansioni (una lettera fotografata in arabo, persiano, cinese o giapponese ha bisogno della lingua adatta). Le lettere in altre lingue vengono archiviate e si possono cercare, ma senza scadenze e importi.</li>
                     <li><strong>Uscita vocale:</strong> sono incluse voci Piper locali per inglese e tedesco.</li>
                 </ul>
             </section>

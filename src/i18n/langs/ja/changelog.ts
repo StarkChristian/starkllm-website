@@ -12,5 +12,5 @@ export default {
   versions: 'バージョン',
   older: '2.0より前：リサーチベータ',
   notesLang: 'アプリのリリースノートは英語で書かれており、ここでは原文のまま掲載しています。',
-  update: 'すでにインストール済みですか？「Settings › About › Check for updates › Download and install」（設定 › StarkLLMについて › アップデートを確認 › ダウンロードしてインストール）の順に進んでください。',
+  update: 'すでにインストール済みですか？「設定 › StarkLLM について › 更新を確認 › ダウンロードしてインストール」の順に進んでください。',
 };

@@ -46,7 +46,7 @@ export default {
       { when: 'Sırada', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar, mümkün olduğunda doğrudan bağlanacak; aktarıcı yedek yol olarak kalacak. Şifreleme her iki durumda da uçtan uca olacak.' },
       { when: 'Sırada', title: 'Google Play’de Android uygulaması', text: 'Kapalı testten herkese açık bir sürüme.' },
       { when: 'Daha sonra', title: 'Kod için kendi korumalı alanı', text: 'Python kod bloklarındaki “Çalıştır” yeniden Docker olmadan, StarkLLM’in kendi korumalı alanında çalışacak.' },
-      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın altı dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },
+      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },
     ],
   },
   related: {

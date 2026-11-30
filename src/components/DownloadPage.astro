@@ -11,6 +11,7 @@ import { localePath, languages, type Lang } from '../i18n/ui';
 import { lucy, fill } from '../i18n/lucy';
 import { RELEASE } from '../data/release';
 import { rel260 } from '../i18n/release260';
+import { rel270 } from '../i18n/release270';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = download[lang];
@@ -18,6 +19,9 @@ const lt = lucy[lang];
 const n = rel260[lang];
 const [maj, min] = RELEASE.version.split('.').map(Number);
 const has260 = maj > 2 || (maj === 2 && min >= 6);
+const has270 = maj > 2 || (maj === 2 && min >= 7);
+// The pill of the newest release that is offered: 2.7.0 once the release on GitHub is 2.7.0 or newer.
+const pill = has270 ? (rel270[lang] ?? rel270.en) : has260 ? n : undefined;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 // Install from the terminal: the same commands in every language (scripts: public/install.ps1, public/install.sh).
 const TERM_WIN = 'irm https://starkllm.com/install.ps1 | iex';
@@ -29,7 +33,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
 ---
 <div class="wrap">
   <header class="page-hero">
-    {n && has260 && <a class="news-pill" href={localePath(lang, '/changelog')}><b>{n.tag}</b>{n.pill}<Icon name="arrow" size={15} /></a>}
+    {pill && <a class="news-pill" href={localePath(lang, '/changelog') + (has270 ? '#v2-7-0' : '')}><b>{pill.tag}</b>{pill.pill}<Icon name="arrow" size={15} /></a>}
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{c.hero.lede}</p>

@@ -33,7 +33,7 @@ export default {
         { k: 'Cases per sender', v: 'Letters of one sender become one case, the case with the nearest deadline first. A letter that came twice, as a photo and as a PDF, is marked, and so is a replaced one.' },
         { k: 'Deadlines on the start page', v: 'Deadlines, appointments and payment dates with the amount and the page. "Add to calendar" saves them as a calendar file.' },
       ],
-      limits: 'Letters in English, German, French, Spanish, Italian and Turkish are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
+      limits: 'Letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Safety', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'More languages', v: 'Add more text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
         { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your PC reads it, and the photo is deleted on the phone after sending.' },
       ],
-      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper.',
+      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper. A photographed letter in Arabic, Persian, Chinese or Japanese is read best with the text-recognition language for it (Settings › Reading photos and scans); without it, the date list may take the letter date for a due date.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',
@@ -175,7 +175,7 @@ export default {
       lede: 'Light and dark, calm and playful: from Midnight Indigo and OLED black to Daylight Minimal, plus pattern themes such as Doodle Chat and Starry Night.',
       points: [
         { k: 'Switched at once', v: 'Click the palette icon in the sidebar and the theme changes without a restart.' },
-        { k: 'Six languages', v: 'The interface speaks English, German, Spanish, French, Italian and Turkish.' },
+        { k: 'Ten languages', v: 'The interface speaks English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese, with a right-to-left layout for Arabic and Persian. The Persian interface shows Solar Hijri dates.' },
       ],
     },
   ],

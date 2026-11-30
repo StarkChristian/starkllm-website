@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">2.7.0’daki yenilikler</a></li>
                 <li><a href="#new-260">2.6.0’daki yenilikler</a></li>
                 <li><a href="#new-250">2.5.0’daki yenilikler</a></li>
                 <li><a href="#what-it-is">1. StarkLLM nedir?</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>2.7.0’daki yenilikler</h2>
+                <p>StarkLLM 2.7.0 Arapça, Farsça, Çince ve Japonca konuşur, bu dillerdeki mektupları okur, yeni bir görünüme sahiptir ve terminalden kurulabilir. 2.6.0 ve 2.5.0’daki tüm yenilikler (aşağıda) hâlâ uygulamanın parçasıdır.</p>
+                <ul>
+                    <li><strong>Dört yeni uygulama dili:</strong> Arapça, Farsça, Çince ve Japonca; Arapça ve Farsça için tamamen sağdan sola bir düzen (Ayarlar &rsaquo; Dil ve Bölge). Yazma yönü yazdığınız kelimeleri izler; sağdan sola bir yanıtın içindeki İngilizce adlar veya sayılar okunabilir kalır.</li>
+                    <li><strong>Bu dillerdeki mektuplar:</strong> ödeme tarihleri, tutarlar, göndericiler, son tarihler ve itiraz süreleri Arapça, Farsça, Çince ve Japonca mektuplardan okunur. 万 veya 億 ile yazılmış tutarlar doğru hesaplanır. Mektubu aldığınız günden başlayan bir süre o günden itibaren hesaplanır. Arapça PDF’lerin adları bütün kalır.</li>
+                    <li><strong>Hicri Şemsi tarihler:</strong> Farsça arayüz Hicri Şemsi tarihleri gösterir; her son tarihin yanında Miladi tarih de yer alır. Arapça arayüz Miladi takvimde kalır. Android uygulaması da Farsçada Hicri Şemsi tarihleri gösterir.</li>
+                    <li><strong>Sorduğunuzda dolandırıcılık uyarıları:</strong> hangi mektupların dolandırıcılık olduğunu sorduğunuzda, gelen kutusunun işaretlediği her mektup kontrol edilir; böylece arama o mektubu getirmemiş olsa bile kırmızı uyarı görünür.</li>
+                    <li><strong>Yeni logo ve renkler:</strong> mor bir düğüm, daha sakin bir yükleme animasyonu ve yükleyicide, açılış ekranında ve Android uygulamasında logo.</li>
+                    <li><strong>Terminalden kurulum:</strong> Windows’ta <code>install.ps1</code> yükleyiciyi indirir ve SHA-256 sağlama toplamını kontrol eder; <code>SHA256SUMS</code> GitHub’daki sürüme eklidir. macOS için bir betik hazırlandı (Mac sürümü henüz yok). Komutlar <a href="/tr/download">indirme sayfasındadır</a>.</li>
+                    <li><strong>Sohbet:</strong> giriş kutusu daha yuvarlaktır ve dosyalar, görseller ve istem şablonları için tek bir &ldquo;+&rdquo; vardır; yeni bir sohbet için açık bir seçim vardır; iki yanıtın karşılaştırılması kapatılabilir. Araç sonuçları sorunuzun diliyle yanıtlanır ve iç işaretler bir yanıtta asla görünmez.</li>
+                    <li><strong>Araçlar ve bağlantılar:</strong> dosyalarınızla ilgili sorular için araçlar sunulur; bir şey değişmeden önce bir onay penceresi açılır. Web görevleri düzgün biçimde durur ve pencereleri ana pencereyle birlikte kapanır.</li>
+                    <li><strong>Yanıt mektupları ve mali müşavir paketi</strong> doğru yılı esas alır ve dışarıda kalanları listeler.</li>
+                    <li><strong>Android uygulaması:</strong> Farsçada Hicri Şemsi tarihler; bağlantı koptuğunda bir soru veya yükleme asla iki kez gönderilmez.</li>
+                </ul>
+                <p><strong>Bilinen sınır:</strong> Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafı, o dil için metin tanıma dili eklendiğinde en iyi okunur (Ayarlar &rsaquo; Fotoğrafları ve taramaları okuma). Bu olmadan tarih listesi mektup tarihini son ödeme tarihi sanabilir.</p>
+            </section>
+
             <section id="new-260">
                 <h2>2.6.0’daki yenilikler</h2>
                 <p>StarkLLM 2.6.0 ile Android telefonunuz, o telefon için izin verirseniz bu bilgisayara evden uzaktayken de ulaşır. 2.5.0’daki tüm yenilikler (aşağıda) hâlâ uygulamanın parçasıdır.</p>
@@ -250,7 +269,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Tahmin edilmez, kurallarla bulunur</h4>
-                    <p>Göndericiler, tarihler, tutarlar ve banka hesapları, bu bilgisayardaki metin üzerinde sabit kurallarla bulunur; bu yüzden her biri mektupta yer alır. Kurallar İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca ve Türkçe mektupları tanır; başka dildeki bir mektup bilgi çıkarılmadan dosyalanır. Harekete geçmeden önce mektubu kontrol edin. StarkLLM bir mektubun ne dediğini ve nerede dediğini açıklar; hukuki tavsiye vermez.</p>
+                    <p>Göndericiler, tarihler, tutarlar ve banka hesapları, bu bilgisayardaki metin üzerinde sabit kurallarla bulunur; bu yüzden her biri mektupta yer alır. Kurallar İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektupları tanır; başka dildeki bir mektup bilgi çıkarılmadan dosyalanır. Harekete geçmeden önce mektubu kontrol edin. StarkLLM bir mektubun ne dediğini ve nerede dediğini açıklar; hukuki tavsiye vermez.</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-dashboard.webp?v=10" alt="StarkLLM ana sayfası: mektuplarda bulunan yaklaşan son tarihler ve ödeme tarihleri ile en yeni belgeler (arayüz İngilizce)" class="showcase-img zoomable-img">
@@ -465,9 +484,9 @@
             <section id="languages">
                 <h2>25. Diller</h2>
                 <ul>
-                    <li><strong>Arayüz:</strong> İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe (v2.1.2’den beri). Dil, sistem dilinizi izler (Almanca bir Windows, Almanca arayüzü gösterir) ve Ayarlar &rarr; Dil ve Bölge bölümünden değiştirilebilir.</li>
+                    <li><strong>Arayüz:</strong> İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe (v2.1.2’den beri), Arapça, Farsça, Çince ve Japonca (v2.7.0’dan beri; Arapça ve Farsça sağdan sola, Farsça Hicri Şemsi tarihlerle). Dil, sistem dilinizi izler (Almanca bir Windows, Almanca arayüzü gösterir) ve Ayarlar &rarr; Dil ve Bölge bölümünden değiştirilebilir.</li>
                     <li><strong>Yanıtlar:</strong> StarkLLM, sorunuzun diliyle yanıt verir. Her dildeki yanıt kalitesi seçtiğiniz modele bağlıdır; küçük modeller en çok İngilizce ve Almancada güçlüdür.</li>
-                    <li><strong>Mektuplar:</strong> gelen kutusu İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca ve Türkçe mektupları anlar (mektup türleri, göndericiler, tutarlar, son tarihler). Fotoğraflar ve taramalar İngilizce veya Almanca metin olarak okunur; metin tanıma için diğer diller Ayarlar’dan eklenebilir. Diğer dillerdeki mektuplar kaydedilir ve aranabilir, ancak son tarih ve tutar çıkarılmaz.</li>
+                    <li><strong>Mektuplar:</strong> gelen kutusu İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektupları anlar (mektup türleri, göndericiler, tutarlar, son tarihler). Fotoğraflar ve taramalar İngilizce veya Almanca metin olarak okunur; metin tanıma için diğer diller Ayarlar &rsaquo; Fotoğrafları ve taramaları okuma bölümünden eklenebilir (Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafı için o dil gerekir). Diğer dillerdeki mektuplar kaydedilir ve aranabilir, ancak son tarih ve tutar çıkarılmaz.</li>
                     <li><strong>Sesli çıkış:</strong> İngilizce ve Almanca için yerel Piper sesleri dahildir.</li>
                 </ul>
             </section>

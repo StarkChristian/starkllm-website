@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">Neu in 2.7.0</a></li>
                 <li><a href="#new-260">Neu in 2.6.0</a></li>
                 <li><a href="#new-250">Neu in 2.5.0</a></li>
                 <li><a href="#what-it-is">1. Was StarkLLM ist</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>Neu in 2.7.0</h2>
+                <p>StarkLLM 2.7.0 spricht Arabisch, Persisch, Chinesisch und Japanisch, liest Briefe in diesen Sprachen, hat ein neues Aussehen und lässt sich über das Terminal installieren. Alles, was in 2.6.0 und 2.5.0 neu war (unten), gehört weiter zur App.</p>
+                <ul>
+                    <li><strong>Vier neue Sprachen der App:</strong> Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch mit einer Oberfläche ganz von rechts nach links (Einstellungen › Sprache). Die Schreibrichtung folgt Ihren Worten, und englische Namen oder Zahlen in einer Antwort von rechts nach links bleiben lesbar.</li>
+                    <li><strong>Briefe in diesen Sprachen:</strong> Fälligkeitsdaten, Beträge, Absender, Fristen und Einspruchsfristen werden aus arabischen, persischen, chinesischen und japanischen Briefen gelesen. Beträge mit 万 oder 億 werden richtig gezählt. Eine Frist, die ab dem Tag läuft, an dem Sie den Brief erhalten haben, wird ab diesem Tag berechnet. Arabische PDFs behalten ihren Namen vollständig.</li>
+                    <li><strong>Daten im persischen Sonnenkalender:</strong> die persische Oberfläche zeigt Daten im Sonnenkalender (Solar-Hidschri), mit dem gregorianischen Datum neben jeder Frist. Arabisch bleibt beim gregorianischen Kalender. Auch die Android-App zeigt auf Persisch Daten im Sonnenkalender.</li>
+                    <li><strong>Betrugswarnungen, wenn Sie danach fragen:</strong> wenn Sie fragen, welche Briefe Betrug sind, wird jeder Brief geprüft, den der Posteingang markiert hat. Die rote Warnung erscheint also auch dann, wenn die Suche diesen Brief nicht gefunden hat.</li>
+                    <li><strong>Neues Logo und neue Farben:</strong> ein violetter Knoten, eine ruhigere Ladeanimation und das Logo im Installer, im Startbildschirm und in der Android-App.</li>
+                    <li><strong>Installation über das Terminal:</strong> unter Windows lädt <code>install.ps1</code> den Installer und prüft seine SHA-256-Prüfsumme; dem Release liegt <code>SHA256SUMS</code> bei. Ein Skript für macOS ist vorbereitet (die Mac-Version gibt es noch nicht). Die Befehle stehen auf der <a href="/de/download">Download-Seite</a>.</li>
+                    <li><strong>Chat:</strong> ein runderes Eingabefeld mit einem &bdquo;+&ldquo; für Dateien, Bilder und Vorlagen, eine klare Wahl für einen neuen Chat, und der Vergleich zweier Antworten lässt sich ausschalten. Ergebnisse von Werkzeugen werden in der Sprache Ihrer Frage beantwortet, und interne Markierungen erscheinen nie in einer Antwort.</li>
+                    <li><strong>Werkzeuge und Verbindungen:</strong> für Fragen zu Ihren Dateien werden Werkzeuge angeboten, mit einem Bestätigungsdialog, bevor sich etwas ändert. Web-Aufgaben halten sauber an, und ihr Fenster schließt sich mit dem Hauptfenster.</li>
+                    <li><strong>Antwortbriefe und das Paket für die Steuerberatung</strong> folgen dem richtigen Jahr und nennen, was weggelassen wurde.</li>
+                    <li><strong>Android-App:</strong> Daten im Sonnenkalender auf Persisch, und eine Frage oder ein Upload wird nie doppelt gesendet, wenn die Verbindung abbricht.</li>
+                </ul>
+                <p><strong>Bekannte Grenze:</strong> einen fotografierten Brief auf Arabisch, Persisch, Chinesisch oder Japanisch liest die App am besten mit der passenden Sprache der Texterkennung (Einstellungen › Fotos und Scans lesen). Ohne sie kann die Liste der Fristen das Datum des Briefs für ein Fälligkeitsdatum halten.</p>
+            </section>
+
             <section id="new-260">
                 <h2>Neu in 2.6.0</h2>
                 <p>Mit StarkLLM 2.6.0 erreicht Ihr Android-Handy diesen PC auch unterwegs, wenn Sie es für dieses Handy erlauben. Alles, was in 2.5.0 neu war (unten), gehört weiter zur App.</p>
@@ -253,7 +272,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Nach festen Regeln gefunden, nicht geraten</h4>
-                    <p>Absender, Daten, Beträge und Bankkonten werden nach festen Regeln im Text auf diesem PC gefunden, jeder Wert steht also im Brief. Die Regeln kennen Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch; ein Brief in einer anderen Sprache wird ohne Angaben abgelegt. Prüfen Sie den Brief, bevor Sie handeln. StarkLLM erklärt, was ein Brief sagt und wo; es gibt keine Rechtsberatung.</p>
+                    <p>Absender, Daten, Beträge und Bankkonten werden nach festen Regeln im Text auf diesem PC gefunden, jeder Wert steht also im Brief. Die Regeln kennen Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch; ein Brief in einer anderen Sprache wird ohne Angaben abgelegt. Prüfen Sie den Brief, bevor Sie handeln. StarkLLM erklärt, was ein Brief sagt und wo; es gibt keine Rechtsberatung.</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/de-dashboard.webp?v=10" alt="StarkLLM-Startseite mit anstehenden Fristen und Zahlungsterminen aus Briefen und den neuesten Dokumenten" class="showcase-img zoomable-img">
@@ -467,9 +486,9 @@
             <section id="languages">
                 <h2>25. Sprachen</h2>
                 <ul>
-                    <li><strong>Oberfläche:</strong> Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch (seit v2.1.2). Die Sprache folgt Ihrer Systemsprache (ein deutsches Windows zeigt die deutsche Oberfläche) und lässt sich unter Einstellungen &rarr; Sprache ändern.</li>
+                    <li><strong>Oberfläche:</strong> Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch (seit v2.1.2), Arabisch, Persisch, Chinesisch und Japanisch (seit v2.7.0; Arabisch und Persisch von rechts nach links, Persisch mit Daten im Sonnenkalender). Die Sprache folgt Ihrer Systemsprache (ein deutsches Windows zeigt die deutsche Oberfläche) und lässt sich unter Einstellungen &rarr; Sprache ändern.</li>
                     <li><strong>Antworten:</strong> StarkLLM antwortet in der Sprache Ihrer Frage. Die Antwortqualität in jeder Sprache hängt vom gewählten Modell ab; kleine Modelle sind in Englisch und Deutsch am stärksten.</li>
-                    <li><strong>Briefe:</strong> Der Posteingang versteht Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch (Briefarten, Absender, Beträge, Fristen). Fotos und Scans werden als englischer oder deutscher Text gelesen; weitere Sprachen für die Texterkennung lassen sich in den Einstellungen hinzufügen. Briefe in anderen Sprachen werden abgelegt und lassen sich durchsuchen, aber ohne Fristen und Beträge.</li>
+                    <li><strong>Briefe:</strong> Der Posteingang versteht Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch (Briefarten, Absender, Beträge, Fristen). Fotos und Scans werden als englischer oder deutscher Text gelesen; weitere Sprachen für die Texterkennung lassen sich unter Einstellungen › Fotos und Scans lesen hinzufügen (ein fotografierter Brief auf Arabisch, Persisch, Chinesisch oder Japanisch braucht die passende Sprache). Briefe in anderen Sprachen werden abgelegt und lassen sich durchsuchen, aber ohne Fristen und Beträge.</li>
                     <li><strong>Sprachausgabe:</strong> Lokale Piper-Stimmen für Englisch und Deutsch sind enthalten.</li>
                 </ul>
             </section>

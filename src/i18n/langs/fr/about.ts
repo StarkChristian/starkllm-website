@@ -45,7 +45,7 @@ export default {
       { when: 'Prochainement', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC se connectent directement quand c’est possible, avec le relais en solution de repli. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
-      { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les six langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },
+      { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les dix langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },
     ],
   },
   related: {

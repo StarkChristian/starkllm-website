@@ -30,7 +30,7 @@ export default {
         { k: 'Vorgänge je Absender', v: 'Briefe eines Absenders werden ein Vorgang, der mit der nächsten Frist zuerst. Ein Brief, der doppelt kam, als Foto und als PDF, wird markiert, ebenso ein ersetzter.' },
         { k: 'Fristen auf der Startseite', v: 'Fristen, Termine und Zahlungsdaten mit Betrag und Seite. „Zum Kalender“ speichert sie als Kalenderdatei.' },
       ],
-      limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk, kein Modell rät sie, aber prüfen Sie den Brief, bevor Sie handeln.',
+      limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk, kein Modell rät sie, aber prüfen Sie den Brief, bevor Sie handeln.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sicherheit', shot: '05-scam-warning',
@@ -63,7 +63,7 @@ export default {
         { k: 'Weitere Sprachen', v: 'Weitere Sprachen der Texterkennung fügen Sie in den Einstellungen unter „Fotos und Scans lesen“ hinzu; jede ist eine kleine Datei, einmal geladen.' },
         { k: 'Vom Handy', v: 'Fotografieren Sie einen Brief mit der Android-App; Ihr PC liest ihn, und das Foto wird nach dem Senden auf dem Handy gelöscht.' },
       ],
-      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier.',
+      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier. Einen fotografierten Brief auf Arabisch, Persisch, Chinesisch oder Japanisch liest die App am besten mit der passenden Sprache der Texterkennung (Einstellungen › Fotos und Scans lesen); ohne sie kann die Liste der Fristen und Zahlungen das Datum des Briefs für ein Fälligkeitsdatum halten.',
     },
     {
       id: 'images', icon: 'image', tag: 'Bilder', shot: '07-image-question',
@@ -172,7 +172,7 @@ export default {
       lede: 'Hell und dunkel, ruhig und verspielt: von Mitternachtsindigo und OLED-Tiefschwarz bis Tageslicht minimal, dazu Muster-Themes wie Kritzel-Chat und Sternennacht.',
       points: [
         { k: 'Sofort umgeschaltet', v: 'Ein Klick auf das Paletten-Symbol in der Seitenleiste wechselt das Theme ohne Neustart.' },
-        { k: 'Sechs Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch.' },
+        { k: 'Zehn Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Die persische Oberfläche zeigt Daten im persischen Sonnenkalender (Solar-Hidschri).' },
       ],
     },
   ],

@@ -20,7 +20,7 @@ const m = media[lang];
 const cm = common[lang];
 const L = (p: string) => localePath(lang, p);
 const [maj, min] = V.split('.').map(Number);
-const has260 = maj > 2 || (maj === 2 && min >= 6); // the news pill only once the release offered is 2.6.0 or newer
+const has270 = maj > 2 || (maj === 2 && min >= 7); // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
 const tour = ['v4-inbox', 'v2-web-task', 'v3-terminal', 'v5-privacy'] as const;
 const vids = m.videos as Record<string, { title: string; caption: string }>;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
@@ -28,7 +28,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
 <section class="hero">
   <div class="wrap-wide hero-grid">
     <div class="hero-copy">
-      {has260 && <a class="news-pill" href={L('/phone')}><b>{c.hero.news}</b>{c.hero.newsText}<Icon name="arrow" size={15} /></a>}
+      {has270 && <a class="news-pill" href={L('/changelog') + '#v2-7-0'}><b>{c.hero.news}</b>{c.hero.newsText}<Icon name="arrow" size={15} /></a>}
       <h1>{c.hero.h1[0]} <em>{c.hero.h1[1]}</em></h1>
       <p class="lede">{c.hero.lede}</p>
       <div class="btn-row">

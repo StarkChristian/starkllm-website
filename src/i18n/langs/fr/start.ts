@@ -5,8 +5,8 @@ export default {
     description: 'StarkLLM lit vos courriers et vos documents sur votre propre PC Windows et répond en indiquant la page où il a trouvé la réponse. Gratuit et open source, sans télémétrie. Les fonctions en ligne seulement si vous les activez.',
   },
   hero: {
-    news: 'Nouveau dans la 2.6.0',
-    newsText: 'Votre téléphone, aussi hors de chez vous',
+    news: 'Nouveau dans la 2.7.0',
+    newsText: 'StarkLLM parle désormais dix langues',
     h1: ['Interrogez vos documents.', 'Gardez-les sur votre PC.'],
     lede: 'StarkLLM lit vos courriers, vos contrats et vos livres sur votre PC Windows, y trouve les échéances et les montants, et répond en indiquant la page où il les a trouvés. Les modèles d’IA tournent sur votre PC grâce à Ollama. Rien ne passe en ligne tant que vous ne l’activez pas.',
     cta1: 'Télécharger pour Windows',
@@ -25,7 +25,7 @@ export default {
     h2: 'Ce qu’il fait pour vous.',
     lede: 'Neuf choses que fait StarkLLM, toutes sur votre PC, sauf mention contraire.',
     items: [
-      { tag: 'Boîte de réception', title: 'Les courriers, lus et classés', text: 'Factures, rappels, avis d’imposition et contrats en six langues : expéditeur, montants, comptes et échéances, chacun trouvé mot pour mot sur une page. Un dossier par expéditeur, l’échéance la plus proche en premier.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Boîte de réception', title: 'Les courriers, lus et classés', text: 'Factures, rappels, avis d’imposition et contrats en dix langues : expéditeur, montants, comptes et échéances, chacun trouvé mot pour mot sur une page. Un dossier par expéditeur, l’échéance la plus proche en premier.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Des sources que vous pouvez ouvrir', text: 'Cliquez sur une source sous une réponse : le document s’ouvre à cette page, avec le passage mis en évidence.', shot: '04-source-page', size: 'w2' },
       { tag: 'Sécurité', title: 'Alerte aux faux courriers', text: 'Un encadré rouge quand un courrier demande un paiement par bon d’achat, via un lien ou vers un nouveau compte, ou cache une note destinée aux assistants IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Livres', title: 'Des livres entiers', text: 'Les grands documents reçoivent des résumés de chapitres en arrière-plan : « Comment ça se termine ? » obtient une réponse, avec les pages.', shot: '06-book-summary', size: 'w2' },

@@ -4,8 +4,8 @@ export default {
     description: 'StarkLLM liest Ihre Briefe und Dokumente auf Ihrem eigenen Windows-PC und antwortet mit der Seite, auf der die Antwort steht. Kostenlos und quelloffen, ohne Telemetrie. Online-Funktionen nur, wenn Sie sie einschalten.',
   },
   hero: {
-    news: 'Neu in 2.6.0',
-    newsText: 'Ihr Handy, auch unterwegs',
+    news: 'Neu in 2.7.0',
+    newsText: 'StarkLLM spricht jetzt zehn Sprachen',
     h1: ['Fragen Sie Ihre Dokumente.', 'Behalten Sie sie auf Ihrem PC.'],
     lede: 'StarkLLM liest Ihre Briefe, Verträge und Bücher auf Ihrem Windows-PC, findet Fristen und Beträge und antwortet mit der Seite, auf der sie stehen. Die KI-Modelle laufen über Ollama auf Ihrem PC. Online geht nur, was Sie einschalten.',
     cta1: 'Für Windows herunterladen',
@@ -24,7 +24,7 @@ export default {
     h2: 'Was es für Sie erledigt.',
     lede: 'Neun Dinge, die StarkLLM kann, alle auf Ihrem PC, wenn nicht anders angegeben.',
     items: [
-      { tag: 'Posteingang', title: 'Briefe, gelesen und abgelegt', text: 'Rechnungen, Mahnungen, Bescheide und Verträge in sechs Sprachen: Absender, Beträge, Konten und Fristen, jeweils wörtlich auf einer Seite gefunden. Ein Vorgang je Absender, die nächste Frist zuerst.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Posteingang', title: 'Briefe, gelesen und abgelegt', text: 'Rechnungen, Mahnungen, Bescheide und Verträge in zehn Sprachen: Absender, Beträge, Konten und Fristen, jeweils wörtlich auf einer Seite gefunden. Ein Vorgang je Absender, die nächste Frist zuerst.', shot: '02-inbox', size: 'w4' },
       { tag: 'Quellen', title: 'Quellen, die Sie öffnen können', text: 'Ein Klick auf eine Quelle unter der Antwort öffnet das Dokument an dieser Seite, mit markierter Textstelle.', shot: '04-source-page', size: 'w2' },
       { tag: 'Sicherheit', title: 'Warnung vor falschen Briefen', text: 'Ein rotes Feld, wenn ein Brief Zahlung per Gutschein, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Bücher', title: 'Ganze Bücher', text: 'Große Dokumente bekommen im Hintergrund Kapitelzusammenfassungen, damit auch „Wie endet es?“ eine Antwort bekommt, mit Seiten.', shot: '06-book-summary', size: 'w2' },

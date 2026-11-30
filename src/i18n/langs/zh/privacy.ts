@@ -23,21 +23,21 @@ export default {
   },
   online: {
     h2: '哪些内容会上网，以及何时上网',
-    lede: 'StarkLLM可能建立的每一个连接，与“Settings › Privacy & network”（设置 › 隐私和网络）中所列相同。每个连接在您开启或启动之前都处于关闭状态，或者只是为了您要求的下载而进行一次。',
+    lede: 'StarkLLM可能建立的每一个连接，与“设置 › 隐私与网络”中所列相同。每个连接在您开启或启动之前都处于关闭状态，或者只是为了您要求的下载而进行一次。',
     cols: ['连接', '目标', '时机', '新安装时'],
     rows: [
       { what: '检查更新', host: 'api.github.com', when: '启动时，前提是您在首次启动时已同意', def: '在您同意之前关闭' },
-      { what: '下载更新', host: 'github.com', when: '只在点击“Download and install”（下载并安装）之后', def: '关闭' },
+      { what: '下载更新', host: 'github.com', when: '只在点击“下载并安装”之后', def: '关闭' },
       { what: 'AI模型', host: 'registry.ollama.ai（通过Ollama）', when: '首次启动时，用于下载缺少的模型', def: '需要时' },
-      { what: 'Ollama安装程序', host: 'ollama.com', when: '只在点击“Install Ollama for me”（为我安装Ollama）之后', def: '关闭' },
-      { what: '网络搜索', host: 'DuckDuckGo；如果它没有回应：Startpage、Mojeek、Wikipedia', when: '按问题进行，需打开“Web Search”（网络搜索）按钮', def: '关闭' },
+      { what: 'Ollama安装程序', host: 'ollama.com', when: '只在点击“为我安装 Ollama”之后', def: '关闭' },
+      { what: '网络搜索', host: 'DuckDuckGo；如果它没有回应：Startpage、Mojeek、Wikipedia', when: '按问题进行，需打开“网页搜索”按钮', def: '关闭' },
       { what: '网页任务', host: '您输入的任务所涉及的网站', when: '只用于您启动的网页任务', def: '关闭' },
       { what: '从网络导入', host: '您输入的地址、YouTube、GitHub', when: '只在点击“+ Web URL”“+ YouTube Video”或“+ GitHub Repo”之后', def: '关闭' },
       { what: '云端模型服务商', host: '您输入的服务商（例如OpenAI、DeepSeek、OpenRouter、Groq）', when: '选择此类服务商期间的每次聊天；聊天会显示一个标记', def: '关闭' },
       { what: 'Ollama云端模型', host: 'ollama.com（通过Ollama）', when: '只在您选择名称以“cloud”结尾的模型时', def: '关闭' },
       { what: '市场价格', host: 'Yahoo Finance、CoinGecko', when: '只在您开启该小组件之后', def: '关闭' },
       { what: '语音模型', host: 'huggingface.co', when: '首次使用语音输入或转写录音时', def: '使用之前关闭' },
-      { what: '文字识别语言', host: 'github.com', when: '只在设置中点击“Download”（下载）之后', def: '关闭' },
+      { what: '文字识别语言', host: 'github.com', when: '只在设置中点击“下载”之后', def: '关闭' },
       { what: '在家使用手机', host: '传入连接，来自您家庭网络中已配对的手机', when: '在您开启手机连接并配对手机之后', def: '关闭' },
       { what: '在外使用手机', host: 'relay.starkllm.com（从手机到您的电脑全程加密）', when: '只用于您允许在外使用的手机', def: '关闭' },
     ],
@@ -45,11 +45,11 @@ export default {
   },
   offline: {
     h2: '一个开关：完全离线',
-    text: '“Settings › Privacy & network”（设置 › 隐私和网络）中的“Fully offline”（完全离线）会拒绝所有在线功能，关闭与您手机和中继的连接，并且不下载任何内容，连更新也不下载。您的文档、收件箱和本地模型照常工作。首次启动时会询问一次：保持在线还是完全离线。',
+    text: '“设置 › 隐私与网络”中的“完全离线”会拒绝所有在线功能，关闭与您手机和中继的连接，并且不下载任何内容，连更新也不下载。您的文档、收件箱和本地模型照常工作。首次启动时会询问一次：保持在线还是完全离线。',
   },
   atRest: {
     h2: '静态数据保护',
-    lede: '可选功能，位于“Settings › Protection”（设置 › 保护）：针对笔记本电脑丢失、同一台电脑上的其他用户，或存放在云文件夹中的备份。',
+    lede: '可选功能，位于“设置 › 保护”：针对笔记本电脑丢失、同一台电脑上的其他用户，或存放在云文件夹中的备份。',
     items: [
       { k: '在硬盘上加密', v: '文档、聊天、名称和标题在硬盘上加密，搜索索引也可以锁定。密钥与您的Windows账户绑定。' },
       { k: '启动口令', v: '可选的口令，附带恢复密钥。口令从不保存。' },
@@ -69,7 +69,7 @@ export default {
   },
   check: {
     h2: '亲自核查',
-    lede: '您不必相信StarkLLM自己的界面。打开“Fully offline”（完全离线），使用应用，然后查看。',
+    lede: '您不必相信StarkLLM自己的界面。打开“完全离线”，使用应用，然后查看。',
     steps: [
       { t: '资源监视器', v: '按Win + R，输入“resmon”，打开“网络”选项卡。开启完全离线后，StarkLLM.exe、python.exe和ollama.exe应该只与127.0.0.1通信。' },
       { t: 'PowerShell', v: '列出所有不指向本机的已建立连接，以及建立连接的程序：' },
