@@ -12,7 +12,7 @@ const c = story[lang]!;
       <svg id="scene" viewBox="0 0 720 460" data-step="4" role="img" aria-label={c.sceneLabel}>
         <defs>
           <g id="engine"><rect x="-70" y="-38" width="140" height="84" rx="12" fill="var(--violet)"/><rect x="-52" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><rect x="-14" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><rect x="24" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><g class="spin"><circle r="25" cx="0" cy="6" fill="none" stroke="var(--bg)" stroke-width="9" stroke-dasharray="12 8"/></g></g>
-          <g id="wheel"><circle r="36" fill="var(--fg)"/><g class="spin"><circle r="20" fill="var(--metal)"/><path d="M-20 0H20M0-20V20" stroke="var(--fg)" stroke-width="5" fill="none"/></g></g>
+          <g id="wheel"><circle r="36" fill="var(--fg)"/><g class="roll"><circle r="20" fill="var(--metal)"/><path d="M-20 0H20M0-20V20" stroke="var(--fg)" stroke-width="5" fill="none"/></g></g>
           <g id="body"><path d="M-210 40 V-12 Q-208-38-176-44 L-108-54 L-56-112 Q-44-124-26-124 H82 Q102-124 114-108 L152-54 L186-46 Q210-40 210-14 V40 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="5"/><path d="M-84-54 L-42-101 H10 V-54 Z M26-54 V-101 H80 L116-54 Z" fill="var(--glass)" stroke="var(--fg)" stroke-width="4"/></g>
           <g id="paper"><rect x="-17" y="-22" width="34" height="44" rx="4" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-9-9H9M-9 1H9M-9 11H3" stroke="var(--fg)" stroke-width="3" fill="none"/></g>
           <g id="pin"><path d="M0 22 C-22-4-16-24 0-24 C16-24 22-4 0 22Z" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><circle r="6" cy="-6" fill="var(--fg)"/></g><g id="note"><circle r="22" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-5 8V-10L8-13V5" fill="none" stroke="var(--fg)" stroke-width="3"/><circle cx="-8" cy="8" r="4" fill="var(--fg)"/><circle cx="5" cy="5" r="4" fill="var(--fg)"/></g><g id="talk"><path d="M-22-18H22V10H-2L-12 20V10H-22Z" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-12-8H12M-12 1H5" stroke="var(--fg)" stroke-width="3"/></g>
@@ -54,16 +54,19 @@ const c = story[lang]!;
 .story-page svg text{font-family:var(--font);fill:var(--fg);font-size:24px;font-weight:600;text-anchor:middle;direction:rtl}
 .story-page svg text.small{font-size:19px;font-weight:400;fill:var(--soft)}
 .story-page .spin{transform-box:fill-box;transform-origin:center;animation:st-spin 3.2s linear infinite}
+/* The engine is at the left: the car drives to the left, so the wheels turn counter-clockwise. */
+.story-page .roll{transform-box:fill-box;transform-origin:center;animation:st-roll 3.2s linear infinite}
 .story-page .beat{transform-box:fill-box;transform-origin:center;animation:st-beat 1.6s ease-in-out infinite}
-.story-page .drive{animation:st-drive 5s ease-in-out infinite alternate}
+.story-page .drive{animation:st-drive 1.4s ease-in-out infinite alternate}
 .story-page .up{animation:st-up 2.4s linear infinite}
 .story-page .up.b{animation-delay:.8s}.story-page .up.c{animation-delay:1.6s}
 .story-page .drop{animation:st-drop 3s ease-in-out infinite}
 .story-page .out{animation:st-out 3s ease-in infinite}
 .story-page .paused *{animation-play-state:paused!important}
 @keyframes st-spin{to{transform:rotate(360deg)}}
+@keyframes st-roll{to{transform:rotate(-360deg)}}
 @keyframes st-beat{50%{transform:scale(1.05)}}
-@keyframes st-drive{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
+@keyframes st-drive{from{transform:translateY(0)}to{transform:translateY(-4px)}}
 @keyframes st-up{from{transform:translateY(0);opacity:0}25%{opacity:1}to{transform:translateY(-120px);opacity:0}}
 @keyframes st-drop{0%,15%{transform:translateY(-70px)}55%,100%{transform:translateY(0)}}
 @keyframes st-out{from{transform:translate(0,0);opacity:0}20%{opacity:1}to{transform:translate(150px,-40px);opacity:0}}
