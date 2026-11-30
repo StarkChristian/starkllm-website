@@ -63,7 +63,7 @@ export default {
         { k: 'Weitere Sprachen', v: 'Weitere Sprachen der Texterkennung fügen Sie in den Einstellungen unter „Fotos und Scans lesen“ hinzu; jede ist eine kleine Datei, einmal geladen.' },
         { k: 'Vom Handy', v: 'Fotografieren Sie einen Brief mit der Android-App; Ihr PC liest ihn, und das Foto wird nach dem Senden auf dem Handy gelöscht.' },
       ],
-      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier. Einen fotografierten Brief auf Arabisch, Persisch, Chinesisch oder Japanisch liest die App am besten mit der passenden Sprache der Texterkennung (Einstellungen › Fotos und Scans lesen); ohne sie kann die Liste der Fristen und Zahlungen das Datum des Briefs für ein Fälligkeitsdatum halten.',
+      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier. Bei einem fotografierten Brief auf Arabisch, Persisch, Chinesisch oder Japanisch kann die Liste der Fristen und Zahlungen das Datum des Briefs für ein Fälligkeitsdatum halten (beobachtet ohne die passende Sprache der Texterkennung, Einstellungen › Fotos und Scans lesen); prüfen Sie die Daten am Papier.',
     },
     {
       id: 'images', icon: 'image', tag: 'Bilder', shot: '07-image-question',

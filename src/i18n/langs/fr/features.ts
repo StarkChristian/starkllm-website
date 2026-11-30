@@ -65,7 +65,7 @@ export default {
         { k: 'D’autres langues', v: 'Ajoutez d’autres langues de reconnaissance de texte dans Paramètres › Lecture des photos et des scans ; chacune est un petit fichier, téléchargé une seule fois.' },
         { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre PC le lit, et la photo est supprimée du téléphone après l’envoi.' },
       ],
-      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier. Un courrier photographié en arabe, persan, chinois ou japonais est mieux lu avec sa langue de reconnaissance de texte (Paramètres › Lecture des photos et des scans) ; sans elle, la liste des échéances et paiements peut prendre la date du courrier pour une date d’échéance.',
+      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier. Pour un courrier photographié en arabe, persan, chinois ou japonais, la liste des échéances et paiements peut prendre la date du courrier pour une date d’échéance (constaté sans sa langue de reconnaissance de texte, Paramètres › Lecture des photos et des scans) ; vérifiez les dates sur le papier.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',

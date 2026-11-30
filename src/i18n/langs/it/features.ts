@@ -66,7 +66,7 @@ export default {
         { k: 'Altre lingue', v: 'Aggiunga altre lingue di riconoscimento del testo in Impostazioni › Lettura di foto e scansioni; ognuna è un piccolo file, scaricato una sola volta.' },
         { k: 'Dal Suo telefono', v: 'Fotografi una lettera con l’app Android; il Suo PC la legge, e dopo l’invio la foto viene eliminata dal telefono.' },
       ],
-      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta. Una lettera fotografata in arabo, persiano, cinese o giapponese viene letta meglio con la lingua di riconoscimento del testo adatta (Impostazioni › Lettura di foto e scansioni); senza di essa, l’elenco delle date può scambiare la data della lettera per una scadenza.',
+      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta. In una lettera fotografata in arabo, persiano, cinese o giapponese, l’elenco delle date può scambiare la data della lettera per una scadenza (osservato senza la lingua di riconoscimento del testo adatta, Impostazioni › Lettura di foto e scansioni); confronti le date con il foglio di carta.',
     },
     {
       id: 'images', icon: 'image', tag: 'Immagini', shot: '07-image-question',

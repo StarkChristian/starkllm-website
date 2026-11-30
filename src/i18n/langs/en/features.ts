@@ -66,7 +66,7 @@ export default {
         { k: 'More languages', v: 'Add more text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
         { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your PC reads it, and the photo is deleted on the phone after sending.' },
       ],
-      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper. A photographed letter in Arabic, Persian, Chinese or Japanese is read best with the text-recognition language for it (Settings › Reading photos and scans); without it, the date list may take the letter date for a due date.',
+      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper. For a photographed letter in Arabic, Persian, Chinese or Japanese, the date list may take the letter date for a due date (seen without the text-recognition language for it, Settings › Reading photos and scans); check the dates against the paper.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',

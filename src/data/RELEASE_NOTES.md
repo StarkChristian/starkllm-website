@@ -3,18 +3,18 @@
 ## Version 2.7.0 — Arabic, Persian, Chinese and Japanese, a new look, and install from the terminal
 
 - **Four new app languages.** StarkLLM now speaks Arabic, Persian, Chinese and Japanese, with a full right-to-left layout for Arabic and Persian. Typing direction follows your words, and English names or numbers inside a right-to-left answer stay readable.
-- **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. A deadline that runs from the day you received the letter is computed from that day. Arabic PDFs keep their names whole.
+- **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. A deadline that runs from the day you received the letter is computed from that day. Sender names in Arabic PDFs are read better; some Arabic words can still lose a letter.
 - **Solar Hijri dates** in the Persian interface, with the Gregorian date next to each deadline. Arabic stays Gregorian.
 - **Scam warnings when you ask about them.** When you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.
 - **New logo and colours.** A violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.
 - **Install from the terminal** on Windows (`install.ps1`) with a checked SHA-256, and a prepared script for macOS. `SHA256SUMS` is attached to this release.
-- **Chat.** A rounder input box with one "+" for files, images and templates. A clear choice for a new chat. Comparing two answers can be turned off. Tool results are answered in the language of your question. Internal markers never show up in an answer.
-- **Tools and connections.** Tools are offered for questions about your files, with a confirmation dialog before anything changes. Web tasks stop cleanly and their window closes with the main window.
+- **Chat.** A rounder input box with one "+" for files, images and templates. A clear choice for a new chat. Comparing two answers can be turned off. Tool results are answered in the language of your question. Internal markers are removed from answers.
+- **Tools and connections.** Tools are offered for questions about your files, each tool call shown as a card that runs after "Confirm and run" (unless you allowed that reading tool for the session); removing a tool server asks first. Web tasks stop cleanly and their window closes with the main window.
 - **Reply letters and the tax package** follow the right year and list what was left out.
 - **Phone.** The Android app shows Solar Hijri dates in Persian and never sends a question or an upload twice when the connection breaks.
 
 ### Known
-- A photographed letter in Arabic, Persian, Chinese or Japanese is read best with the text recognition pack for that language (Settings → Text recognition). Without it, the date list may take the letter date for a due date.
+- For a photographed letter in Arabic, Persian, Chinese or Japanese, the date list may take the letter date for a due date (seen without the text recognition language for it, Settings → Reading photos and scans). Check the dates of such letters against the paper.
 
 ## Version 2.6.1 — Clearer warnings, the right totals, readable light themes
 

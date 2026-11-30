@@ -66,7 +66,7 @@ export default {
         { k: 'Daha fazla dil', v: 'Ayarlar › Fotoğrafları ve taramaları okuma bölümünden metin tanıma için başka diller ekleyin; her biri bir kez indirilen küçük bir dosyadır.' },
         { k: 'Telefonunuzdan', v: 'Android uygulamasıyla bir mektubun fotoğrafını çekin; bilgisayarınız onu okur ve fotoğraf gönderildikten sonra telefondan silinir.' },
       ],
-      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın. Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafı, o dil için metin tanıma dili eklendiğinde en iyi okunur (Ayarlar › Fotoğrafları ve taramaları okuma); bu olmadan tarih listesi mektup tarihini son ödeme tarihi sanabilir.',
+      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın. Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafında tarih listesi mektup tarihini son ödeme tarihi sanabilir (o dil için metin tanıma dili olmadan görüldü, Ayarlar › Fotoğrafları ve taramaları okuma); tarihleri kâğıttakiyle karşılaştırın.',
     },
     {
       id: 'images', icon: 'image', tag: 'Görseller', shot: '07-image-question',

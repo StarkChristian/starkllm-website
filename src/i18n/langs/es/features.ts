@@ -63,7 +63,7 @@ export default {
         { k: 'Más idiomas', v: 'Añada más idiomas de reconocimiento de texto en Ajustes › Lectura de fotos y escaneos; cada uno es un archivo pequeño que se descarga una sola vez.' },
         { k: 'Desde su teléfono', v: 'Haga una foto de una carta con la app para Android; su PC la lee, y la foto se elimina del teléfono después de enviarla.' },
       ],
-      limits: 'El texto escrito a mano y las fotos borrosas se leen mal. Compare los importes de una carta fotografiada con el papel. Una carta fotografiada en árabe, persa, chino o japonés se lee mejor con su idioma de reconocimiento de texto (Ajustes › Lectura de fotos y escaneos); sin él, la lista de plazos y pagos puede tomar la fecha de la carta por una fecha de vencimiento.',
+      limits: 'El texto escrito a mano y las fotos borrosas se leen mal. Compare los importes de una carta fotografiada con el papel. En una carta fotografiada en árabe, persa, chino o japonés, la lista de plazos y pagos puede tomar la fecha de la carta por una fecha de vencimiento (observado sin su idioma de reconocimiento de texto, Ajustes › Lectura de fotos y escaneos); compruebe las fechas con el papel.',
     },
     {
       id: 'images', icon: 'image', tag: 'Imágenes', shot: '07-image-question',
