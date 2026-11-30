@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Local', title: 'It runs on your PC.', text: 'Documents, chats, the search index and the AI models stay on your own disk and your own graphics card. No account on a server, no telemetry.' },
       { k: 'With sources', title: 'Every answer shows its source.', text: 'Answers about your documents name the file and the page. One click opens the page with the passage marked, so you can check before you act.' },
-      { k: 'Asks first', title: 'It asks before it acts.', text: 'Web tasks and the terminal show each step first and wait for your yes before anything that buys, sends, deletes or changes a file.' },
+      { k: 'Asks first', title: 'Built to ask before it acts.', text: 'Web tasks and the terminal show each step and are built to ask before important steps. This is no guarantee: watch the task and use Stop.' },
     ],
   },
   bento: {

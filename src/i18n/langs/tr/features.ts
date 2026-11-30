@@ -104,7 +104,7 @@ export default {
       lede: 'StarkLLM web sitelerinde yalnızca yanıt vermekle kalmaz, iş de yapabilir. Sohbette bir “Web görevi” başlatın; örneğin belirli bir gündeki en ucuz uçuşu bulmak için.',
       points: [
         { k: 'Kendi tarayıcı penceresi', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz. 2.6.0’dan beri pencerede bir adres çubuğu ve normal bir tarayıcının denetimleri vardır.' },
-        { k: 'Önce sorar', v: 'Satın alan, rezervasyon yapan, ödeme yapan, gönderen veya silen her işlemden önce StarkLLM durur ve sorar. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
+        { k: 'Önce sormak için tasarlandı', v: 'StarkLLM, önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
         { k: 'Bazı adımlar her zaman sizindir', v: 'Oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını StarkLLM asla yapmaz. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
         { k: 'Yarın yeniden', v: 'Sayfayı çalışma alanına kaydedin, görevi sonraya saklayın veya her gün ya da her hafta tekrarlayın. Tekrarlanan bir görev yalnızca bakar; yanıt değiştiğinde bir bildirim size haber verir.' },
       ],

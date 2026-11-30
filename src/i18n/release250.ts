@@ -12,14 +12,14 @@ type KV = { k: string; v: string };
 const en = {
   hero: {
     news: 'Tasks and more: web tasks, help with code, your phone',
-    chips: ['Runs on your Windows PC', 'Asks before it acts', 'No telemetry', 'Free · Apache 2.0'],
+    chips: ['Runs on your Windows PC', 'Built to ask before it acts', 'No telemetry', 'Free · Apache 2.0'],
   },
   news: {
     tag: 'Tasks and more',
     h2: 'StarkLLM now does tasks for you.',
-    lede: 'On websites, in a project folder and from your phone. You see every step, and it asks before anything that matters. Your documents and the AI model stay on your PC.',
+    lede: 'On websites, in a project folder and from your phone. You see every step, and it is built to ask before important steps. Your documents and the AI model stay on your PC.',
     items: [
-      { icon: 'web', title: 'Web tasks in its own browser window', text: 'StarkLLM opens its own browser window and works on websites, for example to find the cheapest flight on a day. You see every step. It asks before anything that buys, books, pays, sends or deletes. Sign-ins, payments and "are you a robot" checks always stay with you. A task can be repeated daily or weekly.' },
+      { icon: 'web', title: 'Web tasks in its own browser window', text: 'StarkLLM opens its own browser window and works on websites, for example to find the cheapest flight on a day. You see every step. It is built to ask before important steps; this is no guarantee, so watch the task and use Stop. Sign-ins, payments and "are you a robot" checks always stay with you. A task can be repeated daily or weekly.' },
       { icon: 'terminal', title: 'Help with code in a project folder', text: 'Choose a folder with "Terminal": StarkLLM reads and changes files there and runs PowerShell commands. Every change is shown first, every command that can change something runs only after your yes, and "Undo the file changes" puts the files back.' },
       { icon: 'image', title: 'Questions about an image', text: 'Paste a screenshot or choose a photo, and a vision model on your PC answers. The image is made smaller, its hidden data (place, camera) is removed, and it is not stored.' },
       { icon: 'audio', title: 'Recordings become documents', text: 'Meetings, lectures and voice memos are written down on your PC with times, by Whisper large-v3-turbo (downloaded once, about 1.6 GB). Then you ask about them like about any document.' },
@@ -36,12 +36,12 @@ const en = {
     tasks: {
       tag: 'Web tasks · Terminal',
       h2: 'Tasks it does for you',
-      lede: 'StarkLLM can now act, not only answer. It shows what it is about to do and waits for your yes at every step that matters.',
+      lede: 'StarkLLM can now act, not only answer. It shows what it is about to do and is built to ask before important steps.',
       web: {
         h3: 'Web tasks',
         items: [
           { k: 'Its own browser window', v: 'Start a "Web task" in the chat. StarkLLM opens a separate browser window and you watch every step. "Take over" lets you work in the window yourself and hand it back.' },
-          { k: 'It asks first', v: 'Before anything that buys, books, pays, sends or deletes, StarkLLM stops and asks. Bank, health and government sites are opened only after your yes, adult sites never.' },
+          { k: 'Built to ask first', v: 'StarkLLM is built to ask before important steps. This is no guarantee: watch the task and use Stop. Bank, health and government sites are opened only after your yes, adult sites never.' },
           { k: 'Some steps are always yours', v: 'Sign-ins, payments and "are you a robot" checks are never done by StarkLLM.' },
           { k: 'Again tomorrow', v: 'Save the page to the workspace, keep the task for later or repeat it daily or weekly. A repeated task only looks, and a notification tells you when the answer changed.' },
         ] as KV[],
@@ -87,14 +87,14 @@ const en = {
 const de: typeof en = {
   hero: {
     news: 'Aufgaben und mehr: Web-Aufgaben, Hilfe beim Code, Ihr Handy',
-    chips: ['Läuft auf Ihrem Windows-PC', 'Fragt, bevor es handelt', 'Keine Telemetrie', 'Kostenlos · Apache 2.0'],
+    chips: ['Läuft auf Ihrem Windows-PC', 'So gebaut, dass es vorher fragt', 'Keine Telemetrie', 'Kostenlos · Apache 2.0'],
   },
   news: {
     tag: 'Aufgaben und mehr',
     h2: 'StarkLLM erledigt jetzt Aufgaben für Sie.',
-    lede: 'Auf Websites, in einem Projektordner und vom Handy aus. Sie sehen jeden Schritt, und vor allem Wichtigen fragt StarkLLM nach. Ihre Dokumente und das KI-Modell bleiben auf Ihrem PC.',
+    lede: 'Auf Websites, in einem Projektordner und vom Handy aus. Sie sehen jeden Schritt, und StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt. Ihre Dokumente und das KI-Modell bleiben auf Ihrem PC.',
     items: [
-      { icon: 'web', title: 'Web-Aufgaben im eigenen Browserfenster', text: 'StarkLLM öffnet ein eigenes Browserfenster und arbeitet auf Websites, zum Beispiel um den günstigsten Flug an einem Tag zu finden. Sie sehen jeden Schritt. Bevor etwas gekauft, gebucht, bezahlt, gesendet oder gelöscht wird, fragt StarkLLM nach. Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen bleiben immer bei Ihnen. Eine Aufgabe lässt sich täglich oder wöchentlich wiederholen.' },
+      { icon: 'web', title: 'Web-Aufgaben im eigenen Browserfenster', text: 'StarkLLM öffnet ein eigenes Browserfenster und arbeitet auf Websites, zum Beispiel um den günstigsten Flug an einem Tag zu finden. Sie sehen jeden Schritt. StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt; das ist keine Garantie, beobachten Sie die Aufgabe und nutzen Sie „Stoppen“. Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen bleiben immer bei Ihnen. Eine Aufgabe lässt sich täglich oder wöchentlich wiederholen.' },
       { icon: 'terminal', title: 'Hilfe beim Code in einem Projektordner', text: 'Wählen Sie mit „Terminal“ einen Ordner: StarkLLM liest und ändert dort Dateien und führt PowerShell-Befehle aus. Jede Änderung wird zuerst gezeigt, jeder Befehl, der etwas verändern kann, läuft erst nach Ihrem Ja, und „Dateiänderungen rückgängig machen“ stellt die Dateien wieder her.' },
       { icon: 'image', title: 'Fragen zu einem Bild', text: 'Fügen Sie einen Screenshot ein oder wählen Sie ein Foto, und ein Bildmodell auf Ihrem PC antwortet. Das Bild wird verkleinert, seine versteckten Daten (Ort, Kamera) werden entfernt, und es wird nicht gespeichert.' },
       { icon: 'audio', title: 'Aufnahmen werden zu Dokumenten', text: 'Besprechungen, Vorlesungen und Sprachmemos werden auf Ihrem PC mit Zeitangaben aufgeschrieben, von Whisper large-v3-turbo (einmalig geladen, etwa 1,6 GB). Danach fragen Sie dazu wie zu jedem anderen Dokument.' },
@@ -111,12 +111,12 @@ const de: typeof en = {
     tasks: {
       tag: 'Web-Aufgaben · Terminal',
       h2: 'Aufgaben, die StarkLLM für Sie erledigt',
-      lede: 'StarkLLM kann jetzt handeln, nicht nur antworten. Es zeigt, was es als Nächstes tun will, und wartet bei jedem wichtigen Schritt auf Ihr Ja.',
+      lede: 'StarkLLM kann jetzt handeln, nicht nur antworten. Es zeigt, was es als Nächstes tun will, und ist so gebaut, dass es vor wichtigen Schritten fragt.',
       web: {
         h3: 'Web-Aufgaben',
         items: [
           { k: 'Ein eigenes Browserfenster', v: 'Starten Sie im Chat eine „Web-Aufgabe“. StarkLLM öffnet ein separates Browserfenster, und Sie sehen jeden Schritt. Mit „Selbst übernehmen“ arbeiten Sie selbst im Fenster und geben es danach zurück.' },
-          { k: 'Erst fragen', v: 'Bevor etwas gekauft, gebucht, bezahlt, gesendet oder gelöscht wird, hält StarkLLM an und fragt. Seiten von Banken, Gesundheitsdiensten und Behörden werden nur nach Ihrem Ja geöffnet, Seiten für Erwachsene nie.' },
+          { k: 'So gebaut, dass es zuerst fragt', v: 'StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“. Seiten von Banken, Gesundheitsdiensten und Behörden werden nur nach Ihrem Ja geöffnet, Seiten für Erwachsene nie.' },
           { k: 'Manche Schritte bleiben Ihre', v: 'Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen übernimmt StarkLLM nie.' },
           { k: 'Morgen noch einmal', v: 'Speichern Sie die Seite im Arbeitsbereich, bewahren Sie die Aufgabe für später auf oder wiederholen Sie sie täglich oder wöchentlich. Eine wiederholte Aufgabe schaut nur nach, und eine Benachrichtigung zeigt, wenn sich die Antwort geändert hat.' },
         ],
@@ -172,18 +172,18 @@ export type Rel = typeof en & Extra;
 const es: Rel = {
   heroText: {
     h1: ['Sus documentos se quedan', 'en su PC.', 'El trabajo se hace.'],
-    lede: 'StarkLLM lee sus cartas y documentos en su PC con Windows, encuentra en ellos los plazos y los importes y responde a sus preguntas indicando la página de la que sale cada respuesta. Ahora también hace tareas por usted, en sitios web y en una carpeta de proyecto, y pregunta antes de cada paso importante. Los modelos de IA se ejecutan en su PC mediante Ollama.',
+    lede: 'StarkLLM lee sus cartas y documentos en su PC con Windows, encuentra en ellos los plazos y los importes y responde a sus preguntas indicando la página de la que sale cada respuesta. Ahora también hace tareas por usted, en sitios web y en una carpeta de proyecto, y está pensado para preguntar antes de cada paso importante. Los modelos de IA se ejecutan en su PC mediante Ollama.',
   },
   hero: {
     news: 'Tareas y más: tareas web, ayuda con código, su teléfono',
-    chips: ['Funciona en su PC con Windows', 'Pregunta antes de actuar', 'Sin telemetría', 'Gratis · Apache 2.0'],
+    chips: ['Funciona en su PC con Windows', 'Pensado para preguntar antes de actuar', 'Sin telemetría', 'Gratis · Apache 2.0'],
   },
   news: {
     tag: 'Tareas y más',
     h2: 'StarkLLM ahora hace tareas por usted.',
-    lede: 'En sitios web, en una carpeta de proyecto y desde su teléfono. Usted ve cada paso, y antes de todo lo importante StarkLLM le pregunta. Sus documentos y el modelo de IA se quedan en su PC.',
+    lede: 'En sitios web, en una carpeta de proyecto y desde su teléfono. Usted ve cada paso, y StarkLLM está pensado para preguntar antes de los pasos importantes. Sus documentos y el modelo de IA se quedan en su PC.',
     items: [
-      { icon: 'web', title: 'Tareas web en su propia ventana de navegador', text: 'StarkLLM abre su propia ventana de navegador y trabaja en sitios web, por ejemplo para encontrar el vuelo más barato de un día. Usted ve cada paso. Pregunta antes de cualquier cosa que compre, reserve, pague, envíe o borre. Los inicios de sesión, los pagos y las comprobaciones «¿es usted un robot?» siempre quedan en sus manos. Una tarea puede repetirse a diario o cada semana.' },
+      { icon: 'web', title: 'Tareas web en su propia ventana de navegador', text: 'StarkLLM abre su propia ventana de navegador y trabaja en sitios web, por ejemplo para encontrar el vuelo más barato de un día. Usted ve cada paso. Está pensado para preguntar antes de los pasos importantes; no es una garantía, así que vigile la tarea y use «Detener». Los inicios de sesión, los pagos y las comprobaciones «¿es usted un robot?» siempre quedan en sus manos. Una tarea puede repetirse a diario o cada semana.' },
       { icon: 'terminal', title: 'Ayuda con código en una carpeta de proyecto', text: 'Elija una carpeta con «Terminal»: StarkLLM lee y cambia archivos allí y ejecuta comandos de PowerShell. Cada cambio se muestra primero, cada comando que puede cambiar algo se ejecuta solo después de su sí, y «Deshacer los cambios de archivos» devuelve los archivos a su estado anterior.' },
       { icon: 'image', title: 'Preguntas sobre una imagen', text: 'Pegue una captura de pantalla o elija una foto, y responde un modelo de visión en su PC. La imagen se reduce, se eliminan sus datos ocultos (lugar, cámara) y no se guarda.' },
       { icon: 'audio', title: 'Las grabaciones se convierten en documentos', text: 'Reuniones, clases y notas de voz se transcriben en su PC con marcas de tiempo, mediante Whisper large-v3-turbo (se descarga una vez, unos 1,6 GB). Después puede preguntar sobre ellas como sobre cualquier documento.' },
@@ -200,12 +200,12 @@ const es: Rel = {
     tasks: {
       tag: 'Tareas web · Terminal',
       h2: 'Tareas que hace por usted',
-      lede: 'StarkLLM ahora puede actuar, no solo responder. Muestra lo que va a hacer y espera su sí en cada paso importante.',
+      lede: 'StarkLLM ahora puede actuar, no solo responder. Muestra lo que va a hacer y está pensado para preguntar antes de los pasos importantes.',
       web: {
         h3: 'Tareas web',
         items: [
           { k: 'Su propia ventana de navegador', v: 'Inicie una «Tarea web» en el chat. StarkLLM abre una ventana de navegador aparte y usted ve cada paso. Con «Tomar el control» trabaja usted mismo en la ventana y luego se la devuelve.' },
-          { k: 'Primero pregunta', v: 'Antes de cualquier cosa que compre, reserve, pague, envíe o borre, StarkLLM se detiene y pregunta. Los sitios de bancos, de salud y de la administración solo se abren después de su sí; los sitios para adultos, nunca.' },
+          { k: 'Pensado para preguntar primero', v: 'StarkLLM está pensado para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener». Los sitios de bancos, de salud y de la administración solo se abren después de su sí; los sitios para adultos, nunca.' },
           { k: 'Algunos pasos son siempre suyos', v: 'StarkLLM nunca hace inicios de sesión, pagos ni comprobaciones «¿es usted un robot?».' },
           { k: 'Otra vez mañana', v: 'Guarde la página en el espacio de trabajo, conserve la tarea para más tarde o repítala a diario o cada semana. Una tarea repetida solo mira, y una notificación le avisa cuando la respuesta ha cambiado.' },
         ],
@@ -257,18 +257,18 @@ const es: Rel = {
 const fr: Rel = {
   heroText: {
     h1: ['Vos documents restent', 'sur votre PC.', 'Le travail se fait.'],
-    lede: 'StarkLLM lit vos courriers et vos documents sur votre PC Windows, y trouve les échéances et les montants et répond en indiquant la page d’où provient chaque réponse. Désormais, il accomplit aussi des tâches pour vous, sur des sites web et dans un dossier de projet, et vous demande avant chaque étape importante. Les modèles d’IA tournent sur votre PC grâce à Ollama.',
+    lede: 'StarkLLM lit vos courriers et vos documents sur votre PC Windows, y trouve les échéances et les montants et répond en indiquant la page d’où provient chaque réponse. Désormais, il accomplit aussi des tâches pour vous, sur des sites web et dans un dossier de projet, et il est conçu pour vous demander avant chaque étape importante. Les modèles d’IA tournent sur votre PC grâce à Ollama.',
   },
   hero: {
     news: 'Tâches et plus : tâches web, aide pour le code, votre téléphone',
-    chips: ['Fonctionne sur votre PC Windows', 'Demande avant d’agir', 'Aucune télémétrie', 'Gratuit · Apache 2.0'],
+    chips: ['Fonctionne sur votre PC Windows', 'Conçu pour demander avant d’agir', 'Aucune télémétrie', 'Gratuit · Apache 2.0'],
   },
   news: {
     tag: 'Tâches et plus',
     h2: 'StarkLLM accomplit désormais des tâches pour vous.',
-    lede: 'Sur des sites web, dans un dossier de projet et depuis votre téléphone. Vous voyez chaque étape, et StarkLLM vous demande avant tout ce qui compte. Vos documents et le modèle d’IA restent sur votre PC.',
+    lede: 'Sur des sites web, dans un dossier de projet et depuis votre téléphone. Vous voyez chaque étape, et StarkLLM est conçu pour demander avant les étapes importantes. Vos documents et le modèle d’IA restent sur votre PC.',
     items: [
-      { icon: 'web', title: 'Des tâches web dans sa propre fenêtre de navigateur', text: 'StarkLLM ouvre sa propre fenêtre de navigateur et travaille sur des sites web, par exemple pour trouver le vol le moins cher un jour donné. Vous voyez chaque étape. Il demande avant tout ce qui achète, réserve, paie, envoie ou supprime. Les connexions, les paiements et les vérifications « Êtes-vous un robot ? » restent toujours entre vos mains. Une tâche peut être répétée chaque jour ou chaque semaine.' },
+      { icon: 'web', title: 'Des tâches web dans sa propre fenêtre de navigateur', text: 'StarkLLM ouvre sa propre fenêtre de navigateur et travaille sur des sites web, par exemple pour trouver le vol le moins cher un jour donné. Vous voyez chaque étape. Il est conçu pour demander avant les étapes importantes ; ce n’est pas une garantie, surveillez donc la tâche et utilisez « Arrêter ». Les connexions, les paiements et les vérifications « Êtes-vous un robot ? » restent toujours entre vos mains. Une tâche peut être répétée chaque jour ou chaque semaine.' },
       { icon: 'terminal', title: 'De l’aide pour le code dans un dossier de projet', text: 'Choisissez un dossier avec « Terminal » : StarkLLM y lit et modifie des fichiers et exécute des commandes PowerShell. Chaque modification est d’abord affichée, chaque commande qui peut modifier quelque chose ne s’exécute qu’après votre oui, et « Annuler les modifications des fichiers » remet les fichiers en place.' },
       { icon: 'image', title: 'Des questions sur une image', text: 'Collez une capture d’écran ou choisissez une photo, et un modèle de vision sur votre PC répond. L’image est réduite, ses données cachées (lieu, appareil photo) sont supprimées, et elle n’est pas enregistrée.' },
       { icon: 'audio', title: 'Les enregistrements deviennent des documents', text: 'Réunions, cours et mémos vocaux sont transcrits sur votre PC avec les horodatages, par Whisper large-v3-turbo (téléchargé une fois, environ 1,6 Go). Ensuite, vous les interrogez comme n’importe quel document.' },
@@ -285,12 +285,12 @@ const fr: Rel = {
     tasks: {
       tag: 'Tâches web · Terminal',
       h2: 'Les tâches qu’il accomplit pour vous',
-      lede: 'StarkLLM peut désormais agir, pas seulement répondre. Il montre ce qu’il s’apprête à faire et attend votre oui à chaque étape importante.',
+      lede: 'StarkLLM peut désormais agir, pas seulement répondre. Il montre ce qu’il s’apprête à faire et est conçu pour demander avant les étapes importantes.',
       web: {
         h3: 'Tâches web',
         items: [
           { k: 'Sa propre fenêtre de navigateur', v: 'Lancez une « Tâche web » dans la discussion. StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape. « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
-          { k: 'Il demande d’abord', v: 'Avant tout ce qui achète, réserve, paie, envoie ou supprime, StarkLLM s’arrête et vous demande. Les sites de banques, de santé et d’administrations ne s’ouvrent qu’après votre oui ; les sites pour adultes, jamais.' },
+          { k: 'Conçu pour demander d’abord', v: 'StarkLLM est conçu pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ». Les sites de banques, de santé et d’administrations ne s’ouvrent qu’après votre oui ; les sites pour adultes, jamais.' },
           { k: 'Certaines étapes restent les vôtres', v: 'StarkLLM ne fait jamais les connexions, les paiements ni les vérifications « Êtes-vous un robot ? ».' },
           { k: 'Encore demain', v: 'Enregistrez la page dans l’espace de travail, gardez la tâche pour plus tard ou répétez-la chaque jour ou chaque semaine. Une tâche répétée ne fait que regarder, et une notification vous prévient quand la réponse a changé.' },
         ],
@@ -342,18 +342,18 @@ const fr: Rel = {
 const it: Rel = {
   heroText: {
     h1: ['I Suoi documenti restano', 'sul Suo PC.', 'Il lavoro viene fatto.'],
-    lede: 'StarkLLM è un assistente gratuito per le Sue lettere e i Suoi documenti: li legge sul Suo PC Windows, ne ricava scadenze e importi e risponde indicando la pagina da cui viene ogni risposta. Ora svolge anche attività per Lei, sui siti web e in una cartella di progetto, e chiede prima di ogni passaggio importante. I modelli di IA girano sul Suo PC tramite Ollama.',
+    lede: 'StarkLLM è un assistente gratuito per le Sue lettere e i Suoi documenti: li legge sul Suo PC Windows, ne ricava scadenze e importi e risponde indicando la pagina da cui viene ogni risposta. Ora svolge anche attività per Lei, sui siti web e in una cartella di progetto, ed è fatto per chiedere prima di ogni passaggio importante. I modelli di IA girano sul Suo PC tramite Ollama.',
   },
   hero: {
     news: 'Attività e altro: attività web, aiuto con il codice, il Suo telefono',
-    chips: ['Funziona sul Suo PC Windows', 'Chiede prima di agire', 'Nessuna telemetria', 'Gratuito · Apache 2.0'],
+    chips: ['Funziona sul Suo PC Windows', 'Fatto per chiedere prima di agire', 'Nessuna telemetria', 'Gratuito · Apache 2.0'],
   },
   news: {
     tag: 'Attività e altro',
     h2: 'Ora StarkLLM svolge attività per Lei.',
-    lede: 'Sui siti web, in una cartella di progetto e dal Suo telefono. Lei vede ogni passaggio, e prima di tutto ciò che conta StarkLLM chiede. I Suoi documenti e il modello di IA restano sul Suo PC.',
+    lede: 'Sui siti web, in una cartella di progetto e dal Suo telefono. Lei vede ogni passaggio, e StarkLLM è fatto per chiedere prima dei passaggi importanti. I Suoi documenti e il modello di IA restano sul Suo PC.',
     items: [
-      { icon: 'web', title: 'Attività web in una propria finestra del browser', text: "StarkLLM apre una propria finestra del browser e lavora sui siti web, per esempio per trovare il volo più economico in un certo giorno. Lei vede ogni passaggio. Chiede prima di qualsiasi cosa che acquisti, prenoti, paghi, invii o elimini. Accessi, pagamenti e verifiche «Non sono un robot» restano sempre a Lei. Un'attività può essere ripetuta ogni giorno o ogni settimana." },
+      { icon: 'web', title: 'Attività web in una propria finestra del browser', text: "StarkLLM apre una propria finestra del browser e lavora sui siti web, per esempio per trovare il volo più economico in un certo giorno. Lei vede ogni passaggio. È fatto per chiedere prima dei passaggi importanti; non è una garanzia, quindi segua l’attività e usi «Ferma». Accessi, pagamenti e verifiche «Non sono un robot» restano sempre a Lei. Un'attività può essere ripetuta ogni giorno o ogni settimana." },
       { icon: 'terminal', title: 'Aiuto con il codice in una cartella di progetto', text: 'Scelga una cartella con «Terminale»: StarkLLM legge e modifica i file lì dentro ed esegue comandi PowerShell. Ogni modifica viene mostrata prima, ogni comando che può cambiare qualcosa parte solo dopo il Suo sì, e «Annulla le modifiche ai file» rimette a posto i file.' },
       { icon: 'image', title: "Domande su un'immagine", text: "Incolli uno screenshot o scelga una foto, e risponde un modello visivo sul Suo PC. L'immagine viene rimpicciolita, i suoi dati nascosti (luogo, fotocamera) vengono rimossi e non viene salvata." },
       { icon: 'audio', title: 'Le registrazioni diventano documenti', text: 'Riunioni, lezioni e memo vocali vengono trascritti sul Suo PC con i tempi, da Whisper large-v3-turbo (scaricato una volta, circa 1,6 GB). Poi Lei può fare domande su di essi come su qualsiasi documento.' },
@@ -370,12 +370,12 @@ const it: Rel = {
     tasks: {
       tag: 'Attività web · Terminale',
       h2: 'Attività che svolge per Lei',
-      lede: 'Ora StarkLLM può agire, non solo rispondere. Mostra che cosa sta per fare e attende il Suo sì a ogni passaggio importante.',
+      lede: 'Ora StarkLLM può agire, non solo rispondere. Mostra che cosa sta per fare ed è fatto per chiedere prima dei passaggi importanti.',
       web: {
         h3: 'Attività web',
         items: [
           { k: 'Una propria finestra del browser', v: "Avvii un'«Attività web» nella chat. StarkLLM apre una finestra del browser separata e Lei segue ogni passaggio. Con «Prendi il controllo» lavora personalmente nella finestra e poi la restituisce." },
-          { k: 'Prima chiede', v: 'Prima di qualsiasi cosa che acquisti, prenoti, paghi, invii o elimini, StarkLLM si ferma e chiede. I siti di banche, sanità e pubblica amministrazione si aprono solo dopo il Suo sì, i siti per adulti mai.' },
+          { k: 'Fatto per chiedere prima', v: 'StarkLLM è fatto per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma». I siti di banche, sanità e pubblica amministrazione si aprono solo dopo il Suo sì, i siti per adulti mai.' },
           { k: 'Alcuni passaggi restano Suoi', v: 'StarkLLM non esegue mai accessi, pagamenti né verifiche «Non sono un robot».' },
           { k: 'Di nuovo domani', v: "Salvi la pagina nell'area di lavoro, conservi l'attività per dopo o la ripeta ogni giorno o ogni settimana. Un'attività ripetuta si limita a guardare, e una notifica La avvisa quando la risposta è cambiata." },
         ],
@@ -427,18 +427,18 @@ const it: Rel = {
 const tr: Rel = {
   heroText: {
     h1: ['Belgeleriniz', 'bilgisayarınızda kalır.', 'İş yine de yapılır.'],
-    lede: 'StarkLLM, mektuplarınızı ve belgelerinizi Windows bilgisayarınızda okur, içlerindeki son tarihleri ve tutarları bulur ve her yanıtın hangi sayfadan geldiğini göstererek yanıtlar. Artık sizin için görevler de yapar: web sitelerinde ve bir proje klasöründe, önemli her adımdan önce size sorarak. Yapay zekâ modelleri Ollama aracılığıyla bilgisayarınızda çalışır.',
+    lede: 'StarkLLM, mektuplarınızı ve belgelerinizi Windows bilgisayarınızda okur, içlerindeki son tarihleri ve tutarları bulur ve her yanıtın hangi sayfadan geldiğini göstererek yanıtlar. Artık sizin için görevler de yapar: web sitelerinde ve bir proje klasöründe; önemli her adımdan önce size sormak için tasarlanmıştır. Yapay zekâ modelleri Ollama aracılığıyla bilgisayarınızda çalışır.',
   },
   hero: {
     news: 'Görevler ve daha fazlası: web görevleri, kod yardımı, telefonunuz',
-    chips: ['Windows bilgisayarınızda çalışır', 'Harekete geçmeden önce sorar', 'Telemetri yok', 'Ücretsiz · Apache 2.0'],
+    chips: ['Windows bilgisayarınızda çalışır', 'Harekete geçmeden önce sormak için tasarlandı', 'Telemetri yok', 'Ücretsiz · Apache 2.0'],
   },
   news: {
     tag: 'Görevler ve daha fazlası',
     h2: 'StarkLLM artık sizin için görevler yapıyor.',
-    lede: 'Web sitelerinde, bir proje klasöründe ve telefonunuzdan. Her adımı görürsünüz; önemli olan her şeyden önce StarkLLM size sorar. Belgeleriniz ve yapay zekâ modeli bilgisayarınızda kalır.',
+    lede: 'Web sitelerinde, bir proje klasöründe ve telefonunuzdan. Her adımı görürsünüz; StarkLLM önemli adımlardan önce sormak için tasarlanmıştır. Belgeleriniz ve yapay zekâ modeli bilgisayarınızda kalır.',
     items: [
-      { icon: 'web', title: 'Kendi tarayıcı penceresinde web görevleri', text: 'StarkLLM kendi tarayıcı penceresini açar ve web sitelerinde çalışır; örneğin belirli bir gündeki en ucuz uçuşu bulmak için. Her adımı görürsünüz. Satın alan, rezervasyon yapan, ödeme yapan, gönderen veya silen her işlemden önce size sorar. Oturum açma, ödemeler ve “Robot musunuz?” doğrulamaları her zaman sizde kalır. Bir görev her gün veya her hafta tekrarlanabilir.' },
+      { icon: 'web', title: 'Kendi tarayıcı penceresinde web görevleri', text: 'StarkLLM kendi tarayıcı penceresini açar ve web sitelerinde çalışır; örneğin belirli bir gündeki en ucuz uçuşu bulmak için. Her adımı görürsünüz. Önemli adımlardan önce sormak için tasarlanmıştır; bu bir garanti değildir, bu yüzden görevi izleyin ve “Durdur”u kullanın. Oturum açma, ödemeler ve “Robot musunuz?” doğrulamaları her zaman sizde kalır. Bir görev her gün veya her hafta tekrarlanabilir.' },
       { icon: 'terminal', title: 'Bir proje klasöründe kod yardımı', text: '“Terminal” ile bir klasör seçin: StarkLLM oradaki dosyaları okur ve değiştirir, PowerShell komutları çalıştırır. Her değişiklik önce gösterilir, bir şeyi değiştirebilecek her komut ancak onayınızdan sonra çalışır ve “Dosya değişikliklerini geri al” dosyaları eski hâline getirir.' },
       { icon: 'image', title: 'Bir görsel hakkında sorular', text: 'Bir ekran görüntüsü yapıştırın veya bir fotoğraf seçin; bilgisayarınızdaki bir görme modeli yanıt verir. Görsel küçültülür, gizli verileri (konum, kamera) silinir ve kaydedilmez.' },
       { icon: 'audio', title: 'Kayıtlar belgeye dönüşür', text: 'Toplantılar, dersler ve sesli notlar, Whisper large-v3-turbo ile (bir kez indirilir, yaklaşık 1,6 GB) bilgisayarınızda zaman bilgileriyle yazıya dökülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorarsınız.' },
@@ -455,12 +455,12 @@ const tr: Rel = {
     tasks: {
       tag: 'Web görevleri · Terminal',
       h2: 'Sizin için yaptığı görevler',
-      lede: 'StarkLLM artık yalnızca yanıt vermiyor, harekete de geçebiliyor. Ne yapmak üzere olduğunu gösterir ve önemli her adımda onayınızı bekler.',
+      lede: 'StarkLLM artık yalnızca yanıt vermiyor, harekete de geçebiliyor. Ne yapmak üzere olduğunu gösterir ve önemli adımlardan önce sormak için tasarlanmıştır.',
       web: {
         h3: 'Web görevleri',
         items: [
           { k: 'Kendi tarayıcı penceresi', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
-          { k: 'Önce sorar', v: 'Satın alan, rezervasyon yapan, ödeme yapan, gönderen veya silen her işlemden önce StarkLLM durur ve sorar. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
+          { k: 'Önce sormak için tasarlandı', v: 'StarkLLM önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
           { k: 'Bazı adımlar her zaman sizindir', v: 'Oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını StarkLLM asla yapmaz.' },
           { k: 'Yarın yeniden', v: 'Sayfayı çalışma alanına kaydedin, görevi sonraya saklayın veya her gün ya da her hafta tekrarlayın. Tekrarlanan bir görev yalnızca bakar; yanıt değiştiğinde bir bildirim size haber verir.' },
         ],

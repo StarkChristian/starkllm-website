@@ -18,7 +18,7 @@ export default {
     items: [
       { k: 'Local', title: 'Il tourne sur votre PC.', text: 'Les documents, les conversations, l’index de recherche et les modèles d’IA restent sur votre propre disque et votre propre carte graphique. Pas de compte sur un serveur, aucune télémétrie.' },
       { k: 'Avec sources', title: 'Chaque réponse montre sa source.', text: 'Les réponses sur vos documents indiquent le fichier et la page. Un clic ouvre la page avec le passage mis en évidence : vous vérifiez avant d’agir.' },
-      { k: 'Demande d’abord', title: 'Il demande avant d’agir.', text: 'Les tâches web et le terminal affichent chaque étape et attendent votre oui avant tout ce qui achète, envoie, supprime ou modifie un fichier.' },
+      { k: 'Demande d’abord', title: 'Conçu pour demander avant d’agir.', text: 'Les tâches web et le terminal affichent chaque étape et sont conçus pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ».' },
     ],
   },
   bento: {

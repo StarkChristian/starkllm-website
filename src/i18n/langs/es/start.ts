@@ -17,7 +17,7 @@ export default {
     items: [
       { k: 'Local', title: 'Se ejecuta en su PC.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en ningún servidor, sin telemetría.' },
       { k: 'Con fuentes', title: 'Cada respuesta muestra su fuente.', text: 'Las respuestas sobre sus documentos indican el archivo y la página. Un clic abre la página con el pasaje resaltado, para que pueda comprobarlo antes de actuar.' },
-      { k: 'Pregunta primero', title: 'Pregunta antes de actuar.', text: 'Las tareas web y el Terminal muestran primero cada paso y esperan su sí antes de cualquier cosa que compre, envíe, borre o cambie un archivo.' },
+      { k: 'Pregunta primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso y están pensados para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
     ],
   },
   bento: {

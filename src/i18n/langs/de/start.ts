@@ -17,7 +17,7 @@ export default {
     items: [
       { k: 'Lokal', title: 'Es läuft auf Ihrem PC.', text: 'Dokumente, Chats, der Suchindex und die KI-Modelle bleiben auf Ihrer eigenen Festplatte und Ihrer eigenen Grafikkarte. Kein Konto auf einem Server, keine Telemetrie.' },
       { k: 'Mit Quellen', title: 'Jede Antwort zeigt ihre Quelle.', text: 'Antworten zu Ihren Dokumenten nennen Datei und Seite. Ein Klick öffnet die Seite mit der markierten Textstelle, damit Sie prüfen können, bevor Sie handeln.' },
-      { k: 'Fragt zuerst', title: 'Es fragt, bevor es handelt.', text: 'Web-Aufgaben und das Terminal zeigen jeden Schritt zuerst und warten auf Ihr Ja, bevor etwas gekauft, gesendet, gelöscht oder eine Datei geändert wird.' },
+      { k: 'Fragt zuerst', title: 'So gebaut, dass es fragt, bevor es handelt.', text: 'Web-Aufgaben und das Terminal zeigen jeden Schritt und sind so gebaut, dass sie vor wichtigen Schritten fragen. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“.' },
     ],
   },
   bento: {

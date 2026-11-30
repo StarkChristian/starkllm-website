@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Locale', title: 'Gira sul Suo PC.', text: 'Documenti, chat, indice di ricerca e modelli di IA restano sul Suo disco e sulla Sua scheda grafica. Nessun account su un server, nessuna telemetria.' },
       { k: 'Con le fonti', title: 'Ogni risposta mostra la sua fonte.', text: 'Le risposte sui Suoi documenti indicano il file e la pagina. Con un clic si apre la pagina con il passaggio evidenziato, così può controllare prima di agire.' },
-      { k: 'Chiede prima', title: 'Chiede prima di agire.', text: 'Le attività web e il Terminale mostrano prima ogni passaggio e attendono il Suo sì prima di qualsiasi cosa che acquisti, invii, elimini o modifichi un file.' },
+      { k: 'Chiede prima', title: 'Fatto per chiedere prima di agire.', text: 'Le attività web e il Terminale mostrano ogni passaggio e sono fatti per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma».' },
     ],
   },
   bento: {

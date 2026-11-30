@@ -104,7 +104,7 @@ export default {
       lede: 'StarkLLM può agire sui siti web, non solo rispondere. Avvii un’«Attività web» nella chat, per esempio per trovare il volo più economico in un certo giorno.',
       points: [
         { k: 'Una propria finestra del browser', v: 'Avvii un’«Attività web» nella chat. StarkLLM apre una finestra del browser separata e Lei segue ogni passaggio. Dalla 2.6.0 ha una barra degli indirizzi e i comandi di un normale browser.' },
-        { k: 'Prima chiede', v: 'Prima di qualsiasi cosa che acquisti, prenoti, paghi, invii o elimini, StarkLLM si ferma e chiede. I siti di banche, sanità e pubblica amministrazione si aprono solo dopo il Suo sì, i siti per adulti mai.' },
+        { k: 'Fatto per chiedere prima', v: 'StarkLLM è fatto per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma». I siti di banche, sanità e pubblica amministrazione si aprono solo dopo il Suo sì, i siti per adulti mai.' },
         { k: 'Alcuni passaggi restano Suoi', v: 'StarkLLM non esegue mai accessi, pagamenti né verifiche «Non sono un robot». Con «Prendi il controllo» Lei lavora nella finestra e poi la restituisce.' },
         { k: 'Di nuovo domani', v: 'Salvi la pagina nell’area di lavoro, conservi l’attività per dopo o la ripeta ogni giorno o ogni settimana. Un’attività ripetuta si limita a guardare, e una notifica La avvisa quando la risposta è cambiata.' },
       ],

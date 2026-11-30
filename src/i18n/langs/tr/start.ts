@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Yerel', title: 'Bilgisayarınızda çalışır.', text: 'Belgeler, sohbetler, arama dizini ve yapay zekâ modelleri kendi diskinizde ve kendi ekran kartınızda kalır. Bir sunucuda hesap yok, telemetri yok.' },
       { k: 'Kaynaklı', title: 'Her yanıt kaynağını gösterir.', text: 'Belgelerinizle ilgili yanıtlar dosyayı ve sayfayı belirtir. Tek tıklamayla sayfa, ilgili pasaj işaretlenmiş olarak açılır; böylece harekete geçmeden önce kontrol edebilirsiniz.' },
-      { k: 'Önce sorar', title: 'Harekete geçmeden önce sorar.', text: 'Web görevleri ve terminal her adımı önce gösterir; satın alan, gönderen, silen veya bir dosyayı değiştiren her şeyden önce onayınızı bekler.' },
+      { k: 'Önce sorar', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
     ],
   },
   bento: {
