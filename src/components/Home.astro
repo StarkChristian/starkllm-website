@@ -11,6 +11,7 @@ import Faq from './Faq.astro';
 import { start, media, common, fill } from '../i18n/site';
 import { localePath, languages, type Lang } from '../i18n/ui';
 import { hasShot } from '../lib/media';
+import { story } from '../i18n/story';
 import { lucy } from '../i18n/lucy';
 import { RELEASE, V, SIZE_MB } from '../data/release';
 
@@ -55,6 +56,12 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
 </section>
 
 <div class="wrap-wide"><TrustBar lang={lang} /></div>
+
+{story[lang] && (
+  <section class="section tight" aria-labelledby="story-h">
+    <div class="wrap"><div class="callout plain"><h2 id="story-h">{story[lang]!.teaser.h2}</h2><p>{story[lang]!.teaser.text}</p><p><a class="link-arrow" href={L('/story')}>{story[lang]!.teaser.link}<Icon name="arrow" size={17} /></a></p></div></div>
+  </section>
+)}
 
 <section class="section" id="how" aria-labelledby="how-h">
   <div class="wrap">
