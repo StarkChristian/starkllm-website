@@ -1,5 +1,8 @@
 ---
 // "Engine and car": what StarkLLM is, in five animated pictures (inline SVG, nothing loaded from elsewhere).
+// The car drives to the left (the engine is at the left), so the wheels turn counter-clockwise and the road moves right.
+// Inside <use>, selectors with an ancestor do not match: what moves there has an st-* class of its own, and a scene
+// controls it through inherited custom properties (--roll, --paint, --run).
 import { story } from '../i18n/story';
 import type { Lang } from '../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
@@ -11,18 +14,89 @@ const c = story[lang]!;
     <div class="st-stage">
       <svg id="scene" viewBox="0 0 720 460" data-step="4" role="img" aria-label={c.sceneLabel}>
         <defs>
-          <g id="engine"><rect x="-70" y="-38" width="140" height="84" rx="12" fill="var(--violet)"/><rect x="-52" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><rect x="-14" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><rect x="24" y="-62" width="28" height="26" rx="5" fill="var(--metal)"/><g class="st-spin"><circle r="25" cx="0" cy="6" fill="none" stroke="var(--bg)" stroke-width="9" stroke-dasharray="12 8"/></g></g>
-          <g id="wheel"><circle r="36" fill="var(--fg)"/><g class="st-roll"><circle r="20" fill="var(--metal)"/><path d="M-20 0H20M0-20V20" stroke="var(--fg)" stroke-width="5" fill="none"/></g></g>
-          <g id="body"><path d="M-210 40 V-12 Q-208-38-176-44 L-108-54 L-56-112 Q-44-124-26-124 H82 Q102-124 114-108 L152-54 L186-46 Q210-40 210-14 V40 Z" fill="var(--card)" stroke="var(--fg)" stroke-width="5"/><path d="M-84-54 L-42-101 H10 V-54 Z M26-54 V-101 H80 L116-54 Z" fill="var(--glass)" stroke="var(--fg)" stroke-width="4"/></g>
-          <g id="paper"><rect x="-17" y="-22" width="34" height="44" rx="4" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-9-9H9M-9 1H9M-9 11H3" stroke="var(--fg)" stroke-width="3" fill="none"/></g>
-          <g id="pin"><path d="M0 22 C-22-4-16-24 0-24 C16-24 22-4 0 22Z" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><circle r="6" cy="-6" fill="var(--fg)"/></g><g id="note"><circle r="22" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-5 8V-10L8-13V5" fill="none" stroke="var(--fg)" stroke-width="3"/><circle cx="-8" cy="8" r="4" fill="var(--fg)"/><circle cx="5" cy="5" r="4" fill="var(--fg)"/></g><g id="talk"><path d="M-22-18H22V10H-2L-12 20V10H-22Z" fill="var(--card)" stroke="var(--fg)" stroke-width="3"/><path d="M-12-8H12M-12 1H5" stroke="var(--fg)" stroke-width="3"/></g>
+          <linearGradient id="stSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)" /><stop offset="1" stop-color="var(--sky2)" /></linearGradient>
+          <linearGradient id="stShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5" /><stop offset=".42" stop-color="#fff" stop-opacity="0" /><stop offset=".62" stop-color="#000" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity=".26" /></linearGradient>
+          <linearGradient id="stGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--glass1)" /><stop offset="1" stop-color="var(--glass2)" /></linearGradient>
+          <linearGradient id="stBlock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a64dff" /><stop offset="1" stop-color="#6a0dc4" /></linearGradient>
+          <linearGradient id="stSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d88a0" /><stop offset=".45" stop-color="#f1eff7" /><stop offset="1" stop-color="#7f7a92" /></linearGradient>
+          <linearGradient id="stBeam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".6" /><stop offset=".5" stop-color="#ffe9a8" stop-opacity=".16" /><stop offset="1" stop-color="#ffe9a8" stop-opacity="0" /></linearGradient>
+          <radialGradient id="stGlow"><stop offset="0" stop-color="#a64dff" stop-opacity=".5" /><stop offset="1" stop-color="#a64dff" stop-opacity="0" /></radialGradient>
+          <g id="engine">
+            <g class="st-piston"><rect x="-54" y="-70" width="30" height="36" rx="6" fill="url(#stSteel)" /><rect x="-54" y="-60" width="30" height="4" fill="#5f5a72" /></g>
+            <g class="st-piston st-p2"><rect x="-15" y="-70" width="30" height="36" rx="6" fill="url(#stSteel)" /><rect x="-15" y="-60" width="30" height="4" fill="#5f5a72" /></g>
+            <g class="st-piston st-p3"><rect x="24" y="-70" width="30" height="36" rx="6" fill="url(#stSteel)" /><rect x="24" y="-60" width="30" height="4" fill="#5f5a72" /></g>
+            <rect x="-72" y="-42" width="144" height="88" rx="14" fill="url(#stBlock)" />
+            <path d="M-60 -32H60" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round" />
+            <path d="M-62 34H62" stroke="#000" stroke-opacity=".25" stroke-width="4" stroke-linecap="round" />
+            <circle cy="4" r="31" fill="#3d0c8c" />
+            <g class="st-gear"><circle cy="4" r="21" fill="none" stroke="#f4ecff" stroke-width="8" /><circle cy="4" r="28" fill="none" stroke="#f4ecff" stroke-width="6" stroke-dasharray="9 8.6" /><path d="M0 -14V22M-18 4H18" stroke="#f4ecff" stroke-width="4" /></g>
+            <circle cy="4" r="6" fill="#3d0c8c" />
+          </g>
+          <g id="wheel">
+            <circle r="37" fill="#191622" stroke="var(--tyre-edge)" stroke-width="2" />
+            <circle r="29" fill="none" stroke="#3a3549" stroke-width="2" />
+            <g class="st-roll">
+              <circle r="25" fill="url(#stSteel)" />
+              <circle r="25" fill="none" stroke="#6b667e" stroke-width="2" />
+              <path d="M0 -22L7 -9H-7ZM20.9 -6.8L10.7 3.9L6.4 -9.4ZM12.9 17.8L-.5 11.3L10.9 3ZM-12.9 17.8L-10.9 3L.5 11.3ZM-20.9 -6.8L-6.4 -9.4L-10.7 3.9Z" fill="#3a3549" />
+              <circle r="6" fill="#5f5a72" /><circle r="2.4" fill="#f1eff7" />
+            </g>
+          </g>
+          <path id="shell" d="M-214 32C-218 4-212-22-188-32C-160-42-130-48-104-54C-86-84-64-110-42-119C-32-124-20-126-6-126H70C92-126 108-116 122-98L150-57C178-52 198-44 206-26C213-8 215 14 211 32Q210 42 200 42H177A47 47 0 0 0 83 42H-79A47 47 0 0 0-173 42H-204Q-213 42-214 32Z" />
+          <g id="body">
+            <use href="#shell" class="st-paint" /><use href="#shell" fill="url(#stShade)" />
+            <path d="M-84-54C-70-78-52-98-34-105Q-26-108-12-108H8V-54ZM24-54V-108H68Q84-108 94-95L120-54Z" fill="url(#stGlass)" stroke="var(--outline)" stroke-width="3" stroke-linejoin="round" />
+            <path d="M-58-58L-26-100M-38-58L-8-100M56-58L80-98" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" />
+            <path d="M16-52V30M-78-50C-84-24-80 8-74 32" fill="none" stroke="var(--outline)" stroke-opacity=".45" stroke-width="2.5" />
+            <path d="M-204 8H207" stroke="#fff" stroke-opacity=".35" stroke-width="2" />
+            <rect x="-14" y="-38" width="24" height="6" rx="3" fill="var(--outline)" fill-opacity=".6" /><rect x="92" y="-38" width="24" height="6" rx="3" fill="var(--outline)" fill-opacity=".6" />
+            <path d="M-96-56q-16-4-18-14q12-3 22 6z" class="st-paint" stroke="var(--outline)" stroke-width="3" />
+            <path d="M-212-4q2-20 20-24l10 2q-2 18-12 26z" fill="#fff3c9" stroke="var(--outline)" stroke-width="3" />
+            <path d="M210-2q-2-16-10-24l-12-2q0 16 6 26z" fill="#e8394b" stroke="var(--outline)" stroke-width="3" />
+            <path d="M-214 24h24M190 24h22" stroke="var(--outline)" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" />
+            <use href="#shell" fill="none" stroke="var(--outline)" stroke-width="4.5" stroke-linejoin="round" />
+          </g>
+          <g id="wheels"><use href="#wheel" x="-126" y="46" /><use href="#wheel" x="130" y="46" /></g>
+          <ellipse id="shadow" cy="84" rx="216" ry="9" fill="#000" fill-opacity=".24" />
+          <path id="beam" d="M-204-16L-320-34Q-330 14-320 62L-202 4Z" fill="url(#stBeam)" />
+          <g id="pin"><path d="M0 24C-24-4-18-26 0-26C18-26 24-4 0 24Z" fill="var(--badge)" stroke="var(--outline)" stroke-width="3" /><circle r="7" cy="-7" fill="var(--violet)" /></g>
+          <g id="note"><circle r="23" fill="var(--badge)" stroke="var(--outline)" stroke-width="3" /><path d="M-5 9V-10L9-13V6" fill="none" stroke="var(--violet)" stroke-width="3.5" stroke-linejoin="round" /><circle cx="-9" cy="9" r="4.5" fill="var(--violet)" /><circle cx="5" cy="6" r="4.5" fill="var(--violet)" /></g>
+          <g id="talk"><path d="M-20-20H20Q25-20 25-15V7Q25 12 20 12H-1L-12 22V12H-20Q-25 12-25 7V-15Q-25-20-20-20Z" fill="var(--badge)" stroke="var(--outline)" stroke-width="3" stroke-linejoin="round" /><path d="M-13-9H13M-13 1H5" stroke="var(--violet)" stroke-width="3.5" stroke-linecap="round" /></g>
+          <g id="cityA"><path d="M0 376V316H46V286H92V376ZM120 376V300H150L165 282L180 300H210V376ZM246 376V326H300V376ZM330 376V292H372V376Z" /></g>
         </defs>
-        <rect y="376" width="720" height="84" fill="var(--road)"/>
-        <g class="s s1"><g transform="translate(360 250) scale(1.9)"><g class="beat"><use href="#engine"/></g></g><text x="360" y="66">{c.scene[0]}</text><text class="small" x="360" y="424">{c.scene[1]}</text></g>
-        <g class="s s2"><g transform="translate(360 306)"><g class="drop"><use href="#body"/></g><g transform="translate(-146 4) scale(.62)"><use href="#engine"/></g><g transform="translate(-126 46)"><use href="#wheel"/></g><g transform="translate(130 46)"><use href="#wheel"/></g></g><text x="360" y="66">{c.scene[2]}</text><text class="small" x="360" y="432">{c.scene[3]}</text></g>
-        <g class="s s3"><path d="M250 106 q8-48 62-42 q32-46 88-16 q62-8 68 46 q40 8 30 44 H242 q-22-18 8-32z" fill="var(--other-soft)" stroke="var(--other)" stroke-width="4"/><text x="362" y="116">{c.scene[4]}</text><g transform="translate(360 306)"><g class="drive"><use href="#body"/><rect x="-26" y="-152" width="100" height="26" rx="6" fill="var(--other)"/><g transform="translate(-126 46)"><use href="#wheel"/></g><g transform="translate(130 46)"><use href="#wheel"/></g></g></g><g transform="translate(292 252)"><g class="up"><use href="#pin"/></g></g><g transform="translate(360 252)"><g class="up b"><use href="#note"/></g></g><g transform="translate(428 252)"><g class="up c"><use href="#talk"/></g></g><text class="small" x="360" y="432">{c.scene[5]}</text></g>
-        <g class="s s4"><g transform="translate(360 296) scale(1.25)"><use href="#body"/><g transform="translate(-146 4) scale(.62)"><use href="#engine"/></g><g transform="translate(-126 46)"><use href="#wheel"/></g><g transform="translate(130 46)"><use href="#wheel"/></g></g><g transform="translate(318 272)"><use href="#pin"/></g><g transform="translate(384 272)"><use href="#note"/></g><g transform="translate(452 272)"><use href="#talk"/></g><text x="360" y="66">{c.scene[6]}</text><text class="small" x="360" y="432">{c.scene[7]}</text></g>
-        <g class="s s5"><text x="360" y="66">{c.scene[8]}</text><g transform="translate(580 128)"><rect x="-42" y="-20" width="84" height="40" rx="20" fill="var(--violet)"/><circle cx="22" r="15" fill="var(--card)"/><text class="small" y="54">{c.scene[9]}</text></g><g transform="translate(360 128)"><rect x="-42" y="-20" width="84" height="40" rx="20" fill="var(--metal)"/><circle cx="-22" r="15" fill="var(--card)"/><text class="small" y="54">{c.scene[10]}</text></g><g transform="translate(140 128)"><rect x="-42" y="-20" width="84" height="40" rx="20" fill="var(--metal)"/><circle cx="-22" r="15" fill="var(--card)"/><text class="small" y="54">{c.scene[11]}</text></g><g transform="translate(360 330) scale(.82)"><use href="#body"/><g transform="translate(-146 4) scale(.62)"><use href="#engine"/></g><g transform="translate(-126 46)"><use href="#wheel"/></g><g transform="translate(130 46)"><use href="#wheel"/></g></g><g transform="translate(500 262)"><g class="out"><use href="#pin"/></g></g><g transform="translate(345 312)"><use href="#note"/></g><g transform="translate(405 312)"><use href="#talk"/></g><text class="small" x="360" y="440">{c.scene[12]}</text></g>
+
+        <rect width="720" height="460" fill="url(#stSky)" />
+        <g class="st-far"><g class="st-scroll"><use href="#cityA" /><use href="#cityA" x="400" /><use href="#cityA" x="-400" /><use href="#cityA" x="800" /></g></g>
+        <path d="M0 376Q120 336 250 366T520 358T720 366V380H0Z" fill="var(--hill)" />
+        <rect y="374" width="720" height="86" fill="var(--road)" /><rect y="374" width="720" height="3" fill="#fff" fill-opacity=".25" />
+        <path class="st-lane" d="M-80 400H800" stroke="var(--lane)" stroke-width="5" stroke-dasharray="46 34" />
+
+        <g class="s s1"><g transform="translate(360 250)"><circle class="st-aura" r="190" fill="url(#stGlow)" /><g transform="scale(1.9)"><g class="beat"><use href="#engine" /></g></g></g><text x="360" y="62">{c.scene[0]}</text><text class="small" x="360" y="442">{c.scene[1]}</text></g>
+
+        <g class="s s2"><g transform="translate(360 302)"><use href="#shadow" /><g transform="translate(-146 2) scale(.62)"><use href="#engine" /></g><use href="#wheels" /><g class="drop"><use href="#body" opacity=".8" /></g></g><text x="360" y="62">{c.scene[2]}</text><text class="small" x="360" y="442">{c.scene[3]}</text></g>
+
+        <g class="s s3">
+          <path transform="translate(376 -4) scale(1.2 1.04) translate(-374 0)" d="M206 112q6-52 74-50q36-46 98-18q76-12 90 46q60 4 52 48H204q-30-12 2-26z" fill="var(--other-soft)" stroke="var(--other)" stroke-width="4" /><text x="360" y="102">{c.scene[4]}</text>
+          <path class="st-lines" d="M276 122H444" stroke="var(--other)" stroke-width="5" stroke-linecap="round" stroke-dasharray="30 18" />
+          <g transform="translate(360 302)"><use href="#shadow" /><use href="#beam" /><g class="drive"><use href="#body" /><rect x="-8" y="-150" width="92" height="25" rx="7" fill="var(--other)" stroke="var(--outline)" stroke-width="3" /><path d="M6-138H70" stroke="#fff" stroke-width="5" stroke-dasharray="8 6" /><path d="M-72 22H82" stroke="#241c10" stroke-width="10" stroke-dasharray="10 10" /></g><use href="#wheels" /></g>
+          <g transform="translate(282 250)"><g class="up"><use href="#pin" /></g></g><g transform="translate(360 250)"><g class="up b"><use href="#note" /></g></g><g transform="translate(438 250)"><g class="up c"><use href="#talk" /></g></g>
+          <text class="small" x="360" y="442">{c.scene[5]}</text>
+        </g>
+
+        <g class="s s4">
+          <g transform="translate(360 290) scale(1.2)"><ellipse class="st-aura" cy="-30" rx="262" ry="140" fill="url(#stGlow)" /><use href="#shadow" y="-2" /><use href="#beam" /><g class="drive"><use href="#body" opacity=".86" /><g transform="translate(-146 2) scale(.6)"><use href="#engine" /></g><g class="st-keep"><use href="#pin" x="-44" y="-12" /><use href="#note" x="16" y="-12" /><use href="#talk" x="78" y="-12" /></g></g><use href="#wheels" /></g>
+          <text x="360" y="62">{c.scene[6]}</text><text class="small" x="360" y="442">{c.scene[7]}</text>
+        </g>
+
+        <g class="s s5">
+          <text x="360" y="48">{c.scene[8]}</text>
+          <g transform="translate(580 104)"><rect x="-42" y="-20" width="84" height="40" rx="20" class="st-sw-off" /><rect x="-42" y="-20" width="84" height="40" rx="20" class="st-sw-on" /><circle cx="-22" r="15" fill="#fff" class="st-knob" /><text class="small" y="52">{c.scene[9]}</text></g>
+          <g transform="translate(360 104)"><rect x="-42" y="-20" width="84" height="40" rx="20" class="st-sw-off" /><circle cx="-22" r="15" fill="#fff" /><text class="small" y="52">{c.scene[10]}</text></g>
+          <g transform="translate(140 104)"><rect x="-42" y="-20" width="84" height="40" rx="20" class="st-sw-off" /><circle cx="-22" r="15" fill="#fff" /><text class="small" y="52">{c.scene[11]}</text></g>
+          <g transform="translate(330 318) scale(.8)"><use href="#shadow" y="-4" /><use href="#beam" /><g class="drive"><use href="#body" opacity=".86" /><g transform="translate(-146 2) scale(.6)"><use href="#engine" /></g><use href="#note" x="8" y="-12" /><use href="#talk" x="74" y="-12" /></g><use href="#wheels" /></g>
+          <g transform="translate(300 300)"><g class="out"><use href="#pin" /></g></g>
+          <text class="small" x="360" y="442">{c.scene[12]}</text>
+        </g>
       </svg>
       <div class="st-controls"><button class="main" id="play" type="button" data-stop={c.stop}>{c.play}</button><button id="prev" type="button">{c.prev}</button><button id="next" type="button">{c.next}</button></div>
     </div>
@@ -33,15 +107,20 @@ const c = story[lang]!;
   <section class="section tight"><h2>{c.truthH2}</h2><div class="st-true">{c.truth.map((x) => <p><b>{x.t}</b>{x.p}</p>)}</div></section>
 </div>
 <style is:global>
-.story-page{--soft:var(--fg-2);--card:var(--surface);--violet:var(--accent);--violet-soft:var(--accent-soft);--road:var(--line-strong);--sky:var(--bg-2);--metal:light-dark(#8d88a0,#9a95b0);--glass:light-dark(#cfe3f5,#3c5570);--other:light-dark(#b7791f,#e2b25a);--other-soft:light-dark(#fbeecf,#3a2d12)}
+.story-page{--soft:var(--fg-2);--card:var(--surface);--violet:var(--accent);--violet-soft:var(--accent-soft);
+--sky1:light-dark(#f3edff,#141031);--sky2:light-dark(#fff8ec,#2a1d4a);--hill:light-dark(#d9d0ec,#231a41);--far:light-dark(#e3daf4,#1d1638);--road:light-dark(#b9b1c9,#37324a);--lane:light-dark(#ffffff,#d9d2ea);
+--glass1:light-dark(#dff0ff,#8fb4da);--glass2:light-dark(#9cc3e8,#34527a);--outline:light-dark(#241a3d,#efe8ff);--tyre-edge:light-dark(#191622,#8d86a6);--badge:light-dark(#ffffff,#241a3d);
+--other:light-dark(#a8690d,#f0bd5a);--other-soft:light-dark(#fff1cf,#3d2f12);--own:light-dark(#efe4ff,#4b2f86);--taxi:light-dark(#ffcf4a,#d99a1c)}
 .story-page .st-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
-.story-page .st-stage{background:var(--sky);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:sticky;top:16px}
+.story-page .st-stage{border:1px solid var(--line);border-radius:18px;overflow:hidden;position:sticky;top:84px;background:var(--card)}
 .story-page .st-stage svg{display:block;width:100%;height:auto}
-.story-page .st-controls{display:flex;flex-wrap:wrap;gap:10px;padding:12px;background:var(--card);border-top:1px solid var(--line)}
+.story-page .st-controls{display:flex;flex-wrap:wrap;gap:10px;padding:12px;border-top:1px solid var(--line)}
+.story-page button{font:inherit;color:inherit;cursor:pointer}
 .story-page .st-controls button{border:1px solid var(--line);background:transparent;border-radius:10px;padding:4px 16px}
 .story-page .st-controls .main{background:var(--violet);border-color:var(--violet);color:var(--bg);font-weight:600}
+.story-page button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .story-page .st-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.story-page .st-steps button{display:block;width:100%;text-align:right;background:transparent;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.story-page .st-steps button{display:block;width:100%;text-align:start;background:transparent;border:1px solid var(--line);border-radius:14px;padding:12px 16px;transition:background .3s,border-color .3s}
 .story-page .st-steps button[aria-current="true"]{background:var(--violet-soft);border-color:var(--violet)}
 .story-page .st-steps strong{display:block;font-size:19px}
 .story-page .st-steps span{display:block;color:var(--soft);font-size:16px}
@@ -49,34 +128,51 @@ const c = story[lang]!;
 .story-page .st-true{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .story-page .st-true p{margin:0;padding-top:10px;border-top:2px solid var(--line)}
 .story-page .st-true b{display:block}
-.story-page svg g.s{opacity:0;transition:opacity .6s}
-.story-page svg[data-step="1"] .s1,.story-page svg[data-step="2"] .s2,.story-page svg[data-step="3"] .s3,.story-page svg[data-step="4"] .s4,.story-page svg[data-step="5"] .s5{opacity:1}
-.story-page svg text{font-family:var(--font);fill:var(--fg);font-size:24px;font-weight:600;text-anchor:middle;direction:rtl}
-.story-page svg text.small{font-size:19px;font-weight:400;fill:var(--soft)}
-.st-spin{transform-box:fill-box;transform-origin:center;animation:st-spin 3.2s linear infinite}
-/* st-roll and st-spin are inside <use>: a selector with an ancestor does not match there. The engine is at the left: the car drives to the left, so the wheels turn counter-clockwise. */
-.st-roll{transform-box:fill-box;transform-origin:center;animation:st-roll 3.2s linear infinite}
-.story-page .beat{transform-box:fill-box;transform-origin:center;animation:st-beat 1.6s ease-in-out infinite}
-.story-page .drive{animation:st-drive 1.4s ease-in-out infinite alternate}
-.story-page .up{animation:st-up 2.4s linear infinite}
-.story-page .up.b{animation-delay:.8s}.story-page .up.c{animation-delay:1.6s}
-.story-page .drop{animation:st-drop 3s ease-in-out infinite}
-.story-page .out{animation:st-out 3s ease-in infinite}
-.story-page .paused *{animation-play-state:paused!important}
-@keyframes st-spin{to{transform:rotate(360deg)}}
+/* scenes: only the current one is drawn, so nothing moves unseen */
+.story-page svg g.s{opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.story-page svg[data-step="1"] .s1,.story-page svg[data-step="2"] .s2,.story-page svg[data-step="3"] .s3,.story-page svg[data-step="4"] .s4,.story-page svg[data-step="5"] .s5{opacity:1;visibility:visible;transition:opacity .5s}
+.story-page svg{--paint:var(--own);--roll:running}
+.story-page svg .s2{--roll:paused}
+.story-page svg .s3{--paint:var(--taxi)}
+.story-page svg text{font-family:inherit;fill:var(--fg);font-size:30px;font-weight:700;text-anchor:middle;direction:rtl}
+.story-page svg text.small{font-size:24px;font-weight:500;fill:var(--fg)}
+.story-page .st-far{fill:var(--far)}
+.story-page .st-scroll{animation:st-scroll 26s linear infinite}
+.story-page .st-lane{animation:st-lane 1s linear infinite}
+.story-page svg[data-step="1"] .st-scroll,.story-page svg[data-step="2"] .st-scroll,.story-page svg[data-step="1"] .st-lane,.story-page svg[data-step="2"] .st-lane{animation-play-state:paused}
+.st-paint{fill:var(--paint)}
+.st-roll{transform-box:fill-box;transform-origin:center;animation:st-roll 1.5s linear infinite;animation-play-state:var(--roll,running)}
+.st-gear{transform-box:fill-box;transform-origin:center;animation:st-roll 2.6s linear infinite}
+.st-piston{animation:st-piston .9s ease-in-out infinite alternate}
+.st-p2{animation-delay:-.3s}.st-p3{animation-delay:-.6s}
+.story-page .st-aura{transform-box:fill-box;transform-origin:center;animation:st-aura 3s ease-in-out infinite alternate}
+.story-page .beat{transform-box:fill-box;transform-origin:center;animation:st-beat 1.8s ease-in-out infinite}
+.story-page .drive{animation:st-drive .7s ease-in-out infinite alternate}
+.story-page .st-keep{animation:st-keep 2.8s ease-in-out infinite alternate}
+.story-page .up{animation:st-up 3s ease-in infinite}
+.story-page .up.b{animation-delay:1s}.story-page .up.c{animation-delay:2s}
+.story-page .st-lines{animation:st-lane 3s linear infinite}
+.story-page .drop{animation:st-drop 4.4s cubic-bezier(.3,.9,.35,1) infinite}
+.story-page .out{animation:st-out 4.4s ease-in-out infinite}
+.story-page .st-sw-off{fill:light-dark(#8a849c,#6d6784)}
+.story-page .st-sw-on{fill:#8c14fc;animation:st-on 4.4s ease-in-out infinite}
+.story-page .st-knob{animation:st-knob 4.4s ease-in-out infinite}
 @keyframes st-roll{to{transform:rotate(-360deg)}}
-@keyframes st-beat{50%{transform:scale(1.05)}}
-@keyframes st-drive{from{transform:translateY(0)}to{transform:translateY(-4px)}}
-@keyframes st-up{from{transform:translateY(0);opacity:0}25%{opacity:1}to{transform:translateY(-120px);opacity:0}}
-@keyframes st-drop{0%,15%{transform:translateY(-70px)}55%,100%{transform:translateY(0)}}
-@keyframes st-out{from{transform:translate(0,0);opacity:0}20%{opacity:1}to{transform:translate(150px,-40px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.story-page svg *,.st-roll,.st-spin{animation:none!important}.story-page svg g.s{transition:none}}
+@keyframes st-piston{from{transform:translateY(4px)}to{transform:translateY(-7px)}}
+@keyframes st-lane{from{stroke-dashoffset:0}to{stroke-dashoffset:-80}}
+@keyframes st-scroll{from{transform:translateX(0)}to{transform:translateX(400px)}}
+@keyframes st-aura{from{opacity:.55;transform:scale(.95)}to{opacity:1;transform:scale(1.04)}}
+@keyframes st-beat{50%{transform:scale(1.03)}}
+@keyframes st-drive{from{transform:translateY(0)}to{transform:translateY(-2.5px)}}
+@keyframes st-keep{from{transform:translateY(1px)}to{transform:translateY(-3px)}}
+@keyframes st-up{0%{transform:translateY(0) scale(.7);opacity:0}18%{opacity:1}80%{opacity:1}100%{transform:translateY(-122px) scale(.8);opacity:0}}
+@keyframes st-drop{0%{transform:translateY(-150px);opacity:0}12%{opacity:1}38%{transform:translateY(0)}43%{transform:translateY(-7px)}48%,94%{transform:translateY(0);opacity:1}100%{transform:translateY(0);opacity:0}}
+@keyframes st-on{0%,14%{opacity:0}24%,88%{opacity:1}100%{opacity:0}}
+@keyframes st-knob{0%,14%{transform:translateX(0)}24%,88%{transform:translateX(44px)}100%{transform:translateX(0)}}
+@keyframes st-out{0%,26%{transform:translate(0,0);opacity:0}34%{transform:translate(0,0);opacity:1}72%{transform:translate(280px,-120px);opacity:1}84%,100%{transform:translate(280px,-136px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.story-page svg *,.st-roll,.st-gear,.st-piston{animation:none!important}.story-page svg g.s{transition:none!important}.story-page .st-sw-on{opacity:1}.story-page .st-knob{transform:translateX(44px)}.story-page .out{transform:translate(280px,-112px)}}
 @media (max-width:820px){.story-page .st-grid{grid-template-columns:minmax(0,1fr)}.story-page .st-stage{position:static}}
-.story-page button{font:inherit;color:inherit;cursor:pointer}
-.story-page .st-controls .main{color:var(--bg)}
-.story-page button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.story-page .st-steps button{text-align:start}
-.story-page svg text{font-family:inherit}
+@media (max-width:520px){.story-page svg text{font-size:36px}.story-page svg text.small{font-size:29px}.story-page svg .s5 text.small:not([y="442"]){font-size:25px}}
 </style>
 <script is:inline>
 (function(){
