@@ -345,7 +345,7 @@
     "Will Spanish be supported?"
    ],
    "page": "/manual",
-   "match": "Letters: the inbox understands letters in English, German, French, Spanish, Italian and Turkish"
+   "match": "Letters: the inbox understands letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese"
   },
   {
    "id": "inbox",

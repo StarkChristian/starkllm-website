@@ -33,7 +33,7 @@ export default {
         { k: 'Una pratica per mittente', v: 'Le lettere di uno stesso mittente diventano una pratica, con in alto quella dalla scadenza più vicina. Una lettera arrivata due volte, come foto e come PDF, viene segnalata, e così anche una lettera sostituita.' },
         { k: 'Scadenze nella pagina iniziale', v: 'Scadenze, appuntamenti e date di pagamento con l’importo e la pagina. «Aggiungi al calendario» le salva come file di calendario.' },
       ],
-      limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano e turco vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
+      limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sicurezza', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'Altre lingue', v: 'Aggiunga altre lingue di riconoscimento del testo in Impostazioni › Lettura di foto e scansioni; ognuna è un piccolo file, scaricato una sola volta.' },
         { k: 'Dal Suo telefono', v: 'Fotografi una lettera con l’app Android; il Suo PC la legge, e dopo l’invio la foto viene eliminata dal telefono.' },
       ],
-      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta.',
+      limits: 'La scrittura a mano e le foto sfocate vengono lette male. In una lettera fotografata, confronti gli importi con il foglio di carta. In una lettera fotografata in arabo, persiano, cinese o giapponese, l’elenco delle date può scambiare la data della lettera per una scadenza (osservato senza la lingua di riconoscimento del testo adatta, Impostazioni › Lettura di foto e scansioni); confronti le date con il foglio di carta.',
     },
     {
       id: 'images', icon: 'image', tag: 'Immagini', shot: '07-image-question',
@@ -104,8 +104,8 @@ export default {
       lede: 'StarkLLM può agire sui siti web, non solo rispondere. Avvii un’«Attività web» nella chat, per esempio per trovare il volo più economico in un certo giorno.',
       points: [
         { k: 'Una propria finestra del browser', v: 'Avvii un’«Attività web» nella chat. StarkLLM apre una finestra del browser separata e Lei segue ogni passaggio. Dalla 2.6.0 ha una barra degli indirizzi e i comandi di un normale browser.' },
-        { k: 'Prima chiede', v: 'Prima di qualsiasi cosa che acquisti, prenoti, paghi, invii o elimini, StarkLLM si ferma e chiede. I siti di banche, sanità e pubblica amministrazione si aprono solo dopo il Suo sì, i siti per adulti mai.' },
-        { k: 'Alcuni passaggi restano Suoi', v: 'StarkLLM non esegue mai accessi, pagamenti né verifiche «Non sono un robot». Con «Prendi il controllo» Lei lavora nella finestra e poi la restituisce.' },
+        { k: 'Fatto per chiedere prima', v: 'StarkLLM è fatto per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma». È fatto anche per chiedere prima di aprire siti delicati e per tenere chiusi i siti per adulti.' },
+        { k: 'Alcuni passaggi sono pensati per Lei', v: 'StarkLLM è fatto per lasciare a Lei accessi, pagamenti e verifiche «Non sono un robot». Con «Prendi il controllo» Lei lavora nella finestra e poi la restituisce.' },
         { k: 'Di nuovo domani', v: 'Salvi la pagina nell’area di lavoro, conservi l’attività per dopo o la ripeta ogni giorno o ogni settimana. Un’attività ripetuta si limita a guardare, e una notifica La avvisa quando la risposta è cambiata.' },
       ],
       limits: 'Funziona meglio con un modello locale da 14B o più (per esempio qwen3:14b); i piccoli modelli da 7B si fermano in sicurezza, ma portano a termine poche attività. Le pagine della Sua rete di casa non vengono mai aperte.',
@@ -142,9 +142,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Strumenti · MCP',
       h2: 'Strumenti che attendono il Suo sì',
-      lede: 'Il modello può chiedere di consultare qualcosa. Nulla parte finché Lei non lo conferma.',
+      lede: 'Il modello può chiedere di consultare qualcosa. Uno strumento parte dopo la Sua conferma, a meno che Lei non abbia consentito uno strumento di lettura per la sessione.',
       points: [
-        { k: 'Ogni chiamata si ferma a una scheda', v: 'Ogni chiamata a uno strumento si ferma a una scheda nella chat. Controlli gli argomenti, li modifichi, esegua la chiamata o la annulli.' },
+        { k: 'Ogni chiamata si ferma a una scheda', v: 'Una chiamata a uno strumento si ferma a una scheda nella chat. Controlli gli argomenti, li modifichi, esegua la chiamata o la annulli. Uno strumento di lettura può essere consentito senza chiedere finché StarkLLM non viene chiuso; gli strumenti che modificano, eseguono, inviano o eliminano qualcosa chiedono ogni volta.' },
         { k: 'I Suoi server di strumenti', v: 'Aggiunga in Impostazioni › Strumenti locali server MCP che girano sul Suo PC. Ogni strumento resta spento finché Lei non lo attiva.' },
         { k: 'Altri programmi (spento per impostazione predefinita)', v: 'Editor come VS Code, assistenti compatibili con MCP e i Suoi script possono cercare nei Suoi documenti tramite un server MCP o un’API compatibile con OpenAI: solo su questo PC, solo con una chiave creata da Lei, e non possono modificare né eliminare nulla.' },
       ],
@@ -175,7 +175,7 @@ export default {
       lede: 'Chiari e scuri, sobri e giocosi: da «Indaco mezzanotte» e «Nero assoluto OLED» a «Luce diurna minimale», più temi con motivi come «Chat scarabocchi» e «Notte stellata».',
       points: [
         { k: 'Cambio immediato', v: 'Clicchi sull’icona della tavolozza nella barra laterale e il tema cambia senza riavviare.' },
-        { k: 'Sei lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano e turco.' },
+        { k: 'Dieci lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano, turco, arabo, persiano, cinese e giapponese, con un layout da destra a sinistra per arabo e persiano. L’interfaccia in persiano mostra le date dell’egira solare.' },
       ],
     },
   ],

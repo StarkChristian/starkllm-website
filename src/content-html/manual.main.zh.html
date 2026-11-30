@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-270">2.7.0新功能</a></li>
                 <li><a href="#new-260">2.6.0新功能</a></li>
                 <li><a href="#new-250">2.5.0新功能</a></li>
                 <li><a href="#what-it-is">1. StarkLLM是什么</a></li>
@@ -36,6 +37,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-270">
+                <h2>2.7.0新功能</h2>
+                <p>StarkLLM 2.7.0支持阿拉伯语、波斯语、中文和日语，能读取这些语言的信件，换上了新外观，并且可以从终端安装。2.6.0和2.5.0的全部新功能（见下文）仍然是应用的一部分。</p>
+                <ul>
+                    <li><strong>四种新的应用语言：</strong>阿拉伯语、波斯语、中文和日语，阿拉伯语和波斯语采用完整的从右到左布局（设置 &rsaquo; 语言和区域）。输入方向跟随您输入的文字；在从右到左的回答中，英文名称或数字依然清晰易读。</li>
+                    <li><strong>这些语言的信件：</strong>从阿拉伯语、波斯语、中文和日语的信件中读取到期日、金额、寄件方、截止日期和异议期限。用“万”或“亿”书写的金额会被正确计算。在中文和日语信件中，从信件视为送达之日起算的期限，如果信件写明了该日期，就会从那一天开始计算。阿拉伯语PDF中的寄件方名称识别得更好；个别阿拉伯语单词仍可能缺少一个字母。</li>
+                    <li><strong>伊朗太阳历日期：</strong>波斯语界面显示伊朗太阳历日期；每个截止日期的公历日期也会显示：在收件箱和截止日期列表中显示在旁边，在其他地方作为提示显示。阿拉伯语仍使用公历。Android应用在波斯语下也显示伊朗太阳历日期。</li>
+                    <li><strong>询问时的诈骗警告：</strong>当您询问哪些信件是诈骗时，收件箱标记过的每一封信件都会被检查，因此即使搜索没有找到那封信，红色警告也会出现。</li>
+                    <li><strong>新标志和新配色：</strong>紫色的绳结，更平静的加载动画；安装程序、启动画面和Android应用中都使用新标志。</li>
+                    <li><strong>从终端安装：</strong>在Windows上，<code>install.ps1</code>会下载安装程序并核对其SHA-256；发布中附有<code>SHA256SUMS</code>。macOS的脚本已经准备好（Mac版本尚未推出）。命令在<a href="/zh/download">下载页面</a>上。</li>
+                    <li><strong>聊天：</strong>输入框更圆润，只有一个“+”用于添加文件、图片和模板；新建聊天的选择更清楚；比较两个回答的功能可以关闭。工具结果用您提问的语言回答，内部标记会从回答中删除。</li>
+                    <li><strong>工具和连接：</strong>关于您文件的问题会提供工具。工具调用会以卡片形式显示在聊天中，只有在您点击<em>确认并运行</em>后才会执行，除非您已允许该读取工具在本次会话中运行。移除工具服务器之前会先询问您。网页任务会干净地停止，其窗口会随主窗口一起关闭。</li>
+                    <li><strong>回信和税务资料包</strong>使用正确的年份，并列出遗漏了哪些内容。</li>
+                    <li><strong>Android应用：</strong>波斯语下显示伊朗太阳历日期；连接中断时，问题或上传永远不会被发送两次。</li>
+                </ul>
+                <p><strong>已知限制：</strong>对于拍照的阿拉伯语、波斯语、中文或日语信件，日期列表可能会把信件日期当成到期日（在没有相应文字识别语言的情况下出现过，设置 &rsaquo; 读取照片和扫描件）。请对照纸质原件核对这类信件的日期。</p>
+            </section>
+
             <section id="new-260">
                 <h2>2.6.0新功能</h2>
                 <p>在StarkLLM 2.6.0中，只要您为某部Android手机开启了相应权限，这部手机在外出时也能连接到这台电脑。2.5.0的全部新功能（见下文）仍然是应用的一部分。</p>
@@ -50,30 +69,30 @@
                 <h3 id="phone-away">外出时使用手机</h3>
                 <ol>
                     <li>首先在家中配对手机（<strong>Settings › Phone</strong>（设置 › 手机），扫描二维码）。配对永远不能通过中继进行；再次配对同一部手机会替换它之前的记录。</li>
-                    <li>在<strong>Settings › Phone</strong>的<em>Phones away from home</em>（外出时的手机）下，为这部手机开启<em>Also away from home (through the relay)</em>（外出时也可连接（通过中继））。此选项默认关闭。</li>
-                    <li>外出时（使用移动数据或其他Wi-Fi），应用会通过StarkLLM中继（<code>relay.starkllm.com</code>）连接到这台电脑，手机上显示<em>Connected · away from home</em>（已连接 · 外出）。在家时，手机仍然直接使用您的家庭网络。</li>
+                    <li>在<strong>Settings › Phone</strong>的<em>Phones away from home</em>（外出时的手机）下，为这部手机开启<em>外出时也可使用（直接连接或通过中继）</em>。此选项默认关闭。</li>
+                    <li>外出时（使用移动数据或其他Wi-Fi），应用会先尝试与这台电脑建立加密的直接连接；StarkLLM中继（<code>relay.starkllm.com</code>）作为备用。能否直接连接取决于网络，并不总是可行。手机上显示<em>已连接 · 外出中 · 直接连接</em>或<em>已连接 · 外出中 · 通过中继</em>。在家时，手机仍然直接使用您的家庭网络。</li>
                 </ol>
                 <p><strong>中继能看到什么：</strong>与在家时一样，手机会核对这台电脑自己的证书（在配对时确定），加密从手机一直延续到这台电脑。因此，中继只转发加密后的字节：看不到任何问题、回答、文档、设备令牌或账户。它不存储、也不记录任何内容。它能看到某个连接是发往哪台电脑的、在什么时间、传输了多少数据，并为每台电脑保存一个随机ID和一个密钥的哈希值。Settings › Privacy &amp; network（设置 › 隐私与网络）会列出与中继的连接以及经由中继建立的手机连接。</p>
                 <p><strong>限制：</strong></p>
                 <ul>
                     <li>电脑必须开机，StarkLLM必须正在运行，并且没有处于<em>Fully offline</em>（完全离线）状态；<em>Fully offline</em>会关闭与中继的连接。</li>
                     <li>规则与在家时相同：手机的权限级别、它的账户和设备令牌都同样适用，来自手机的问题永远不会使用网络搜索或云端模型。</li>
-                    <li>所有数据都经由中继传输（已加密）；手机与电脑之间的直接连接不在本版本中。</li>
+                    <li>自2.7.0起会先尝试直接连接（<em>先尝试直接连接（更快；中继仍作为备用）</em>，默认开启）；无法直接连接时，所有数据都经由中继传输（已加密）。<em>在路由器上为直接连接打开端口（UPnP / NAT-PMP）</em>在您开启之前一直关闭。</li>
                     <li>对每台电脑，中继最多同时允许16个手机连接，每分钟最多200 MB；没有任何数据往来的连接会在6分钟后关闭。</li>
                 </ul>
             </section>
 
             <section id="new-250">
                 <h2>2.5.0新功能</h2>
-                <p>StarkLLM 2.5.0还能替您完成任务。它会显示每一个步骤，并在任何重要操作之前先征求您的同意。每项联网功能在您使用之前都是关闭的，而<strong>Fully offline</strong>（完全离线，位于Settings › Privacy &amp; network）会拒绝所有联网功能。</p>
+                <p>StarkLLM 2.5.0还能替您完成任务。它会显示每一个步骤，并被设计为在重要步骤之前先询问您；这并不是保证，因此请留意任务进展，必要时使用<em>停止</em>。每项联网功能在您使用之前都是关闭的，而<strong>Fully offline</strong>（完全离线，位于Settings › Privacy &amp; network）会拒绝所有联网功能。</p>
                 <ul>
-                    <li><strong>网页任务：</strong>在聊天中开启<em>Web task</em>（网页任务）并描述任务。StarkLLM会打开自己的浏览器窗口在网站上操作；每一步您都能看到。在购买、预订、付款、发送或删除之前，它都会先询问您；登录、付款和“您是机器人吗”验证始终由您亲自完成。</li>
+                    <li><strong>网页任务：</strong>在聊天中开启<em>Web task</em>（网页任务）并描述任务。StarkLLM会打开自己的浏览器窗口在网站上操作；每一步您都能看到。它被设计为在重要步骤之前先询问您；这并不是保证，因此请留意任务进展，必要时使用<em>停止</em>；它被设计为把登录、付款和“您是机器人吗”验证留给您自己完成。</li>
                     <li><strong>终端：</strong>通过<em>Terminal</em>（终端）选择一个项目文件夹。StarkLLM会读取并修改其中的文件，并运行PowerShell命令。每项修改都会先展示给您，每条可能改变内容的命令都要在您同意后才运行，<em>Undo the file changes</em>（撤销文件修改）可将文件恢复原样。</li>
                     <li><strong>关于图片的问题：</strong>粘贴截图或选择一张照片；由这台电脑上的视觉模型来回答。图片会被缩小，其中隐藏的数据（地点、相机）会被删除，图片也不会被保存。</li>
                     <li><strong>录音：</strong>会议、讲座和语音备忘录（MP3、M4A、WAV、视频中的声音等）由Whisper large-v3-turbo在这台电脑上转写成带时间点的文字（首次录音时下载一次，约1.6 GB）。之后，您可以像对待任何文档一样就它们提问。</li>
                     <li><strong>比较模型：</strong><em>Compare models</em>（比较模型）会把同一个问题交给第二个本地模型；您保留更好的回答。</li>
                     <li><strong>Word和PDF：</strong>可以把整个聊天或单个回答连同其来源一起保存为Word文档或PDF。</li>
-                    <li><strong>您自己的工具服务器（MCP）：</strong>在Settings › Local Tools（设置 › 本地工具）中，您可以添加在这台电脑上运行的MCP服务器。每个工具在您开启之前都是关闭的，每次调用都要等待您的同意。</li>
+                    <li><strong>您自己的工具服务器（MCP）：</strong>在Settings › Local Tools（设置 › 本地工具）中，您可以添加在这台电脑上运行的MCP服务器。每个工具在您开启之前都是关闭的。每次调用都要在聊天中等待您的同意，除非您已允许某个读取工具在StarkLLM关闭前无需询问；会修改、运行、发送或删除内容的工具每次都会询问。</li>
                     <li><strong>您的Android手机（预览版）：</strong>Settings › Phone（设置 › 手机）通过二维码配对StarkLLM的Android应用。手机可以就您的文档提问、发送信件照片并显示您的截止日期，通过您的家庭网络进行；从2.6.0起，只要您允许，外出时也可以使用（请参阅<a href="#phone-away">外出时使用手机</a>）。Android应用目前在Google Play上处于测试阶段。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。</li>
                 </ul>
                 <p>网页任务和终端在14B或更大的本地模型（例如<code>qwen3:14b</code>）上效果最好；7B的小模型会安全地停下来，但能完成的任务很少。</p>
@@ -113,8 +132,8 @@
                 <p>由于StarkLLM在本地运行，除它自身之外只需要一个其他程序：</p>
                 <ul>
                     <li><strong>Windows 10或11</strong>（64位）。</li>
-                    <li><strong>Ollama：</strong>负责在您电脑上本地运行LLM模型的推理引擎。StarkLLM提供 “Install Ollama for me”（为我安装Ollama），会安装官方的已签名版本；您也可以从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行获取。</li>
-                    <li><strong>自v2.2起不再需要：</strong>Docker Desktop和WSL2。StarkLLM引擎（向量数据库、后端API和网页界面）包含在安装程序中，直接在Windows上运行。高级用户仍可在Docker Desktop中运行它（托盘菜单：“Use Docker Desktop for the engine (advanced)”（引擎使用Docker Desktop（高级）））。</li>
+                    <li><strong>Ollama：</strong>负责在您电脑上本地运行LLM模型的推理引擎。StarkLLM提供 “为我安装 Ollama”，会安装官方的已签名版本；您也可以从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行获取。</li>
+                    <li><strong>自v2.2起不再需要：</strong>Docker Desktop和WSL2。StarkLLM引擎（向量数据库、后端API和网页界面）包含在安装程序中，直接在Windows上运行。高级用户仍可在Docker Desktop中运行它（托盘菜单：“使用 Docker Desktop 运行引擎（高级）”）。</li>
                 </ul>
             </section>
 
@@ -138,7 +157,7 @@
                 <p>安装只需三步，无需事先做任何准备：</p>
                 <ol>
                     <li>安装<code>StarkLLM-v{{V}}-Setup.exe</code>（推荐）。引擎包含在安装程序中；不需要Docker Desktop和WSL2。</li>
-                    <li>启动StarkLLM。如果缺少Ollama，请选择 “Install Ollama for me”（为我安装Ollama），或者从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行安装。</li>
+                    <li>启动StarkLLM。如果缺少Ollama，请选择 “为我安装 Ollama”，或者从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行安装。</li>
                     <li>首次启动时，应用会下载AI模型（约5 GB），显示下载进度，然后在自己的窗口中显示StarkLLM。可选：在终端中自行拉取默认模型：
                         <div class="code-block">
                             ollama pull qwen2.5:7b<br>
@@ -188,12 +207,12 @@
 
             <section id="workspaces">
                 <h2>10. 创建工作区</h2>
-                <p>工作区会把您的数据彼此隔离。在左侧边栏中点击 “New Workspace”（新建工作区）即可创建一个全新的上下文。例如，您可以创建一个“法律审查”工作区和一个单独的“市场调研”工作区。一个工作区中的文档和聊天不会混入另一个工作区。</p>
+                <p>工作区会把您的数据彼此隔离。在左侧边栏中点击 “新建工作区”即可创建一个全新的上下文。例如，您可以创建一个“法律审查”工作区和一个单独的“市场调研”工作区。一个工作区中的文档和聊天不会混入另一个工作区。</p>
             </section>
 
             <section id="documents">
                 <h2>11. 上传文档与最佳实践</h2>
-                <p>在工作区中，点击 “Upload files”（上传文件）按钮，或把支持的文件（PDF、Word、Excel、PowerPoint、EPUB、TXT、Markdown、CSV、JSON、XML、HTML、日志和图片等文档，最大100 MB；以及MP3、M4A、WAV或视频声音等录音，最大500 MB）拖放到指定区域。StarkLLM会在后台处理文档：提取文字、生成语义分块，并把向量嵌入写入本地ChromaDB。
+                <p>在工作区中，点击 “上传文件”按钮，或把支持的文件（PDF、Word、Excel、PowerPoint、EPUB、TXT、Markdown、CSV、JSON、XML、HTML、日志和图片等文档，最大100 MB；以及MP3、M4A、WAV或视频声音等录音，最大500 MB）拖放到指定区域。StarkLLM会在后台处理文档：提取文字、生成语义分块，并把向量嵌入写入本地ChromaDB。
                 </p>
 
                 <div class="alert info">
@@ -204,20 +223,20 @@
 
             <section id="inbox">
                 <h2>12. 收件箱、事务与截止日期</h2>
-                <p>以PDF、扫描件或手机照片的形式添加一封信件（把它拖到窗口上，或使用起始页上的<em>Add a letter or document</em>（添加信件或文档））。StarkLLM在您的电脑上读取它，并将其列在<strong>Inbox</strong>（收件箱）中。磁盘上的任何文件都不会被重命名、移动或删除；StarkLLM只提供建议。</p>
+                <p>以PDF、扫描件或手机照片的形式添加一封信件（把它拖到窗口上，或使用起始页上的<em>添加信件或文档</em>）。StarkLLM在您的电脑上读取它，并将其列在<strong>收件箱</strong>中。磁盘上的任何文件都不会被重命名、移动或删除；StarkLLM只提供建议。</p>
                 <ul>
                     <li><strong>它读取哪些内容：</strong>信件类型（账单、催款单、税务通知、合同、罚款、债务催收、短信等）、寄件方、信件日期、参考编号（客户号、合同号、税号等）、金额、银行账户和截止日期。</li>
                     <li><strong>每个值都有来源：</strong>每个值都能在信件的某一页上逐字找到。点击它，信件就会在该页打开，并标出那一行。</li>
                     <li><strong>事务：</strong>同一寄件方的信件会归在一起，截止日期最近的事务排在最前。同一封信的照片版和PDF版会被标记出来，被替换的信件和可能的诈骗信件也一样。</li>
-                    <li><strong>新信件与已处理：</strong>新信件的数量显示在<em>Inbox</em>旁边。处理完一封信后，可以将其标记为已处理，或者给它起一个自己的标题。笔记、电子表格、日志和照片描述不会被当作信件。</li>
-                    <li><strong>起始页上的截止日期：</strong>起始页列出在您信件中找到的截止日期、预约和付款日期，并附有金额和页码。<em>Add to calendar</em>（添加到日历）会把它们保存为日历文件。</li>
+                    <li><strong>新信件与已处理：</strong>新信件的数量显示在<em>收件箱</em>旁边。处理完一封信后，可以将其标记为已处理，或者给它起一个自己的标题。笔记、电子表格、日志和照片描述不会被当作信件。</li>
+                    <li><strong>起始页上的截止日期：</strong>起始页列出在您信件中找到的截止日期、预约和付款日期，并附有金额和页码。<em>添加到日历</em>会把它们保存为日历文件。</li>
                 </ul>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-inbox.webp?v=11" alt="StarkLLM收件箱：按寄件方把信件归为事务，显示下一个截止日期，其中一封信带有“可疑”标记（英文界面）" class="showcase-img zoomable-img">
                 </div>
                 <div class="alert info">
                     <h4>依规则查找，而非猜测</h4>
-                    <p>寄件方、日期、金额和银行账户是在这台电脑上按固定规则从文字中找出的，因此每一项都确实出现在信件中。这些规则能识别英语、德语、法语、西班牙语、意大利语和土耳其语的信件；其他语言（包括中文）的信件会被归档，但不提取这些信息。在根据信件采取行动之前，请先核对信件。StarkLLM会说明信件写了什么、写在哪里；它不提供法律建议。</p>
+                    <p>寄件方、日期、金额和银行账户是在这台电脑上按固定规则从文字中找出的，因此每一项都确实出现在信件中。这些规则能识别英语、德语、法语、西班牙语、意大利语、土耳其语、阿拉伯语、波斯语、中文和日语的信件；其他语言的信件会被归档，但不提取这些信息。在根据信件采取行动之前，请先核对信件。StarkLLM会说明信件写了什么、写在哪里；它不提供法律建议。</p>
                 </div>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-dashboard.webp?v=10" alt="StarkLLM起始页：从信件中找到的即将到来的截止日期和付款日期，以及最新的文档（英文界面）" class="showcase-img zoomable-img">
@@ -226,7 +245,7 @@
 
             <section id="warnings">
                 <h2>13. 虚假信件警告</h2>
-                <p>在模型看到信件的段落之前，StarkLLM会先用固定规则检查它们。当一封信件出现以下情况时，回答上方会出现红色提示框，收件箱中也会出现<em>Possible scam</em>（可能是诈骗）标记：</p>
+                <p>在模型看到信件的段落之前，StarkLLM会先用固定规则检查它们。当一封信件出现以下情况时，回答上方会出现红色提示框，收件箱中也会出现<em>可能是诈骗</em>标记：</p>
                 <ul>
                     <li>要求付款到境外账户（例如以政府机关的名义）、用代金券、礼品卡或加密货币付款，或者通过链接付款；</li>
                     <li>同时具有多个典型的诈骗特征，例如极端的时间压力、以逮捕相威胁或要求保密；</li>
@@ -256,7 +275,7 @@
                 </div>
 
                 <h3>如何添加知识库文件夹</h3>
-                <p>在应用中，打开侧边栏里的<strong>Knowledge Base</strong>（知识库）。把文档放进您的知识库文件夹（其路径显示在<em>Your knowledge base folder</em>（您的知识库文件夹）下方；<strong>Copy Path</strong>（复制路径）可复制该路径），或者点击<strong>Add Folder</strong>（添加文件夹）添加这台电脑上的另一个文件夹。StarkLLM会自动读取新增和修改过的文件；<strong>Sync Now</strong>（立即同步）会马上执行。整个过程不需要使用终端。</p>
+                <p>在应用中，打开侧边栏里的<strong>知识库</strong>。把文档放进您的知识库文件夹（其路径显示在<em>您的知识库文件夹</em>下方；<strong>复制路径</strong>可复制该路径），或者点击<strong>添加文件夹</strong>添加这台电脑上的另一个文件夹。StarkLLM会自动读取新增和修改过的文件；<strong>立即同步</strong>会马上执行。整个过程不需要使用终端。</p>
 
                 <div class="alert info">
                     <h4>知识库建议</h4>
@@ -327,8 +346,8 @@
                 <p>StarkLLM要求每次执行工具前都经过人工确认。当模型调用工具时：</p>
                 <ol>
                     <li>聊天中会出现一张确认卡片，显示工具名称和参数。</li>
-                    <li>您可以检查参数，点击参数字段修改数值（例如细化搜索词或增大<code>top_k</code>），然后点击<strong>Confirm and run</strong>（确认并运行）。</li>
-                    <li>如果您希望模型不运行该工具而继续，请点击<strong>Cancel</strong>（取消）。待执行的调用令牌会被取消，您的聊天照常继续。</li>
+                    <li>您可以检查参数，点击参数字段修改数值（例如细化搜索词或增大<code>top_k</code>），然后点击<strong>确认并运行</strong>。</li>
+                    <li>如果您希望模型不运行该工具而继续，请点击<strong>取消</strong>。待执行的调用令牌会被取消，您的聊天照常继续。</li>
                 </ol>
 
                 <div class="alert info">
@@ -337,12 +356,12 @@
                 </div>
 
                 <h3>您添加的工具服务器</h3>
-                <p>自2.5.0起，您还可以在<strong>Settings › Local Tools</strong>（设置 › 本地工具）中添加自己的MCP工具服务器。它们作为您选择的程序在这台电脑上以您的权限运行。每个工具在您开启之前都是关闭的，每次调用都要等待您在聊天中同意。这类程序连接到哪里，不受StarkLLM控制，也不会列在Settings › Privacy &amp; network（设置 › 隐私与网络）中。</p>
+                <p>自2.5.0起，您还可以在<strong>设置 › 本地工具</strong>中添加自己的MCP工具服务器。它们作为您选择的程序在这台电脑上以您的权限运行。每个工具在您开启之前都是关闭的。每次调用都要等待您在聊天中同意，除非您已通过<em>在 StarkLLM 关闭前，允许此读取工具无需询问</em>允许某个读取工具；会修改、运行、发送或删除内容的工具每次都会询问。这类程序连接到哪里，不受StarkLLM控制，也不会列在“设置 › 隐私与网络”中。</p>
             </section>
 
             <section id="other-apps">
                 <h2>20. 从其他程序使用StarkLLM</h2>
-                <p>在<strong>Settings &rarr; Other apps</strong>（设置&rarr;其他应用）中，您可以允许这台电脑上的程序使用StarkLLM：例如VS Code和Cursor等编辑器、支持MCP的AI助手，或您自己的脚本。它们可以搜索您的文档并就文档提问。它们不能修改或删除任何内容。</p>
+                <p>在<strong>设置 &rarr; 其他应用</strong>中，您可以允许这台电脑上的程序使用StarkLLM：例如VS Code和Cursor等编辑器、支持MCP的AI助手，或您自己的脚本。它们可以搜索您的文档并就文档提问。它们不能修改或删除任何内容。</p>
                 <ul>
                     <li><strong>默认关闭。</strong>只有这台电脑上的程序可以连接，并且每个程序都需要一个您在该页面上创建的密钥。</li>
                     <li><strong>两种接入方式：</strong>一个MCP服务器和一个兼容OpenAI的API（<code>/v1</code>）。如果您以前使用过<code>/v1</code> API，现在它需要密钥。</li>
@@ -372,7 +391,7 @@
                 <p>您可以通过两种方式切换主题：</p>
                 <ul>
                     <li><strong>从侧边栏：</strong>点击左侧边栏底部的调色板图标（&#127912;）。会立即弹出一个面板；点击任一主题即可立即应用。</li>
-                    <li><strong>设置中的主题库：</strong>从侧边栏打开Settings（设置），进入<strong>Appearance</strong>（外观），浏览所有主题卡片，卡片上有实时色点、渐变条和说明。</li>
+                    <li><strong>设置中的主题库：</strong>从侧边栏打开设置，进入<strong>外观</strong>，浏览所有主题卡片，卡片上有实时色点、渐变条和说明。</li>
                 </ul>
                 <p>您当前使用的主题会通过客户端存储自动记住，在不同浏览器标签页之间以及系统重启后都保持不变。</p>
             </section>
@@ -415,16 +434,16 @@
             <section id="languages">
                 <h2>25. 语言</h2>
                 <ul>
-                    <li><strong>界面：</strong>英语、德语、西班牙语、法语、意大利语和土耳其语（自v2.1.2起）。界面目前没有中文版本。界面语言跟随您的系统语言（德语版Windows显示德语界面），也可以在Settings &rarr; Language &amp; Locale（设置&rarr;语言与区域）中更改；如果您的系统语言是中文，界面将显示为上述六种语言之一。</li>
+                    <li><strong>界面：</strong>英语、德语、西班牙语、法语、意大利语和土耳其语（自v2.1.2起），阿拉伯语、波斯语、中文和日语（自v2.7.0起；阿拉伯语和波斯语从右到左显示，波斯语使用伊朗太阳历日期）。界面语言跟随您的系统语言（德语版Windows显示德语界面），也可以在设置 &rarr; 语言和区域中更改。</li>
                     <li><strong>回答：</strong>您可以用中文提问：StarkLLM会要求模型用您提问的语言作答。每种语言的回答质量取决于您选择的本地模型；小模型在英语和德语上表现最好。</li>
-                    <li><strong>信件：</strong>收件箱能识别英语、德语、法语、西班牙语、意大利语和土耳其语的信件（信件类型、寄件方、金额、截止日期）。照片和扫描件按英语或德语文字识别；可以在设置中添加更多文字识别语言。其他语言的信件会被归档并且可以搜索，但不提取截止日期和金额。</li>
+                    <li><strong>信件：</strong>收件箱能识别英语、德语、法语、西班牙语、意大利语、土耳其语、阿拉伯语、波斯语、中文和日语的信件（信件类型、寄件方、金额、截止日期）。照片和扫描件按英语或德语文字识别；可以在设置 &rsaquo; 读取照片和扫描件中添加更多文字识别语言。其他语言的信件会被归档并且可以搜索，但不提取截止日期和金额。</li>
                     <li><strong>语音输出：</strong>内置英语和德语的本地Piper语音。</li>
                 </ul>
             </section>
 
             <section id="telemetry">
                 <h2>26. 硬件监控与显存（VRAM）监视</h2>
-                <p>本地AI需要清楚地了解系统资源。StarkLLM的Dashboard（仪表板）提供实时的硬件监控数据：</p>
+                <p>本地AI需要清楚地了解系统资源。StarkLLM的仪表板提供实时的硬件监控数据：</p>
                 <ul>
                     <li><strong>显存与GPU使用率：</strong>监视已分配的显存，确保您所选的模型（3B、7B、14B）能完整放入GPU显存，而不会溢出到系统内存。</li>
                     <li><strong>系统状态：</strong>即时显示FastAPI后端、ChromaDB向量存储和Ollama推理服务的状态。</li>
@@ -436,9 +455,9 @@
                 <h2>27. 故障排除</h2>
 <p>完整指南（包括安装检查清单以及27个问题和解决办法）在<a href="/zh/help">帮助与故障排除</a>页面上。最常见的几个问题：</p>
 <ul>
-                    <li><strong>“Ollama is offline.”（Ollama离线）：</strong>请确认Ollama正在运行（Windows系统托盘中有它的图标）。StarkLLM通过<code>127.0.0.1:11434</code>连接它。请确认您已拉取所需的模型（<code>ollama pull qwen2.5:7b</code>）。
+                    <li><strong>“Ollama 处于离线状态。”：</strong>请确认Ollama正在运行（Windows系统托盘中有它的图标）。StarkLLM通过<code>127.0.0.1:11434</code>连接它。请确认您已拉取所需的模型（<code>ollama pull qwen2.5:7b</code>）。
                     </li>
-                    <li><strong>“StarkLLM could not start”（StarkLLM无法启动）：</strong>窗口会指出缺少的部分（Ollama、端口被占用、被Windows阻止的程序文件或引擎错误），并提供Retry（重试）按钮。引擎日志是<code>%APPDATA%\StarkLLM\engine-native.log</code>。
+                    <li><strong>“StarkLLM 无法启动”：</strong>窗口会指出缺少的部分（Ollama、端口被占用、被Windows阻止的程序文件或引擎错误），并提供“重试”按钮。引擎日志是<code>%APPDATA%\StarkLLM\engine-native.log</code>。
                         如果您选择了Docker Desktop引擎（高级），Docker Desktop必须在WSL2下运行。
                     </li>
                     <li><strong>回答缓慢：</strong>请确认Ollama使用的是您的NVIDIA独立显卡，而不是默认使用CPU推理。</li>
@@ -463,7 +482,7 @@
 
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. 我的数据会离开我的电脑吗？</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">不会，除非您开启了某项可选的联网功能，例如网络搜索、网页任务或云端模型。您的文档、索引和本地模型都留在您的电脑上；Settings › Privacy &amp; network（设置 › 隐私与网络）会列出每一个连接。如果您允许某部手机在外出时连接，它的连接会经过StarkLLM中继，从手机到电脑全程加密，因此中继无法读取。</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">不会，除非您开启了某项可选的联网功能，例如网络搜索、网页任务或云端模型。您的文档、索引和本地模型都留在您的电脑上；“设置 › 隐私与网络”会列出每一个连接。如果您允许某部手机在外出时连接，它会在网络允许时直接连接，否则通过StarkLLM中继连接；无论哪种方式，从手机到电脑都全程加密，因此中继无法读取。</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

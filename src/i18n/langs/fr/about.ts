@@ -12,7 +12,7 @@ export default {
   what: {
     h2: 'Ce qu’est StarkLLM',
     p: [
-      'StarkLLM est un assistant IA privé et local pour Windows. Il lit vos courriers et vos documents sur votre propre PC, répond en indiquant la page où il a trouvé la réponse, et accomplit des tâches pour vous sur des sites web et dans un dossier de projet, en vous demandant avant chaque étape importante.',
+      'StarkLLM est un assistant IA privé et local pour Windows. Il lit vos courriers et vos documents sur votre propre PC, répond en indiquant la page où il a trouvé la réponse, et accomplit des tâches pour vous sur des sites web et dans un dossier de projet, et il est conçu pour vous demander avant les étapes importantes.',
       'Tout l’essentiel se passe sur votre machine : les documents, l’index de recherche et les modèles d’IA. Rien ne quitte votre PC tant que vous n’activez pas une fonction en ligne facultative, et Paramètres › Confidentialité et réseau liste chaque connexion.',
     ],
   },
@@ -42,10 +42,10 @@ export default {
     h2: 'Ce qui vient ensuite',
     lede: 'Des projets pour 2026 et 2027, pas des promesses. Chaque étape ne sort qu’une fois testée.',
     items: [
-      { when: 'Prochainement', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC se connectent directement quand c’est possible, avec le relais en solution de repli. Dans les deux cas, le chiffrement reste de bout en bout.' },
+      { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
-      { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les six langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },
+      { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les dix langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },
     ],
   },
   related: {

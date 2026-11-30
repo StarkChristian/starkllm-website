@@ -14,7 +14,7 @@ export default {
   what: {
     h2: 'Che cos’è StarkLLM',
     p: [
-      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo PC, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, chiedendo prima di ogni passaggio importante.',
+      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo PC, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, ed è fatto per chiedere prima dei passaggi importanti.',
       'Ogni funzione principale gira sul Suo computer: i documenti, l’indice di ricerca e i modelli di IA. Nulla lascia il Suo PC, a meno che Lei non attivi una funzione online facoltativa, e Impostazioni › Privacy e rete elenca ogni connessione.',
     ],
   },
@@ -44,10 +44,10 @@ export default {
     h2: 'Che cosa arriverà',
     lede: 'Progetti per il 2026 e il 2027, non promesse. Ogni passo arriva solo quando è stato collaudato.',
     items: [
-      { when: 'Prossimo passo', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e PC si collegheranno direttamente quando possibile, con il relay come riserva. In entrambi i casi la cifratura resta da un capo all’altro.' },
+      { when: 'Dalla 2.7.0', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e PC provano prima una connessione diretta, con il relay come riserva. Dipende dalle reti e non è sempre possibile. In entrambi i casi la cifratura resta da un capo all’altro.' },
       { when: 'Prossimo passo', title: 'L’app Android su Google Play', text: 'Dal test chiuso a una versione pubblica.' },
       { when: 'Più avanti', title: 'Una sandbox propria per il codice', text: '«Esegui» sui blocchi di codice Python funzionerà di nuovo senza Docker, dentro una sandbox di StarkLLM.' },
-      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le sei lingue dell’app, con screenshot e video dell’app in ciascuna lingua.' },
+      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le dieci lingue dell’app, con screenshot e video dell’app in ciascuna lingua.' },
     ],
   },
   related: {

@@ -96,7 +96,7 @@ export default {
     lede: 'PowerShell’de tek bir satır, en son sürümü GitHub’dan indirir, SHA-256 sağlama toplamını ve imzasını (Christian Stark, Certum) doğrular ve StarkLLM’i ancak bundan sonra kullanıcınız için kurar. Yönetici hakları gerekmez.',
     winH: 'Windows (PowerShell)',
     safeH: 'Daha güvenli: indirin, okuyun, sonra çalıştırın',
-    safeText: 'Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version 2.6.1 belirli bir sürümü seçer.',
+    safeText: 'Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version 2.7.0 belirli bir sürümü seçer.',
     macH: 'macOS',
     soon: 'Çok yakında',
     macText: 'Mac sürümü geliştiriliyor. Hazır olduğunda bu komut onu da aynı şekilde, Apple imzasını ve noter onayını (notarization) doğruladıktan sonra kuracak. O zamana kadar yalnızca Mac sürümünün yolda olduğunu söyler.',

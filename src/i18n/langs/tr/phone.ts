@@ -33,7 +33,7 @@ export default {
   connects: { h2: 'Nasıl bağlanır', levelsH: 'Her telefonun neler yapabileceğini siz seçersiniz' },
   relay: {
     h2: 'Aktarıcının gördükleri ve görmedikleri',
-    lede: 'Evden uzakta telefon ve bilgisayarınız StarkLLM aktarıcısında buluşur. Şifreleme telefondan bilgisayarınıza kadar uzanır; bu yüzden aktarıcı yalnızca baytları iletir.',
+    lede: 'Evden uzakta telefon ve bilgisayarınız StarkLLM aktarıcısında buluşur. Önce doğrudan bir bağlantı denenir, aktarıcı yedek yoldur. Şifreleme her iki durumda da telefondan bilgisayarınıza kadar uzanır; bu yüzden aktarıcı yalnızca baytları iletir.',
     cols: ['Aktarıcının gördükleri', 'Aktarıcının asla görmedikleri', 'Aktarıcının sakladıkları'],
     sees: ['Bir bağlantının hangi bilgisayar için olduğu (rastgele bir kimlik)', 'Bir bağlantının ne zaman kurulduğu', 'Ne kadar veri aktığı'],
     never: ['Sorularınız ve yanıtlarınız', 'Belgeleriniz ve fotoğraflarınız', 'Cihaz belirteci veya hesabınız'],
@@ -44,7 +44,7 @@ export default {
     items: [
       'Uygulama bir önizlemedir. iPhone uygulaması yoktur.',
       'Evden uzakta kullanım yalnızca bilgisayar açıkken, StarkLLM çalışırken ve tamamen çevrimdışı değilken mümkündür.',
-      'Evden uzakta tüm veriler şifreli olarak aktarıcıdan geçer. Telefon ile bilgisayar arasında doğrudan bir bağlantı planlanıyor; aktarıcı o zaman yedek yol olarak kalacak.',
+      'Evden uzakta önce doğrudan, şifreli bir bağlantı denenir; aktarıcı yedek yoldur. Doğrudan bağlantı ağlara bağlıdır ve her zaman mümkün değildir.',
       'Telefondan gelen bir soru bilgisayarınızda web araması ve bulut modelleri olmadan yanıtlanır; evden uzaktayken de.',
       'Android 10 veya daha yenisi. Uygulamada analiz aracı, çökme raporlama hizmeti ve Google Play hizmetleri yoktur.',
     ],

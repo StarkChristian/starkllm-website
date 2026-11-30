@@ -1,4 +1,4 @@
-// The changelog, parsed at build time from src/data/RELEASE_NOTES.md (a copy of RELEASE_NOTES.md of the app, tag v2.6.0).
+// The changelog, parsed at build time from src/data/RELEASE_NOTES.md (a copy of RELEASE_NOTES.md of the app, tag v2.7.0; the 2.7.0 section is taken from the GitHub release notes, as RELEASE_NOTES.md of that tag stops at 2.6.1).
 // To update: copy the new RELEASE_NOTES.md over it and rebuild. Only a small Markdown subset is needed: headings,
 // lists (nested by indentation), paragraphs, **bold**, *italic*, `code`, [links](url) and fenced code.
 import raw from './RELEASE_NOTES.md?raw';

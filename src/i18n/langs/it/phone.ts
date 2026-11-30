@@ -33,7 +33,7 @@ export default {
   connects: { h2: 'Come si collega', levelsH: 'Per ogni telefono, Lei sceglie che cosa può fare' },
   relay: {
     h2: 'Che cosa vede il relay, e che cosa no',
-    lede: 'Fuori casa, il telefono e il Suo PC si incontrano presso il relay di StarkLLM. La cifratura va dal telefono al Suo PC, quindi il relay si limita a inoltrare byte.',
+    lede: 'Fuori casa, il telefono e il Suo PC si incontrano presso il relay di StarkLLM. Viene provata prima una connessione diretta, e il relay è la riserva. In entrambi i casi la cifratura va dal telefono al Suo PC, quindi il relay si limita a inoltrare byte.',
     cols: ['Il relay vede', 'Il relay non vede mai', 'Il relay conserva'],
     sees: ['Per quale PC è una connessione (un ID casuale)', 'Quando avviene una connessione', 'Quanti dati passano'],
     never: ['Le Sue domande e risposte', 'I Suoi documenti e le Sue foto', 'Il token del dispositivo o il Suo account'],
@@ -44,7 +44,7 @@ export default {
     items: [
       'L’app è un’anteprima. Non esiste un’app per iPhone.',
       'Fuori casa funziona solo mentre il PC è acceso, StarkLLM è in esecuzione e non è completamente offline.',
-      'Fuori casa tutti i dati passano cifrati attraverso il relay. È previsto un collegamento diretto tra telefono e PC, con il relay come riserva.',
+      'Fuori casa viene provata prima una connessione diretta e cifrata, e il relay è la riserva. Una connessione diretta dipende dalle reti e non è sempre possibile.',
       'Una domanda dal telefono riceve risposta sul Suo PC senza ricerca web e senza modelli cloud, anche fuori casa.',
       'Android 10 o successivo. L’app non ha strumenti di analisi, né un servizio di segnalazione degli arresti anomali, né i servizi Google Play.',
     ],

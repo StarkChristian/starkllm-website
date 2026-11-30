@@ -1,6 +1,8 @@
 import type { Lang } from './ui';
 // What StarkLLM 2.6.0 adds, for the home, product and download pages, in all six languages. Shown above the
 // 2.5.0 features (src/i18n/release250.ts), which are still in the app.
+// A record of what 2.6.0 added, with the labels of 2.6.0 (since 2.7.0 the phone setting reads "Also away from home (directly or
+// through the relay)"; only the pill of this file is shown, and only while 2.6.x is the release offered).
 // Source of truth: RELEASE_NOTES.md (2.6.0), docs/phone-away.md and docs/privacy-network.md of the app repo; the labels
 // are the app's own (frontend/src/i18n/*.json, Android strings.xml). Keep every claim exactly true: away from home only
 // for a phone the user allowed, always through the StarkLLM relay, encrypted from the phone to the PC.

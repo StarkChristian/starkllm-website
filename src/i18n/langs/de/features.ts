@@ -30,7 +30,7 @@ export default {
         { k: 'Vorgänge je Absender', v: 'Briefe eines Absenders werden ein Vorgang, der mit der nächsten Frist zuerst. Ein Brief, der doppelt kam, als Foto und als PDF, wird markiert, ebenso ein ersetzter.' },
         { k: 'Fristen auf der Startseite', v: 'Fristen, Termine und Zahlungsdaten mit Betrag und Seite. „Zum Kalender“ speichert sie als Kalenderdatei.' },
       ],
-      limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk, kein Modell rät sie, aber prüfen Sie den Brief, bevor Sie handeln.',
+      limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk, kein Modell rät sie, aber prüfen Sie den Brief, bevor Sie handeln.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sicherheit', shot: '05-scam-warning',
@@ -63,7 +63,7 @@ export default {
         { k: 'Weitere Sprachen', v: 'Weitere Sprachen der Texterkennung fügen Sie in den Einstellungen unter „Fotos und Scans lesen“ hinzu; jede ist eine kleine Datei, einmal geladen.' },
         { k: 'Vom Handy', v: 'Fotografieren Sie einen Brief mit der Android-App; Ihr PC liest ihn, und das Foto wird nach dem Senden auf dem Handy gelöscht.' },
       ],
-      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier.',
+      limits: 'Handschrift (auch handgeschriebene Briefe) und unscharfe Fotos werden schlecht gelesen. Prüfen Sie Beträge aus einem fotografierten Brief am Papier. Bei einem fotografierten Brief auf Arabisch, Persisch, Chinesisch oder Japanisch kann die Liste der Fristen und Zahlungen das Datum des Briefs für ein Fälligkeitsdatum halten (beobachtet ohne die passende Sprache der Texterkennung, Einstellungen › Fotos und Scans lesen); prüfen Sie die Daten am Papier.',
     },
     {
       id: 'images', icon: 'image', tag: 'Bilder', shot: '07-image-question',
@@ -101,8 +101,8 @@ export default {
       lede: 'StarkLLM kann auf Websites handeln, nicht nur antworten. Starten Sie im Chat eine „Web-Aufgabe“, zum Beispiel, um den günstigsten Flug an einem Tag zu finden.',
       points: [
         { k: 'Ein eigenes Browserfenster', v: 'Starten Sie im Chat eine „Web-Aufgabe“. StarkLLM öffnet ein separates Browserfenster, und Sie sehen jeden Schritt. Seit 2.6.0 hat es eine Adressleiste und die Bedienelemente eines normalen Browsers.' },
-        { k: 'Erst fragen', v: 'Bevor etwas gekauft, gebucht, bezahlt, gesendet oder gelöscht wird, hält StarkLLM an und fragt. Seiten von Banken, Gesundheitsdiensten und Behörden werden nur nach Ihrem Ja geöffnet, Seiten für Erwachsene nie.' },
-        { k: 'Manche Schritte bleiben Ihre', v: 'Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen übernimmt StarkLLM nie. Mit „Selbst übernehmen“ arbeiten Sie selbst im Fenster und geben es danach zurück.' },
+        { k: 'So gebaut, dass es zuerst fragt', v: 'StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“. Es ist auch so gebaut, dass es fragt, bevor es sensible Seiten öffnet, und Seiten für Erwachsene geschlossen hält.' },
+        { k: 'Manche Schritte sind für Sie gedacht', v: 'StarkLLM ist so gebaut, dass es Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen Ihnen überlässt. Mit „Selbst übernehmen“ arbeiten Sie selbst im Fenster und geben es danach zurück.' },
         { k: 'Morgen noch einmal', v: 'Speichern Sie die Seite im Arbeitsbereich, bewahren Sie die Aufgabe auf oder wiederholen Sie sie täglich oder wöchentlich. Eine wiederholte Aufgabe schaut nur nach, und eine Benachrichtigung zeigt, wenn sich die Antwort geändert hat.' },
       ],
       limits: 'Am besten mit einem lokalen Modell ab 14B (zum Beispiel qwen3:14b); kleine 7B-Modelle halten sicher an, schaffen aber nur wenige Aufgaben. Seiten Ihres Heimnetzes werden nie geöffnet.',
@@ -139,9 +139,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Werkzeuge · MCP',
       h2: 'Werkzeuge, die auf Ihr Ja warten',
-      lede: 'Das Modell kann darum bitten, etwas nachzuschlagen. Nichts läuft, bevor Sie es bestätigen.',
+      lede: 'Das Modell kann darum bitten, etwas nachzuschlagen. Ein Werkzeug läuft, nachdem Sie es bestätigt haben, außer Sie haben ein lesendes Werkzeug für die Sitzung erlaubt.',
       points: [
-        { k: 'Jeder Aufruf hält an einer Karte', v: 'Jeder Werkzeugaufruf hält an einer Karte im Chat. Prüfen Sie die Argumente, ändern Sie sie, führen Sie den Aufruf aus oder brechen Sie ihn ab.' },
+        { k: 'Jeder Aufruf hält an einer Karte', v: 'Ein Werkzeugaufruf hält an einer Karte im Chat. Prüfen Sie die Argumente, ändern Sie sie, führen Sie den Aufruf aus oder brechen Sie ihn ab. Ein lesendes Werkzeug lässt sich ohne Nachfrage erlauben, bis StarkLLM geschlossen wird; Werkzeuge, die etwas ändern, ausführen, senden oder löschen, fragen jedes Mal.' },
         { k: 'Eigene Werkzeug-Server', v: 'Fügen Sie unter Einstellungen › Lokale Werkzeuge MCP-Server hinzu, die auf Ihrem PC laufen. Jedes Werkzeug ist aus, bis Sie es einschalten.' },
         { k: 'Andere Programme (standardmäßig aus)', v: 'Editoren wie VS Code, MCP-fähige Assistenten und eigene Skripte können über einen MCP-Server oder eine OpenAI-kompatible API Ihre Dokumente durchsuchen: nur auf diesem PC, nur mit einem Schlüssel, den Sie erstellen, und sie können nichts ändern oder löschen.' },
       ],
@@ -172,7 +172,7 @@ export default {
       lede: 'Hell und dunkel, ruhig und verspielt: von Mitternachtsindigo und OLED-Tiefschwarz bis Tageslicht minimal, dazu Muster-Themes wie Kritzel-Chat und Sternennacht.',
       points: [
         { k: 'Sofort umgeschaltet', v: 'Ein Klick auf das Paletten-Symbol in der Seitenleiste wechselt das Theme ohne Neustart.' },
-        { k: 'Sechs Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch.' },
+        { k: 'Zehn Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Die persische Oberfläche zeigt Daten im persischen Sonnenkalender (Solar-Hidschri).' },
       ],
     },
   ],

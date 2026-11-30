@@ -32,7 +32,7 @@ export default {
         { k: 'Un dossier par expéditeur', v: 'Les courriers d’un même expéditeur forment un seul dossier, celui dont l’échéance est la plus proche en premier. Un courrier arrivé deux fois, en photo et en PDF, est signalé, tout comme un courrier remplacé.' },
         { k: 'Les échéances sur la page d’accueil', v: 'Échéances, rendez-vous et dates de paiement, avec le montant et la page. « Ajouter au calendrier » les enregistre dans un fichier de calendrier.' },
       ],
-      limits: 'Les courriers en anglais, allemand, français, espagnol, italien et turc sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
+      limits: 'Les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sécurité', shot: '05-scam-warning',
@@ -65,7 +65,7 @@ export default {
         { k: 'D’autres langues', v: 'Ajoutez d’autres langues de reconnaissance de texte dans Paramètres › Lecture des photos et des scans ; chacune est un petit fichier, téléchargé une seule fois.' },
         { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre PC le lit, et la photo est supprimée du téléphone après l’envoi.' },
       ],
-      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier.',
+      limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants d’un courrier photographié sur le papier. Pour un courrier photographié en arabe, persan, chinois ou japonais, la liste des échéances et paiements peut prendre la date du courrier pour une date d’échéance (constaté sans sa langue de reconnaissance de texte, Paramètres › Lecture des photos et des scans) ; vérifiez les dates sur le papier.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',
@@ -103,8 +103,8 @@ export default {
       lede: 'StarkLLM peut agir sur des sites web, pas seulement répondre. Lancez une « Tâche web » dans la conversation, par exemple pour trouver le vol le moins cher un jour donné.',
       points: [
         { k: 'Sa propre fenêtre de navigateur', v: 'Lancez une « Tâche web » dans la conversation. StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape. Depuis la 2.6.0, elle a une barre d’adresse et les commandes d’un navigateur normal.' },
-        { k: 'Il demande d’abord', v: 'Avant tout ce qui achète, réserve, paie, envoie ou supprime, StarkLLM s’arrête et vous demande. Les sites de banques, de santé et d’administrations ne s’ouvrent qu’après votre oui ; les sites pour adultes, jamais.' },
-        { k: 'Certaines étapes restent les vôtres', v: 'StarkLLM ne fait jamais les connexions, les paiements ni les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
+        { k: 'Conçu pour demander d’abord', v: 'StarkLLM est conçu pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ». Il est aussi conçu pour demander avant d’ouvrir des sites sensibles et pour garder fermés les sites pour adultes.' },
+        { k: 'Certaines étapes vous reviennent', v: 'StarkLLM est conçu pour vous laisser les connexions, les paiements et les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
         { k: 'Encore demain', v: 'Enregistrez la page dans l’espace de travail, gardez la tâche pour plus tard ou répétez-la chaque jour ou chaque semaine. Une tâche répétée ne fait que regarder, et une notification vous prévient quand la réponse a changé.' },
       ],
       limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus (par exemple qwen3:14b) ; les petits modèles 7B s’arrêtent sans risque, mais terminent peu de tâches. Les pages de votre réseau domestique ne sont jamais ouvertes.',
@@ -141,9 +141,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Outils · MCP',
       h2: 'Des outils qui attendent votre oui',
-      lede: 'Le modèle peut demander à consulter quelque chose. Rien ne s’exécute tant que vous ne l’avez pas confirmé.',
+      lede: 'Le modèle peut demander à consulter quelque chose. Un outil s’exécute après votre confirmation, sauf si vous avez autorisé un outil de lecture pour la session.',
       points: [
-        { k: 'Chaque appel s’arrête sur une carte', v: 'Chaque appel d’outil s’arrête sur une carte dans la conversation. Vérifiez les arguments, modifiez-les, exécutez l’appel ou annulez-le.' },
+        { k: 'Chaque appel s’arrête sur une carte', v: 'Un appel d’outil s’arrête sur une carte dans la conversation. Vérifiez les arguments, modifiez-les, exécutez l’appel ou annulez-le. Un outil de lecture peut être autorisé sans demander jusqu’à la fermeture de StarkLLM ; les outils qui modifient, exécutent, envoient ou suppriment quelque chose demandent à chaque fois.' },
         { k: 'Vos propres serveurs d’outils', v: 'Dans Paramètres › Outils locaux, ajoutez des serveurs MCP qui tournent sur votre PC. Chaque outil reste désactivé jusqu’à ce que vous l’activiez.' },
         { k: 'D’autres programmes (désactivé par défaut)', v: 'Des éditeurs comme VS Code, des assistants compatibles MCP et vos propres scripts peuvent chercher dans vos documents via un serveur MCP ou une API compatible OpenAI : uniquement sur ce PC, uniquement avec une clé que vous créez, et sans pouvoir rien modifier ni supprimer.' },
       ],
@@ -174,7 +174,7 @@ export default {
       lede: 'Clairs et sombres, sobres et ludiques : d’Indigo minuit et Noir profond OLED à Lumière du jour minimaliste, plus des thèmes à motifs comme Chat gribouillis et Nuit étoilée.',
       points: [
         { k: 'Changés instantanément', v: 'Cliquez sur l’icône de palette dans la barre latérale : le thème change sans redémarrage.' },
-        { k: 'Six langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien et turc.' },
+        { k: 'Dix langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais, de droite à gauche pour l’arabe et le persan. L’interface en persan affiche les dates du calendrier hégirien solaire.' },
       ],
     },
   ],

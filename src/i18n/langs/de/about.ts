@@ -11,7 +11,7 @@ export default {
   what: {
     h2: 'Was StarkLLM ist',
     p: [
-      'StarkLLM ist ein privater, Local-first-KI-Assistent für Windows. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen PC, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, mit einer Rückfrage vor jedem wichtigen Schritt.',
+      'StarkLLM ist ein privater, Local-first-KI-Assistent für Windows. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen PC, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, und ist so gebaut, dass er vor wichtigen Schritten fragt.',
       'Alle Kernabläufe laufen auf Ihrem Rechner: die Dokumente, der Suchindex und die KI-Modelle. Nichts verlässt Ihren PC, solange Sie keine optionale Online-Funktion einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
     ],
   },
@@ -41,10 +41,10 @@ export default {
     h2: 'Was als Nächstes kommt',
     lede: 'Pläne für 2026 und 2027, keine Versprechen. Jeder Schritt erscheint erst, wenn er getestet ist.',
     items: [
-      { when: 'Als Nächstes', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC verbinden sich direkt, wenn sie können, mit dem Relay als Rückfall. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
+      { when: 'Seit 2.7.0', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC versuchen zuerst eine direkte Verbindung, mit dem Relay als Rückfall. Das hängt von den Netzen ab und ist nicht immer möglich. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
-      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen sechs Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
+      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
     ],
   },
   related: {

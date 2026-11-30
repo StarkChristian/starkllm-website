@@ -13,7 +13,7 @@ export default {
   what: {
     h2: 'StarkLLM nedir',
     p: [
-      'StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli her adımdan önce size sorarak.',
+      'StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli adımlardan önce size sormak için tasarlanmıştır.',
       'Tüm temel işlevler kendi makinenizde çalışır: belgeler, arama dizini ve yapay zekâ modelleri. İsteğe bağlı bir çevrimiçi özelliği açmadıkça hiçbir şey bilgisayarınızdan çıkmaz ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
     ],
   },
@@ -43,10 +43,10 @@ export default {
     h2: 'Sırada ne var',
     lede: '2026 ve 2027 için planlar, söz değil. Her adım ancak test edildikten sonra yayımlanır.',
     items: [
-      { when: 'Sırada', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar, mümkün olduğunda doğrudan bağlanacak; aktarıcı yedek yol olarak kalacak. Şifreleme her iki durumda da uçtan uca olacak.' },
+      { when: '2.7.0’dan beri', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar önce doğrudan bir bağlantı dener; aktarıcı yedek yoldur. Bu ağlara bağlıdır ve her zaman mümkün değildir. Şifreleme her iki durumda da uçtan uca kalır.' },
       { when: 'Sırada', title: 'Google Play’de Android uygulaması', text: 'Kapalı testten herkese açık bir sürüme.' },
       { when: 'Daha sonra', title: 'Kod için kendi korumalı alanı', text: 'Python kod bloklarındaki “Çalıştır” yeniden Docker olmadan, StarkLLM’in kendi korumalı alanında çalışacak.' },
-      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın altı dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },
+      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },
     ],
   },
   related: {

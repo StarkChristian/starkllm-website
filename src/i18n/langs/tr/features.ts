@@ -33,7 +33,7 @@ export default {
         { k: 'Gönderen başına yazışmalar', v: 'Aynı göndericinin mektupları tek bir yazışmada toplanır; en yakın son tarihli yazışma en üstte. Hem fotoğraf hem PDF olarak iki kez gelen bir mektup işaretlenir, yerine yenisi gelen bir mektup da.' },
         { k: 'Başlangıç sayfasında son tarihler', v: 'Mektuplarınızda bulunan son tarihler, randevular ve ödeme tarihleri, tutarı ve sayfasıyla. “Takvime ekle” bunları bir takvim dosyası olarak kaydeder.' },
       ],
-      limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca ve Türkçe mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
+      limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Güvenlik', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'Daha fazla dil', v: 'Ayarlar › Fotoğrafları ve taramaları okuma bölümünden metin tanıma için başka diller ekleyin; her biri bir kez indirilen küçük bir dosyadır.' },
         { k: 'Telefonunuzdan', v: 'Android uygulamasıyla bir mektubun fotoğrafını çekin; bilgisayarınız onu okur ve fotoğraf gönderildikten sonra telefondan silinir.' },
       ],
-      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın.',
+      limits: 'El yazısı ve bulanık fotoğraflar kötü okunur. Fotoğrafı çekilmiş bir mektuptaki tutarları kâğıttakiyle karşılaştırın. Arapça, Farsça, Çince veya Japonca bir mektubun fotoğrafında tarih listesi mektup tarihini son ödeme tarihi sanabilir (o dil için metin tanıma dili olmadan görüldü, Ayarlar › Fotoğrafları ve taramaları okuma); tarihleri kâğıttakiyle karşılaştırın.',
     },
     {
       id: 'images', icon: 'image', tag: 'Görseller', shot: '07-image-question',
@@ -104,8 +104,8 @@ export default {
       lede: 'StarkLLM web sitelerinde yalnızca yanıt vermekle kalmaz, iş de yapabilir. Sohbette bir “Web görevi” başlatın; örneğin belirli bir gündeki en ucuz uçuşu bulmak için.',
       points: [
         { k: 'Kendi tarayıcı penceresi', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz. 2.6.0’dan beri pencerede bir adres çubuğu ve normal bir tarayıcının denetimleri vardır.' },
-        { k: 'Önce sorar', v: 'Satın alan, rezervasyon yapan, ödeme yapan, gönderen veya silen her işlemden önce StarkLLM durur ve sorar. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
-        { k: 'Bazı adımlar her zaman sizindir', v: 'Oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını StarkLLM asla yapmaz. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
+        { k: 'Önce sormak için tasarlandı', v: 'StarkLLM, önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Ayrıca hassas siteleri açmadan önce sormak ve yetişkin sitelerini kapalı tutmak için tasarlanmıştır.' },
+        { k: 'Bazı adımlar size bırakılır', v: 'StarkLLM, oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını size bırakmak için tasarlanmıştır. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
         { k: 'Yarın yeniden', v: 'Sayfayı çalışma alanına kaydedin, görevi sonraya saklayın veya her gün ya da her hafta tekrarlayın. Tekrarlanan bir görev yalnızca bakar; yanıt değiştiğinde bir bildirim size haber verir.' },
       ],
       limits: '14B veya daha büyük bir yerel modelle (örneğin qwen3:14b) en iyi sonucu verir; küçük 7B modeller güvenli şekilde durur ama az sayıda görevi tamamlar. Ev ağınızdaki sayfalar asla açılmaz.',
@@ -142,9 +142,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Araçlar · MCP',
       h2: 'Onayınızı bekleyen araçlar',
-      lede: 'Model bir şeye bakmak isteyebilir. Siz onaylayana kadar hiçbir şey çalışmaz.',
+      lede: 'Model bir şeye bakmak isteyebilir. Bir araç siz onayladıktan sonra çalışır; bu oturum için bir okuma aracına izin verdiyseniz onay beklemez.',
       points: [
-        { k: 'Her çağrı bir kartta durur', v: 'Her araç çağrısı sohbette bir kartta durur. Bağımsız değişkenleri inceleyin, değiştirin, çağrıyı çalıştırın veya iptal edin.' },
+        { k: 'Her çağrı bir kartta durur', v: 'Bir araç çağrısı sohbette bir kartta durur. Bağımsız değişkenleri inceleyin, değiştirin, çağrıyı çalıştırın veya iptal edin. Bir okuma aracına StarkLLM kapatılana kadar sormadan izin verilebilir; bir şeyi değiştiren, çalıştıran, gönderen veya silen araçlar her seferinde sorar.' },
         { k: 'Kendi araç sunucularınız', v: 'Ayarlar › Yerel Araçlar bölümünde bilgisayarınızda çalışan MCP sunucuları ekleyin. Her araç siz açana kadar kapalıdır.' },
         { k: 'Diğer programlar (varsayılan olarak kapalı)', v: 'VS Code gibi düzenleyiciler, MCP destekli asistanlar ve kendi betikleriniz belgelerinizi bir MCP sunucusu veya OpenAI uyumlu bir API üzerinden arayabilir: yalnızca bu bilgisayarda, yalnızca sizin oluşturduğunuz bir anahtarla ve hiçbir şeyi değiştiremez veya silemezler.' },
       ],
@@ -175,7 +175,7 @@ export default {
       lede: 'Açık ve koyu, sakin ve eğlenceli: Gece Yarısı Çivit ve OLED Zifiri Siyah’tan Minimal Gün Işığı’na, ayrıca Karalama Sohbet ve Yıldızlı Gece gibi desenli temalar.',
       points: [
         { k: 'Anında değişir', v: 'Kenar çubuğundaki palet simgesine tıklayın; tema yeniden başlatmadan değişir.' },
-        { k: 'Altı dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe konuşur.' },
+        { k: 'On dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca konuşur; Arapça ve Farsça için sağdan sola düzen vardır. Farsça arayüz Hicri Şemsi tarihleri gösterir.' },
       ],
     },
   ],

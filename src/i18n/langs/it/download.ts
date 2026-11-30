@@ -76,7 +76,7 @@ export default {
   faq: {
     h2: 'Domande frequenti',
     items: [
-      ['I miei dati escono dal mio computer?', 'StarkLLM è progettato per tenere i Suoi dati sul Suo computer. I documenti sono archiviati in un database ChromaDB locale sul Suo PC e l’inferenza dell’IA passa per Ollama sul Suo PC. Nulla lascia il Suo PC, a meno che Lei non attivi una funzione online facoltativa: la ricerca web, un’attività web, un fornitore di modelli cloud, un’importazione dal web, i prezzi di mercato, il relay del telefono (solo per i telefoni che Lei consente fuori casa, cifrato dal telefono al PC) o il controllo degli aggiornamenti. Impostazioni › Privacy e rete elenca ogni connessione di StarkLLM, e «Completamente offline» le rifiuta tutte. I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi e non sono nell’elenco.'],
+      ['I miei dati escono dal mio computer?', 'StarkLLM è progettato per tenere i Suoi dati sul Suo computer. I documenti sono archiviati in un database ChromaDB locale sul Suo PC e l’inferenza dell’IA passa per Ollama sul Suo PC. Nulla lascia il Suo PC, a meno che Lei non attivi una funzione online facoltativa: la ricerca web, un’attività web, un fornitore di modelli cloud, un’importazione dal web, i prezzi di mercato, il telefono fuori casa (direttamente o tramite il relay di StarkLLM; solo per i telefoni che Lei consente, cifrato dal telefono al PC) o il controllo degli aggiornamenti. Impostazioni › Privacy e rete elenca ogni connessione di StarkLLM, e «Completamente offline» le rifiuta tutte. I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi e non sono nell’elenco.'],
       ['Esiste un’app per il mio telefono?', 'Sì, per Android, come anteprima. Funziona insieme a StarkLLM sul Suo PC. L’app Android è su Google Play in fase di test. Se desidera riceverla da Google Play, invii il Suo indirizzo e-mail a info@starkllm.com e riceverà il link a Google Play.'],
       ['StarkLLM è gratuito?', 'Sì. È gratuito e open source con licenza Apache 2.0, per uso personale, di ricerca e commerciale. Niente abbonamenti, niente telemetria, nessun livello nascosto. Fornito "così com\'è", senza garanzie.'],
       ['Perché le risposte possono essere lente?', 'La velocità dipende dal Suo hardware. Senza una GPU dedicata, Ollama ripiega sull\'inferenza con la CPU, che è molto più lenta. Con una GPU NVIDIA dedicata da 8 GB o più di VRAM la generazione è molto più rapida.'],
@@ -95,7 +95,7 @@ export default {
     lede: 'Una sola riga in PowerShell scarica l’ultima versione da GitHub, ne verifica la somma SHA-256 e la firma (Christian Stark, Certum) e solo allora installa StarkLLM per il Suo utente. Senza diritti di amministratore.',
     winH: 'Windows (PowerShell)',
     safeH: 'Più sicuro: scaricare, leggere, poi eseguire',
-    safeText: 'Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version 2.6.1 sceglie una versione precisa.',
+    safeText: 'Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version 2.7.0 sceglie una versione precisa.',
     macH: 'macOS',
     soon: 'Prossimamente',
     macText: 'La versione per Mac è in fase di sviluppo. Allora questo comando la installerà allo stesso modo, dopo aver verificato la firma e la notarizzazione di Apple. Fino ad allora segnala soltanto che la versione per Mac è in arrivo.',

@@ -33,7 +33,7 @@ export default {
         { k: 'Cases per sender', v: 'Letters of one sender become one case, the case with the nearest deadline first. A letter that came twice, as a photo and as a PDF, is marked, and so is a replaced one.' },
         { k: 'Deadlines on the start page', v: 'Deadlines, appointments and payment dates with the amount and the page. "Add to calendar" saves them as a calendar file.' },
       ],
-      limits: 'Letters in English, German, French, Spanish, Italian and Turkish are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
+      limits: 'Letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
     },
     {
       id: 'safety', icon: 'shield', tag: 'Safety', shot: '05-scam-warning',
@@ -66,7 +66,7 @@ export default {
         { k: 'More languages', v: 'Add more text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
         { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your PC reads it, and the photo is deleted on the phone after sending.' },
       ],
-      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper.',
+      limits: 'Handwriting and blurred photos are read poorly. Check amounts in a photographed letter against the paper. For a photographed letter in Arabic, Persian, Chinese or Japanese, the date list may take the letter date for a due date (seen without the text-recognition language for it, Settings › Reading photos and scans); check the dates against the paper.',
     },
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',
@@ -104,8 +104,8 @@ export default {
       lede: 'StarkLLM can act on websites, not only answer. Start a "Web task" in the chat, for example to find the cheapest flight on a day.',
       points: [
         { k: 'Its own browser window', v: 'Start a "Web task" in the chat. StarkLLM opens a separate browser window and you watch every step. Since 2.6.0 it has an address bar and the controls of a normal browser.' },
-        { k: 'It asks first', v: 'Before anything that buys, books, pays, sends or deletes, StarkLLM stops and asks. Bank, health and government sites are opened only after your yes, adult sites never.' },
-        { k: 'Some steps are always yours', v: 'Sign-ins, payments and "are you a robot" checks are never done by StarkLLM. "Take over" lets you work in the window and hand it back.' },
+        { k: 'Built to ask first', v: 'StarkLLM is built to ask before important steps. This is no guarantee: watch the task and use Stop. It is also built to ask before it opens sensitive sites and to keep adult sites closed.' },
+        { k: 'Some steps are meant for you', v: 'StarkLLM is built to leave sign-ins, payments and "are you a robot" checks to you. "Take over" lets you work in the window and hand it back.' },
         { k: 'Again tomorrow', v: 'Save the page to the workspace, keep the task for later or repeat it daily or weekly. A repeated task only looks, and a notification tells you when the answer changed.' },
       ],
       limits: 'Works best with a local model of 14B or more (for example qwen3:14b); small 7B models stop safely but finish few tasks. Pages of your home network are never opened.',
@@ -142,9 +142,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Tools · MCP',
       h2: 'Tools that wait for your yes',
-      lede: 'The model can ask to look something up. Nothing runs until you confirm it.',
+      lede: 'The model can ask to look something up. A tool runs after you confirm it, unless you allowed a reading tool for the session.',
       points: [
-        { k: 'Every call stops at a card', v: 'Every tool call stops at a card in the chat. Review the arguments, change them, run the call or cancel it.' },
+        { k: 'Every call stops at a card', v: 'A tool call stops at a card in the chat. Review the arguments, change them, run the call or cancel it. A reading tool can be allowed without asking until StarkLLM is closed; tools that change, run, send or delete something ask every time.' },
         { k: 'Your own tool servers', v: 'Add MCP servers that run on your PC in Settings › Local Tools. Every tool is off until you turn it on.' },
         { k: 'Other programs (off by default)', v: 'Editors such as VS Code, MCP-capable assistants and your own scripts can search your documents through an MCP server or an OpenAI-compatible API: only on this PC, only with a key you create, and they cannot change or delete anything.' },
       ],
@@ -175,7 +175,7 @@ export default {
       lede: 'Light and dark, calm and playful: from Midnight Indigo and OLED black to Daylight Minimal, plus pattern themes such as Doodle Chat and Starry Night.',
       points: [
         { k: 'Switched at once', v: 'Click the palette icon in the sidebar and the theme changes without a restart.' },
-        { k: 'Six languages', v: 'The interface speaks English, German, Spanish, French, Italian and Turkish.' },
+        { k: 'Ten languages', v: 'The interface speaks English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese, with a right-to-left layout for Arabic and Persian. The Persian interface shows Solar Hijri dates.' },
       ],
     },
   ],

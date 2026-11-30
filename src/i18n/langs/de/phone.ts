@@ -31,7 +31,7 @@ export default {
   connects: { h2: 'So verbindet es sich', levelsH: 'Je Handy wählen Sie, was es darf' },
   relay: {
     h2: 'Was das Relay sieht und was nicht',
-    lede: 'Unterwegs treffen sich Handy und PC beim StarkLLM-Relay. Die Verschlüsselung reicht vom Handy bis zu Ihrem PC, das Relay leitet also nur Daten weiter.',
+    lede: 'Unterwegs treffen sich Handy und PC beim StarkLLM-Relay. Zuerst wird eine direkte Verbindung versucht, das Relay ist die Rückfallebene. Die Verschlüsselung reicht in jedem Fall vom Handy bis zu Ihrem PC, das Relay leitet also nur Daten weiter.',
     cols: ['Das Relay sieht', 'Das Relay sieht nie', 'Das Relay bewahrt auf'],
     sees: ['Für welchen PC eine Verbindung ist (eine zufällige Kennung)', 'Wann eine Verbindung entsteht', 'Wie viele Daten fließen'],
     never: ['Ihre Fragen und Antworten', 'Ihre Dokumente und Fotos', 'Das Geräte-Token oder Ihr Konto'],
@@ -42,7 +42,7 @@ export default {
     items: [
       'Die App ist eine Vorschau. Eine iPhone-App gibt es nicht.',
       'Unterwegs funktioniert es nur, solange der PC an ist, StarkLLM läuft und nicht vollständig offline ist.',
-      'Unterwegs laufen alle Daten verschlüsselt über das Relay. Eine direkte Verbindung zwischen Handy und PC ist geplant, mit dem Relay als Rückfall.',
+      'Unterwegs wird zuerst eine direkte verschlüsselte Verbindung versucht, das Relay ist die Rückfallebene. Eine direkte Verbindung hängt von den Netzen ab und ist nicht immer möglich.',
       'Eine Frage vom Handy wird auf Ihrem PC ohne Websuche und ohne Cloud-Modelle beantwortet, auch unterwegs.',
       'Android 10 oder neuer. Die App hat keine Analyse, keinen Absturzbericht-Dienst und keine Google-Play-Dienste.',
     ],

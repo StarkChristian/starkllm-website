@@ -14,7 +14,7 @@ export default {
   what: {
     h2: 'What StarkLLM is',
     p: [
-      'StarkLLM is a private, local-first AI assistant for Windows. It reads your letters and documents on your own PC, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, asking before every step that matters.',
+      'StarkLLM is a private, local-first AI assistant for Windows. It reads your letters and documents on your own PC, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, and it is built to ask before important steps.',
       'Every core workflow runs on your machine: the documents, the search index and the AI models. Nothing leaves your PC unless you turn on an optional online feature, and Settings › Privacy & network lists every connection.',
     ],
   },
@@ -44,10 +44,10 @@ export default {
     h2: 'What comes next',
     lede: 'Plans for 2026 and 2027, not promises. Each step ships only when it is tested.',
     items: [
-      { when: 'Next', title: 'A direct line to your phone', text: 'Phone and PC connect directly when they can, with the relay as the fallback. The encryption stays end to end either way.' },
+      { when: 'Since 2.7.0', title: 'A direct line to your phone', text: 'Phone and PC try a direct connection first, with the relay as the fallback. It depends on the networks and is not always possible. The encryption stays end to end either way.' },
       { when: 'Next', title: 'The Android app on Google Play', text: 'From the closed test to a public release.' },
       { when: 'Later', title: 'Its own sandbox for code', text: '"Run" on Python code blocks works again without Docker, inside a sandbox of StarkLLM\'s own.' },
-      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all six languages of the app, with screenshots and videos from the app in each language.' },
+      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all ten languages of the app, with screenshots and videos from the app in each language.' },
     ],
   },
   related: {

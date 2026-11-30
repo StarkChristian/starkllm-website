@@ -12,5 +12,5 @@ export default {
   versions: '版本',
   older: '2.0之前：研究测试版',
   notesLang: '应用的版本说明以英文撰写，此处保留英文原文。',
-  update: '已经安装了？“Settings › About”（设置 › 关于）›“Check for updates”（检查更新）›“Download and install”（下载并安装）。',
+  update: '已经安装了？“设置 › 关于 StarkLLM”›“检查更新”›“下载并安装”。',
 };
