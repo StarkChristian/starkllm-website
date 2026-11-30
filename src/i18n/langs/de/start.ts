@@ -62,7 +62,7 @@ export default {
     h2: 'Ihr Handy fragt. Ihr PC antwortet.',
     lede: 'Die StarkLLM-App für Android schickt Ihre Fragen und Fotos von Briefen an Ihren PC und zeigt die Antworten mit ihren Quellen. Die Dokumente und das KI-Modell bleiben auf dem PC. Die Android-App ist bei Google Play in einer Testphase. Wenn Sie sie über Google Play erhalten möchten, senden Sie Ihre E-Mail-Adresse an info@starkllm.com; Sie erhalten dann den Link zu Google Play.',
     home: { title: 'Zu Hause: direkt', text: 'Über Ihr Heimnetz, verschlüsselt, zu dem PC, dessen Zertifikat das Handy beim Koppeln geprüft hat.' },
-    away: { title: 'Unterwegs: über das Relay', text: 'Nur für ein Handy, das Sie freigegeben haben. Verschlüsselt vom Handy bis zu Ihrem PC: Das Relay leitet Daten weiter, die es nicht lesen kann.' },
+    away: { title: 'Unterwegs: direkt oder über das Relay', text: 'Nur für ein Handy, das Sie freigegeben haben. Zuerst wird eine direkte Verbindung versucht, das Relay ist die Rückfallebene. Verschlüsselt vom Handy bis zu Ihrem PC: Das Relay leitet Daten weiter, die es nicht lesen kann.' },
     badge: 'Android · Vorschau',
     more: 'Zur Handy-App',
   },

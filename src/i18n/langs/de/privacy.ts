@@ -39,6 +39,8 @@ export default {
       { what: 'Sprachen der Texterkennung', host: 'github.com', when: 'Nur nach „Herunterladen“ in den Einstellungen', def: 'Aus' },
       { what: 'Handy zu Hause', host: 'Eingehend, von einem gekoppelten Handy in Ihrem Heimnetz', when: 'Nachdem Sie die Handy-Verbindung eingeschaltet und ein Handy gekoppelt haben', def: 'Aus' },
       { what: 'Handy unterwegs', host: 'relay.starkllm.com (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben', def: 'Aus' },
+      { what: 'Handy unterwegs, direkt', host: 'Das gekoppelte Handy selbst (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben, solange „Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)“ an ist', def: 'Aus' },
+      { what: 'Router-Port für Handys', host: 'Nur der Router Ihres Heimnetzes (UPnP / NAT-PMP)', when: 'Nur nachdem Sie „Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)“ eingeschaltet haben', def: 'Aus' },
     ],
     note: 'Befehle, die Sie im Terminal erlauben, und Werkzeug-Server, die Sie hinzufügen, laufen als Ihre eigenen Programme: Sie stehen nicht in der Liste, und womit sie sich verbinden, entscheiden sie selbst. Ollama und Windows haben eigene Update-Prüfungen, die StarkLLM nicht steuert.',
   },

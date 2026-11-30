@@ -41,6 +41,8 @@ export default {
       { what: 'Langues de reconnaissance de texte', host: 'github.com', when: 'Seulement après « Télécharger » dans les Paramètres', def: 'Désactivées' },
       { what: 'Téléphone à la maison', host: 'Entrante, depuis un téléphone associé sur votre réseau domestique', when: 'Après avoir activé la liaison avec le téléphone et associé un téléphone', def: 'Désactivé' },
       { what: 'Téléphone hors de chez vous', host: 'relay.starkllm.com (chiffré du téléphone jusqu’à votre PC)', when: 'Seulement pour les téléphones que vous avez autorisés hors de chez vous', def: 'Désactivé' },
+      { what: 'Téléphone hors de chez vous, en direct', host: 'Le téléphone associé lui-même (chiffré du téléphone jusqu’à votre PC)', when: 'Seulement pour les téléphones que vous avez autorisés hors de chez vous, tant que « Essayer d’abord une connexion directe (plus rapide ; le relais reste la solution de repli) » est activé', def: 'Désactivé' },
+      { what: 'Port du routeur pour les téléphones', host: 'Uniquement le routeur de votre réseau domestique (UPnP / NAT-PMP)', when: 'Seulement après que vous avez activé « Ouvrir un port sur le routeur pour les connexions directes (UPnP / NAT-PMP) »', def: 'Désactivé' },
     ],
     note: 'Les commandes que vous autorisez dans le Terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes : ils ne figurent pas dans la liste, et ce à quoi ils se connectent ne dépend que d’eux. Ollama et Windows ont leurs propres vérifications de mises à jour, que StarkLLM ne contrôle pas.',
   },

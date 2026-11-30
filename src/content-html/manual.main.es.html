@@ -70,14 +70,14 @@
                 <ol>
                     <li>Vincule primero el teléfono en casa (<strong>Ajustes › Teléfono</strong>, código QR). Nunca se puede vincular a través del relé; si vincula de nuevo el mismo teléfono, se sustituye su entrada anterior.</li>
                     <li>En <strong>Ajustes › Teléfono</strong>, en <em>Teléfonos fuera de casa</em>, active <em>También fuera de casa (directamente o a través del relé)</em> para ese teléfono. Está desactivado por defecto.</li>
-                    <li>Fuera de casa (datos móviles u otra wifi), la app llega a este PC a través del relé de StarkLLM (<code>relay.starkllm.com</code>), y el teléfono muestra <em>Conectado · fuera de casa</em>. En casa el teléfono sigue usando directamente la red de su casa.</li>
+                    <li>Fuera de casa (datos móviles u otra wifi), la app intenta primero una conexión directa cifrada con este PC; el relé de StarkLLM (<code>relay.starkllm.com</code>) es el respaldo. Una conexión directa depende de las redes y no siempre es posible. El teléfono muestra <em>Conectado · fuera de casa · directo</em> o <em>Conectado · fuera de casa · a través del relé</em>. En casa el teléfono sigue usando directamente la red de su casa.</li>
                 </ol>
                 <p><strong>Lo que puede ver el relé:</strong> el teléfono comprueba, como en casa, el certificado propio de este PC fijado al vincularlo, y el cifrado va del teléfono a este PC. Por eso el relé solo pasa bytes cifrados: ninguna pregunta, respuesta, documento, token del dispositivo ni cuenta. No guarda ni registra contenido. Ve para qué PC es una conexión, cuándo y cuántos datos pasan, y guarda para cada PC un identificador aleatorio y un hash de un secreto. Ajustes › Privacidad y red enumera la conexión con el relé y las conexiones del teléfono que llegaron por él.</p>
                 <p><strong>Límites:</strong></p>
                 <ul>
                     <li>El PC debe estar encendido, con StarkLLM en marcha y sin <em>Totalmente sin conexión</em>; <em>Totalmente sin conexión</em> cierra la conexión con el relé.</li>
                     <li>Las mismas reglas que en casa: valen el nivel del teléfono, su cuenta y su token del dispositivo, y una pregunta desde el teléfono nunca usa la búsqueda web ni modelos en la nube.</li>
-                    <li>Todos los datos pasan (cifrados) por el relé; una conexión directa entre teléfono y PC no forma parte de esta versión.</li>
+                    <li>Desde la 2.7.0 se intenta primero una conexión directa (<em>Intentar primero una conexión directa (más rápida; el relé sigue como respaldo)</em>, activado por defecto); cuando no es posible, todos los datos pasan (cifrados) por el relé. <em>Abrir un puerto en el router para conexiones directas (UPnP / NAT-PMP)</em> está desactivado hasta que usted lo activa.</li>
                     <li>Por cada PC, el relé admite hasta 16 conexiones de teléfono a la vez y 200 MB por minuto; una conexión sin ningún tráfico se cierra a los 6 minutos.</li>
                 </ul>
             </section>
@@ -539,7 +539,7 @@
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. ¿Mis datos salen
                         de mi ordenador?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Solo si usted activa una función en línea opcional, como la búsqueda web, una tarea web o un modelo en la nube. Sus documentos, el índice y los modelos locales se quedan en su PC; Ajustes › Privacidad y red enumera cada conexión. Si usted permite un teléfono fuera de casa, su conexión pasa por el relé de StarkLLM, cifrada del teléfono al PC, así que el relé no puede leerla.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Solo si usted activa una función en línea opcional, como la búsqueda web, una tarea web o un modelo en la nube. Sus documentos, el índice y los modelos locales se quedan en su PC; Ajustes › Privacidad y red enumera cada conexión. Si usted permite un teléfono fuera de casa, se conecta directamente cuando las redes lo permiten y, si no, a través del relé de StarkLLM; en ambos casos la conexión va cifrada del teléfono al PC, así que el relé no puede leerla.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

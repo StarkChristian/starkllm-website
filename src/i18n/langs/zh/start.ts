@@ -63,7 +63,7 @@ export default {
     h2: '手机提问，电脑回答。',
     lede: 'StarkLLM Android应用会把您的问题和信件照片发送到您的电脑，并显示附带来源的回答。文档和AI模型留在电脑上。Android应用目前在Google Play上处于测试阶段。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。',
     home: { title: '在家，直接连接', text: '通过您的家庭网络加密连接到电脑；手机在配对时已核验过这台电脑的证书。' },
-    away: { title: '在外，通过中继', text: '仅限您允许的手机。从手机到您的电脑全程加密：中继只转发它无法读取的字节。' },
+    away: { title: '在外，直接连接或通过中继', text: '仅限您允许的手机。会先尝试直接连接，中继作为备用。从手机到您的电脑全程加密：中继只转发它无法读取的字节。' },
     badge: 'Android · 预览版',
     more: '关于手机应用',
   },

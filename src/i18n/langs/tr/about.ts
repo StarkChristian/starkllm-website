@@ -43,7 +43,7 @@ export default {
     h2: 'Sırada ne var',
     lede: '2026 ve 2027 için planlar, söz değil. Her adım ancak test edildikten sonra yayımlanır.',
     items: [
-      { when: 'Sırada', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar, mümkün olduğunda doğrudan bağlanacak; aktarıcı yedek yol olarak kalacak. Şifreleme her iki durumda da uçtan uca olacak.' },
+      { when: '2.7.0’dan beri', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar önce doğrudan bir bağlantı dener; aktarıcı yedek yoldur. Bu ağlara bağlıdır ve her zaman mümkün değildir. Şifreleme her iki durumda da uçtan uca kalır.' },
       { when: 'Sırada', title: 'Google Play’de Android uygulaması', text: 'Kapalı testten herkese açık bir sürüme.' },
       { when: 'Daha sonra', title: 'Kod için kendi korumalı alanı', text: 'Python kod bloklarındaki “Çalıştır” yeniden Docker olmadan, StarkLLM’in kendi korumalı alanında çalışacak.' },
       { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },

@@ -41,7 +41,7 @@ export default {
     h2: 'Was als Nächstes kommt',
     lede: 'Pläne für 2026 und 2027, keine Versprechen. Jeder Schritt erscheint erst, wenn er getestet ist.',
     items: [
-      { when: 'Als Nächstes', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC verbinden sich direkt, wenn sie können, mit dem Relay als Rückfall. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
+      { when: 'Seit 2.7.0', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC versuchen zuerst eine direkte Verbindung, mit dem Relay als Rückfall. Das hängt von den Netzen ab und ist nicht immer möglich. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
       { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },

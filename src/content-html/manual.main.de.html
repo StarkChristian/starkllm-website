@@ -70,14 +70,14 @@
                 <ol>
                     <li>Koppeln Sie das Handy zuerst zu Hause (<strong>Einstellungen › Telefon</strong>, QR-Code). Über das Relay ist Koppeln nie möglich; koppeln Sie dasselbe Handy erneut, ersetzt das seinen früheren Eintrag.</li>
                     <li>Schalten Sie unter <strong>Einstellungen › Telefon</strong> im Bereich <em>Telefone unterwegs</em> für dieses Handy <em>Auch unterwegs (direkt oder über das Relay)</em> ein. Standardmäßig ist das aus.</li>
-                    <li>Unterwegs (mobile Daten oder ein anderes WLAN) erreicht die App diesen PC über das StarkLLM-Relay (<code>relay.starkllm.com</code>), und das Handy zeigt <em>Verbunden · unterwegs</em>. Zu Hause nutzt das Handy weiter direkt Ihr Heimnetz.</li>
+                    <li>Unterwegs (mobile Daten oder ein anderes WLAN) versucht die App zuerst eine direkte verschlüsselte Verbindung zu diesem PC; das StarkLLM-Relay (<code>relay.starkllm.com</code>) ist die Rückfallebene. Eine direkte Verbindung hängt von den Netzen ab und ist nicht immer möglich. Das Handy zeigt <em>Verbunden · unterwegs · direkt</em> oder <em>Verbunden · unterwegs · über das Relay</em>. Zu Hause nutzt das Handy weiter direkt Ihr Heimnetz.</li>
                 </ol>
                 <p><strong>Was das Relay sehen kann:</strong> Das Handy prüft wie zu Hause das eigene Zertifikat dieses PCs, das beim Koppeln festgelegt wurde, und die Verschlüsselung reicht vom Handy bis zu diesem PC. Das Relay leitet daher nur verschlüsselte Daten weiter: keine Frage, keine Antwort, kein Dokument, kein Geräte-Token und kein Konto. Es speichert und protokolliert keine Inhalte. Es sieht, für welchen PC eine Verbindung ist, wann und wie viele Daten fließen, und bewahrt je PC eine zufällige Kennung und einen Hash eines Geheimnisses auf. Einstellungen › Datenschutz &amp; Netzwerk listet die Verbindung zum Relay und die Handy-Verbindungen, die darüber kamen.</p>
                 <p><strong>Grenzen:</strong></p>
                 <ul>
                     <li>Der PC muss an sein, StarkLLM muss laufen und darf nicht <em>Vollständig offline</em> sein; <em>Vollständig offline</em> schließt die Verbindung zum Relay.</li>
                     <li>Es gelten dieselben Regeln wie zu Hause: die Stufe des Handys, sein Konto und sein Geräte-Token, und eine Frage vom Handy nutzt nie die Websuche oder Cloud-Modelle.</li>
-                    <li>Alle Daten laufen (verschlüsselt) über das Relay; eine direkte Verbindung zwischen Handy und PC gehört nicht zu dieser Version.</li>
+                    <li>Seit 2.7.0 wird zuerst eine direkte Verbindung versucht (<em>Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)</em>, standardmäßig an); wenn sie nicht möglich ist, laufen alle Daten (verschlüsselt) über das Relay. <em>Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)</em> ist aus, bis Sie es einschalten.</li>
                     <li>Je PC erlaubt das Relay bis zu 16 Handy-Verbindungen gleichzeitig und 200 MB pro Minute; eine Verbindung ohne jeden Datenverkehr wird nach 6 Minuten geschlossen.</li>
                 </ul>
             </section>
@@ -539,7 +539,7 @@
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Verlassen meine Daten
                         meinen Computer?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Nur wenn Sie eine optionale Online-Funktion einschalten, etwa die Websuche, eine Web-Aufgabe oder ein Cloud-Modell. Ihre Dokumente, der Index und die lokalen Modelle bleiben auf Ihrem PC; Einstellungen › Datenschutz &amp; Netzwerk listet jede Verbindung auf. Wenn Sie ein Handy für unterwegs erlauben, läuft seine Verbindung über das StarkLLM-Relay, verschlüsselt vom Handy bis zum PC, sodass das Relay sie nicht lesen kann.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Nur wenn Sie eine optionale Online-Funktion einschalten, etwa die Websuche, eine Web-Aufgabe oder ein Cloud-Modell. Ihre Dokumente, der Index und die lokalen Modelle bleiben auf Ihrem PC; Einstellungen › Datenschutz &amp; Netzwerk listet jede Verbindung auf. Wenn Sie ein Handy für unterwegs erlauben, verbindet es sich direkt, wo die Netze es zulassen, sonst über das StarkLLM-Relay; in jedem Fall ist die Verbindung vom Handy bis zum PC verschlüsselt, sodass das Relay sie nicht lesen kann.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

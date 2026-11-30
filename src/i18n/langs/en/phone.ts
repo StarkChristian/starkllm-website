@@ -33,7 +33,7 @@ export default {
   connects: { h2: 'How it connects', levelsH: 'Per phone, you choose what it may do' },
   relay: {
     h2: 'What the relay sees, and what it does not',
-    lede: 'Away from home, the phone and your PC meet at the StarkLLM relay. The encryption runs from the phone to your PC, so the relay only passes on bytes.',
+    lede: 'Away from home, the phone and your PC meet at the StarkLLM relay. A direct connection is tried first, and the relay is the fallback. The encryption runs from the phone to your PC either way, so the relay only passes on bytes.',
     cols: ['The relay sees', 'The relay never sees', 'The relay keeps'],
     sees: ['Which PC a connection is for (a random ID)', 'When a connection is made', 'How much data flows'],
     never: ['Your questions and answers', 'Your documents and photos', 'The device token or your account'],
@@ -44,7 +44,7 @@ export default {
     items: [
       'The app is a preview. There is no iPhone app.',
       'Away from home works only while the PC is on, StarkLLM is running and it is not fully offline.',
-      'Away from home, all data passes through the relay, encrypted. A direct connection between phone and PC is planned, with the relay as fallback.',
+      'Away from home, a direct encrypted connection is tried first, and the relay is the fallback. A direct connection depends on the networks and is not always possible.',
       'A question from the phone is answered on your PC without web search and without cloud models, also away from home.',
       'Android 10 or newer. The app has no analytics, no crash reporting service and no Google Play services.',
     ],

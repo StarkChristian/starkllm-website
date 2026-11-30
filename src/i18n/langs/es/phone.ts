@@ -31,7 +31,7 @@ export default {
   connects: { h2: 'Cómo se conecta', levelsH: 'Para cada teléfono, usted elige qué puede hacer' },
   relay: {
     h2: 'Lo que ve el relé, y lo que no',
-    lede: 'Fuera de casa, el teléfono y su PC se encuentran en el relé de StarkLLM. El cifrado va desde el teléfono hasta su PC, así que el relé solo transmite bytes.',
+    lede: 'Fuera de casa, el teléfono y su PC se encuentran en el relé de StarkLLM. Primero se intenta una conexión directa, y el relé es el respaldo. En ambos casos el cifrado va desde el teléfono hasta su PC, así que el relé solo transmite bytes.',
     cols: ['El relé ve', 'El relé nunca ve', 'El relé guarda'],
     sees: ['Para qué PC es una conexión (un identificador aleatorio)', 'Cuándo se establece una conexión', 'Cuántos datos circulan'],
     never: ['Sus preguntas y respuestas', 'Sus documentos y fotos', 'El token del dispositivo ni su cuenta'],
@@ -42,7 +42,7 @@ export default {
     items: [
       'La app es una vista previa. No hay app para iPhone.',
       'Fuera de casa solo funciona mientras el PC está encendido, StarkLLM está en marcha y no está totalmente sin conexión.',
-      'Fuera de casa, todos los datos pasan cifrados por el relé. Está prevista una conexión directa entre teléfono y PC, con el relé como alternativa.',
+      'Fuera de casa se intenta primero una conexión directa cifrada, y el relé es el respaldo. Una conexión directa depende de las redes y no siempre es posible.',
       'Una pregunta desde el teléfono se responde en su PC sin búsqueda web y sin modelos en la nube, también fuera de casa.',
       'Android 10 o posterior. La app no tiene analítica, ni servicio de informes de errores, ni servicios de Google Play.',
     ],

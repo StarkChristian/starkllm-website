@@ -43,6 +43,8 @@ export default {
       { what: 'Lingue per il riconoscimento del testo', host: 'github.com', when: 'Solo dopo «Scarica» nelle Impostazioni', def: 'Spento' },
       { what: 'Telefono a casa', host: 'In entrata, da un telefono abbinato nella Sua rete di casa', when: 'Dopo che Lei ha attivato il collegamento con il telefono e abbinato un telefono', def: 'Spento' },
       { what: 'Telefono fuori casa', host: 'relay.starkllm.com (cifrato dal telefono al Suo PC)', when: 'Solo per i telefoni che Lei ha autorizzato fuori casa', def: 'Spento' },
+      { what: 'Telefono fuori casa, direttamente', host: 'Il telefono abbinato stesso (cifrato dal telefono al Suo PC)', when: 'Solo per i telefoni che Lei ha autorizzato fuori casa, finché «Prova prima una connessione diretta (più veloce; il relay resta la riserva)» è attivo', def: 'Spento' },
+      { what: 'Porta del router per i telefoni', host: 'Solo il router della Sua rete di casa (UPnP / NAT-PMP)', when: 'Solo dopo che Lei ha attivato «Apri una porta sul router per le connessioni dirette (UPnP / NAT-PMP)»', def: 'Spento' },
     ],
     note: 'I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi: non sono elencati, e a che cosa si collegano dipende da loro. Ollama e Windows hanno i propri controlli degli aggiornamenti, che StarkLLM non controlla.',
   },

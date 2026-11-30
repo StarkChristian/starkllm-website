@@ -70,14 +70,14 @@
                 <ol>
                     <li>Telefonu önce evde eşleştirin (<strong>Ayarlar › Telefon</strong>, QR kodu). Eşleştirme asla aktarıcı üzerinden yapılamaz; aynı telefonu yeniden eşleştirmek önceki kaydının yerini alır.</li>
                     <li><strong>Ayarlar › Telefon</strong> içinde, <em>Evden uzaktaki telefonlar</em> altında o telefon için <em>Evden uzaktayken de (doğrudan veya aktarıcı üzerinden)</em> seçeneğini açın. Varsayılan olarak kapalıdır.</li>
-                    <li>Evden uzakta (mobil veri veya başka bir Wi-Fi) uygulama bu bilgisayara StarkLLM aktarıcısı (<code>relay.starkllm.com</code>) üzerinden ulaşır ve telefon <em>Bağlı · evden uzakta</em> gösterir. Evde telefon ev ağınızı doğrudan kullanmaya devam eder.</li>
+                    <li>Evden uzakta (mobil veri veya başka bir Wi-Fi) uygulama önce bu bilgisayara doğrudan, şifreli bir bağlantı dener; StarkLLM aktarıcısı (<code>relay.starkllm.com</code>) yedek yoldur. Doğrudan bağlantı ağlara bağlıdır ve her zaman mümkün değildir. Telefon <em>Bağlı · evden uzakta · doğrudan</em> veya <em>Bağlı · evden uzakta · aktarıcı üzerinden</em> gösterir. Evde telefon ev ağınızı doğrudan kullanmaya devam eder.</li>
                 </ol>
                 <p><strong>Aktarıcının görebildikleri:</strong> telefon, evde olduğu gibi bu bilgisayarın eşleştirmede sabitlenen kendi sertifikasını doğrular ve şifreleme telefondan bu bilgisayara kadar uzanır. Bu yüzden aktarıcı yalnızca şifreli baytları iletir: soru, yanıt, belge, cihaz belirteci veya hesap yok. Hiçbir içeriği saklamaz ve kaydetmez. Bir bağlantının hangi bilgisayar için olduğunu, ne zaman ve ne kadar veri aktığını görür; her bilgisayar için rastgele bir kimlik ve bir sırrın özetini (hash) saklar. Ayarlar › Gizlilik ve ağ, aktarıcıyla bağlantıyı ve onun üzerinden gelen telefon bağlantılarını listeler.</p>
                 <p><strong>Sınırlar:</strong></p>
                 <ul>
                     <li>Bilgisayar açık olmalı, StarkLLM çalışmalı ve <em>Tamamen çevrimdışı</em> olmamalıdır; <em>Tamamen çevrimdışı</em> aktarıcıyla bağlantıyı kapatır.</li>
                     <li>Evdekiyle aynı kurallar geçerlidir: telefonun düzeyi, hesabı ve cihaz belirteci; telefondan gelen bir soru asla web aramasını veya bulut modellerini kullanmaz.</li>
-                    <li>Tüm veriler (şifreli olarak) aktarıcıdan geçer; telefon ile bilgisayar arasında doğrudan bağlantı bu sürümün parçası değildir.</li>
+                    <li>2.7.0’dan beri önce doğrudan bir bağlantı denenir (<em>Önce doğrudan bağlantıyı dene (daha hızlı; aktarıcı yedek olarak kalır)</em>, varsayılan olarak açık); bu mümkün değilse tüm veriler (şifreli olarak) aktarıcıdan geçer. <em>Doğrudan bağlantılar için yönlendiricide bir bağlantı noktası aç (UPnP / NAT-PMP)</em> siz açana kadar kapalıdır.</li>
                     <li>Aktarıcı her bilgisayar için aynı anda en fazla 16 telefon bağlantısına ve dakikada 200 MB’a izin verir; hiç trafik olmayan bir bağlantı 6 dakika sonra kapatılır.</li>
                 </ul>
             </section>
@@ -537,7 +537,7 @@
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Verilerim
                         bilgisayarımdan çıkıyor mu?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Yalnızca web araması, bir web görevi veya bir bulut modeli gibi isteğe bağlı bir çevrimiçi özelliği açarsanız. Belgeleriniz, dizin ve yerel modeller bilgisayarınızda kalır; Ayarlar › Gizlilik ve ağ her bağlantıyı listeler. Bir telefonun evden uzakta kullanılmasına izin verirseniz bağlantısı, telefondan bilgisayara kadar şifreli olarak StarkLLM aktarıcısından geçer; aktarıcı onu okuyamaz.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Yalnızca web araması, bir web görevi veya bir bulut modeli gibi isteğe bağlı bir çevrimiçi özelliği açarsanız. Belgeleriniz, dizin ve yerel modeller bilgisayarınızda kalır; Ayarlar › Gizlilik ve ağ her bağlantıyı listeler. Bir telefonun evden uzakta kullanılmasına izin verirseniz telefon, ağların izin verdiği yerde doğrudan, aksi hâlde StarkLLM aktarıcısı üzerinden bağlanır; bağlantı her iki durumda da telefondan bilgisayara kadar şifrelidir, bu yüzden aktarıcı onu okuyamaz.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

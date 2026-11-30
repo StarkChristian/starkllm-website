@@ -32,7 +32,7 @@ export default {
   connects: { h2: 'Comment il se connecte', levelsH: 'Pour chaque téléphone, vous choisissez ce qu’il peut faire' },
   relay: {
     h2: 'Ce que voit le relais, et ce qu’il ne voit pas',
-    lede: 'Hors de chez vous, le téléphone et votre PC se retrouvent sur le relais StarkLLM. Le chiffrement va du téléphone jusqu’à votre PC : le relais ne fait que transmettre des octets.',
+    lede: 'Hors de chez vous, le téléphone et votre PC se retrouvent sur le relais StarkLLM. Une connexion directe est d’abord essayée, et le relais sert de solution de repli. Dans les deux cas, le chiffrement va du téléphone jusqu’à votre PC : le relais ne fait que transmettre des octets.',
     cols: ['Le relais voit', 'Le relais ne voit jamais', 'Le relais conserve'],
     sees: ['À quel PC une connexion est destinée (un identifiant aléatoire)', 'Quand une connexion est établie', 'Quelle quantité de données passe'],
     never: ['Vos questions et vos réponses', 'Vos documents et vos photos', 'Le jeton d’appareil ou votre compte'],
@@ -43,7 +43,7 @@ export default {
     items: [
       'L’application est un aperçu. Il n’existe pas d’application pour iPhone.',
       'Hors de chez vous, cela ne fonctionne que si le PC est allumé, que StarkLLM tourne et qu’il n’est pas entièrement hors ligne.',
-      'Hors de chez vous, toutes les données passent par le relais, chiffrées. Une connexion directe entre le téléphone et le PC est prévue, avec le relais en solution de repli.',
+      'Hors de chez vous, une connexion directe chiffrée est d’abord essayée, et le relais sert de solution de repli. Une connexion directe dépend des réseaux et n’est pas toujours possible.',
       'Une question posée depuis le téléphone reçoit sa réponse sur votre PC, sans recherche web ni modèles cloud, hors de chez vous également.',
       'Android 10 ou plus récent. L’application n’a ni outil d’analyse, ni service de rapport de plantage, ni services Google Play.',
     ],

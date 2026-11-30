@@ -64,7 +64,7 @@ export default {
     h2: 'Your phone asks. Your PC answers.',
     lede: 'The StarkLLM app for Android sends your questions and photos of letters to your PC and shows the answers with their sources. The documents and the AI model stay on the PC. The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.',
     home: { title: 'At home, directly', text: 'Over your home network, encrypted, to the PC whose certificate the phone checked at pairing.' },
-    away: { title: 'Away from home, through the relay', text: 'Only for a phone you allowed. Encrypted from the phone to your PC: the relay passes on bytes it cannot read.' },
+    away: { title: 'Away from home, directly or through the relay', text: 'Only for a phone you allowed. A direct connection is tried first, the relay is the fallback. Encrypted from the phone to your PC: the relay passes on bytes it cannot read.' },
     badge: 'Android · preview',
     more: 'About the phone app',
   },

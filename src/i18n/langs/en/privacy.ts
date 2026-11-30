@@ -43,6 +43,8 @@ export default {
       { what: 'Text-recognition languages', host: 'github.com', when: 'Only after "Download" in Settings', def: 'Off' },
       { what: 'Phone at home', host: 'Incoming, from a paired phone on your home network', when: 'After you turned the phone link on and paired a phone', def: 'Off' },
       { what: 'Phone away from home', host: 'relay.starkllm.com (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home', def: 'Off' },
+      { what: 'Phone away from home, directly', host: 'The paired phone itself (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home, while "Try a direct connection first (faster; the relay stays the fallback)" is on', def: 'Off' },
+      { what: 'Router port for phones', host: 'The router of your home network only (UPnP / NAT-PMP)', when: 'Only after you turn on "Open a port on the router for direct connections (UPnP / NAT-PMP)"', def: 'Off' },
     ],
     note: 'Commands you allow in Terminal and tool servers you add run as your own programs: they are not listed, and what they connect to is up to them. Ollama and Windows have their own update checks, which StarkLLM does not control.',
   },

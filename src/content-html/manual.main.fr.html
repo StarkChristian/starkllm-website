@@ -70,14 +70,14 @@
                 <ol>
                     <li>Associez d’abord le téléphone à la maison (<strong>Paramètres › Téléphone</strong>, code QR). L’association n’est jamais possible via le relais ; associer à nouveau le même téléphone remplace son entrée précédente.</li>
                     <li>Dans <strong>Paramètres › Téléphone</strong>, sous <em>Téléphones hors de chez vous</em>, activez <em>Aussi hors de chez vous (directement ou via le relais)</em> pour ce téléphone. C’est désactivé par défaut.</li>
-                    <li>Hors de chez vous (données mobiles ou autre Wi-Fi), l’application joint ce PC via le relais StarkLLM (<code>relay.starkllm.com</code>), et le téléphone affiche <em>Connecté · hors de chez vous</em>. À la maison, le téléphone continue d’utiliser directement votre réseau domestique.</li>
+                    <li>Hors de chez vous (données mobiles ou autre Wi-Fi), l’application essaie d’abord une connexion directe chiffrée avec ce PC ; le relais StarkLLM (<code>relay.starkllm.com</code>) sert de solution de repli. Une connexion directe dépend des réseaux et n’est pas toujours possible. Le téléphone affiche <em>Connecté · hors de chez vous · direct</em> ou <em>Connecté · hors de chez vous · via le relais</em>. À la maison, le téléphone continue d’utiliser directement votre réseau domestique.</li>
                 </ol>
                 <p><strong>Ce que le relais peut voir :</strong> comme à la maison, le téléphone vérifie le certificat propre à ce PC, fixé lors de l’association, et le chiffrement va du téléphone jusqu’à ce PC. Le relais ne transmet donc que des octets chiffrés : ni question, ni réponse, ni document, ni jeton d’appareil, ni compte. Il n’enregistre ni ne journalise aucun contenu. Il voit à quel PC une connexion est destinée, quand et combien de données passent, et il conserve pour chaque PC un identifiant aléatoire et l’empreinte (hash) d’un secret. Paramètres › Confidentialité et réseau liste la connexion au relais et les connexions du téléphone passées par lui.</p>
                 <p><strong>Limites :</strong></p>
                 <ul>
                     <li>Le PC doit être allumé, StarkLLM doit tourner et ne pas être <em>Entièrement hors ligne</em> ; <em>Entièrement hors ligne</em> ferme la connexion au relais.</li>
                     <li>Les mêmes règles qu’à la maison : le niveau du téléphone, son compte et son jeton d’appareil s’appliquent, et une question posée depuis le téléphone n’utilise jamais la recherche web ni les modèles cloud.</li>
-                    <li>Toutes les données passent (chiffrées) par le relais ; une connexion directe entre le téléphone et le PC ne fait pas partie de cette version.</li>
+                    <li>Depuis la 2.7.0, une connexion directe est d’abord essayée (<em>Essayer d’abord une connexion directe (plus rapide ; le relais reste la solution de repli)</em>, activé par défaut) ; quand elle n’est pas possible, toutes les données passent (chiffrées) par le relais. <em>Ouvrir un port sur le routeur pour les connexions directes (UPnP / NAT-PMP)</em> reste désactivé jusqu’à ce que vous l’activiez.</li>
                     <li>Pour chaque PC, le relais accepte jusqu’à 16 connexions de téléphone simultanées et 200 Mo par minute ; une connexion sans aucun trafic est fermée après 6 minutes.</li>
                 </ul>
             </section>
@@ -536,7 +536,7 @@
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Mes données
                         quittent-elles mon ordinateur ?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Seulement si vous activez une fonction en ligne facultative, comme la recherche web, une tâche web ou un modèle dans le cloud. Vos documents, l’index et les modèles locaux restent sur votre PC ; Paramètres › Confidentialité et réseau liste chaque connexion. Si vous autorisez un téléphone hors de chez vous, sa connexion passe par le relais StarkLLM, chiffrée du téléphone jusqu’au PC : le relais ne peut pas la lire.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Seulement si vous activez une fonction en ligne facultative, comme la recherche web, une tâche web ou un modèle dans le cloud. Vos documents, l’index et les modèles locaux restent sur votre PC ; Paramètres › Confidentialité et réseau liste chaque connexion. Si vous autorisez un téléphone hors de chez vous, il se connecte directement quand les réseaux le permettent, sinon via le relais StarkLLM ; dans les deux cas, la connexion est chiffrée du téléphone jusqu’au PC : le relais ne peut pas la lire.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

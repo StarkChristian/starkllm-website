@@ -70,14 +70,14 @@
                 <ol>
                     <li>Pair the phone at home first (<strong>Settings › Phone</strong>, QR code). Pairing never works through the relay; pairing the same phone again replaces its earlier entry.</li>
                     <li>In <strong>Settings › Phone</strong>, under <em>Phones away from home</em>, turn on <em>Also away from home (directly or through the relay)</em> for that phone. It is off by default.</li>
-                    <li>Away from home (mobile data or another Wi-Fi), the app reaches this PC through the StarkLLM relay (<code>relay.starkllm.com</code>), and the phone shows <em>Connected · away from home</em>. At home the phone keeps using your home network directly.</li>
+                    <li>Away from home (mobile data or another Wi-Fi), the app first tries a direct encrypted connection to this PC; the StarkLLM relay (<code>relay.starkllm.com</code>) is the fallback. A direct connection depends on the networks and is not always possible. The phone shows <em>Connected · away · direct</em> or <em>Connected · away · via relay</em>. At home the phone keeps using your home network directly.</li>
                 </ol>
                 <p><strong>What the relay can see:</strong> the phone checks this PC&rsquo;s own certificate, fixed at pairing, as at home, and the encryption runs from the phone to this PC. The relay therefore passes on encrypted bytes only: no question, answer, document, device token or account. It stores and logs no content. It sees which PC a connection is for, when, and how much data flows, and it keeps a random ID and a hash of a secret for each PC. Settings › Privacy &amp; network lists the connection to the relay and the phone connections that came through it.</p>
                 <p><strong>Limits:</strong></p>
                 <ul>
                     <li>The PC must be on, with StarkLLM running and not <em>Fully offline</em>; <em>Fully offline</em> closes the connection to the relay.</li>
                     <li>The same rules as at home: the phone&rsquo;s level, its account and its device token apply, and a question from the phone never uses web search or cloud models.</li>
-                    <li>All data passes through the relay (encrypted); a direct connection between phone and PC is not part of this version.</li>
+                    <li>Since 2.7.0 a direct connection is tried first (<em>Try a direct connection first (faster; the relay stays the fallback)</em>, on by default); when it is not possible, all data passes through the relay (encrypted). <em>Open a port on the router for direct connections (UPnP / NAT-PMP)</em> is off until you turn it on.</li>
                     <li>For each PC the relay allows up to 16 phone connections at the same time and 200 MB per minute; a connection without any traffic is closed after 6 minutes.</li>
                 </ul>
             </section>
@@ -539,7 +539,7 @@
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Does my data
                         leave my computer?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Not unless you turn on an optional online feature such as web search, a web task or a cloud model. Your documents, the index and the local models stay on your PC; Settings › Privacy &amp; network lists every connection. If you allow a phone away from home, its connection goes through the StarkLLM relay, encrypted from the phone to the PC, so the relay cannot read it.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Not unless you turn on an optional online feature such as web search, a web task or a cloud model. Your documents, the index and the local models stay on your PC; Settings › Privacy &amp; network lists every connection. If you allow a phone away from home, it connects directly where the networks allow it, otherwise through the StarkLLM relay; it is encrypted from the phone to the PC either way, so the relay cannot read it.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

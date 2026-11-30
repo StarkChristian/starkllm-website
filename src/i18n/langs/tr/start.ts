@@ -64,7 +64,7 @@ export default {
     h2: 'Telefonunuz sorar. Bilgisayarınız yanıtlar.',
     lede: 'Android için StarkLLM uygulaması sorularınızı ve mektup fotoğraflarınızı bilgisayarınıza gönderir ve yanıtları kaynaklarıyla birlikte gösterir. Belgeler ve yapay zekâ modeli bilgisayarda kalır. Android uygulaması Google Play’de test aşamasındadır. Uygulamayı Google Play’den almak isterseniz e-posta adresinizi info@starkllm.com adresine gönderin; size Google Play bağlantısı gönderilir.',
     home: { title: 'Evde, doğrudan', text: 'Ev ağınız üzerinden, şifreli olarak; sertifikasını telefonun eşleştirme sırasında doğruladığı bilgisayara.' },
-    away: { title: 'Evden uzakta, aktarıcı üzerinden', text: 'Yalnızca izin verdiğiniz bir telefon için. Telefondan bilgisayarınıza kadar şifreli: aktarıcı, okuyamadığı baytları yalnızca iletir.' },
+    away: { title: 'Evden uzakta, doğrudan veya aktarıcı üzerinden', text: 'Yalnızca izin verdiğiniz bir telefon için. Önce doğrudan bir bağlantı denenir, aktarıcı yedek yoldur. Telefondan bilgisayarınıza kadar şifreli: aktarıcı, okuyamadığı baytları yalnızca iletir.' },
     badge: 'Android · önizleme',
     more: 'Telefon uygulaması hakkında',
   },

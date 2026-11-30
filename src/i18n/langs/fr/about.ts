@@ -42,7 +42,7 @@ export default {
     h2: 'Ce qui vient ensuite',
     lede: 'Des projets pour 2026 et 2027, pas des promesses. Chaque étape ne sort qu’une fois testée.',
     items: [
-      { when: 'Prochainement', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC se connectent directement quand c’est possible, avec le relais en solution de repli. Dans les deux cas, le chiffrement reste de bout en bout.' },
+      { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
       { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les dix langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },

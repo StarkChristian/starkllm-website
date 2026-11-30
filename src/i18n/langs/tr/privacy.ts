@@ -43,6 +43,8 @@ export default {
       { what: 'Metin tanıma dilleri', host: 'github.com', when: 'Yalnızca Ayarlar’da “İndir”den sonra', def: 'Kapalı' },
       { what: 'Evde telefon', host: 'Gelen bağlantı, ev ağınızdaki eşleştirilmiş bir telefondan', when: 'Telefon bağlantısını açıp bir telefon eşleştirdikten sonra', def: 'Kapalı' },
       { what: 'Evden uzakta telefon', host: 'relay.starkllm.com (telefondan bilgisayarınıza kadar şifreli)', when: 'Yalnızca evden uzakta kullanımına izin verdiğiniz telefonlar için', def: 'Kapalı' },
+      { what: 'Evden uzakta telefon, doğrudan', host: 'Eşleştirilmiş telefonun kendisi (telefondan bilgisayarınıza kadar şifreli)', when: 'Yalnızca evden uzakta kullanımına izin verdiğiniz telefonlar için, “Önce doğrudan bağlantıyı dene (daha hızlı; aktarıcı yedek olarak kalır)” açık olduğu sürece', def: 'Kapalı' },
+      { what: 'Telefonlar için yönlendirici bağlantı noktası', host: 'Yalnızca ev ağınızın yönlendiricisi (UPnP / NAT-PMP)', when: 'Yalnızca “Doğrudan bağlantılar için yönlendiricide bir bağlantı noktası aç (UPnP / NAT-PMP)” seçeneğini açtıktan sonra', def: 'Kapalı' },
     ],
     note: 'Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır: listede yer almazlar ve neye bağlandıkları onlara kalmıştır. Ollama’nın ve Windows’un, StarkLLM’in denetlemediği kendi güncelleme denetimleri vardır.',
   },
