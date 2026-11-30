@@ -17,7 +17,7 @@ export default {
     items: [
       { k: 'Local', title: 'Se ejecuta en su PC.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en ningún servidor, sin telemetría.' },
       { k: 'Con fuentes', title: 'Cada respuesta muestra su fuente.', text: 'Las respuestas sobre sus documentos indican el archivo y la página. Un clic abre la página con el pasaje resaltado, para que pueda comprobarlo antes de actuar.' },
-      { k: 'Pregunta primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso y están pensados para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
+      { k: 'Pensado para preguntar primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso y están pensados para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
     ],
   },
   bento: {
@@ -30,7 +30,7 @@ export default {
       { tag: 'Libros', title: 'Libros enteros', text: 'Los documentos grandes reciben resúmenes de capítulos en segundo plano, así que «¿Cómo termina?» obtiene respuesta, con las páginas.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Imágenes', title: 'Fotos, escaneos y capturas', text: 'El texto de fotos y escaneos se lee en su PC. Pegue una captura de pantalla y responde un modelo de visión en su PC.', shot: '07-image-question', size: 'w2' },
       { tag: 'Grabaciones', title: 'Reuniones como documentos', text: 'Las grabaciones se transcriben con marcas de tiempo en su PC. Después puede preguntar sobre ellas como sobre cualquier documento.', shot: '08-recording', size: 'w3' },
-      { tag: 'Tareas web', title: 'Tareas web que usted puede seguir', text: 'StarkLLM trabaja en sitios web en su propia ventana de navegador. Usted ve cada paso; los inicios de sesión y los pagos siguen siendo cosa suya.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Tareas web', title: 'Tareas web que usted puede seguir', text: 'StarkLLM trabaja en sitios web en su propia ventana de navegador. Usted ve cada paso, y está pensado para dejar en sus manos los inicios de sesión y los pagos.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Ayuda con código', text: 'En una carpeta de proyecto que usted elige: cada cambio se muestra primero, cada comando se ejecuta tras su sí, y se puede deshacer.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelos', title: 'Dos modelos, uno al lado del otro', text: 'Haga la misma pregunta a un segundo modelo local y quédese con la mejor respuesta.', shot: '11-compare-models', size: 'w3' },
     ],

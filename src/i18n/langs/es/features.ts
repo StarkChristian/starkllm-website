@@ -101,8 +101,8 @@ export default {
       lede: 'StarkLLM puede actuar en sitios web, no solo responder. Inicie una «Tarea web» en el chat, por ejemplo para encontrar el vuelo más barato de un día.',
       points: [
         { k: 'Su propia ventana de navegador', v: 'Inicie una «Tarea web» en el chat. StarkLLM abre una ventana de navegador aparte y usted ve cada paso. Desde la 2.6.0 tiene barra de direcciones y los controles de un navegador normal.' },
-        { k: 'Pensado para preguntar primero', v: 'StarkLLM está pensado para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener». Los sitios de bancos, de salud y de la administración solo se abren después de su sí; los sitios para adultos, nunca.' },
-        { k: 'Algunos pasos son siempre suyos', v: 'StarkLLM nunca hace inicios de sesión, pagos ni comprobaciones «¿es usted un robot?». Con «Tomar el control» trabaja usted mismo en la ventana y luego se la devuelve.' },
+        { k: 'Pensado para preguntar primero', v: 'StarkLLM está pensado para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener». También está pensado para preguntar antes de abrir sitios sensibles y para mantener cerrados los sitios para adultos.' },
+        { k: 'Algunos pasos son para usted', v: 'StarkLLM está pensado para dejar en sus manos los inicios de sesión, los pagos y las comprobaciones «¿es usted un robot?». Con «Tomar el control» trabaja usted mismo en la ventana y luego se la devuelve.' },
         { k: 'Otra vez mañana', v: 'Guarde la página en el espacio de trabajo, conserve la tarea para más tarde o repítala a diario o cada semana. Una tarea repetida solo mira, y una notificación le avisa cuando la respuesta ha cambiado.' },
       ],
       limits: 'Funciona mejor con un modelo local de 14B o más (por ejemplo qwen3:14b); los modelos pequeños de 7B se detienen de forma segura, pero completan pocas tareas. Las páginas de su red doméstica nunca se abren.',
@@ -139,9 +139,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Herramientas · MCP',
       h2: 'Herramientas que esperan su sí',
-      lede: 'El modelo puede pedir consultar algo. No se ejecuta nada hasta que usted lo confirma.',
+      lede: 'El modelo puede pedir consultar algo. Una herramienta se ejecuta después de que usted lo confirme, salvo que haya permitido una herramienta de lectura para la sesión.',
       points: [
-        { k: 'Cada llamada se detiene en una tarjeta', v: 'Cada llamada a una herramienta se detiene en una tarjeta del chat. Revise los argumentos, cámbielos, ejecute la llamada o cancélela.' },
+        { k: 'Cada llamada se detiene en una tarjeta', v: 'Una llamada a una herramienta se detiene en una tarjeta del chat. Revise los argumentos, cámbielos, ejecute la llamada o cancélela. Una herramienta de lectura se puede permitir sin preguntar hasta que se cierre StarkLLM; las herramientas que cambian, ejecutan, envían o borran algo preguntan cada vez.' },
         { k: 'Sus propios servidores de herramientas', v: 'Añada servidores MCP que se ejecutan en su PC en Ajustes › Herramientas locales. Cada herramienta está desactivada hasta que usted la activa.' },
         { k: 'Otros programas (desactivado por defecto)', v: 'Editores como VS Code, asistentes compatibles con MCP y sus propios scripts pueden buscar en sus documentos a través de un servidor MCP o de una API compatible con OpenAI: solo en este PC, solo con una clave que usted crea, y no pueden cambiar ni borrar nada.' },
       ],

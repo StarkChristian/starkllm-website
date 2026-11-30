@@ -74,7 +74,7 @@ function Install-StarkLLM {
     if ($Version) {
         $Version = $Version.Trim().TrimStart('v', 'V')
         if ($Version -notmatch '^\d+\.\d+\.\d+$') {
-            Fail (T "-Version must look like 2.6.1 (got '$Version')." "-Version muss wie 2.6.1 aussehen (angegeben: '$Version').")
+            Fail (T "-Version must look like 2.7.0 (got '$Version')." "-Version muss wie 2.7.0 aussehen (angegeben: '$Version').")
         }
         $api = "https://api.github.com/repos/$repo/releases/tags/v$Version"
     } else {

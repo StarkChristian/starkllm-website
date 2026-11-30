@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Yerel', title: 'Bilgisayarınızda çalışır.', text: 'Belgeler, sohbetler, arama dizini ve yapay zekâ modelleri kendi diskinizde ve kendi ekran kartınızda kalır. Bir sunucuda hesap yok, telemetri yok.' },
       { k: 'Kaynaklı', title: 'Her yanıt kaynağını gösterir.', text: 'Belgelerinizle ilgili yanıtlar dosyayı ve sayfayı belirtir. Tek tıklamayla sayfa, ilgili pasaj işaretlenmiş olarak açılır; böylece harekete geçmeden önce kontrol edebilirsiniz.' },
-      { k: 'Önce sorar', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
+      { k: 'Önce sormak için tasarlandı', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
     ],
   },
   bento: {
@@ -32,7 +32,7 @@ export default {
       { tag: 'Kitaplar', title: 'Bütün kitaplar', text: 'Büyük belgeler için arka planda bölüm özetleri yazılır; böylece “Sonu nasıl bitiyor?” sorusu da sayfalarıyla yanıt bulur.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Görseller', title: 'Fotoğraflar, taramalar ve ekran görüntüleri', text: 'Fotoğraflardaki ve taramalardaki metin bilgisayarınızda okunur. Bir ekran görüntüsü yapıştırın; bilgisayarınızdaki bir görme modeli yanıt verir.', shot: '07-image-question', size: 'w2' },
       { tag: 'Kayıtlar', title: 'Toplantılar belgeye dönüşür', text: 'Kayıtlar bilgisayarınızda zaman bilgileriyle yazıya dökülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorarsınız.', shot: '08-recording', size: 'w3' },
-      { tag: 'Web görevleri', title: 'İzleyebileceğiniz web görevleri', text: 'StarkLLM web sitelerinde kendi tarayıcı penceresinde çalışır. Her adımı görürsünüz; oturum açma ve ödemeler sizde kalır.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Web görevleri', title: 'İzleyebileceğiniz web görevleri', text: 'StarkLLM web sitelerinde kendi tarayıcı penceresinde çalışır. Her adımı görürsünüz; oturum açma ve ödemeleri size bırakmak için tasarlanmıştır.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Kod yardımı', text: 'Seçtiğiniz tek bir proje klasöründe: her değişiklik önce gösterilir, her komut onayınızdan sonra çalışır ve geri alınabilir.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modeller', title: 'Yan yana iki model', text: 'Aynı soruyu ikinci bir yerel modele sorun ve daha iyi yanıtı tutun.', shot: '11-compare-models', size: 'w3' },
     ],

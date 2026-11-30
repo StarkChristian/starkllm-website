@@ -104,8 +104,8 @@ export default {
       lede: 'StarkLLM web sitelerinde yalnızca yanıt vermekle kalmaz, iş de yapabilir. Sohbette bir “Web görevi” başlatın; örneğin belirli bir gündeki en ucuz uçuşu bulmak için.',
       points: [
         { k: 'Kendi tarayıcı penceresi', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz. 2.6.0’dan beri pencerede bir adres çubuğu ve normal bir tarayıcının denetimleri vardır.' },
-        { k: 'Önce sormak için tasarlandı', v: 'StarkLLM, önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Banka, sağlık ve resmî kurum siteleri yalnızca onayınızdan sonra açılır; yetişkin siteleri asla.' },
-        { k: 'Bazı adımlar her zaman sizindir', v: 'Oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını StarkLLM asla yapmaz. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
+        { k: 'Önce sormak için tasarlandı', v: 'StarkLLM, önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Ayrıca hassas siteleri açmadan önce sormak ve yetişkin sitelerini kapalı tutmak için tasarlanmıştır.' },
+        { k: 'Bazı adımlar size bırakılır', v: 'StarkLLM, oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını size bırakmak için tasarlanmıştır. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
         { k: 'Yarın yeniden', v: 'Sayfayı çalışma alanına kaydedin, görevi sonraya saklayın veya her gün ya da her hafta tekrarlayın. Tekrarlanan bir görev yalnızca bakar; yanıt değiştiğinde bir bildirim size haber verir.' },
       ],
       limits: '14B veya daha büyük bir yerel modelle (örneğin qwen3:14b) en iyi sonucu verir; küçük 7B modeller güvenli şekilde durur ama az sayıda görevi tamamlar. Ev ağınızdaki sayfalar asla açılmaz.',
@@ -142,9 +142,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Araçlar · MCP',
       h2: 'Onayınızı bekleyen araçlar',
-      lede: 'Model bir şeye bakmak isteyebilir. Siz onaylayana kadar hiçbir şey çalışmaz.',
+      lede: 'Model bir şeye bakmak isteyebilir. Bir araç siz onayladıktan sonra çalışır; bu oturum için bir okuma aracına izin verdiyseniz onay beklemez.',
       points: [
-        { k: 'Her çağrı bir kartta durur', v: 'Her araç çağrısı sohbette bir kartta durur. Bağımsız değişkenleri inceleyin, değiştirin, çağrıyı çalıştırın veya iptal edin.' },
+        { k: 'Her çağrı bir kartta durur', v: 'Bir araç çağrısı sohbette bir kartta durur. Bağımsız değişkenleri inceleyin, değiştirin, çağrıyı çalıştırın veya iptal edin. Bir okuma aracına StarkLLM kapatılana kadar sormadan izin verilebilir; bir şeyi değiştiren, çalıştıran, gönderen veya silen araçlar her seferinde sorar.' },
         { k: 'Kendi araç sunucularınız', v: 'Ayarlar › Yerel Araçlar bölümünde bilgisayarınızda çalışan MCP sunucuları ekleyin. Her araç siz açana kadar kapalıdır.' },
         { k: 'Diğer programlar (varsayılan olarak kapalı)', v: 'VS Code gibi düzenleyiciler, MCP destekli asistanlar ve kendi betikleriniz belgelerinizi bir MCP sunucusu veya OpenAI uyumlu bir API üzerinden arayabilir: yalnızca bu bilgisayarda, yalnızca sizin oluşturduğunuz bir anahtarla ve hiçbir şeyi değiştiremez veya silemezler.' },
       ],

@@ -3,8 +3,8 @@
 ## Version 2.7.0 — Arabic, Persian, Chinese and Japanese, a new look, and install from the terminal
 
 - **Four new app languages.** StarkLLM now speaks Arabic, Persian, Chinese and Japanese, with a full right-to-left layout for Arabic and Persian. Typing direction follows your words, and English names or numbers inside a right-to-left answer stay readable.
-- **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. A deadline that runs from the day you received the letter is computed from that day. Sender names in Arabic PDFs are read better; some Arabic words can still lose a letter.
-- **Solar Hijri dates** in the Persian interface, with the Gregorian date next to each deadline. Arabic stays Gregorian.
+- **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. In Chinese and Japanese letters, a deadline that runs from the day the letter counts as received is computed from that day, when the letter states that date. Sender names in Arabic PDFs are read better; some Arabic words can still lose a letter.
+- **Solar Hijri dates** in the Persian interface; the Gregorian date of each deadline is shown too, next to it in the inbox and the deadline list, elsewhere as a tooltip. Arabic stays Gregorian.
 - **Scam warnings when you ask about them.** When you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.
 - **New logo and colours.** A violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.
 - **Install from the terminal** on Windows (`install.ps1`) with a checked SHA-256, and a prepared script for macOS. `SHA256SUMS` is attached to this release.

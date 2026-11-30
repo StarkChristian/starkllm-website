@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "published": "2026-11-25",
+  "version": "2.7.0",
+  "published": "2026-11-30",
   "setup": {
-    "name": "StarkLLM-v2.6.0-Setup.exe",
-    "url": "https://github.com/StarkChristian/StarkLLM/releases/download/v2.6.0/StarkLLM-v2.6.0-Setup.exe",
-    "size": 601306680,
-    "sha256": "889e1d3cce6f4003adaaec4069331c6bb534114439080de73d470f8728c055b4"
+    "name": "StarkLLM-v2.7.0-Setup.exe",
+    "url": "https://github.com/StarkChristian/StarkLLM/releases/download/v2.7.0/StarkLLM-v2.7.0-Setup.exe",
+    "size": 641187856,
+    "sha256": "f82867bf8a6b8669660c19b34ad78761e4259b59435c425ea3772ebd2cfb1020"
   },
   "portable": null
 }

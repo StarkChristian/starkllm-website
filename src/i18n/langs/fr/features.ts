@@ -103,8 +103,8 @@ export default {
       lede: 'StarkLLM peut agir sur des sites web, pas seulement répondre. Lancez une « Tâche web » dans la conversation, par exemple pour trouver le vol le moins cher un jour donné.',
       points: [
         { k: 'Sa propre fenêtre de navigateur', v: 'Lancez une « Tâche web » dans la conversation. StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape. Depuis la 2.6.0, elle a une barre d’adresse et les commandes d’un navigateur normal.' },
-        { k: 'Conçu pour demander d’abord', v: 'StarkLLM est conçu pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ». Les sites de banques, de santé et d’administrations ne s’ouvrent qu’après votre oui ; les sites pour adultes, jamais.' },
-        { k: 'Certaines étapes restent les vôtres', v: 'StarkLLM ne fait jamais les connexions, les paiements ni les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
+        { k: 'Conçu pour demander d’abord', v: 'StarkLLM est conçu pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ». Il est aussi conçu pour demander avant d’ouvrir des sites sensibles et pour garder fermés les sites pour adultes.' },
+        { k: 'Certaines étapes vous reviennent', v: 'StarkLLM est conçu pour vous laisser les connexions, les paiements et les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
         { k: 'Encore demain', v: 'Enregistrez la page dans l’espace de travail, gardez la tâche pour plus tard ou répétez-la chaque jour ou chaque semaine. Une tâche répétée ne fait que regarder, et une notification vous prévient quand la réponse a changé.' },
       ],
       limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus (par exemple qwen3:14b) ; les petits modèles 7B s’arrêtent sans risque, mais terminent peu de tâches. Les pages de votre réseau domestique ne sont jamais ouvertes.',
@@ -141,9 +141,9 @@ export default {
     {
       id: 'tools', icon: 'plug', tag: 'Outils · MCP',
       h2: 'Des outils qui attendent votre oui',
-      lede: 'Le modèle peut demander à consulter quelque chose. Rien ne s’exécute tant que vous ne l’avez pas confirmé.',
+      lede: 'Le modèle peut demander à consulter quelque chose. Un outil s’exécute après votre confirmation, sauf si vous avez autorisé un outil de lecture pour la session.',
       points: [
-        { k: 'Chaque appel s’arrête sur une carte', v: 'Chaque appel d’outil s’arrête sur une carte dans la conversation. Vérifiez les arguments, modifiez-les, exécutez l’appel ou annulez-le.' },
+        { k: 'Chaque appel s’arrête sur une carte', v: 'Un appel d’outil s’arrête sur une carte dans la conversation. Vérifiez les arguments, modifiez-les, exécutez l’appel ou annulez-le. Un outil de lecture peut être autorisé sans demander jusqu’à la fermeture de StarkLLM ; les outils qui modifient, exécutent, envoient ou suppriment quelque chose demandent à chaque fois.' },
         { k: 'Vos propres serveurs d’outils', v: 'Dans Paramètres › Outils locaux, ajoutez des serveurs MCP qui tournent sur votre PC. Chaque outil reste désactivé jusqu’à ce que vous l’activiez.' },
         { k: 'D’autres programmes (désactivé par défaut)', v: 'Des éditeurs comme VS Code, des assistants compatibles MCP et vos propres scripts peuvent chercher dans vos documents via un serveur MCP ou une API compatible OpenAI : uniquement sur ce PC, uniquement avec une clé que vous créez, et sans pouvoir rien modifier ni supprimer.' },
       ],

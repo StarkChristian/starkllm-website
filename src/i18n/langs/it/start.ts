@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Locale', title: 'Gira sul Suo PC.', text: 'Documenti, chat, indice di ricerca e modelli di IA restano sul Suo disco e sulla Sua scheda grafica. Nessun account su un server, nessuna telemetria.' },
       { k: 'Con le fonti', title: 'Ogni risposta mostra la sua fonte.', text: 'Le risposte sui Suoi documenti indicano il file e la pagina. Con un clic si apre la pagina con il passaggio evidenziato, così può controllare prima di agire.' },
-      { k: 'Chiede prima', title: 'Fatto per chiedere prima di agire.', text: 'Le attività web e il Terminale mostrano ogni passaggio e sono fatti per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma».' },
+      { k: 'Fatto per chiedere prima', title: 'Fatto per chiedere prima di agire.', text: 'Le attività web e il Terminale mostrano ogni passaggio e sono fatti per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma».' },
     ],
   },
   bento: {
@@ -32,7 +32,7 @@ export default {
       { tag: 'Libri', title: 'Libri interi', text: 'I documenti lunghi ricevono in background i riassunti dei capitoli, così anche «Come finisce?» ha una risposta, con le pagine.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Immagini', title: 'Foto, scansioni e screenshot', text: 'Il testo di foto e scansioni viene letto sul Suo PC. Incolli uno screenshot e risponde un modello visivo sul Suo PC.', shot: '07-image-question', size: 'w2' },
       { tag: 'Registrazioni', title: 'Riunioni come documenti', text: 'Le registrazioni vengono trascritte con i tempi sul Suo PC. Poi può fare domande su di esse come su qualsiasi documento.', shot: '08-recording', size: 'w3' },
-      { tag: 'Attività web', title: 'Attività web che può seguire', text: 'StarkLLM lavora sui siti web in una propria finestra del browser. Lei vede ogni passaggio; accessi e pagamenti restano a Lei.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Attività web', title: 'Attività web che può seguire', text: 'StarkLLM lavora sui siti web in una propria finestra del browser. Lei vede ogni passaggio, ed è fatto per lasciare a Lei accessi e pagamenti.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminale', title: 'Aiuto con il codice', text: 'In una cartella di progetto scelta da Lei: ogni modifica mostrata prima, ogni comando solo dopo il Suo sì, e un pulsante per annullare.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelli', title: 'Due modelli, fianco a fianco', text: 'Ponga la stessa domanda a un secondo modello locale e tenga la risposta migliore.', shot: '11-compare-models', size: 'w3' },
     ],
