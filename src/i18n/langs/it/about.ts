@@ -14,7 +14,7 @@ export default {
   what: {
     h2: 'Che cos’è StarkLLM',
     p: [
-      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo PC, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, chiedendo prima di ogni passaggio importante.',
+      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo PC, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, ed è fatto per chiedere prima dei passaggi importanti.',
       'Ogni funzione principale gira sul Suo computer: i documenti, l’indice di ricerca e i modelli di IA. Nulla lascia il Suo PC, a meno che Lei non attivi una funzione online facoltativa, e Impostazioni › Privacy e rete elenca ogni connessione.',
     ],
   },

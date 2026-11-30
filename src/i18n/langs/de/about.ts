@@ -11,7 +11,7 @@ export default {
   what: {
     h2: 'Was StarkLLM ist',
     p: [
-      'StarkLLM ist ein privater, Local-first-KI-Assistent für Windows. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen PC, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, mit einer Rückfrage vor jedem wichtigen Schritt.',
+      'StarkLLM ist ein privater, Local-first-KI-Assistent für Windows. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen PC, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, und ist so gebaut, dass er vor wichtigen Schritten fragt.',
       'Alle Kernabläufe laufen auf Ihrem Rechner: die Dokumente, der Suchindex und die KI-Modelle. Nichts verlässt Ihren PC, solange Sie keine optionale Online-Funktion einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
     ],
   },

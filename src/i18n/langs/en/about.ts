@@ -14,7 +14,7 @@ export default {
   what: {
     h2: 'What StarkLLM is',
     p: [
-      'StarkLLM is a private, local-first AI assistant for Windows. It reads your letters and documents on your own PC, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, asking before every step that matters.',
+      'StarkLLM is a private, local-first AI assistant for Windows. It reads your letters and documents on your own PC, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, and it is built to ask before important steps.',
       'Every core workflow runs on your machine: the documents, the search index and the AI models. Nothing leaves your PC unless you turn on an optional online feature, and Settings › Privacy & network lists every connection.',
     ],
   },

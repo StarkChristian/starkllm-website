@@ -13,7 +13,7 @@ export default {
   what: {
     h2: 'StarkLLM nedir',
     p: [
-      'StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli her adımdan önce size sorarak.',
+      'StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli adımlardan önce size sormak için tasarlanmıştır.',
       'Tüm temel işlevler kendi makinenizde çalışır: belgeler, arama dizini ve yapay zekâ modelleri. İsteğe bağlı bir çevrimiçi özelliği açmadıkça hiçbir şey bilgisayarınızdan çıkmaz ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
     ],
   },
