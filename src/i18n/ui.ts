@@ -5,17 +5,24 @@ export const SITE = 'https://www.starkllm.com';
 
 /** `name` is written in the language itself (shown in the switcher), `locale` is for Open Graph, `dir: 'rtl'` marks right-to-left scripts,
  *  `tag` (if set) is the BCP 47 tag for <html lang> and hreflang when it differs from the URL code (Simplified Chinese: /zh/, zh-Hans). */
+// The order here is the order of the language switcher (and of hreflang tags and the sitemap). Owner's decision of 2 Dec 2026:
+// by the total number of speakers, first and second language together, largest first. Millions of speakers from Ethnologue 2026,
+// "What are the top 200 most spoken languages?" (ethnologue.com/insights/ethnologue200), as tabled in Wikipedia, "List of languages
+// by total number of speakers" (read 2 Dec 2026): English 1,493; Mandarin Chinese 1,183; Spanish 561; Modern Standard Arabic 335;
+// French 334; Standard German 133; Japanese 126; Turkish 94; Iranian Persian 82; Italian 66. Arabic is Modern Standard Arabic, the
+// Arabic the site is written in: that list has no entry for the macrolanguage and counts each spoken variety on its own.
+// The app uses the same order (frontend/src/i18n/locales.js of the app repo).
 const allLanguages = {
   en: { name: 'English', locale: 'en_US' },
-  de: { name: 'Deutsch', locale: 'de_DE' },
-  es: { name: 'Español', locale: 'es_ES' },
-  fr: { name: 'Français', locale: 'fr_FR' },
-  it: { name: 'Italiano', locale: 'it_IT' },
-  tr: { name: 'Türkçe', locale: 'tr_TR' },
   zh: { name: '简体中文', locale: 'zh_CN', tag: 'zh-Hans' },
-  ja: { name: '日本語', locale: 'ja_JP' },
+  es: { name: 'Español', locale: 'es_ES' },
   ar: { name: 'العربية', locale: 'ar_AR', dir: 'rtl' },
+  fr: { name: 'Français', locale: 'fr_FR' },
+  de: { name: 'Deutsch', locale: 'de_DE' },
+  ja: { name: '日本語', locale: 'ja_JP' },
+  tr: { name: 'Türkçe', locale: 'tr_TR' },
   fa: { name: 'فارسی', locale: 'fa_IR', dir: 'rtl' },
+  it: { name: 'Italiano', locale: 'it_IT' },
 } as const;
 export type Lang = keyof typeof allLanguages;
 /** SITE_LANGS=en,de,es builds only those languages (used while one language is being translated). Default: all. */
