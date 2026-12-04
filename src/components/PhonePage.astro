@@ -14,6 +14,8 @@ const c = phone[lang];
 const ph = (rel250[lang] ?? rel250.en)!.product.phone;
 // No Android screenshot yet: the hero is text only (the PC's phone settings follow in the pairing section).
 const phoneShot = hasShot(c.shots.phone, lang);
+// The picture of the PC's phone settings ('12-settings-phone', file name 12-phone): without it the pairing steps use the full width.
+const pcShot = hasShot(c.shots.pc, lang) || hasShot('12-phone', lang);
 const icons = ['key', 'home', 'relay', 'eyeoff', 'offline', 'lock'];
 ---
 <div class="wrap">
@@ -37,13 +39,13 @@ const icons = ['key', 'home', 'relay', 'eyeoff', 'offline', 'lock'];
 </section>
 
 <section class="section" aria-labelledby="pair-h">
-  <div class="wrap split" style="align-items:start">
+  <div class:list={['wrap', pcShot && 'split']} style="align-items:start">
     <div class="stack" style="--flow:var(--space-m)">
       <h2 id="pair-h" style="font-size:var(--step-3)">{c.pair.h2}</h2>
       <ol class="steps">{c.pair.steps.map((s) => <li><b>{s.t}</b><span>{s.v}</span></li>)}</ol>
       <p class="small muted">{c.pair.note}</p>
     </div>
-    <div class="reveal"><AppShot name={c.shots.pc} lang={lang} frame="window" /></div>
+    {pcShot && <div class="reveal"><AppShot name={c.shots.pc} lang={lang} frame="window" /></div>}
   </div>
 </section>
 

@@ -19,6 +19,7 @@ export default {
     'phone-01-chat': 'L’application StarkLLM pour Android : une réponse du PC avec ses sources',
   },
   videos: {
+    'v0-coming-soon': { title: 'Nouvelle vidéo bientôt disponible', caption: '' },
     'v1-letter-answer': { title: 'Un courrier, une question, une réponse avec sa source', caption: 'Un courrier est ajouté. La réponse indique le montant et la date, et un clic sur la source ouvre la page.' },
     'v2-web-task': { title: 'Une tâche web', caption: 'StarkLLM ouvre un site dans sa propre fenêtre de navigateur, le parcourt et répond avec le lien.' },
     'v3-terminal': { title: 'Terminal : de l’aide pour le code', caption: 'Une modification est d’abord affichée, s’exécute après un oui, et « Annuler les modifications des fichiers » la défait.' },

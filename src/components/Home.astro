@@ -5,6 +5,8 @@ import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
 import AppVideo from './AppVideo.astro';
 import PhoneFrame from './PhoneFrame.astro';
+import fs from 'node:fs';
+import path from 'node:path';
 import PrivacyDiagram from './PrivacyDiagram.astro';
 import TrustBar from './TrustBar.astro';
 import Faq from './Faq.astro';
@@ -22,7 +24,11 @@ const cm = common[lang];
 const L = (p: string) => localePath(lang, p);
 const [maj, min] = V.split('.').map(Number);
 const has270 = maj > 2 || (maj === 2 && min >= 7); // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
-const tour = ['v4-inbox', 'v2-web-task', 'v3-terminal', 'v5-privacy'] as const;
+// The tour shows clips only: a clip that does not exist (in this language or in English) is left out, and without any
+// clip the section and the "Watch it work" button are left out too (the clips are being recorded again with the current app).
+const clipDir = path.join(process.cwd(), 'public', 'media', 'video');
+const hasClip = (name: string) => [lang, 'en'].some((l) => ['webm', 'mp4'].some((e) => fs.existsSync(path.join(clipDir, `${l}-${name}.${e}`))));
+const tour = (['v4-inbox', 'v2-web-task', 'v3-terminal', 'v5-privacy'] as const).filter(hasClip);
 const vids = m.videos as Record<string, { title: string; caption: string }>;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 ---
@@ -34,7 +40,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
       <p class="lede">{c.hero.lede}</p>
       <div class="btn-row">
         <a class="btn primary" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
-        <a class="btn" href="#tour"><Icon name="play" size={16} />{c.hero.cta2}</a>
+        {tour.length > 0 && <a class="btn" href="#tour"><Icon name="play" size={16} />{c.hero.cta2}</a>}
       </div>
       <p class="hero-meta">{fill(c.hero.meta, { v: V, mb: SIZE_MB })}</p>
       <div class="lucy-say lucy-hero">
@@ -49,8 +55,9 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
       </div>
     </div>
     <figure class="hero-media shot">
-      <AppVideo name="v1-letter-answer" lang={lang} frame="window" />
-      <figcaption class="media-cap">{vids['v1-letter-answer'].caption} {cm.media.demo}</figcaption>
+      {/* Until the clips are recorded again with the current app: a short "new video coming soon" loop (tools/coming-soon/make.sh). */}
+      <AppVideo name="v0-coming-soon" lang={lang} frame="window" />
+      <figcaption class="media-cap">{vids['v0-coming-soon'].title}</figcaption>
     </figure>
   </div>
 </section>
@@ -89,6 +96,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
   </div>
 </section>
 
+{tour.length > 0 && (
 <section class="section" id="tour" aria-labelledby="tour-h">
   <div class="wrap">
     <div class="sec-head"><h2 id="tour-h">{c.tour.h2}</h2><p class="lede">{c.tour.lede}</p></div>
@@ -102,6 +110,7 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
     </div>
   </div>
 </section>
+)}
 
 <section class="section alt" aria-labelledby="priv-h">
   <div class="wrap">
