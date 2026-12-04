@@ -24,6 +24,7 @@ export default {
     tech: 'Nasıl çalışır',
     contact: 'İletişim',
     github: 'GitHub’daki kaynak kodu',
+    reddit: 'Reddit’te topluluk',
     codeSigning: 'Kod imzalama politikası',
     privacyEn: 'Gizlilik politikası (İngilizce çeviri)',
     disclaimer: 'Olduğu gibi, hiçbir garanti veya sorumluluk üstlenilmeden sunulur. Yanıtlar yerel yapay zekâ modellerinden gelir ve yanlış olabilir: önemli olan her şeyde kaynağı kontrol edin.',

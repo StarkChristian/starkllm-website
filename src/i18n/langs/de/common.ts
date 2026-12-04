@@ -22,6 +22,7 @@ export default {
     tech: 'So funktioniert es',
     contact: 'Kontakt',
     github: 'Quellcode auf GitHub',
+    reddit: 'Community auf Reddit',
     codeSigning: 'Code-Signatur (Richtlinie, Englisch)',
     privacyEn: 'Privacy policy (englische Übersetzung)',
     disclaimer: 'Bereitgestellt „wie besehen“, ohne Gewährleistung oder Haftung. Antworten stammen von lokalen KI-Modellen und können falsch sein: Prüfen Sie bei Wichtigem die Quelle.',
