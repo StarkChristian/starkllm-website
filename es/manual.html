@@ -11,7 +11,7 @@
                 <li><a href="#software">5. Software necesario</a></li>
                 <li><a href="#models">6. Modelos recomendados</a></li>
                 <li><a href="#installation">7. Resumen de la instalación</a></li>
-                <li><a href="#first-launch">8. Cómo abrir StarkLLM (v2.7.0 Native Desktop)</a></li>
+                <li><a href="#first-launch">8. Cómo abrir StarkLLM (v2.7.2 Native Desktop)</a></li>
                 <li><a href="#first-week">9. Plan de uso para la primera semana</a></li>
                 <li><a href="#workspaces">10. Crear un espacio de trabajo</a></li>
                 <li><a href="#documents">11. Subir documentos y buenas prácticas</a></li>
@@ -178,7 +178,7 @@
                 <h2>7. Resumen de la instalación</h2>
                 <p>La instalación consta de tres pasos; no hay que preparar nada de antemano:</p>
                 <ol>
-                    <li>Instale <code>StarkLLM-v2.7.0-Setup.exe</code> (recomendado). El motor forma parte del instalador; no hacen falta Docker Desktop ni WSL2.</li>
+                    <li>Instale <code>StarkLLM-v2.7.2-Setup.exe</code> (recomendado). El motor forma parte del instalador; no hacen falta Docker Desktop ni WSL2.</li>
                     <li>Abra StarkLLM. Si falta Ollama, elija «Instalar Ollama por mí», o instálelo usted mismo desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>En su primer arranque, la aplicación descarga los modelos de IA (unos 5 GB), muestra el progreso y después muestra StarkLLM en su propia ventana. Opcional: descargue usted mismo los modelos por defecto en un terminal:
                         <div class="code-block">
@@ -192,8 +192,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. Cómo abrir StarkLLM (v2.7.0 Native Desktop)</h2>
-                <p>StarkLLM v2.7.0 se ejecuta como una ventana de aplicación de escritorio independiente (similar a Cursor y Claude Desktop). Elija la forma de abrirlo que prefiera. Desde la 2.0.13 ya no hay versión Portable; use el instalador:</p>
+                <h2>8. Cómo abrir StarkLLM (v2.7.2 Native Desktop)</h2>
+                <p>StarkLLM v2.7.2 se ejecuta como una ventana de aplicación de escritorio independiente (similar a Cursor y Claude Desktop). Elija la forma de abrirlo que prefiera. Desde la 2.0.13 ya no hay versión Portable; use el instalador:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>Nota sobre el primer arranque:</strong> En su primer arranque, la aplicación de escritorio inicia su motor integrado y Ollama
@@ -203,12 +203,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Compruebe la firma del instalador</h4>
-                    <p>Desde la v2.1.2, el instalador, StarkLLM.exe y el desinstalador están firmados por «Open Source Developer Christian Stark» (certificado de Certum con sello de tiempo), para que Windows pueda verificar el editor. Para comprobarlo: clic derecho en <code>StarkLLM-v2.7.0-Setup.exe</code>, <strong>Propiedades</strong> (Properties), pestaña <strong>Firmas digitales</strong> (Digital Signatures). El firmante debe ser «Open Source Developer Christian Stark» y en <strong>Detalles</strong> (Details) Windows debe indicar que la firma es correcta (This digital signature is OK). Compare también la suma de comprobación SHA-256 con la de la <a href="/es/download">página de descarga</a>.</p>
+                    <p>Desde la v2.1.2, el instalador, StarkLLM.exe y el desinstalador están firmados por «Open Source Developer Christian Stark» (certificado de Certum con sello de tiempo), para que Windows pueda verificar el editor. Para comprobarlo: clic derecho en <code>StarkLLM-v2.7.2-Setup.exe</code>, <strong>Propiedades</strong> (Properties), pestaña <strong>Firmas digitales</strong> (Digital Signatures). El firmante debe ser «Open Source Developer Christian Stark» y en <strong>Detalles</strong> (Details) Windows debe indicar que la firma es correcta (This digital signature is OK). Compare también la suma de comprobación SHA-256 con la de la <a href="/es/download">página de descarga</a>.</p>
                     <p>Si SmartScreen o Smart App Control siguen avisando, continúe solo si el nombre y la suma de comprobación coinciden (en SmartScreen: <strong>Más información</strong> (More info) &rarr; <strong>Ejecutar de todas formas</strong> (Run anyway)). Si no, no ejecute el archivo: descárguelo de nuevo y escríbanos a <a href="mailto:info@starkllm.com">info@starkllm.com</a>. No desactive nunca Smart App Control, SmartScreen ni otros ajustes de seguridad para instalar StarkLLM.</p>
                 </div>
 
                 <h3>Opción 1 &mdash; Instalador de escritorio para Windows (recomendada)</h3>
-                <p>Ejecute <code>StarkLLM-v2.7.0-Setup.exe</code> para instalar la aplicación nativa de Windows. Crea accesos directos en el escritorio y en el menú Inicio. Cuando usted la abre, inicia su motor integrado y Ollama, descarga los modelos que falten y después muestra StarkLLM en su propia ventana. Los datos se guardan en <code>%APPDATA%\StarkLLM\data</code> y la carpeta de la base de conocimiento es <code>Documents\StarkLLM Knowledge Base</code>. Cuando usted sale de StarkLLM, el motor también se detiene.</p>
+                <p>Ejecute <code>StarkLLM-v2.7.2-Setup.exe</code> para instalar la aplicación nativa de Windows. Crea accesos directos en el escritorio y en el menú Inicio. Cuando usted la abre, inicia su motor integrado y Ollama, descarga los modelos que falten y después muestra StarkLLM en su propia ventana. Los datos se guardan en <code>%APPDATA%\StarkLLM\data</code> y la carpeta de la base de conocimiento es <code>Documents\StarkLLM Knowledge Base</code>. Cuando usted sale de StarkLLM, el motor también se detiene.</p>
 
                 <h3>Opción 2 &mdash; Desde el código fuente con Docker Compose (desarrolladores)</h3>
                 <p>Para entornos de desarrollo, sin interfaz gráfica o de servidor, inicie el motor desde el código fuente de GitHub en contenedores (necesita Docker):</p>
@@ -273,9 +273,6 @@
                     <h4>Encontrado con reglas, no adivinado</h4>
                     <p>Los remitentes, las fechas, los importes y las cuentas bancarias se encuentran con reglas fijas sobre el texto en este PC, así que cada uno consta en la carta. Las reglas conocen las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés; una carta en otro idioma se archiva sin datos extraídos. Revise la carta antes de actuar. StarkLLM explica qué dice una carta y dónde; no da asesoramiento jurídico.</p>
                 </div>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-dashboard.webp?v=10" alt="Página de inicio de StarkLLM con los próximos plazos y fechas de pago encontrados en cartas, y los documentos más recientes (interfaz en inglés)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="warnings">
@@ -288,9 +285,6 @@
                     <li>procede de un remitente que de repente menciona otra cuenta bancaria.</li>
                 </ul>
                 <p>No pague, no haga clic en enlaces ni envíe códigos; consúltelo con la organización usando datos de contacto que ya conozca. Estas comprobaciones ayudan, pero no son una garantía: una carta sin aviso aún puede ser falsa.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-warning.webp?v=10" alt="Un aviso rojo sobre la respuesta: la carta pide un pago con tarjetas regalo y un enlace, señales típicas de una estafa (interfaz en inglés)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="chat">
@@ -312,9 +306,6 @@
                     conocimiento actúa como una biblioteca de consulta global en la que puede buscar desde cualquier sesión de chat. El sistema revisa
                     la carpeta vinculada cada 30 segundos y vuelve a indexar automáticamente los archivos nuevos o modificados.
                     Los archivos de origen de su equipo nunca se borran ni se modifican.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-kb.webp?v=10" alt="Base de conocimiento de StarkLLM: carpetas de este PC que se leen y se mantienen disponibles para la búsqueda, con los archivos indexados (interfaz en inglés)" class="showcase-img zoomable-img">
-                </div>
 
                 <h3>Cómo añadir una carpeta a la base de conocimiento</h3>
                 <p>En la aplicación, abra <strong>Base de conocimiento</strong> en la barra lateral. Ponga los documentos en su carpeta de la base de conocimiento (la ruta aparece en <em>Su carpeta de la base de conocimiento</em>; <strong>Copiar ruta</strong> la copia) o haga clic en <strong>Añadir carpeta</strong> para añadir otra carpeta de este PC. StarkLLM lee por sí solo los archivos nuevos y modificados; <strong>Sincronizar ahora</strong> lo hace al momento. No necesita un terminal para esto.</p>
@@ -419,9 +410,6 @@
                     <li><strong>Dos vías de acceso:</strong> un servidor MCP y una API compatible con OpenAI (<code>/v1</code>). Si ya usaba antes la API <code>/v1</code>, ahora necesita una clave.</li>
                     <li><strong>Piénselo antes de conectar:</strong> lo que lee un programa sale de StarkLLM. Un asistente en la nube envía a su empresa los pasajes que lee. Conecte solo programas de confianza.</li>
                 </ul>
-                <div class="showcase-frame" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-otherapps.webp?v=10" alt="Ajustes de StarkLLM, Otras aplicaciones: desactivado por defecto, claves, servidor MCP y direcciones de la API compatible con OpenAI (interfaz en inglés)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="themes">

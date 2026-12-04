@@ -11,7 +11,7 @@
                 <li><a href="#software">5. Gerekli yazılım</a></li>
                 <li><a href="#models">6. Önerilen modeller</a></li>
                 <li><a href="#installation">7. Kuruluma genel bakış</a></li>
-                <li><a href="#first-launch">8. StarkLLM’i başlatma (v2.7.0 yerel masaüstü)</a></li>
+                <li><a href="#first-launch">8. StarkLLM’i başlatma (v2.7.2 yerel masaüstü)</a></li>
                 <li><a href="#first-week">9. İlk hafta kullanım yolu</a></li>
                 <li><a href="#workspaces">10. Çalışma alanı oluşturma</a></li>
                 <li><a href="#documents">11. Belge yükleme ve en iyi uygulamalar</a></li>
@@ -176,7 +176,7 @@
                 <h2>7. Kuruluma genel bakış</h2>
                 <p>Kurulum üç adımdan oluşur; önceden hiçbir şey hazırlamanız gerekmez:</p>
                 <ol>
-                    <li><code>StarkLLM-v2.7.0-Setup.exe</code> dosyasını kurun (önerilir). Motor yükleyicinin bir parçasıdır; Docker Desktop ve WSL2 gerekmez.</li>
+                    <li><code>StarkLLM-v2.7.2-Setup.exe</code> dosyasını kurun (önerilir). Motor yükleyicinin bir parçasıdır; Docker Desktop ve WSL2 gerekmez.</li>
                     <li>StarkLLM’i başlatın. Ollama eksikse “Ollama’yı benim için kur” seçeneğini seçin ya da onu <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a> adresinden kendiniz kurun.</li>
                     <li>Uygulama ilk başlatmada yapay zekâ modellerini (yaklaşık 5 GB) indirir, ilerlemeyi gösterir ve ardından StarkLLM’i kendi penceresinde gösterir. İsteğe bağlı: Varsayılan modelleri bir terminalde kendiniz çekin:
                         <div class="code-block">
@@ -190,8 +190,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. StarkLLM’i başlatma (v2.7.0 yerel masaüstü)</h2>
-                <p>StarkLLM v2.7.0, bağımsız, kendi başına bir masaüstü uygulama penceresi olarak çalışır (Cursor ve Claude Desktop’a benzer). Tercih ettiğiniz başlatma seçeneğini seçin. 2.0.13’ten beri taşınabilir sürüm yoktur; lütfen yükleyiciyi kullanın:</p>
+                <h2>8. StarkLLM’i başlatma (v2.7.2 yerel masaüstü)</h2>
+                <p>StarkLLM v2.7.2, bağımsız, kendi başına bir masaüstü uygulama penceresi olarak çalışır (Cursor ve Claude Desktop’a benzer). Tercih ettiğiniz başlatma seçeneğini seçin. 2.0.13’ten beri taşınabilir sürüm yoktur; lütfen yükleyiciyi kullanın:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>İlk başlatma notu:</strong> Masaüstü uygulaması ilk başlatmada yerleşik motorunu ve Ollama’yı başlatır
@@ -201,12 +201,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Yükleyicinin imzasını kontrol edin</h4>
-                    <p>v2.1.2’den itibaren yükleyici, StarkLLM.exe ve kaldırma programı “Open Source Developer Christian Stark” tarafından imzalanmıştır (zaman damgalı Certum sertifikası); böylece Windows yayımcıyı doğrulayabilir. Kontrol etmek için <code>StarkLLM-v2.7.0-Setup.exe</code> dosyasına sağ tıklayın, <strong>Özellikler</strong>’i (Properties) seçin ve <strong>Dijital İmzalar</strong> (Digital Signatures) sekmesini açın. İmzalayan “Open Source Developer Christian Stark” olmalı ve <strong>Ayrıntılar</strong>’da (Details) Windows imzanın geçerli olduğunu bildirmelidir (“This digital signature is OK”). Ayrıca SHA-256 sağlama toplamını <a href="/tr/download">indirme sayfasındakiyle</a> karşılaştırın.</p>
+                    <p>v2.1.2’den itibaren yükleyici, StarkLLM.exe ve kaldırma programı “Open Source Developer Christian Stark” tarafından imzalanmıştır (zaman damgalı Certum sertifikası); böylece Windows yayımcıyı doğrulayabilir. Kontrol etmek için <code>StarkLLM-v2.7.2-Setup.exe</code> dosyasına sağ tıklayın, <strong>Özellikler</strong>’i (Properties) seçin ve <strong>Dijital İmzalar</strong> (Digital Signatures) sekmesini açın. İmzalayan “Open Source Developer Christian Stark” olmalı ve <strong>Ayrıntılar</strong>’da (Details) Windows imzanın geçerli olduğunu bildirmelidir (“This digital signature is OK”). Ayrıca SHA-256 sağlama toplamını <a href="/tr/download">indirme sayfasındakiyle</a> karşılaştırın.</p>
                     <p>SmartScreen veya Smart App Control yine de uyarırsa yalnızca ad ve sağlama toplamı eşleşiyorsa devam edin (SmartScreen’de: <strong>Daha fazla bilgi</strong> (More info) &rarr; <strong>Yine de çalıştır</strong> (Run anyway)). Eşleşmiyorsa dosyayı çalıştırmayın: Yeniden indirin ve <a href="mailto:info@starkllm.com">info@starkllm.com</a> adresinden bize yazın. StarkLLM’i yüklemek için Smart App Control’ü, SmartScreen’i veya diğer güvenlik ayarlarını asla kapatmayın.</p>
                 </div>
 
                 <h3>Seçenek 1 &mdash; Windows masaüstü yükleyicisi (önerilir)</h3>
-                <p>Yerel Windows uygulamasını kurmak için <code>StarkLLM-v2.7.0-Setup.exe</code> dosyasını çalıştırın. Masaüstü ve başlat menüsü kısayolları oluşturur. Başlattığınızda yerleşik motorunu ve Ollama’yı başlatır, eksik modelleri indirir ve ardından StarkLLM’i kendi penceresinde gösterir. Veriler <code>%APPDATA%\StarkLLM\data</code> içinde saklanır; Bilgi Tabanı klasörü <code>Documents\StarkLLM Knowledge Base</code> klasörüdür. StarkLLM’den çıktığınızda motor da durur.</p>
+                <p>Yerel Windows uygulamasını kurmak için <code>StarkLLM-v2.7.2-Setup.exe</code> dosyasını çalıştırın. Masaüstü ve başlat menüsü kısayolları oluşturur. Başlattığınızda yerleşik motorunu ve Ollama’yı başlatır, eksik modelleri indirir ve ardından StarkLLM’i kendi penceresinde gösterir. Veriler <code>%APPDATA%\StarkLLM\data</code> içinde saklanır; Bilgi Tabanı klasörü <code>Documents\StarkLLM Knowledge Base</code> klasörüdür. StarkLLM’den çıktığınızda motor da durur.</p>
 
                 <h3>Seçenek 2 &mdash; Kaynaktan Docker Compose ile (geliştiriciler)</h3>
                 <p>Geliştirme, başsız (headless) veya sunucu ortamları için motoru GitHub’daki kaynak koddan kapsayıcılarda başlatın (Docker gerekir):</p>
@@ -271,9 +271,6 @@
                     <h4>Tahmin edilmez, kurallarla bulunur</h4>
                     <p>Göndericiler, tarihler, tutarlar ve banka hesapları, bu bilgisayardaki metin üzerinde sabit kurallarla bulunur; bu yüzden her biri mektupta yer alır. Kurallar İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektupları tanır; başka dildeki bir mektup bilgi çıkarılmadan dosyalanır. Harekete geçmeden önce mektubu kontrol edin. StarkLLM bir mektubun ne dediğini ve nerede dediğini açıklar; hukuki tavsiye vermez.</p>
                 </div>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-dashboard.webp?v=10" alt="StarkLLM ana sayfası: mektuplarda bulunan yaklaşan son tarihler ve ödeme tarihleri ile en yeni belgeler (arayüz İngilizce)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="warnings">
@@ -286,9 +283,6 @@
                     <li>birden farklı bir banka hesabı bildiren bir göndericiden geliyorsa.</li>
                 </ul>
                 <p>Ödeme yapmayın, bağlantılara tıklamayın ve kod göndermeyin; kurumla zaten bildiğiniz iletişim bilgileriyle görüşerek doğrulayın. Bu denetimler yardımcı olur ama garanti vermez: uyarısı olmayan bir mektup yine de sahte olabilir.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-warning.webp?v=10" alt="Yanıtın üstünde kırmızı bir uyarı: mektup hediye çeki ve bir bağlantı ile ödeme istiyor; bunlar dolandırıcılığın tipik işaretleridir (arayüz İngilizce)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="chat">
@@ -310,9 +304,6 @@
                     Tabanı, her sohbet oturumundan sorgulayabileceğiniz genel bir başvuru kütüphanesi işlevi görür. Sistem,
                     bağlanan klasörü 30 saniyede bir yoklar ve yeni veya değiştirilmiş dosyaları otomatik olarak yeniden dizinler.
                     Ana bilgisayarınızdaki kaynak dosyalar asla silinmez veya değiştirilmez.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-kb.webp?v=10" alt="StarkLLM Knowledge Base: bu bilgisayarda okunan ve aranabilir tutulan klasörler, dizinlenmiş dosyalarla (arayüz İngilizce)" class="showcase-img zoomable-img">
-                </div>
 
                 <h3>Bilgi Tabanı klasörü nasıl eklenir?</h3>
                 <p>Uygulamada kenar çubuğundaki <strong>Bilgi Tabanı</strong> bölümünü açın. Belgeleri Bilgi Tabanı klasörünüze koyun (yol <em>Bilgi Tabanı klasörünüz</em> altında gösterilir; <strong>Yolu Kopyala</strong> yolu kopyalar) veya bu bilgisayardaki başka bir klasörü eklemek için <strong>Klasör Ekle</strong>’ye tıklayın. StarkLLM yeni ve değişen dosyaları kendiliğinden okur; <strong>Şimdi Eşitle</strong> bunu hemen yapar. Bunun için terminale gerek yoktur.</p>
@@ -417,9 +408,6 @@
                     <li><strong>İki giriş yolu:</strong> bir MCP sunucusu ve OpenAI uyumlu bir API (<code>/v1</code>). Daha önce <code>/v1</code> API’sini kullandıysanız artık bir anahtar gerektirir.</li>
                     <li><strong>Bağlanmadan önce düşünün:</strong> bir programın okuduğu şey StarkLLM’den çıkar. Bir bulut asistanı okuduğu pasajları şirketine gönderir. Yalnızca güvendiğiniz programları bağlayın.</li>
                 </ul>
-                <div class="showcase-frame" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-otherapps.webp?v=10" alt="StarkLLM ayarları, Other apps: varsayılan olarak kapalı, anahtarlar, MCP sunucusu ve OpenAI uyumlu API adresleri (arayüz İngilizce)" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="themes">

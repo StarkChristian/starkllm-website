@@ -11,7 +11,7 @@
                 <li><a href="#software">5. 必要なソフトウェア</a></li>
                 <li><a href="#models">6. おすすめのモデル</a></li>
                 <li><a href="#installation">7. インストールの概要</a></li>
-                <li><a href="#first-launch">8. StarkLLMの起動（v2.7.0ネイティブデスクトップ版）</a></li>
+                <li><a href="#first-launch">8. StarkLLMの起動（v2.7.2ネイティブデスクトップ版）</a></li>
                 <li><a href="#first-week">9. 最初の1週間の使い方</a></li>
                 <li><a href="#workspaces">10. ワークスペースの作成</a></li>
                 <li><a href="#documents">11. ドキュメントのアップロードとコツ</a></li>
@@ -157,7 +157,7 @@
                 <h2>7. インストールの概要</h2>
                 <p>インストールは3ステップで、事前の準備は必要ありません。</p>
                 <ol>
-                    <li><code>StarkLLM-v2.7.0-Setup.exe</code>をインストールします（推奨）。エンジンはインストーラーに含まれているため、Docker DesktopやWSL2は必要ありません。</li>
+                    <li><code>StarkLLM-v2.7.2-Setup.exe</code>をインストールします（推奨）。エンジンはインストーラーに含まれているため、Docker DesktopやWSL2は必要ありません。</li>
                     <li>StarkLLMを起動します。Ollamaがない場合は「Ollama をインストールする」を選ぶか、<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>からご自身でインストールします。</li>
                     <li>初回起動時に、アプリはAIモデル（約5 GB）をダウンロードし、進行状況を表示してから、専用のウィンドウにStarkLLMを表示します。必要に応じて、標準モデルをご自身でターミナルから取得することもできます。
                         <div class="code-block">
@@ -171,8 +171,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. StarkLLMの起動（v2.7.0ネイティブデスクトップ版）</h2>
-                <p>StarkLLM v2.7.0は、（CursorやClaude Desktopのような）独立したデスクトップアプリのウィンドウとして動きます。お好みの起動方法を選んでください。2.0.13以降、ポータブル版はありませんので、インストーラーをお使いください。</p>
+                <h2>8. StarkLLMの起動（v2.7.2ネイティブデスクトップ版）</h2>
+                <p>StarkLLM v2.7.2は、（CursorやClaude Desktopのような）独立したデスクトップアプリのウィンドウとして動きます。お好みの起動方法を選んでください。2.0.13以降、ポータブル版はありませんので、インストーラーをお使いください。</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>初回起動時の注意：</strong>初回起動時、デスクトップアプリは内蔵エンジンとOllamaを起動し（Ollamaのインストールも任せられます）、AIモデル（約5 GB）をダウンロードします。各ステップはスプラッシュ画面に表示されます。2回目以降の起動は数秒です。足りない部分がある場合は、それがどれで、どう直せばよいかをウィンドウが表示します（ログ：<code>%APPDATA%\StarkLLM\engine.log</code>と<code>engine-native.log</code>）。
@@ -180,12 +180,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>インストーラーの署名を確認する</h4>
-                    <p>v2.1.2以降、インストーラー、StarkLLM.exe、アンインストーラーには「Open Source Developer Christian Stark」による署名（タイムスタンプ付きのCertum証明書）があり、Windowsが発行元を確認できます。確認するには、<code>StarkLLM-v2.7.0-Setup.exe</code>を右クリックして<strong>Properties</strong>（プロパティ）を選び、<strong>Digital Signatures</strong>（デジタル署名）を開きます。署名者が「Open Source Developer Christian Stark」であり、<strong>Details</strong>（詳細）に「This digital signature is OK」（このデジタル署名は正常です）と表示されている必要があります。あわせて、SHA-256チェックサムを<a href="/ja/download">ダウンロードページ</a>のものと比較してください。</p>
+                    <p>v2.1.2以降、インストーラー、StarkLLM.exe、アンインストーラーには「Open Source Developer Christian Stark」による署名（タイムスタンプ付きのCertum証明書）があり、Windowsが発行元を確認できます。確認するには、<code>StarkLLM-v2.7.2-Setup.exe</code>を右クリックして<strong>Properties</strong>（プロパティ）を選び、<strong>Digital Signatures</strong>（デジタル署名）を開きます。署名者が「Open Source Developer Christian Stark」であり、<strong>Details</strong>（詳細）に「This digital signature is OK」（このデジタル署名は正常です）と表示されている必要があります。あわせて、SHA-256チェックサムを<a href="/ja/download">ダウンロードページ</a>のものと比較してください。</p>
                     <p>それでもSmartScreenやスマートアプリコントロールが警告する場合は、名前とチェックサムが一致するときだけ続行してください（SmartScreenでは<strong>More info</strong>（詳細情報）&rarr;<strong>Run anyway</strong>（実行））。一致しない場合はファイルを実行せず、もう一度ダウンロードして、<a href="mailto:info@starkllm.com">info@starkllm.com</a>までお知らせください。StarkLLMをインストールするために、スマートアプリコントロール、SmartScreen、その他のセキュリティ設定を決してオフにしないでください。</p>
                 </div>
 
                 <h3>オプション1 &mdash; Windowsデスクトップ用インストーラー（推奨）</h3>
-                <p><code>StarkLLM-v2.7.0-Setup.exe</code>を実行して、Windowsネイティブのアプリをインストールします。デスクトップとスタートメニューにショートカットが作成されます。起動すると、内蔵エンジンとOllamaを起動し、足りないモデルをダウンロードしてから、専用のウィンドウにStarkLLMを表示します。データは<code>%APPDATA%\StarkLLM\data</code>に保存され、ナレッジベースのフォルダーは<code>Documents\StarkLLM Knowledge Base</code>です。StarkLLMを終了すると、エンジンも停止します。</p>
+                <p><code>StarkLLM-v2.7.2-Setup.exe</code>を実行して、Windowsネイティブのアプリをインストールします。デスクトップとスタートメニューにショートカットが作成されます。起動すると、内蔵エンジンとOllamaを起動し、足りないモデルをダウンロードしてから、専用のウィンドウにStarkLLMを表示します。データは<code>%APPDATA%\StarkLLM\data</code>に保存され、ナレッジベースのフォルダーは<code>Documents\StarkLLM Knowledge Base</code>です。StarkLLMを終了すると、エンジンも停止します。</p>
 
                 <h3>オプション2 &mdash; Docker Composeでソースから起動（開発者向け）</h3>
                 <p>開発、ヘッドレス環境、サーバー環境では、GitHubのソースコードからコンテナでエンジンを起動します（Dockerが必要です）。</p>
@@ -238,9 +238,6 @@
                     <h4>推測ではなく、ルールで見つけます</h4>
                     <p>差出人、日付、金額、銀行口座は、このPC上のテキストに対する固定のルールで見つけるため、どれも必ず手紙の中に書かれています。このルールが対応しているのは、英語、ドイツ語、フランス語、スペイン語、イタリア語、トルコ語、アラビア語、ペルシア語、中国語、日本語の手紙です。ほかの言語の手紙は、これらの情報なしで整理されます。手紙に基づいて行動する前に、手紙そのものを確認してください。StarkLLMは手紙に何がどこに書かれているかを説明しますが、法的な助言は行いません。</p>
                 </div>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-dashboard.webp?v=10" alt="StarkLLMのスタートページ：手紙から見つかった今後の期限と支払日、最新のドキュメントを表示している画面" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="warnings">
@@ -253,9 +250,6 @@
                     <li>差出人が突然、別の銀行口座を指定している。</li>
                 </ul>
                 <p>支払ったり、リンクをクリックしたり、コードを送ったりしないでください。すでにご存じの連絡先を使って、その組織に確認してください。これらの確認は役に立ちますが、保証ではありません。警告が出ない手紙でも偽物の可能性があります。</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-warning.webp?v=10" alt="回答の上に表示された赤い警告：手紙がギフトカードとリンクでの支払いを求めている、詐欺に典型的な兆候" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="chat">
@@ -270,9 +264,6 @@
             <section id="knowledge-base">
                 <h2>15. ナレッジベースの使い方とコツ</h2>
                 <p>ナレッジベース機能を使うと、Windows上のローカルフォルダーを割り当てられます。StarkLLMはそのフォルダーから対応ドキュメント（PDF、Word、Excel、PowerPoint、EPUB、テキスト、Markdown、HTML、ログ、画像。録音は対象外）を読み取り（一方向のみで、ファイルが変更されることはありません）、グローバルなベクトルコレクションにインデックスします。ワークスペースごとのドキュメントとは異なり、ナレッジベースはどのチャットからでも質問できる、全体共通の参考ライブラリとして働きます。割り当てたフォルダーは30秒ごとに確認され、新しいファイルや変更されたファイルは自動的にインデックスし直されます。PC上の元のファイルが削除されたり変更されたりすることはありません。</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-kb.webp?v=10" alt="StarkLLMのナレッジベース：このPC上で読み取られ、検索できる状態に保たれているフォルダーと、インデックス済みのファイル" class="showcase-img zoomable-img">
-                </div>
 
                 <h3>ナレッジベースのフォルダーを追加する方法</h3>
                 <p>アプリのサイドバーで<strong>ナレッジベース</strong>を開きます。ドキュメントをナレッジベースのフォルダーに入れるか（パスは<em>あなたのナレッジベースフォルダー</em>の下に表示され、<strong>パスをコピー</strong>でコピーできます）、<strong>フォルダーを追加</strong>をクリックして、このPC上の別のフォルダーを追加します。StarkLLMは新しいファイルや変更されたファイルを自動的に読み取り、<strong>今すぐ同期</strong>ですぐに読み取らせることもできます。ターミナルは必要ありません。</p>
@@ -367,9 +358,6 @@
                     <li><strong>2つの接続方法：</strong>MCPサーバーと、OpenAI互換のAPI（<code>/v1</code>）です。以前から<code>/v1</code>のAPIを使っていた場合は、今後はキーが必要です。</li>
                     <li><strong>接続する前によく考えてください：</strong>プログラムが読んだ内容はStarkLLMの外に出ます。クラウドのアシスタントは、読んだ文章をその運営会社に送ります。信頼できるプログラムだけを接続してください。</li>
                 </ul>
-                <div class="showcase-frame" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/en-otherapps.webp?v=10" alt="StarkLLMの設定のOther apps（ほかのアプリ）：初期設定でオフ、キー、MCPサーバーとOpenAI互換APIのアドレス" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="themes">

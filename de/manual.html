@@ -11,7 +11,7 @@
                 <li><a href="#software">5. Erforderliche Software</a></li>
                 <li><a href="#models">6. Empfohlene Modelle</a></li>
                 <li><a href="#installation">7. Installation im Überblick</a></li>
-                <li><a href="#first-launch">8. StarkLLM starten (v2.7.0 Native Desktop)</a></li>
+                <li><a href="#first-launch">8. StarkLLM starten (v2.7.2 Native Desktop)</a></li>
                 <li><a href="#first-week">9. Der Weg durch die erste Woche</a></li>
                 <li><a href="#workspaces">10. Einen Arbeitsbereich anlegen</a></li>
                 <li><a href="#documents">11. Dokumente hochladen &amp; Best Practices</a></li>
@@ -178,7 +178,7 @@
                 <h2>7. Installation im Überblick</h2>
                 <p>Die Installation hat drei Schritte; vorbereiten müssen Sie nichts:</p>
                 <ol>
-                    <li>Installieren Sie <code>StarkLLM-v2.7.0-Setup.exe</code> (empfohlen). Die Engine ist Teil des Installers; Docker Desktop und WSL2 sind nicht nötig.</li>
+                    <li>Installieren Sie <code>StarkLLM-v2.7.2-Setup.exe</code> (empfohlen). Die Engine ist Teil des Installers; Docker Desktop und WSL2 sind nicht nötig.</li>
                     <li>Starten Sie StarkLLM. Fehlt Ollama, wählen Sie &bdquo;Ollama für mich installieren&ldquo;, oder installieren Sie es selbst von <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Beim ersten Start lädt die App die KI-Modelle herunter (etwa 5 GB), zeigt den Fortschritt und dann StarkLLM in einem eigenen Fenster. Optional können Sie die Standardmodelle selbst im Terminal laden:
                         <div class="code-block">
@@ -192,8 +192,8 @@
             </section>
 
             <section id="first-launch">
-                <h2>8. StarkLLM starten (v2.7.0 Native Desktop)</h2>
-                <p>StarkLLM v2.7.0 läuft als eigenständiges Desktop-Anwendungsfenster (ähnlich wie Cursor und Claude Desktop). Wählen Sie die passende Startoption. Seit 2.0.13 gibt es keine Portable-Version mehr; bitte verwenden Sie den Installer:</p>
+                <h2>8. StarkLLM starten (v2.7.2 Native Desktop)</h2>
+                <p>StarkLLM v2.7.2 läuft als eigenständiges Desktop-Anwendungsfenster (ähnlich wie Cursor und Claude Desktop). Wählen Sie die passende Startoption. Seit 2.0.13 gibt es keine Portable-Version mehr; bitte verwenden Sie den Installer:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>Hinweis zum ersten Start:</strong> Beim ersten Start startet die Desktop-App ihre eingebaute Engine und Ollama
@@ -204,12 +204,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Signatur des Installers prüfen</h4>
-                    <p>Seit v2.1.2 sind der Installer, StarkLLM.exe und das Deinstallationsprogramm von „Open Source Developer Christian Stark“ signiert (Certum-Zertifikat mit Zeitstempel), damit Windows den Herausgeber überprüfen kann. So prüfen Sie es: Rechtsklick auf <code>StarkLLM-v2.7.0-Setup.exe</code>, <strong>Eigenschaften</strong>, Registerkarte <strong>Digitale Signaturen</strong>. Als Signaturgeber muss „Open Source Developer Christian Stark“ stehen, und unter <strong>Details</strong> muss „Diese digitale Signatur ist gültig.“ stehen. Vergleichen Sie außerdem die SHA-256-Prüfsumme mit der auf der <a href="/de/download">Download-Seite</a>.</p>
+                    <p>Seit v2.1.2 sind der Installer, StarkLLM.exe und das Deinstallationsprogramm von „Open Source Developer Christian Stark“ signiert (Certum-Zertifikat mit Zeitstempel), damit Windows den Herausgeber überprüfen kann. So prüfen Sie es: Rechtsklick auf <code>StarkLLM-v2.7.2-Setup.exe</code>, <strong>Eigenschaften</strong>, Registerkarte <strong>Digitale Signaturen</strong>. Als Signaturgeber muss „Open Source Developer Christian Stark“ stehen, und unter <strong>Details</strong> muss „Diese digitale Signatur ist gültig.“ stehen. Vergleichen Sie außerdem die SHA-256-Prüfsumme mit der auf der <a href="/de/download">Download-Seite</a>.</p>
                     <p>Warnt SmartScreen oder Smart App Control trotzdem, fahren Sie nur fort, wenn Name und Prüfsumme stimmen (bei SmartScreen: <strong>Weitere Informationen</strong> &rarr; <strong>Trotzdem ausführen</strong>). Andernfalls führen Sie die Datei nicht aus: Laden Sie sie erneut herunter und schreiben Sie uns an <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Schalten Sie Smart App Control, SmartScreen oder andere Sicherheitseinstellungen nie ab, um StarkLLM zu installieren.</p>
                 </div>
 
                 <h3>Option 1 &mdash; Windows-Desktop-Installer (empfohlen)</h3>
-                <p>Führen Sie <code>StarkLLM-v2.7.0-Setup.exe</code> aus, um die native Windows-App zu installieren. Sie legt Verknüpfungen auf dem Desktop und im Startmenü an. Beim Start startet sie ihre eingebaute Engine und Ollama, lädt fehlende Modelle herunter und zeigt StarkLLM dann in einem eigenen Fenster. Die Daten liegen in <code>%APPDATA%\StarkLLM\data</code>, der Ordner der Wissensdatenbank ist <code>Documents\StarkLLM Knowledge Base</code>. Wenn Sie StarkLLM beenden, stoppt auch die Engine.</p>
+                <p>Führen Sie <code>StarkLLM-v2.7.2-Setup.exe</code> aus, um die native Windows-App zu installieren. Sie legt Verknüpfungen auf dem Desktop und im Startmenü an. Beim Start startet sie ihre eingebaute Engine und Ollama, lädt fehlende Modelle herunter und zeigt StarkLLM dann in einem eigenen Fenster. Die Daten liegen in <code>%APPDATA%\StarkLLM\data</code>, der Ordner der Wissensdatenbank ist <code>Documents\StarkLLM Knowledge Base</code>. Wenn Sie StarkLLM beenden, stoppt auch die Engine.</p>
 
                 <h3>Option 2 &mdash; Aus dem Quellcode mit Docker Compose (Entwickler)</h3>
                 <p>Für Entwicklung, Headless- oder Serverumgebungen starten Sie die Engine aus dem Quellcode auf GitHub in Containern (braucht Docker):</p>
@@ -274,9 +274,6 @@
                     <h4>Nach festen Regeln gefunden, nicht geraten</h4>
                     <p>Absender, Daten, Beträge und Bankkonten werden nach festen Regeln im Text auf diesem PC gefunden, jeder Wert steht also im Brief. Die Regeln kennen Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch; ein Brief in einer anderen Sprache wird ohne Angaben abgelegt. Prüfen Sie den Brief, bevor Sie handeln. StarkLLM erklärt, was ein Brief sagt und wo; es gibt keine Rechtsberatung.</p>
                 </div>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/de-dashboard.webp?v=10" alt="StarkLLM-Startseite mit anstehenden Fristen und Zahlungsterminen aus Briefen und den neuesten Dokumenten" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="warnings">
@@ -289,9 +286,6 @@
                     <li>von einem Absender stammt, der plötzlich ein anderes Bankkonto nennt.</li>
                 </ul>
                 <p>Zahlen Sie nicht, klicken Sie keine Links an und senden Sie keine Codes; fragen Sie bei der Organisation mit Kontaktdaten nach, die Sie bereits kennen. Diese Prüfungen helfen, sind aber keine Garantie: Ein Brief ohne Warnung kann trotzdem gefälscht sein.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/de-warning.webp?v=10" alt="Eine rote Warnung über der Antwort: Der Brief verlangt Zahlung per Geschenkkarte und Link, typische Merkmale von Betrug" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="chat">
@@ -313,9 +307,6 @@
                     als globale Referenzbibliothek, die Sie aus jeder Chat-Sitzung abfragen können. Das System prüft
                     den eingebundenen Ordner alle 30 Sekunden und indexiert neue oder geänderte Dateien automatisch neu.
                     Quelldateien auf Ihrem Host werden nie gelöscht oder verändert.</p>
-                <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/de-kb.webp?v=10" alt="StarkLLM-Wissensdatenbank: Ordner auf diesem PC, die gelesen und durchsuchbar gehalten werden, mit indizierten Dateien" class="showcase-img zoomable-img">
-                </div>
 
                 <h3>Einen Ordner der Wissensdatenbank hinzufügen</h3>
                 <p>Öffnen Sie in der App links <strong>Wissensdatenbank</strong>. Legen Sie Dokumente in Ihren Wissensordner (der Pfad steht unter <em>Ihr Wissensordner</em>; <strong>Pfad kopieren</strong> kopiert ihn), oder klicken Sie auf <strong>Ordner hinzufügen</strong>, um einen weiteren Ordner auf diesem PC aufzunehmen. StarkLLM liest neue und geänderte Dateien von selbst; <strong>Jetzt abgleichen</strong> erledigt das sofort. Ein Terminal brauchen Sie dafür nicht.</p>
@@ -419,9 +410,6 @@
                     <li><strong>Zwei Zugänge:</strong> ein MCP-Server und eine OpenAI-kompatible API (<code>/v1</code>). Wenn Sie die <code>/v1</code>-API schon früher genutzt haben, braucht sie jetzt einen Schlüssel.</li>
                     <li><strong>Überlegen Sie vor dem Verbinden:</strong> Was ein Programm liest, verlässt StarkLLM. Ein Cloud-Assistent sendet die Passagen, die er liest, an sein Unternehmen. Verbinden Sie nur Programme, denen Sie vertrauen.</li>
                 </ul>
-                <div class="showcase-frame" style="margin: 1.5rem 0;">
-                    <img src="/assets/shots/de-otherapps.webp?v=10" alt="StarkLLM-Einstellungen, Andere Programme: standardmäßig aus, Schlüssel, MCP-Server und Adresse der OpenAI-kompatiblen API" class="showcase-img zoomable-img">
-                </div>
             </section>
 
             <section id="themes">
