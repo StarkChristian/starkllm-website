@@ -22,6 +22,7 @@ export default {
     tech: 'Cómo funciona',
     contact: 'Contacto',
     github: 'Código fuente en GitHub',
+    reddit: 'Comunidad en Reddit',
     codeSigning: 'Política de firma de código (en inglés)',
     privacyEn: 'Política de privacidad (traducción al inglés)',
     disclaimer: 'Se ofrece «tal cual», sin garantía ni responsabilidad. Las respuestas proceden de modelos de IA locales y pueden ser erróneas: compruebe la fuente en todo lo importante.',

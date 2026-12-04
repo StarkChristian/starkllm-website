@@ -24,6 +24,7 @@ export default {
     tech: 'How it works',
     contact: 'Contact',
     github: 'Source code on GitHub',
+    reddit: 'Community on Reddit',
     codeSigning: 'Code signing policy',
     privacyEn: 'Privacy policy (English translation)',
     disclaimer: 'Provided "as is", without warranty or liability. Answers come from local AI models and can be wrong: check the source for anything important.',
