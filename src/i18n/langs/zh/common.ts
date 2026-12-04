@@ -23,6 +23,7 @@ export default {
     tech: '工作原理',
     contact: '联系',
     github: 'GitHub上的源代码',
+    reddit: 'Reddit上的社区',
     codeSigning: '代码签名政策（英文）',
     privacyEn: '隐私政策（英文译本）',
     disclaimer: '按“现状”提供，不附带任何保证，也不承担任何责任。回答来自本地AI模型，可能有误：重要的事情请查看来源。',

@@ -109,6 +109,8 @@
 .foot-grid ul { list-style: none; padding: 0; display: grid; gap: 0.45rem; }
 .foot-grid a { color: var(--fg-3); text-decoration: none; }
 .foot-grid a:hover { color: var(--fg); text-decoration: underline; }
+.foot-grid a.foot-ico { display: inline-flex; align-items: center; gap: 0.4rem; }
+.foot-ico .ico { flex: none; }
 .foot-brand p { margin-top: var(--space-xs); max-width: 34ch; }
 .foot-note { margin-top: var(--space-xl); padding-top: var(--space-m); border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-l); justify-content: space-between; }
 .foot-note p { max-width: 70ch; }
