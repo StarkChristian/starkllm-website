@@ -20,6 +20,7 @@ export default {
     'phone-01-chat': 'StarkLLM Android应用：来自电脑的回答，附有来源标签（英文界面）',
   },
   videos: {
+    'v0-coming-soon': { title: '新视频即将上线', caption: '' },
     'v1-letter-answer': { title: '一封信、一个问题、一个附带来源的回答', caption: '添加一封信件。回答给出金额和日期，点击来源即可打开对应页面。' },
     'v2-web-task': { title: '网页任务', caption: 'StarkLLM在自己的浏览器窗口中打开一个网站，逐步点击，然后附上链接作答。' },
     'v3-terminal': { title: '终端：编程帮助', caption: '修改先显示出来，您同意后才执行，“Undo the file changes”（撤销文件修改）可以将其还原。' },
