@@ -44,8 +44,8 @@ export default {
     items: [
       { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
+      { when: 'Prochainement', title: 'Une question en aparté', text: 'Sélectionnez un passage d’une réponse ou d’un document et posez votre question dans un petit panneau. La conversation principale n’est pas interrompue.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
-      { when: 'Plus tard', title: 'Une question en aparté', text: 'Sélectionnez un passage d’une réponse ou d’un document et posez votre question dans un petit panneau. La conversation principale n’est pas interrompue.' },
       { when: 'Plus tard', title: 'Apprendre avec vos propres documents', text: 'StarkLLM vérifie ce que vous savez déjà, établit un plan par étapes, explique, vous fait pratiquer et crée des fiches de révision. Le tout sur votre PC.' },
       { when: 'Plus tard', title: 'Une carte des connaissances de vos documents', text: 'Ce qu’affirment vos documents, sous forme de carte, chaque affirmation étant reliée à la page d’où elle vient. Les réponses peuvent montrer des figures de vos PDF, avec des annotations.' },
       { when: 'Plus tard', title: 'Guider une tâche web en cours', text: 'Donnez une nouvelle indication à une tâche web pendant qu’elle travaille, sans l’arrêter. Les longs travaux se poursuivent en arrière-plan et reprennent après un redémarrage, et une jauge montre quelle part du contexte du modèle est utilisée.' },

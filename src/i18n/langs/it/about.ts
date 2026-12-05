@@ -46,8 +46,8 @@ export default {
     items: [
       { when: 'Dalla 2.7.0', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e PC provano prima una connessione diretta, con il relay come riserva. Dipende dalle reti e non è sempre possibile. In entrambi i casi la cifratura resta da un capo all’altro.' },
       { when: 'Prossimo passo', title: 'L’app Android su Google Play', text: 'Dal test chiuso a una versione pubblica.' },
+      { when: 'Prossimo passo', title: 'Una domanda a margine', text: 'Selezioni un passaggio di una risposta o di un documento e faccia la Sua domanda in un piccolo pannello. La chat principale non si interrompe.' },
       { when: 'Più avanti', title: 'Una sandbox propria per il codice', text: '«Esegui» sui blocchi di codice Python funzionerà di nuovo senza Docker, dentro una sandbox di StarkLLM.' },
-      { when: 'Più avanti', title: 'Una domanda a margine', text: 'Selezioni un passaggio di una risposta o di un documento e faccia la Sua domanda in un piccolo pannello. La chat principale non si interrompe.' },
       { when: 'Più avanti', title: 'Imparare dai Suoi documenti', text: 'StarkLLM verifica che cosa sa già, prepara un piano a tappe, spiega, La fa esercitare e crea schede di ripasso. Tutto sul Suo PC.' },
       { when: 'Più avanti', title: 'Una mappa della conoscenza dei Suoi documenti', text: 'Ciò che affermano i Suoi documenti, sotto forma di mappa, con ogni affermazione collegata alla pagina da cui proviene. Le risposte possono mostrare figure dei Suoi PDF con annotazioni.' },
       { when: 'Più avanti', title: 'Guidare un’attività web in corso', text: 'Dia una nuova indicazione a un’attività web mentre lavora, senza fermarla. I lavori lunghi proseguono in background e continuano dopo un riavvio, e un indicatore mostra quanta parte del contesto del modello è occupata.' },

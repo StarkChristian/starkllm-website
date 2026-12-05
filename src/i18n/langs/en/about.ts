@@ -46,8 +46,8 @@ export default {
     items: [
       { when: 'Since 2.7.0', title: 'A direct line to your phone', text: 'Phone and PC try a direct connection first, with the relay as the fallback. It depends on the networks and is not always possible. The encryption stays end to end either way.' },
       { when: 'Next', title: 'The Android app on Google Play', text: 'From the closed test to a public release.' },
+      { when: 'Next', title: 'A side question', text: 'Select a passage in an answer or a document and ask about it in a small panel. The main chat is not interrupted.' },
       { when: 'Later', title: 'Its own sandbox for code', text: '"Run" on Python code blocks works again without Docker, inside a sandbox of StarkLLM\'s own.' },
-      { when: 'Later', title: 'A side question', text: 'Select a passage in an answer or a document and ask about it in a small panel. The main chat is not interrupted.' },
       { when: 'Later', title: 'Learning from your own documents', text: 'StarkLLM checks what you already know, makes a step-by-step plan, explains, lets you practise and builds flashcards. All of it on your PC.' },
       { when: 'Later', title: 'A knowledge map of your documents', text: 'What your documents state, as a map, with every statement linked to the page it comes from. Answers can show figures from your PDFs with notes on them.' },
       { when: 'Later', title: 'Guide a running web task', text: 'Give a web task a new hint while it works, without stopping it. Long jobs run in the background and continue after a restart, and a meter shows how much of the model\'s context is in use.' },
