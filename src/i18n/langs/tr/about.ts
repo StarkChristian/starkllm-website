@@ -45,7 +45,11 @@ export default {
     items: [
       { when: '2.7.0’dan beri', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar önce doğrudan bir bağlantı dener; aktarıcı yedek yoldur. Bu ağlara bağlıdır ve her zaman mümkün değildir. Şifreleme her iki durumda da uçtan uca kalır.' },
       { when: 'Sırada', title: 'Google Play’de Android uygulaması', text: 'Kapalı testten herkese açık bir sürüme.' },
+      { when: 'Sırada', title: 'Yan soru', text: 'Bir yanıttaki veya belgedeki bir bölümü seçin ve küçük bir panelde onun hakkında soru sorun. Ana sohbet kesilmez.' },
       { when: 'Daha sonra', title: 'Kod için kendi korumalı alanı', text: 'Python kod bloklarındaki “Çalıştır” yeniden Docker olmadan, StarkLLM’in kendi korumalı alanında çalışacak.' },
+      { when: 'Daha sonra', title: 'Kendi belgelerinizden öğrenme', text: 'StarkLLM ne bildiğinizi yoklar, adım adım bir plan hazırlar, anlatır, alıştırma yaptırır ve çalışma kartları oluşturur. Hepsi bilgisayarınızda.' },
+      { when: 'Daha sonra', title: 'Belgelerinizin bilgi haritası', text: 'Belgelerinizde söylenenler bir harita olarak; her ifade geldiği sayfaya bağlanır. Yanıtlar PDF’lerinizdeki şekilleri açıklama notlarıyla gösterebilir.' },
+      { when: 'Daha sonra', title: 'Çalışan bir web görevini yönlendirme', text: 'Bir web görevine çalışırken, onu durdurmadan yeni bir yönerge verin. Uzun işler arka planda sürer ve yeniden başlatmadan sonra devam eder; bir gösterge de modelin bağlamının ne kadarının dolduğunu gösterir.' },
       { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleri ve videolarla.' },
     ],
   },

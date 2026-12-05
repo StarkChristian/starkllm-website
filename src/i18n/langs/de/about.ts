@@ -43,7 +43,11 @@ export default {
     items: [
       { when: 'Seit 2.7.0', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC versuchen zuerst eine direkte Verbindung, mit dem Relay als Rückfall. Das hängt von den Netzen ab und ist nicht immer möglich. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
+      { when: 'Als Nächstes', title: 'Eine Nebenfrage', text: 'Markieren Sie eine Stelle in einer Antwort oder in einem Dokument und fragen Sie in einem kleinen Fenster danach. Der Hauptchat wird nicht unterbrochen.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
+      { when: 'Später', title: 'Lernen mit Ihren eigenen Dokumenten', text: 'StarkLLM prüft, was Sie schon wissen, erstellt einen Plan in Schritten, erklärt, lässt Sie üben und legt Lernkarten an. Alles auf Ihrem PC.' },
+      { when: 'Später', title: 'Eine Wissenskarte Ihrer Dokumente', text: 'Die Aussagen Ihrer Dokumente als Karte, jede mit einem Link zu der Seite, von der sie stammt. Antworten können Abbildungen aus Ihren PDFs mit Anmerkungen zeigen.' },
+      { when: 'Später', title: 'Eine laufende Web-Aufgabe lenken', text: 'Geben Sie einer Web-Aufgabe einen neuen Hinweis, während sie arbeitet, ohne sie anzuhalten. Lange Aufträge laufen im Hintergrund und gehen nach einem Neustart weiter, und eine Anzeige zeigt, wie viel vom Kontext des Modells belegt ist.' },
       { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
     ],
   },
