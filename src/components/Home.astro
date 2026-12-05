@@ -14,6 +14,7 @@ import { start, media, common, fill } from '../i18n/site';
 import { localePath, languages, type Lang } from '../i18n/ui';
 import { hasShot } from '../lib/media';
 import { story } from '../i18n/story';
+import { rtlNews } from '../i18n/rtlnews';
 import { lucy } from '../i18n/lucy';
 import { RELEASE, V, SIZE_MB } from '../data/release';
 
@@ -23,7 +24,10 @@ const m = media[lang];
 const cm = common[lang];
 const L = (p: string) => localePath(lang, p);
 const [maj, min] = V.split('.').map(Number);
-const has270 = maj > 2 || (maj === 2 && min >= 7); // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
+const has270 = maj > 2 || (maj === 2 && min >= 7);
+// The fa/ar note on mixed-direction answers (src/i18n/rtlnews.ts) only once the release offered is newer than 2.7.2.
+const patch = Number(V.split('.')[2] ?? 0);
+const rtlNote = (maj > 2 || (maj === 2 && (min > 7 || (min === 7 && patch > 2)))) ? rtlNews[lang] : undefined; // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
 // The tour shows clips only: a clip that does not exist (in this language or in English) is left out, and without any
 // clip the section and the "Watch it work" button are left out too (the clips are being recorded again with the current app).
 const clipDir = path.join(process.cwd(), 'public', 'media', 'video');
@@ -63,6 +67,12 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
 </section>
 
 <div class="wrap-wide"><TrustBar lang={lang} /></div>
+
+{rtlNote && (
+  <section class="section tight" aria-labelledby="rtl-news-h">
+    <div class="wrap"><div class="callout"><h2 id="rtl-news-h">{rtlNote.h}</h2><p>{rtlNote.p}</p></div></div>
+  </section>
+)}
 
 {story[lang] && (
   <section class="section tight" aria-labelledby="story-h">
