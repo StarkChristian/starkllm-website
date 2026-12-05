@@ -1,5 +1,6 @@
 ---
 // "Engine and car": what StarkLLM is, in five animated pictures (inline SVG, nothing loaded from elsewhere).
+// The scene captions take the writing direction of the page (<html dir>), so they work in left-to-right languages too.
 // The car drives to the left (the engine is at the left), so the wheels turn counter-clockwise and the road moves right.
 // Inside <use>, selectors with an ancestor do not match: what moves there has an st-* class of its own, and a scene
 // controls it through inherited custom properties (--roll, --paint, --run).
@@ -154,7 +155,7 @@ const c = story[lang]!;
 .story-page svg{--paint:var(--own);--roll:running}
 .story-page svg .s2{--roll:paused}
 .story-page svg .s3{--paint:var(--taxi)}
-.story-page svg text{font-family:inherit;fill:var(--fg);font-size:30px;font-weight:700;text-anchor:middle;direction:rtl}
+.story-page svg text{font-family:inherit;fill:var(--fg);font-size:30px;font-weight:700;text-anchor:middle}
 .story-page svg text.small{font-size:24px;font-weight:500;fill:var(--fg)}
 .story-page svg text.tag{font-size:22px;font-weight:800;fill:#fff;direction:ltr;font-family:Geist,"Segoe UI",sans-serif}
 .story-page .st-tags{animation:st-tags 4.4s ease-out infinite}
