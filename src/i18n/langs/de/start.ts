@@ -30,7 +30,7 @@ export default {
       { tag: 'Bücher', title: 'Ganze Bücher', text: 'Große Dokumente bekommen im Hintergrund Kapitelzusammenfassungen, damit auch „Wie endet es?“ eine Antwort bekommt, mit Seiten.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Bilder', title: 'Fotos, Scans und Screenshots', text: 'Text in Fotos und Scans wird auf Ihrem PC gelesen. Fügen Sie einen Screenshot ein, und ein Bildmodell auf Ihrem PC antwortet.', shot: '07-image-question', size: 'w2' },
       { tag: 'Aufnahmen', title: 'Besprechungen als Dokument', text: 'Aufnahmen werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Danach fragen Sie danach wie nach jedem Dokument.', shot: '08-recording', size: 'w3' },
-      { tag: 'Web-Aufgaben', title: 'Web-Aufgaben, bei denen Sie zusehen', text: 'StarkLLM arbeitet auf Websites in einem eigenen Browserfenster. Sie sehen jeden Schritt, und es ist so gebaut, dass es Anmeldungen und Zahlungen Ihnen überlässt.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Web-Aufgaben', title: 'Web-Aufgaben, bei denen Sie zusehen', text: 'StarkLLM arbeitet auf Websites in seinem eigenen Browser, Lucy by StarkLLM. Sie sehen jeden Schritt, und es ist so gebaut, dass es Anmeldungen und Zahlungen Ihnen überlässt.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Hilfe beim Code', text: 'In einem Projektordner Ihrer Wahl: jede Änderung zuerst gezeigt, jeder Befehl erst nach Ihrem Ja, und Rückgängig.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelle', title: 'Zwei Modelle nebeneinander', text: 'Stellen Sie einem zweiten lokalen Modell dieselbe Frage und behalten Sie die bessere Antwort.', shot: '11-compare-models', size: 'w3' },
     ],

@@ -788,7 +788,7 @@
     "Web task怎么用？"
    ],
    "page": "/zh/features",
-   "match": "StarkLLM会打开一个单独的浏览器窗口，您可以看到每一步"
+   "match": "在单独的窗口中打开自己的浏览器"
   },
   {
    "id": "terminal",

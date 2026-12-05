@@ -30,7 +30,7 @@ export default {
       { tag: 'Libros', title: 'Libros enteros', text: 'Los documentos grandes reciben resúmenes de capítulos en segundo plano, así que «¿Cómo termina?» obtiene respuesta, con las páginas.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Imágenes', title: 'Fotos, escaneos y capturas', text: 'El texto de fotos y escaneos se lee en su PC. Pegue una captura de pantalla y responde un modelo de visión en su PC.', shot: '07-image-question', size: 'w2' },
       { tag: 'Grabaciones', title: 'Reuniones como documentos', text: 'Las grabaciones se transcriben con marcas de tiempo en su PC. Después puede preguntar sobre ellas como sobre cualquier documento.', shot: '08-recording', size: 'w3' },
-      { tag: 'Tareas web', title: 'Tareas web que usted puede seguir', text: 'StarkLLM trabaja en sitios web en su propia ventana de navegador. Usted ve cada paso, y está pensado para dejar en sus manos los inicios de sesión y los pagos.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Tareas web', title: 'Tareas web que usted puede seguir', text: 'StarkLLM trabaja en sitios web en su propio navegador, Lucy by StarkLLM. Usted ve cada paso, y está pensado para dejar en sus manos los inicios de sesión y los pagos.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Ayuda con código', text: 'En una carpeta de proyecto que usted elige: cada cambio se muestra primero, cada comando se ejecuta tras su sí, y se puede deshacer.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelos', title: 'Dos modelos, uno al lado del otro', text: 'Haga la misma pregunta a un segundo modelo local y quédese con la mejor respuesta.', shot: '11-compare-models', size: 'w3' },
     ],

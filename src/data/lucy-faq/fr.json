@@ -723,7 +723,7 @@
     "Peut-il chercher un vol ou remplir un formulaire sur un site ?"
    ],
    "page": "/fr/features",
-   "match": "StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape"
+   "match": "dans une fenêtre distincte, et vous suivez chaque étape"
   },
   {
    "id": "terminal",

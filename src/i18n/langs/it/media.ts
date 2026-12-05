@@ -11,7 +11,7 @@ export default {
     '06-book-summary': 'Una risposta su un intero libro, costruita dai riassunti dei capitoli, con le pagine che copre',
     '07-image-question': 'Una domanda su uno screenshot incollato, a cui risponde un modello visivo sul PC',
     '08-recording': 'La registrazione di una riunione trascritta come documento con i tempi, e una domanda su di essa',
-    '09-web-task': 'Un’attività web nella finestra del browser di StarkLLM con la barra degli indirizzi, e i passaggi elencati accanto alla pagina',
+    '09-web-task': 'Un’attività web nella finestra di Lucy by StarkLLM con la barra degli indirizzi, e i passaggi elencati accanto alla pagina',
     '10-terminal': 'Terminale in una cartella di progetto: una modifica a un file mostrata prima di essere eseguita, con i pulsanti per consentirla o no',
     '11-compare-models': 'Confronta modelli: la stessa domanda con le risposte di due modelli locali, fianco a fianco',
     '12-settings-phone': 'Impostazioni, Telefono: un telefono Android abbinato con l’interruttore «Anche fuori casa (tramite il relay)»',
@@ -23,7 +23,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'Nuovo video in arrivo', caption: '' },
     'v1-letter-answer': { title: 'Una lettera, una domanda, una risposta con la sua fonte', caption: 'Viene aggiunta una lettera. La risposta indica l’importo e la data, e un clic sulla fonte apre la pagina.' },
-    'v2-web-task': { title: 'Un’attività web', caption: 'StarkLLM apre un sito nella propria finestra del browser, lo attraversa con alcuni clic e risponde con il link.' },
+    'v2-web-task': { title: 'Un’attività web', caption: 'StarkLLM apre un sito nel proprio browser, Lucy by StarkLLM, lo attraversa con alcuni clic e risponde con il link.' },
     'v3-terminal': { title: 'Terminale: aiuto con il codice', caption: 'Una modifica viene mostrata prima, viene eseguita dopo un sì, e «Annulla le modifiche ai file» la annulla.' },
     'v4-inbox': { title: 'La posta in arrivo', caption: 'Le lettere diventano pratiche per mittente, con scadenze, importi e la pagina da cui proviene ciascun dato.' },
     'v5-privacy': { title: 'Privacy e rete', caption: 'Ogni connessione è elencata, e un solo interruttore porta StarkLLM completamente offline.' },

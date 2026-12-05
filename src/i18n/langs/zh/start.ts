@@ -31,7 +31,7 @@ export default {
       { tag: '书籍', title: '整本书', text: '大型文档会在后台生成章节摘要，因此“结局是什么？”也能得到回答，并附有页码。', shot: '06-book-summary', size: 'w2' },
       { tag: '图像', title: '照片、扫描件和截图', text: '照片和扫描件中的文字在您的电脑上识别。粘贴一张截图，由您电脑上的视觉模型来回答。', shot: '07-image-question', size: 'w2' },
       { tag: '录音', title: '会议变成文档', text: '录音在您的电脑上被转写成带时间的文字。之后您可以像对待任何文档一样就它提问。', shot: '08-recording', size: 'w3' },
-      { tag: '网页任务', title: '看得见的网页任务', text: 'StarkLLM在自己的浏览器窗口中操作网站。您能看到每一步，而且它被设计为把登录和付款留给您自己完成。', shot: '09-web-task', size: 'w3' },
+      { tag: '网页任务', title: '看得见的网页任务', text: 'StarkLLM在自己的浏览器Lucy by StarkLLM中操作网站。您能看到每一步，而且它被设计为把登录和付款留给您自己完成。', shot: '09-web-task', size: 'w3' },
       { tag: '终端', title: '编程帮助', text: '在您选定的一个项目文件夹中：每项修改都先显示，每条命令都在您同意后才执行，并且可以撤销。', shot: '10-terminal', size: 'w3' },
       { tag: '模型', title: '两个模型，并排比较', text: '向第二个本地模型提出同一个问题，保留更好的回答。', shot: '11-compare-models', size: 'w3' },
     ],

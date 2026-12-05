@@ -671,7 +671,7 @@
     "Kann es einen Flug suchen oder ein Formular auf einer Website ausfüllen?"
    ],
    "page": "/de/features",
-   "match": "StarkLLM öffnet ein separates Browserfenster, und Sie sehen jeden Schritt"
+   "match": "in einem separaten Fenster, und Sie sehen jeden Schritt"
   },
   {
    "id": "terminal",

@@ -103,7 +103,7 @@ export default {
       h2: 'Attività web che può seguire',
       lede: 'StarkLLM può agire sui siti web, non solo rispondere. Avvii un’«Attività web» nella chat, per esempio per trovare il volo più economico in un certo giorno.',
       points: [
-        { k: 'Una propria finestra del browser', v: 'Avvii un’«Attività web» nella chat. StarkLLM apre una finestra del browser separata e Lei segue ogni passaggio. Dalla 2.6.0 ha una barra degli indirizzi e i comandi di un normale browser.' },
+        { k: 'Il proprio browser: Lucy by StarkLLM', v: 'Avvii un’«Attività web» nella chat. StarkLLM apre il proprio browser, Lucy by StarkLLM, in una finestra separata, e Lei segue ogni passaggio. Dalla 2.6.0 ha una barra degli indirizzi e i comandi di un normale browser.' },
         { k: 'Fatto per chiedere prima', v: 'StarkLLM è fatto per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma». È fatto anche per chiedere prima di aprire siti delicati e per tenere chiusi i siti per adulti.' },
         { k: 'Alcuni passaggi sono pensati per Lei', v: 'StarkLLM è fatto per lasciare a Lei accessi, pagamenti e verifiche «Non sono un robot». Con «Prendi il controllo» Lei lavora nella finestra e poi la restituisce.' },
         { k: 'Di nuovo domani', v: 'Salvi la pagina nell’area di lavoro, conservi l’attività per dopo o la ripeta ogni giorno o ogni settimana. Un’attività ripetuta si limita a guardare, e una notifica La avvisa quando la risposta è cambiata.' },

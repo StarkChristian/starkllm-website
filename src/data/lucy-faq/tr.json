@@ -2206,7 +2206,7 @@
     "Bir web sitesinde uçuş arayabilir veya form doldurabilir mi?"
    ],
    "page": "/tr/features",
-   "match": "StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz"
+   "match": "ayrı bir pencerede açar ve her adımı izlersiniz"
   },
   {
    "id": "terminal",

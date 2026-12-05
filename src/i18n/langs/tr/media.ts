@@ -11,7 +11,7 @@ export default {
     '06-book-summary': 'Bölüm özetlerinden oluşturulmuş, bütün bir kitap hakkında bir yanıt ve kapsadığı sayfalar',
     '07-image-question': 'Yapıştırılmış bir ekran görüntüsü hakkında soru; yanıtı bilgisayardaki bir görme modeli veriyor',
     '08-recording': 'Zaman bilgileriyle yazıya dökülmüş bir toplantı kaydı ve onunla ilgili bir soru',
-    '09-web-task': 'StarkLLM tarayıcı penceresinde adres çubuğuyla bir web görevi; adımlar sayfanın yanında listeleniyor',
+    '09-web-task': 'Lucy by StarkLLM penceresinde adres çubuğuyla bir web görevi; adımlar sayfanın yanında listeleniyor',
     '10-terminal': 'Bir proje klasöründe Terminal: bir dosya değişikliği yapılmadan önce gösteriliyor, izin vermek veya vermemek için düğmelerle',
     '11-compare-models': 'Modelleri karşılaştır: aynı soruya iki yerel modelin yan yana verdiği yanıtlar',
     '12-settings-phone': 'Ayarlar, Telefon: “Evden uzaktayken de (aktarıcı üzerinden)” anahtarıyla eşleştirilmiş bir Android telefon',
@@ -23,7 +23,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'Yeni video yakında', caption: '' },
     'v1-letter-answer': { title: 'Bir mektup, bir soru, kaynağıyla bir yanıt', caption: 'Bir mektup eklenir. Yanıt tutarı ve tarihi söyler; kaynağa tıklayınca ilgili sayfa açılır.' },
-    'v2-web-task': { title: 'Bir web görevi', caption: 'StarkLLM bir siteyi kendi tarayıcı penceresinde açar, sayfalar arasında tıklayarak ilerler ve bağlantıyla birlikte yanıt verir.' },
+    'v2-web-task': { title: 'Bir web görevi', caption: 'StarkLLM bir siteyi kendi tarayıcısında (Lucy by StarkLLM) açar, sayfalar arasında tıklayarak ilerler ve bağlantıyla birlikte yanıt verir.' },
     'v3-terminal': { title: 'Terminal: kod yardımı', caption: 'Bir değişiklik önce gösterilir, onayınızdan sonra çalışır ve “Dosya değişikliklerini geri al” onu geri getirir.' },
     'v4-inbox': { title: 'Gelen kutusu', caption: 'Mektuplar gönderen başına yazışmalara dönüşür: son tarihler, tutarlar ve her birinin geldiği sayfayla.' },
     'v5-privacy': { title: 'Gizlilik ve ağ', caption: 'Her bağlantı listelenir ve tek bir anahtar StarkLLM’i tamamen çevrimdışı yapar.' },

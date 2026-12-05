@@ -103,7 +103,7 @@ export default {
       h2: 'Web tasks you can watch',
       lede: 'StarkLLM can act on websites, not only answer. Start a "Web task" in the chat, for example to find the cheapest flight on a day.',
       points: [
-        { k: 'Its own browser window', v: 'Start a "Web task" in the chat. StarkLLM opens a separate browser window and you watch every step. Since 2.6.0 it has an address bar and the controls of a normal browser.' },
+        { k: 'Its own browser: Lucy by StarkLLM', v: 'Start a "Web task" in the chat. StarkLLM opens its own browser, Lucy by StarkLLM, in a separate window, and you watch every step. Since 2.6.0 it has an address bar and the controls of a normal browser.' },
         { k: 'Built to ask first', v: 'StarkLLM is built to ask before important steps. This is no guarantee: watch the task and use Stop. It is also built to ask before it opens sensitive sites and to keep adult sites closed.' },
         { k: 'Some steps are meant for you', v: 'StarkLLM is built to leave sign-ins, payments and "are you a robot" checks to you. "Take over" lets you work in the window and hand it back.' },
         { k: 'Again tomorrow', v: 'Save the page to the workspace, keep the task for later or repeat it daily or weekly. A repeated task only looks, and a notification tells you when the answer changed.' },

@@ -103,7 +103,7 @@ export default {
       h2: 'İzleyebileceğiniz web görevleri',
       lede: 'StarkLLM web sitelerinde yalnızca yanıt vermekle kalmaz, iş de yapabilir. Sohbette bir “Web görevi” başlatın; örneğin belirli bir gündeki en ucuz uçuşu bulmak için.',
       points: [
-        { k: 'Kendi tarayıcı penceresi', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz. 2.6.0’dan beri pencerede bir adres çubuğu ve normal bir tarayıcının denetimleri vardır.' },
+        { k: 'Kendi tarayıcısı: Lucy by StarkLLM', v: 'Sohbette bir “Web görevi” başlatın. StarkLLM kendi tarayıcısını (Lucy by StarkLLM) ayrı bir pencerede açar ve her adımı izlersiniz. 2.6.0’dan beri pencerede bir adres çubuğu ve normal bir tarayıcının denetimleri vardır.' },
         { k: 'Önce sormak için tasarlandı', v: 'StarkLLM, önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın. Ayrıca hassas siteleri açmadan önce sormak ve yetişkin sitelerini kapalı tutmak için tasarlanmıştır.' },
         { k: 'Bazı adımlar size bırakılır', v: 'StarkLLM, oturum açma, ödemeler ve “Robot musunuz?” doğrulamalarını size bırakmak için tasarlanmıştır. “Devral” ile pencerede kendiniz çalışır, sonra pencereyi geri verirsiniz.' },
         { k: 'Yarın yeniden', v: 'Sayfayı çalışma alanına kaydedin, görevi sonraya saklayın veya her gün ya da her hafta tekrarlayın. Tekrarlanan bir görev yalnızca bakar; yanıt değiştiğinde bir bildirim size haber verir.' },
