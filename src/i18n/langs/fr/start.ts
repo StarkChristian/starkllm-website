@@ -39,7 +39,7 @@ export default {
   },
   tour: {
     h2: 'Voir en action.',
-    lede: 'Courts extraits muets de StarkLLM 2.6.0, sous-titrés. Uniquement des données de démonstration.',
+    lede: 'Courts extraits muets de StarkLLM 2.7, sous-titrés. Uniquement des données de démonstration.',
   },
   privacy: {
     h2: 'Vos données restent ici.',

@@ -24,10 +24,12 @@ const cm = common[lang];
 const L = (p: string) => localePath(lang, p);
 const [maj, min] = V.split('.').map(Number);
 const has270 = maj > 2 || (maj === 2 && min >= 7); // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
-// The tour shows clips only: a clip that does not exist (in this language or in English) is left out, and without any
-// clip the section and the "Watch it work" button are left out too (the clips are being recorded again with the current app).
+// The tour shows clips only: a clip that does not exist (in this language or in English) is left out (v3-terminal until it
+// is recorded again), and without any clip the section and the "Watch it work" button are left out too.
 const clipDir = path.join(process.cwd(), 'public', 'media', 'video');
 const hasClip = (name: string) => [lang, 'en'].some((l) => ['webm', 'mp4'].some((e) => fs.existsSync(path.join(clipDir, `${l}-${name}.${e}`))));
+// The hero: this language's own letter clip; the "new video coming soon" loop (tools/coming-soon/make.sh) only where none exists.
+const heroClip = ['webm', 'mp4'].some((e) => fs.existsSync(path.join(clipDir, `${lang}-v1-letter-answer.${e}`))) ? 'v1-letter-answer' : 'v0-coming-soon';
 const tour = (['v4-inbox', 'v2-web-task', 'v3-terminal', 'v5-privacy'] as const).filter(hasClip);
 const vids = m.videos as Record<string, { title: string; caption: string }>;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
@@ -55,9 +57,8 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
       </div>
     </div>
     <figure class="hero-media shot">
-      {/* Until the clips are recorded again with the current app: a short "new video coming soon" loop (tools/coming-soon/make.sh). */}
-      <AppVideo name="v0-coming-soon" lang={lang} frame="window" />
-      <figcaption class="media-cap">{vids['v0-coming-soon'].title}</figcaption>
+      <AppVideo name={heroClip} lang={lang} frame="window" />
+      <figcaption class="media-cap">{heroClip === 'v1-letter-answer' ? `${vids[heroClip].caption} ${cm.media.demo}` : vids[heroClip].title}</figcaption>
     </figure>
   </div>
 </section>
