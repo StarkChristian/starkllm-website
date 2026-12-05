@@ -613,7 +613,7 @@
     "Can it book a flight or fill in a form on a website?"
    ],
    "page": "/features",
-   "match": "StarkLLM opens a separate browser window and you watch every step"
+   "match": "in a separate window, and you watch every step"
   },
   {
    "id": "terminal",

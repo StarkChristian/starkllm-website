@@ -102,7 +102,7 @@ export default {
       h2: 'Des tâches web sous vos yeux',
       lede: 'StarkLLM peut agir sur des sites web, pas seulement répondre. Lancez une « Tâche web » dans la conversation, par exemple pour trouver le vol le moins cher un jour donné.',
       points: [
-        { k: 'Sa propre fenêtre de navigateur', v: 'Lancez une « Tâche web » dans la conversation. StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape. Depuis la 2.6.0, elle a une barre d’adresse et les commandes d’un navigateur normal.' },
+        { k: 'Son propre navigateur, Lucy by StarkLLM', v: 'Lancez une « Tâche web » dans la conversation. StarkLLM ouvre son propre navigateur, Lucy by StarkLLM, dans une fenêtre distincte, et vous suivez chaque étape. Depuis la 2.6.0, elle a une barre d’adresse et les commandes d’un navigateur normal.' },
         { k: 'Conçu pour demander d’abord', v: 'StarkLLM est conçu pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ». Il est aussi conçu pour demander avant d’ouvrir des sites sensibles et pour garder fermés les sites pour adultes.' },
         { k: 'Certaines étapes vous reviennent', v: 'StarkLLM est conçu pour vous laisser les connexions, les paiements et les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
         { k: 'Encore demain', v: 'Enregistrez la page dans l’espace de travail, gardez la tâche pour plus tard ou répétez-la chaque jour ou chaque semaine. Une tâche répétée ne fait que regarder, et une notification vous prévient quand la réponse a changé.' },

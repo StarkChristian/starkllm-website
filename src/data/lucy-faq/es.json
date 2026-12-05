@@ -757,7 +757,7 @@
     "¿Puede buscar un vuelo o rellenar un formulario en un sitio web?"
    ],
    "page": "/es/features",
-   "match": "StarkLLM abre una ventana de navegador aparte y usted ve cada paso"
+   "match": "en una ventana aparte, y usted ve cada paso"
   },
   {
    "id": "terminal",

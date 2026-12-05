@@ -11,7 +11,7 @@ export default {
     '06-book-summary': 'An answer about a whole book, built from chapter summaries, with the pages it covers',
     '07-image-question': 'A question about a pasted screenshot, answered by a vision model on the PC',
     '08-recording': 'A meeting recording written down as a document with times, and a question about it',
-    '09-web-task': 'A web task in the StarkLLM browser window with its address bar, the steps listed next to the page',
+    '09-web-task': 'A web task in the Lucy by StarkLLM window with its address bar, the steps listed next to the page',
     '10-terminal': 'Terminal in a project folder: a file change shown before it is made, with buttons to allow it or not',
     '11-compare-models': 'Compare models: the same question answered by two local models side by side',
     '12-settings-phone': 'Settings, Phone: a paired Android phone with the switch "Also away from home (through the relay)"',
@@ -23,7 +23,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'New video coming soon', caption: '' },
     'v1-letter-answer': { title: 'A letter, a question, an answer with its source', caption: 'A letter is added. The answer names the amount and the date, and a click on the source opens the page.' },
-    'v2-web-task': { title: 'A web task', caption: 'StarkLLM opens a site in its own browser window, clicks through it and answers with the link.' },
+    'v2-web-task': { title: 'A web task', caption: 'StarkLLM opens a site in its own browser, Lucy by StarkLLM, clicks through it and answers with the link.' },
     'v3-terminal': { title: 'Terminal: help with code', caption: 'A change is shown first, runs after a yes, and "Undo the file changes" puts it back.' },
     'v4-inbox': { title: 'The inbox', caption: 'Letters become cases per sender, with deadlines, amounts and the page each one comes from.' },
     'v5-privacy': { title: 'Privacy and network', caption: 'Every connection is listed, and one switch takes StarkLLM fully offline.' },

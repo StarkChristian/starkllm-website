@@ -8,7 +8,7 @@ export default {
     '06-book-summary': 'Una respuesta sobre un libro entero, elaborada a partir de los resúmenes de los capítulos, con las páginas que abarca',
     '07-image-question': 'Una pregunta sobre una captura de pantalla pegada, respondida por un modelo de visión en el PC',
     '08-recording': 'La grabación de una reunión transcrita como documento con marcas de tiempo, y una pregunta sobre ella',
-    '09-web-task': 'Una tarea web en la ventana de navegador de StarkLLM con su barra de direcciones y los pasos enumerados junto a la página',
+    '09-web-task': 'Una tarea web en la ventana de Lucy by StarkLLM con su barra de direcciones y los pasos enumerados junto a la página',
     '10-terminal': 'Terminal en una carpeta de proyecto: un cambio en un archivo se muestra antes de hacerlo, con botones para permitirlo o no',
     '11-compare-models': 'Comparar modelos: la misma pregunta respondida por dos modelos locales, uno al lado del otro',
     '12-settings-phone': 'Ajustes, Teléfono: un teléfono Android vinculado con el interruptor «También fuera de casa (a través del relé)»',
@@ -20,7 +20,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'Nuevo vídeo próximamente', caption: '' },
     'v1-letter-answer': { title: 'Una carta, una pregunta, una respuesta con su fuente', caption: 'Se añade una carta. La respuesta indica el importe y la fecha, y un clic en la fuente abre la página.' },
-    'v2-web-task': { title: 'Una tarea web', caption: 'StarkLLM abre un sitio en su propia ventana de navegador, lo recorre con clics y responde con el enlace.' },
+    'v2-web-task': { title: 'Una tarea web', caption: 'StarkLLM abre un sitio en su propio navegador, Lucy by StarkLLM, lo recorre con clics y responde con el enlace.' },
     'v3-terminal': { title: 'Terminal: ayuda con código', caption: 'Un cambio se muestra primero, se ejecuta tras un sí, y «Deshacer los cambios de archivos» lo revierte.' },
     'v4-inbox': { title: 'La bandeja de entrada', caption: 'Las cartas se convierten en expedientes por remitente, con plazos, importes y la página de la que procede cada dato.' },
     'v5-privacy': { title: 'Privacidad y red', caption: 'Cada conexión aparece en la lista, y un solo interruptor deja StarkLLM totalmente sin conexión.' },

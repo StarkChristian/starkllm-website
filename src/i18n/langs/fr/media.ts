@@ -9,7 +9,7 @@ export default {
     '06-book-summary': 'Une réponse sur un livre entier, construite à partir des résumés des chapitres, avec les pages concernées',
     '07-image-question': 'Une question sur une capture d’écran collée, à laquelle répond un modèle de vision sur le PC',
     '08-recording': 'L’enregistrement d’une réunion transcrit en document horodaté, et une question à son sujet',
-    '09-web-task': 'Une tâche web dans la fenêtre de navigateur de StarkLLM avec sa barre d’adresse, les étapes listées à côté de la page',
+    '09-web-task': 'Une tâche web dans la fenêtre de Lucy by StarkLLM avec sa barre d’adresse, les étapes listées à côté de la page',
     '10-terminal': 'Terminal dans un dossier de projet : une modification de fichier affichée avant d’être faite, avec des boutons pour l’autoriser ou non',
     '11-compare-models': 'Comparer des modèles : la même question, avec les réponses de deux modèles locaux côte à côte',
     '12-settings-phone': 'Paramètres, Téléphone : un téléphone Android associé, avec l’interrupteur « Aussi hors de chez vous (via le relais) »',
@@ -21,7 +21,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'Nouvelle vidéo bientôt disponible', caption: '' },
     'v1-letter-answer': { title: 'Un courrier, une question, une réponse avec sa source', caption: 'Un courrier est ajouté. La réponse indique le montant et la date, et un clic sur la source ouvre la page.' },
-    'v2-web-task': { title: 'Une tâche web', caption: 'StarkLLM ouvre un site dans sa propre fenêtre de navigateur, le parcourt et répond avec le lien.' },
+    'v2-web-task': { title: 'Une tâche web', caption: 'StarkLLM ouvre un site dans son propre navigateur, Lucy by StarkLLM, le parcourt et répond avec le lien.' },
     'v3-terminal': { title: 'Terminal : de l’aide pour le code', caption: 'Une modification est d’abord affichée, s’exécute après un oui, et « Annuler les modifications des fichiers » la défait.' },
     'v4-inbox': { title: 'La boîte de réception', caption: 'Les courriers deviennent des dossiers par expéditeur, avec les échéances, les montants et la page d’où vient chacun.' },
     'v5-privacy': { title: 'Confidentialité et réseau', caption: 'Chaque connexion est listée, et un seul interrupteur met StarkLLM entièrement hors ligne.' },

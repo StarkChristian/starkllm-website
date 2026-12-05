@@ -32,7 +32,7 @@ export default {
       { tag: 'Books', title: 'Whole books', text: 'Large documents get chapter summaries in the background, so "How does it end?" gets an answer, with the pages.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Images', title: 'Photos, scans and screenshots', text: 'Text in photos and scans is read on your PC. Paste a screenshot and a vision model on your PC answers.', shot: '07-image-question', size: 'w2' },
       { tag: 'Recordings', title: 'Meetings as documents', text: 'Recordings are written down with times on your PC. Then you ask about them like about any document.', shot: '08-recording', size: 'w3' },
-      { tag: 'Web tasks', title: 'Web tasks you can watch', text: 'StarkLLM works on websites in its own browser window. You see every step, and it is built to leave sign-ins and payments to you.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Web tasks', title: 'Web tasks you can watch', text: 'StarkLLM works on websites in its own browser, Lucy by StarkLLM. You see every step, and it is built to leave sign-ins and payments to you.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Help with code', text: 'In one project folder you choose: every change shown first, every command after your yes, and Undo.', shot: '10-terminal', size: 'w3' },
       { tag: 'Models', title: 'Two models, side by side', text: 'Ask a second local model the same question and keep the better answer.', shot: '11-compare-models', size: 'w3' },
     ],

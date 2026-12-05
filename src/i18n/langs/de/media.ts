@@ -8,7 +8,7 @@ export default {
     '06-book-summary': 'Eine Antwort zu einem ganzen Buch, aus Kapitelzusammenfassungen, mit den Seiten, die sie abdeckt',
     '07-image-question': 'Eine Frage zu einem eingefügten Screenshot, beantwortet von einem Bildmodell auf dem PC',
     '08-recording': 'Eine Besprechungsaufnahme als Dokument mit Zeitangaben und eine Frage dazu',
-    '09-web-task': 'Eine Web-Aufgabe im StarkLLM-Browserfenster mit Adressleiste, die Schritte neben der Seite',
+    '09-web-task': 'Eine Web-Aufgabe im Fenster von Lucy by StarkLLM mit Adressleiste, die Schritte neben der Seite',
     '10-terminal': 'Terminal in einem Projektordner: eine Dateiänderung, gezeigt bevor sie gemacht wird, mit Schaltflächen zum Erlauben oder Ablehnen',
     '11-compare-models': 'Modelle vergleichen: dieselbe Frage, beantwortet von zwei lokalen Modellen nebeneinander',
     '12-settings-phone': 'Einstellungen, Telefon: ein gekoppeltes Android-Handy mit dem Schalter „Auch unterwegs (über das Relay)“',
@@ -20,7 +20,7 @@ export default {
   videos: {
     'v0-coming-soon': { title: 'Neues Video folgt in Kürze', caption: '' },
     'v1-letter-answer': { title: 'Ein Brief, eine Frage, eine Antwort mit Quelle', caption: 'Ein Brief wird hinzugefügt. Die Antwort nennt Betrag und Datum, und ein Klick auf die Quelle öffnet die Seite.' },
-    'v2-web-task': { title: 'Eine Web-Aufgabe', caption: 'StarkLLM öffnet eine Website im eigenen Browserfenster, klickt sich durch und antwortet mit dem Link.' },
+    'v2-web-task': { title: 'Eine Web-Aufgabe', caption: 'StarkLLM öffnet eine Website im eigenen Browser, Lucy by StarkLLM, klickt sich durch und antwortet mit dem Link.' },
     'v3-terminal': { title: 'Terminal: Hilfe beim Code', caption: 'Eine Änderung wird zuerst gezeigt, läuft nach einem Ja, und „Dateiänderungen rückgängig machen“ stellt sie zurück.' },
     'v4-inbox': { title: 'Der Posteingang', caption: 'Briefe werden zu Vorgängen je Absender, mit Fristen, Beträgen und der Seite, aus der jeder Wert stammt.' },
     'v5-privacy': { title: 'Datenschutz & Netzwerk', caption: 'Jede Verbindung steht in der Liste, und ein Schalter nimmt StarkLLM vollständig vom Netz.' },
