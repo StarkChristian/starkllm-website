@@ -21,6 +21,7 @@ export default {
     'phone-01-chat': 'The StarkLLM app for Android: an answer from the PC with source chips',
   },
   videos: {
+    'v0-coming-soon': { title: 'New video coming soon', caption: '' },
     'v1-letter-answer': { title: 'A letter, a question, an answer with its source', caption: 'A letter is added. The answer names the amount and the date, and a click on the source opens the page.' },
     'v2-web-task': { title: 'A web task', caption: 'StarkLLM opens a site in its own browser window, clicks through it and answers with the link.' },
     'v3-terminal': { title: 'Terminal: help with code', caption: 'A change is shown first, runs after a yes, and "Undo the file changes" puts it back.' },

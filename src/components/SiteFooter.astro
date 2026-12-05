@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 import { ui, localePath, type Lang } from '../i18n/ui';
 import { common } from '../i18n/site';
 import { techOrder, tech } from '../i18n/tech';
@@ -39,6 +40,7 @@ const L = (p: string) => localePath(lang, p);
           <li><a href={L('/about')}>{n.about}</a></li>
           <li><a href={L('/contact')}>{f.contact}</a></li>
           <li><a href="https://github.com/StarkChristian/StarkLLM" target="_blank" rel="noopener">{f.github}</a></li>
+          <li><a class="foot-ico" href="https://www.reddit.com/r/StarkLLM/" target="_blank" rel="noopener"><Icon name="reddit" size={16} />{f.reddit}</a></li>
           <li><a href="/code-signing" hreflang="en">{f.codeSigning}</a></li>
           <li><a href="https://homomorphicprivacy.com" target="_blank" rel="noopener">homomorphicprivacy.com</a></li>
         </ul>

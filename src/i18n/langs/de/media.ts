@@ -18,6 +18,7 @@ export default {
     'phone-01-chat': 'Die StarkLLM-App für Android: eine Antwort vom PC mit Quellen-Chips',
   },
   videos: {
+    'v0-coming-soon': { title: 'Neues Video folgt in Kürze', caption: '' },
     'v1-letter-answer': { title: 'Ein Brief, eine Frage, eine Antwort mit Quelle', caption: 'Ein Brief wird hinzugefügt. Die Antwort nennt Betrag und Datum, und ein Klick auf die Quelle öffnet die Seite.' },
     'v2-web-task': { title: 'Eine Web-Aufgabe', caption: 'StarkLLM öffnet eine Website im eigenen Browserfenster, klickt sich durch und antwortet mit dem Link.' },
     'v3-terminal': { title: 'Terminal: Hilfe beim Code', caption: 'Eine Änderung wird zuerst gezeigt, läuft nach einem Ja, und „Dateiänderungen rückgängig machen“ stellt sie zurück.' },

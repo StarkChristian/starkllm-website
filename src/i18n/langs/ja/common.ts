@@ -22,6 +22,7 @@ export default {
     tech: '仕組み',
     contact: 'お問い合わせ',
     github: 'GitHubのソースコード',
+    reddit: 'Redditのコミュニティ',
     codeSigning: 'コード署名ポリシー（英語）',
     privacyEn: 'プライバシーポリシー（英語訳）',
     disclaimer: '「現状のまま」提供され、保証および責任は一切負いません。回答はローカルのAIモデルによるもので、誤りを含むことがあります。重要な点は必ず出典をご確認ください。',
