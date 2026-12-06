@@ -7,7 +7,7 @@ export default {
     news: 'Novedad en la 2.7.0',
     newsText: 'StarkLLM ya habla diez idiomas',
     h1: ['Pregunte a sus documentos.', 'Guárdelos en su PC.'],
-    lede: 'StarkLLM lee sus cartas, contratos y libros en su PC con Windows, encuentra plazos e importes y responde indicando la página en la que los encontró. Los modelos de IA se ejecutan en su PC mediante Ollama. Nada se conecta a internet salvo que usted lo active.',
+    lede: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y sigue funcionando totalmente sin conexión.',
     cta1: 'Descargar para Windows',
     cta2: 'Véalo en acción',
     meta: 'Versión {v} · {mb} MB · Windows 10 y 11 · Gratuito, Apache 2.0',

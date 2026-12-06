@@ -9,7 +9,7 @@ export default {
     news: '2.7.0’da yeni',
     newsText: 'StarkLLM artık on dil konuşuyor',
     h1: ['Belgelerinize sorun.', 'Onlar bilgisayarınızda kalsın.'],
-    lede: 'StarkLLM mektuplarınızı, sözleşmelerinizi ve kitaplarınızı Windows bilgisayarınızda okur, son tarihleri ve tutarları bulur ve yanıtı, bunları bulduğu sayfayla birlikte verir. Yapay zekâ modelleri Ollama aracılığıyla bilgisayarınızda çalışır. Siz açmadıkça hiçbir şey çevrimiçi olmaz.',
+    lede: 'StarkLLM, kendi bilgisayarınızda çalışan bir yapay zekâ asistanıdır: mektuplarınızı ve belgelerinizi okur, sorularınızı kaynak sayfasıyla yanıtlar ve tamamen çevrimdışı da çalışmaya devam eder.',
     cta1: 'Windows için indirin',
     cta2: 'Nasıl çalıştığını izleyin',
     meta: 'Sürüm {v} · {mb} MB · Windows 10 ve 11 · Ücretsiz, Apache 2.0',

@@ -9,7 +9,7 @@ export default {
     news: 'New in 2.7.0',
     newsText: 'StarkLLM now speaks ten languages',
     h1: ['Ask your documents.', 'Keep them on your PC.'],
-    lede: 'StarkLLM reads your letters, contracts and books on your Windows PC, finds deadlines and amounts, and answers with the page it found them on. The AI models run on your PC through Ollama. Nothing goes online unless you switch it on.',
+    lede: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and keeps working fully offline.',
     cta1: 'Download for Windows',
     cta2: 'Watch it work',
     meta: 'Version {v} · {mb} MB · Windows 10 and 11 · Free, Apache 2.0',
