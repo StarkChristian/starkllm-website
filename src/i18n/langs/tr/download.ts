@@ -7,8 +7,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'İndir | StarkLLM' },
-  hero: { eyebrow: 'İndir', h1: 'StarkLLM’i indirin', lede: 'Windows Research Beta ile başlayın.' },
+  meta: { title: 'İndir | StarkLLM', description: `Windows 10 ve 11 için StarkLLM ${V} sürümünü indirin: belgelerinizden kendi bilgisayarınızda yanıt veren ücretsiz, açık kaynaklı bir yapay zekâ asistanı. Yükleyici, SHA-256, kurulum ve gereksinimler.` },
+  hero: { eyebrow: 'İndir', h1: 'StarkLLM’i indirin', lede: 'Windows 10 ve 11 için ücretsiz. Belgeleriniz bu bilgisayarda kalır.' },
   helpCallout: { h: 'Kurulum çalışmıyor mu?', text: 'StarkLLM kendi motorunu beraberinde getirir; ihtiyaç duyduğu tek diğer program yapay zekâ modelleri için Ollama’dır ve StarkLLM, Ollama’yı da sizin için kurabilir. Yardım sayfasında her adım için bir testin yer aldığı bir kontrol listesi ve en sık görülen sorunların çözümleri bulunur.', link: 'Yardım ve sorun gidermeyi açın' },
   release: {
     h2: 'Sürüm paketi',
@@ -34,7 +34,7 @@ export default {
       { t: 'StarkLLM yükleyicisini çalıştırın', v: `StarkLLM-v${V}-Setup.exe dosyasını indirin ve çalıştırın. Yükleyici motoru içerir ve masaüstü kısayolları oluşturur.` },
       { t: 'StarkLLM’i başlatın', v: 'StarkLLM kısayoluna tıklayın. Uygulama motorunu başlatır ve Ollama’yı denetler.' },
       { t: 'Eksikse Ollama’yı kurun', v: 'Ollama kurulu değilse pencere “Ollama’yı benim için kur” seçeneğini sunar: StarkLLM resmî yükleyiciyi ollama.com adresinden indirir (yaklaşık 2 GB), imzasını denetler ve kurar; yönetici hakları gerekmez. Ollama’yı ollama.com adresinden kendiniz de kurabilirsiniz.' },
-      { t: 'İlk başlatmayı bekleyin', v: 'StarkLLM yapay zekâ modellerini indirir (varsayılan olarak qwen2.5:7b ve nomic-embed-text, yaklaşık 5 GB; Ollama’da zaten bulunan uygun modeller kullanılır), ilerlemeyi gösterir ve ardından kendi penceresinde açılır. Bir şey eksikse pencere neyin eksik olduğunu ve nasıl giderileceğini söyler (günlükler: %APPDATA%\\StarkLLM\\engine.log ve engine-native.log).' },
+      { t: 'İlk başlatmayı bekleyin', v: 'StarkLLM yapay zekâ modellerini indirir (StarkLLM’in bu bilgisayarın donanımına göre seçtiği qwen3 ailesinden bir sohbet modeli ve nomic-embed-text; Ollama’da zaten bulunan uygun modeller kullanılır), ilerlemeyi gösterir ve ardından kendi penceresinde açılır. Bir şey eksikse pencere neyin eksik olduğunu ve nasıl giderileceğini söyler (günlükler: %APPDATA%\\StarkLLM\\engine.log ve engine-native.log).' },
       { t: 'Bir çalışma alanı oluşturun ve bir belge ekleyin', v: 'StarkLLM sizi bu bilgisayarın kullanıcısı olarak oturum açtırır; hesap oluşturmanız gerekmez. Bir çalışma alanı oluşturun, bir belge ekleyin ve onunla ilgili bir soru sorun.' },
     ],
   },
@@ -86,7 +86,7 @@ export default {
       ['Normal sohbet ile belge sohbeti arasındaki fark nedir?', 'Normal sohbet yalnızca modelin önceden eğitilmiş bilgisine dayanır. Belge sohbeti RAG kullanır: önce yüklediğiniz belgelerde arama yapar, ilgili parçaları modele verir ve doğrulanabilir kaynaklarla yanıt verir.'],
       ['Çalışma alanı (workspace) belgeleri ile Bilgi Tabanı arasındaki fark nedir?', 'Çalışma alanı belgeleri tek bir projeye yalıtılmıştır. Bilgi Tabanı ise makinenizde, her sohbetin başvurabileceği kalıcı, genel bir klasördür.'],
       ['Pencere “StarkLLM başlatılamadı” diyor. Şimdi ne yapmalı?', 'StarkLLM kendi motorunu ve Ollama’yı kendisi başlatır. Bir adım başarısız olduğunda pencere neyin eksik olduğunu listeler (örneğin Ollama kurulu değil, meşgul bir port, Windows’un engellediği bir program dosyası ya da son günlük satırlarıyla bir motor hatası) ve bir “Yeniden dene” düğmesi sunar. Günlükler %APPDATA%\\StarkLLM klasöründedir (engine.log ve motor için engine-native.log). Yardım sayfası çözümleri listeler.'],
-      ['Uygulama açılıyor ama sohbet bağlanmıyorsa ne olur?', 'Sohbet Ollama’ya ihtiyaç duyar. Pencere “StarkLLM, yapay zeka çalışma ortamı olmadan çalışıyor” dediyse Ollama’yı kurun veya başlatın ve “Yeniden dene” düğmesine basın; StarkLLM ardından modelleri (qwen2.5:7b ve nomic-embed-text) indirir. Motor, bilgisayarınızdaki Ollama ile 127.0.0.1:11434 adresinde konuşur.'],
+      ['Uygulama açılıyor ama sohbet bağlanmıyorsa ne olur?', 'Sohbet Ollama’ya ihtiyaç duyar. Pencere “StarkLLM, yapay zeka çalışma ortamı olmadan çalışıyor” dediyse Ollama’yı kurun veya başlatın ve “Yeniden dene” düğmesine basın; StarkLLM ardından modelleri (bilgisayarın donanımına uygun bir qwen3 sohbet modeli ve nomic-embed-text) indirir. Motor, bilgisayarınızdaki Ollama ile 127.0.0.1:11434 adresinde konuşur.'],
       ['Kaynak kodunu inceleyebilir miyim?', 'Evet. StarkLLM, GitHub’da StarkChristian/StarkLLM adresinde Apache 2.0 lisansıyla tamamen açık kaynaklıdır.'],
       ['Geri bildirimi nereye gönderebilirim veya nasıl katkıda bulunabilirim?', 'Geri bildirimden memnuniyet duyarız. info@starkllm.com adresine e-posta gönderin veya GitHub deposunda bir issue açın.'],
     ],
@@ -96,7 +96,7 @@ export default {
     lede: 'PowerShell’de tek bir satır, en son sürümü GitHub’dan indirir, SHA-256 sağlama toplamını ve imzasını (Christian Stark, Certum) doğrular ve StarkLLM’i ancak bundan sonra kullanıcınız için kurar. Yönetici hakları gerekmez.',
     winH: 'Windows (PowerShell)',
     safeH: 'Daha güvenli: indirin, okuyun, sonra çalıştırın',
-    safeText: 'Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version 2.7.0 belirli bir sürümü seçer.',
+    safeText: `Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version ${V} belirli bir sürümü seçer.`,
     macH: 'macOS',
     soon: 'Çok yakında',
     macText: 'Mac sürümü geliştiriliyor. Hazır olduğunda bu komut onu da aynı şekilde, Apple imzasını ve noter onayını (notarization) doğruladıktan sonra kuracak. O zamana kadar yalnızca Mac sürümünün yolda olduğunu söyler.',

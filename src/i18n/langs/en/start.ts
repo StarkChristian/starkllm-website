@@ -40,7 +40,7 @@ export default {
   },
   tour: {
     h2: 'Watch it work.',
-    lede: 'Short silent clips from StarkLLM 2.6.0, with captions. Demo data only.',
+    lede: 'Short silent clips from StarkLLM, with captions. Demo data only.',
   },
   privacy: {
     h2: 'Your data stays here.',

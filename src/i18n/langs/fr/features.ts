@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'Fonctionnalités | StarkLLM',
-    description: 'Tout ce que fait StarkLLM 2.6.0 sur votre PC Windows, et où il s’arrête : documents avec sources, boîte de réception pour les courriers, livres entiers, scans, images, enregistrements, recherche web, tâches web, terminal, outils et plus encore.',
+    description: 'Tout ce que fait StarkLLM sur votre PC Windows, et où il s’arrête : documents avec sources, boîte de réception pour les courriers, livres entiers, scans, images, enregistrements, recherche web, tâches web, terminal, outils et plus encore.',
   },
   hero: {
     eyebrow: 'Fonctionnalités',

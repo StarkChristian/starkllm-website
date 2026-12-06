@@ -39,8 +39,8 @@ export default {
     { icon: 'code', k: 'GitHub’da', v: 'Kaynak kodunun her satırı' },
   ],
   media: {
-    shotPending: 'StarkLLM 2.6.0’dan ekran görüntüsü eklenecek',
-    videoPending: 'StarkLLM 2.6.0’dan video eklenecek',
+    shotPending: 'StarkLLM’den ekran görüntüsü eklenecek',
+    videoPending: 'StarkLLM’den video eklenecek',
     pause: 'Videoyu duraklat',
     play: 'Videoyu oynat',
     controls: 'Video denetimleri',

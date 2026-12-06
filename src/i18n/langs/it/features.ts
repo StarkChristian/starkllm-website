@@ -4,7 +4,7 @@
 export default {
   meta: {
     title: 'Funzioni | StarkLLM',
-    description: 'Tutto ciò che StarkLLM 2.6.0 fa sul Suo PC Windows, e dove si ferma: documenti con fonti, posta in arrivo per le lettere, libri interi, scansioni, immagini, registrazioni, ricerca web, attività web, Terminale, strumenti e altro.',
+    description: 'Tutto ciò che StarkLLM fa sul Suo PC Windows, e dove si ferma: documenti con fonti, posta in arrivo per le lettere, libri interi, scansioni, immagini, registrazioni, ricerca web, attività web, Terminale, strumenti e altro.',
   },
   hero: {
     eyebrow: 'Funzioni',

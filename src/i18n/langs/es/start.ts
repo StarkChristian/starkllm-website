@@ -38,7 +38,7 @@ export default {
   },
   tour: {
     h2: 'Véalo en acción.',
-    lede: 'Clips breves y sin sonido de StarkLLM 2.6.0, con subtítulos. Solo datos de demostración.',
+    lede: 'Clips breves y sin sonido de StarkLLM, con subtítulos. Solo datos de demostración.',
   },
   privacy: {
     h2: 'Sus datos se quedan aquí.',

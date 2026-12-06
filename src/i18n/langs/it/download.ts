@@ -6,8 +6,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'Download | StarkLLM', description: `Scarica StarkLLM v${V} per Windows: installer, checksum SHA-256, configurazione, requisiti e domande frequenti.` },
-  hero: { eyebrow: 'Download', h1: 'Scarica StarkLLM', lede: 'Cominci con la Windows Research Beta.' },
+  meta: { title: 'Download | StarkLLM', description: `Scarichi StarkLLM ${V} per Windows 10 e 11: un assistente IA gratuito e open source che risponde a partire dai Suoi documenti, sul Suo PC. Installer, SHA-256, installazione e requisiti.` },
+  hero: { eyebrow: 'Download', h1: 'Scarica StarkLLM', lede: 'Gratuito per Windows 10 e 11. I Suoi documenti restano su questo PC.' },
   helpCallout: { h: 'L\'installazione non funziona?', text: 'StarkLLM porta con sé il proprio motore; l\'unico altro programma di cui ha bisogno è Ollama per i modelli di IA, e può anche installarlo per Lei. La pagina Aiuto ha una lista di controllo con una prova per ogni passaggio e le soluzioni per i problemi più comuni.', link: 'Apri Aiuto e risoluzione dei problemi' },
   release: {
     h2: 'Pacchetto di rilascio',
@@ -33,7 +33,7 @@ export default {
       { t: 'Esegua l\'installer di StarkLLM', v: `Scarichi ed esegua StarkLLM-v${V}-Setup.exe. L'installer contiene il motore e crea i collegamenti sul desktop.` },
       { t: 'Avvii StarkLLM', v: 'Faccia clic sul collegamento di StarkLLM. L\'app avvia il proprio motore e controlla Ollama.' },
       { t: 'Installi Ollama se manca', v: 'Se Ollama non è installato, la finestra propone «Installa Ollama per me»: StarkLLM scarica l\'installer ufficiale da ollama.com (circa 2 GB), ne controlla la firma e lo installa; non servono diritti di amministratore. Può anche installare Ollama da solo da ollama.com.' },
-      { t: 'Attenda il primo avvio', v: 'StarkLLM scarica i modelli di IA (per impostazione predefinita qwen2.5:7b e nomic-embed-text, circa 5 GB; i modelli adatti che ha già in Ollama vengono usati), mostra l\'avanzamento e poi si apre nella sua finestra. Se manca qualcosa, la finestra dice che cosa e come rimediare (log: %APPDATA%\\StarkLLM\\engine.log ed engine-native.log).' },
+      { t: 'Attenda il primo avvio', v: 'StarkLLM scarica i modelli di IA (un modello di chat della famiglia qwen3 che StarkLLM sceglie in base all’hardware di questo PC, e nomic-embed-text; i modelli adatti che ha già in Ollama vengono usati), mostra l\'avanzamento e poi si apre nella sua finestra. Se manca qualcosa, la finestra dice che cosa e come rimediare (log: %APPDATA%\\StarkLLM\\engine.log ed engine-native.log).' },
       { t: 'Crei un’area di lavoro e aggiunga un documento', v: 'StarkLLM La fa accedere come utente di questo PC; non serve creare alcun account. Crei un’area di lavoro, aggiunga un documento e faccia una domanda su di esso.' },
     ],
   },
@@ -85,7 +85,7 @@ export default {
       ['Che differenza c\'è tra la chat normale e la chat sui documenti?', 'La chat normale si affida solo alle conoscenze preaddestrate del modello. La chat sui documenti usa il RAG: cerca prima nei documenti che Lei ha caricato, passa al modello i chunk pertinenti e risponde con citazioni verificabili.'],
       ['Che differenza c\'è tra i documenti dell’area di lavoro e la base di conoscenza?', 'I documenti dell’area di lavoro sono isolati in un solo progetto. La base di conoscenza è una cartella globale e permanente sul Suo computer, a cui può fare riferimento qualsiasi chat.'],
       ['La finestra dice "StarkLLM non si è potuto avviare". Che cosa faccio?', 'StarkLLM avvia da solo il proprio motore e Ollama. Quando un passaggio fallisce, la finestra elenca che cosa manca (per esempio Ollama non installato, una porta occupata, un file di programma bloccato da Windows o un errore del motore con le ultime righe del log) e ha un pulsante "Riprova". I log sono in %APPDATA%\\StarkLLM (engine.log, ed engine-native.log per il motore). La pagina Aiuto elenca le soluzioni.'],
-      ['Che cosa succede se l\'app si apre ma la chat non si collega?', 'La chat ha bisogno di Ollama. Se la finestra diceva "StarkLLM è in esecuzione senza il suo runtime IA", installi o avvii Ollama e prema Riprova; StarkLLM scarica poi i modelli (qwen2.5:7b e nomic-embed-text). Il motore parla con Ollama sul Suo PC all\'indirizzo 127.0.0.1:11434.'],
+      ['Che cosa succede se l\'app si apre ma la chat non si collega?', 'La chat ha bisogno di Ollama. Se la finestra diceva "StarkLLM è in esecuzione senza il suo runtime IA", installi o avvii Ollama e prema Riprova; StarkLLM scarica poi i modelli (un modello qwen3 adatto all’hardware del PC, e nomic-embed-text). Il motore parla con Ollama sul Suo PC all\'indirizzo 127.0.0.1:11434.'],
       ['Posso controllare il codice sorgente?', 'Sì. StarkLLM è interamente open source su GitHub, in StarkChristian/StarkLLM, con licenza Apache 2.0.'],
       ['Dove posso mandare un riscontro o dare il mio contributo?', 'I commenti sono benvenuti. Scriva a info@starkllm.com o apra una issue nel repository GitHub.'],
     ],
@@ -95,7 +95,7 @@ export default {
     lede: 'Una sola riga in PowerShell scarica l’ultima versione da GitHub, ne verifica la somma SHA-256 e la firma (Christian Stark, Certum) e solo allora installa StarkLLM per il Suo utente. Senza diritti di amministratore.',
     winH: 'Windows (PowerShell)',
     safeH: 'Più sicuro: scaricare, leggere, poi eseguire',
-    safeText: 'Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version 2.7.0 sceglie una versione precisa.',
+    safeText: `Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version ${V} sceglie una versione precisa.`,
     macH: 'macOS',
     soon: 'Prossimamente',
     macText: 'La versione per Mac è in fase di sviluppo. Allora questo comando la installerà allo stesso modo, dopo aver verificato la firma e la notarizzazione di Apple. Fino ad allora segnala soltanto che la versione per Mac è in arrivo.',

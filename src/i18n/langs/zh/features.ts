@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: '功能 | StarkLLM',
-    description: 'StarkLLM 2.6.0在您的Windows电脑上能做的一切，以及它的边界：附带来源的文档、信件收件箱、整本书、扫描件、图像、录音、网络搜索、网页任务、终端、工具等。',
+    description: 'StarkLLM在您的Windows电脑上能做的一切，以及它的边界：附带来源的文档、信件收件箱、整本书、扫描件、图像、录音、网络搜索、网页任务、终端、工具等。',
   },
   hero: {
     eyebrow: '功能',

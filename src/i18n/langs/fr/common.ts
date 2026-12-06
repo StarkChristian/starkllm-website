@@ -39,8 +39,8 @@ export default {
     { icon: 'code', k: 'Sur GitHub', v: 'Chaque ligne du code source' },
   ],
   media: {
-    shotPending: 'Capture d’écran de StarkLLM 2.6.0 à venir',
-    videoPending: 'Vidéo de StarkLLM 2.6.0 à venir',
+    shotPending: 'Capture d’écran de StarkLLM à venir',
+    videoPending: 'Vidéo de StarkLLM à venir',
     pause: 'Mettre la vidéo en pause',
     play: 'Lire la vidéo',
     controls: 'Commandes de la vidéo',

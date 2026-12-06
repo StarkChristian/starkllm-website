@@ -37,8 +37,8 @@ export default {
     { icon: 'code', k: 'Auf GitHub', v: 'Jede Zeile des Quellcodes' },
   ],
   media: {
-    shotPending: 'Screenshot aus StarkLLM 2.6.0 folgt',
-    videoPending: 'Video aus StarkLLM 2.6.0 folgt',
+    shotPending: 'Screenshot aus StarkLLM folgt',
+    videoPending: 'Video aus StarkLLM folgt',
     pause: 'Video anhalten',
     play: 'Video abspielen',
     controls: 'Videosteuerung',
