@@ -25,7 +25,7 @@ export default {
     github: 'GitHub',
     shaH: `مجاميع التحقق ${L('SHA-256')}`,
     shaLede: `للتحقق من سلامة الملف قبل تشغيله، قارن قيمة التجزئة ${L('SHA-256')} للملف الذي نزّلته:`,
-    setupLabel: `${L(`StarkLLM-v${V}-Setup.exe`)} (مثبّت Windows)`,
+    setupLabel: `${L(`StarkLLM-v${V}-Setup.exe`)} (مثبّت ${L('Windows')})`,
     portableLabel: `${L(`StarkLLM-v${V}-Portable.exe`)} (ملف تنفيذي محمول)`,
     verify: 'تحقّق في PowerShell:',
   },

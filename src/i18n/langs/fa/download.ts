@@ -27,7 +27,7 @@ export default {
     github: 'GitHub',
     shaH: `چک‌سام‌های ${L('SHA-256')}`,
     shaLede: `برای اطمینان از سالم بودن فایل پیش از اجرا، هش ${L('SHA-256')} فایل دانلودشده را مقایسه کنید:`,
-    setupLabel: `${L(`StarkLLM-v${V}-Setup.exe`)} (نصب‌کنندهٔ Windows)`,
+    setupLabel: `${L(`StarkLLM-v${V}-Setup.exe`)} (نصب‌کنندهٔ ویندوز)`,
     portableLabel: `${L(`StarkLLM-v${V}-Portable.exe`)} (فایل اجرایی قابل‌حمل)`,
     verify: 'بررسی در PowerShell:',
   },
