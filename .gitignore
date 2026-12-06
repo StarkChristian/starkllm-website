@@ -5,3 +5,6 @@ downloads/
 *.bak
 *.log
 .preview-build
+
+# written by tools/fetch_release.mjs before every build (latest GitHub release); never committed, so it cannot go stale
+src/data/release.json

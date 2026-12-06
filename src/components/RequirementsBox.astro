@@ -1,0 +1,46 @@
+---
+// The short, static requirements box under the download button. Numbers: src/data/requirements.json only
+// (taken from the app repo, see the _about there); words: src/i18n/requirements.ts. No script, no request.
+import req from '../data/requirements.json';
+import { requirements } from '../i18n/requirements';
+import type { Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; id?: string }
+const { lang, id = 'req-h' } = Astro.props;
+const t = requirements[lang];
+const num = (n: number) => n.toLocaleString(t.locale);
+const gb = (n: number) => `${num(n)} ${t.unit}`;
+const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? `{${k}}`);
+const [a, b] = req.windows;
+const rows: [string, string][] = [
+  [t.os[0], fill(t.os[1], { a: num(a), b: num(b), bits: num(req.bits) })],
+  [t.ram[0], fill(t.ram[1], { min: gb(req.ram_gb.min), good: gb(req.ram_gb.good) })],
+  [t.disk[0], fill(t.disk[1], { n: gb(req.disk_free_gb) })],
+  ...(req.gpu.required ? [] : [[t.gpu[0], t.gpu[1]] as [string, string]]),
+];
+---
+<section class="req-box" aria-labelledby={id}>
+  <h3 id={id}>{t.h}</h3>
+  <dl>
+    {rows.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
+  </dl>
+</section>
+
+<style>
+  .req-box {
+    margin-block-start: var(--space-s);
+    padding-block: var(--space-xs);
+    padding-inline: var(--space-s);
+    /* currentColor: reads on the dark download band and on a light page alike */
+    border: 1px solid color-mix(in oklch, currentColor 22%, transparent);
+    border-radius: var(--r-md);
+    background: color-mix(in oklch, currentColor 5%, transparent);
+    max-inline-size: 34rem;
+  }
+  .req-box h3 { font-size: var(--step--1); font-weight: 600; margin: 0 0 var(--space-3xs); color: inherit; }
+  .req-box dl { margin: 0; display: grid; gap: var(--space-3xs); }
+  .req-box dl > div { display: grid; grid-template-columns: minmax(8rem, 40%) 1fr; gap: var(--space-xs); font-size: var(--step--1); }
+  .req-box dt { opacity: 0.72; }
+  .req-box dd { margin: 0; color: inherit; }
+  @media (max-width: 30rem) { .req-box dl > div { grid-template-columns: 1fr; gap: 0; } }
+</style>

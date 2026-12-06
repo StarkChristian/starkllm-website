@@ -40,8 +40,8 @@ export default {
     { icon: 'code', k: 'على GitHub', v: 'كل سطر من الشيفرة المصدرية' },
   ],
   media: {
-    shotPending: `لقطة شاشة من StarkLLM ${L('2.6.0')} قريبًا`,
-    videoPending: `فيديو من StarkLLM ${L('2.6.0')} قريبًا`,
+    shotPending: `لقطة شاشة من StarkLLM قريبًا`,
+    videoPending: `فيديو من StarkLLM قريبًا`,
     pause: 'إيقاف الفيديو مؤقتًا',
     play: 'تشغيل الفيديو',
     controls: 'عناصر التحكم في الفيديو',

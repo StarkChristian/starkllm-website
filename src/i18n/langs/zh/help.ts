@@ -22,7 +22,7 @@ export default {
       { t: '1. Windows与磁盘空间', v: 'StarkLLM可在Windows 10或11（64位）上运行。无需Docker Desktop和WSL2。请为应用、引擎和AI模型至少保留15 GB可用磁盘空间。', code: 'winver', check: '测试：winver显示Windows 10或Windows 11。在文件资源管理器中，您的用户文件夹所在的驱动器（通常是C:）至少有15 GB可用空间。' },
       { t: '2.安装并启动StarkLLM', v: `从下载页面下载StarkLLM-v${V}-Setup.exe，安装后启动StarkLLM。引擎包含在安装程序中。`, check: '测试：StarkLLM窗口打开并显示启动进度。如果显示 “StarkLLM 无法启动”，窗口会列出缺少的内容，并提供 “重试”按钮。' },
       { t: '3. Ollama', v: '如果缺少Ollama，窗口会提供 “为我安装 Ollama”：StarkLLM从ollama.com下载官方安装程序（约2 GB），检查其签名并完成安装，无需管理员权限。您也可以自行从ollama.com安装Ollama。', code: 'ollama --version\ncurl http://localhost:11434/api/tags', check: '测试：第二条命令输出JSON（模型列表，可能为空）。' },
-      { t: '4.两个模型', v: '首次启动时，StarkLLM会下载一个聊天模型和一个小型嵌入模型（默认为qwen2.5:7b和nomic-embed-text，合计约5 GB），并显示进度。如果Ollama中已有合适的模型，则改用这些模型。', code: 'ollama list', check: '测试：ollama list显示一个聊天模型和一个嵌入模型。如果某个下载失败，窗口会指出是哪个模型：请用该名称运行ollama pull，然后点击 “重试”。内存不足（8 GB的电脑）？请使用qwen2.5:3b，并在聊天中选择它。' },
+      { t: '4.两个模型', v: '首次启动时，StarkLLM会下载一个聊天模型和一个小型嵌入模型（聊天模型属于qwen3系列，根据电脑硬件选择；嵌入模型为nomic-embed-text），并显示进度。如果Ollama中已有合适的模型，则改用这些模型。', code: 'ollama list', check: '测试：ollama list显示一个聊天模型和一个嵌入模型。如果某个下载失败，窗口会指出是哪个模型：请用该名称运行ollama pull，然后点击 “重试”。内存不足？设置中的模型列表会显示哪些模型适合这台电脑：请选择一个较小的模型，并在聊天中选择它。' },
       { t: '5.首次测试', v: 'StarkLLM会以这台电脑的用户身份为您登录，无需创建账户。', check: '测试：您可以创建一个工作区并上传一个小文本文件；其状态会变为 “已索引”。然后就它提一个问题，检查回答是否提到了该文件。' },
     ],
   },

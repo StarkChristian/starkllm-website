@@ -39,7 +39,7 @@ export default {
   },
   tour: {
     h2: '看看它如何工作。',
-    lede: 'StarkLLM 2.6.0的无声短片，附有字幕。仅使用演示数据，界面为英文。',
+    lede: 'StarkLLM的无声短片，附有字幕。仅使用演示数据，界面为英文。',
   },
   privacy: {
     h2: '您的数据留在这里。',
@@ -79,7 +79,6 @@ export default {
   download: {
     h2: '免费。开源。属于您。',
     lede: '一个安装程序就包含所需的一切。StarkLLM可以为您安装Ollama，然后一次性下载AI模型（约5 GB）。',
-    req: 'Windows 10或11（64位）· 建议16 GB内存 · 15 GB可用磁盘空间',
     btn: '下载StarkLLM {v}',
     all: '校验和与安装步骤',
     size: '安装程序',

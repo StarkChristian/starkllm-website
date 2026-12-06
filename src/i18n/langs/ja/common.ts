@@ -37,8 +37,8 @@ export default {
     { icon: 'code', k: 'GitHubで公開', v: 'ソースコードの全行' },
   ],
   media: {
-    shotPending: 'StarkLLM 2.6.0のスクリーンショットを準備中です',
-    videoPending: 'StarkLLM 2.6.0の動画を準備中です',
+    shotPending: 'StarkLLMのスクリーンショットを準備中です',
+    videoPending: 'StarkLLMの動画を準備中です',
     pause: '動画を一時停止',
     play: '動画を再生',
     controls: '動画のコントロール',

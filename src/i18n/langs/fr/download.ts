@@ -6,8 +6,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'Téléchargement | StarkLLM', description: `Téléchargez StarkLLM v${V} pour Windows : installeur, sommes de contrôle SHA-256, installation, prérequis et questions fréquentes.` },
-  hero: { eyebrow: 'Téléchargement', h1: 'Télécharger StarkLLM', lede: 'Commencez avec la Windows Research Beta.' },
+  meta: { title: 'Téléchargement | StarkLLM', description: `Téléchargez StarkLLM ${V} pour Windows 10 et 11 : un assistant IA gratuit et open source qui répond à partir de vos documents, sur votre propre PC. Installeur, SHA-256, installation et prérequis.` },
+  hero: { eyebrow: 'Téléchargement', h1: 'Télécharger StarkLLM', lede: 'Gratuit pour Windows 10 et 11. Vos documents restent sur ce PC.' },
   helpCallout: { h: 'L’installation ne fonctionne pas ?', text: 'StarkLLM apporte son propre moteur ; le seul autre programme dont il a besoin est Ollama, pour les modèles d’IA, et il peut l’installer pour vous. La page d’aide propose une liste de contrôle avec un test pour chaque étape et des solutions aux problèmes les plus courants.', link: 'Ouvrir l’aide et le dépannage' },
   release: {
     h2: 'Paquet de la version',
@@ -33,7 +33,7 @@ export default {
       { t: 'Exécuter l’installeur de StarkLLM', v: `Téléchargez et exécutez StarkLLM-v${V}-Setup.exe. L’installeur contient le moteur et crée des raccourcis sur le bureau.` },
       { t: 'Lancer StarkLLM', v: 'Cliquez sur le raccourci StarkLLM. L’application démarre son moteur et vérifie Ollama.' },
       { t: 'Installer Ollama s’il manque', v: 'Si Ollama n’est pas installé, la fenêtre propose « Installer Ollama pour moi » : StarkLLM télécharge l’installeur officiel depuis ollama.com (environ 2 Go), vérifie sa signature et l’installe ; aucun droit d’administrateur n’est nécessaire. Vous pouvez aussi installer Ollama vous-même depuis ollama.com.' },
-      { t: 'Attendre la fin du premier démarrage', v: 'StarkLLM télécharge les modèles d’IA (par défaut qwen2.5:7b et nomic-embed-text, environ 5 Go ; les modèles adaptés que vous avez déjà dans Ollama sont utilisés), affiche la progression, puis s’ouvre dans sa propre fenêtre. S’il manque quelque chose, la fenêtre indique quoi et comment y remédier (journaux : %APPDATA%\\StarkLLM\\engine.log et engine-native.log).' },
+      { t: 'Attendre la fin du premier démarrage', v: 'StarkLLM télécharge les modèles d’IA (un modèle de discussion de la famille qwen3 que StarkLLM choisit selon le matériel de ce PC, et nomic-embed-text ; les modèles adaptés que vous avez déjà dans Ollama sont utilisés), affiche la progression, puis s’ouvre dans sa propre fenêtre. S’il manque quelque chose, la fenêtre indique quoi et comment y remédier (journaux : %APPDATA%\\StarkLLM\\engine.log et engine-native.log).' },
       { t: 'Créer un espace de travail et ajouter un document', v: 'StarkLLM vous connecte en tant qu’utilisateur de ce PC ; aucun compte n’est à créer. Créez un espace de travail, ajoutez un document et posez une question à son sujet.' },
     ],
   },
@@ -85,7 +85,7 @@ export default {
       ['Quelle différence entre la discussion normale et la discussion avec des documents ?', 'La discussion normale s’appuie uniquement sur les connaissances préentraînées du modèle. La discussion avec des documents utilise le RAG : elle cherche d’abord dans les documents que vous avez ajoutés, transmet les segments pertinents au modèle et répond avec des citations vérifiables.'],
       ['Quelle différence entre les documents d’un espace de travail et la base de connaissances ?', 'Les documents d’un espace de travail sont isolés dans un seul projet. La base de connaissances est un dossier global et durable sur votre ordinateur, que n’importe quelle discussion peut consulter.'],
       ['La fenêtre affiche « StarkLLM n’a pas pu démarrer ». Que faire ?', 'StarkLLM démarre lui-même son moteur et Ollama. Quand une étape échoue, la fenêtre indique ce qui manque (par exemple Ollama non installé, un port occupé, un fichier de programme bloqué par Windows, ou une erreur du moteur avec les dernières lignes du journal) et propose un bouton « Réessayer ». Les journaux se trouvent dans %APPDATA%\\StarkLLM (engine.log, et engine-native.log pour le moteur). La page d’aide indique les solutions.'],
-      ['Et si l’application s’ouvre mais que la discussion ne se connecte pas ?', 'La discussion a besoin d’Ollama. Si la fenêtre indiquait « StarkLLM fonctionne sans son runtime d’IA », installez ou démarrez Ollama, puis cliquez sur « Réessayer » ; StarkLLM télécharge alors les modèles (qwen2.5:7b et nomic-embed-text). Le moteur communique avec Ollama sur votre PC à l’adresse 127.0.0.1:11434.'],
+      ['Et si l’application s’ouvre mais que la discussion ne se connecte pas ?', 'La discussion a besoin d’Ollama. Si la fenêtre indiquait « StarkLLM fonctionne sans son runtime d’IA », installez ou démarrez Ollama, puis cliquez sur « Réessayer » ; StarkLLM télécharge alors les modèles (un modèle qwen3 adapté au matériel du PC, et nomic-embed-text). Le moteur communique avec Ollama sur votre PC à l’adresse 127.0.0.1:11434.'],
       ['Puis-je consulter le code source ?', 'Oui. StarkLLM est entièrement open source sur GitHub, à l’adresse StarkChristian/StarkLLM, sous licence Apache 2.0.'],
       ['Où envoyer des retours ou contribuer ?', 'Vos retours sont les bienvenus. Écrivez à info@starkllm.com ou ouvrez un ticket (issue) sur le dépôt GitHub.'],
     ],
@@ -95,7 +95,7 @@ export default {
     lede: 'Une seule ligne dans PowerShell télécharge la dernière version depuis GitHub, vérifie sa somme SHA-256 et sa signature (Christian Stark, Certum), puis seulement installe StarkLLM pour votre utilisateur. Aucun droit d’administrateur n’est nécessaire.',
     winH: 'Windows (PowerShell)',
     safeH: 'Plus sûr : télécharger, lire, puis exécuter',
-    safeText: 'Téléchargez le script, lisez-le, puis exécutez-le. -NoRun se contente de télécharger et de vérifier le programme d’installation ; -Version 2.7.0 choisit une version précise.',
+    safeText: `Téléchargez le script, lisez-le, puis exécutez-le. -NoRun se contente de télécharger et de vérifier le programme d’installation ; -Version ${V} choisit une version précise.`,
     macH: 'macOS',
     soon: 'Bientôt disponible',
     macText: 'La version Mac est en cours de développement. Cette commande l’installera alors de la même manière, après avoir vérifié la signature et la notarisation d’Apple. D’ici là, elle indique seulement que la version Mac arrive.',

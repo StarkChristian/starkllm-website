@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Funciones | StarkLLM',
-    description: 'Todo lo que StarkLLM 2.6.0 hace en su PC con Windows, y dónde se detiene: documentos con fuentes, la bandeja de entrada de cartas, libros enteros, escaneos, imágenes, grabaciones, búsqueda web, tareas web, Terminal, herramientas y más.',
+    description: 'Todo lo que StarkLLM hace en su PC con Windows, y dónde se detiene: documentos con fuentes, la bandeja de entrada de cartas, libros enteros, escaneos, imágenes, grabaciones, búsqueda web, tareas web, Terminal, herramientas y más.',
   },
   hero: {
     eyebrow: 'Funciones',

@@ -7,8 +7,8 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'es-ES';
 
 export default {
-  meta: { title: 'Descarga | StarkLLM' },
-  hero: { eyebrow: 'Descarga', h1: 'Descargar StarkLLM', lede: 'Empiece con la Windows Research Beta.' },
+  meta: { title: 'Descarga | StarkLLM', description: `Descargue StarkLLM ${V} para Windows 10 y 11: un asistente de IA gratuito y de código abierto que responde a partir de sus documentos en su propio PC. Instalador, SHA-256, instalación y requisitos.` },
+  hero: { eyebrow: 'Descarga', h1: 'Descargar StarkLLM', lede: 'Gratis para Windows 10 y 11. Sus documentos se quedan en este PC.' },
   helpCallout: { h: '¿La instalación no funciona?', text: 'StarkLLM trae su propio motor; el único otro programa que necesita es Ollama para los modelos de IA, y también puede instalarlo por usted. La página de ayuda tiene una lista de comprobación con una prueba para cada paso y soluciones para los problemas más habituales.', link: 'Abrir Ayuda y solución de problemas' },
   release: {
     h2: 'Paquete de la versión',
@@ -34,7 +34,7 @@ export default {
       { t: 'Ejecute el instalador de StarkLLM', v: `Descargue y ejecute StarkLLM-v${V}-Setup.exe. El instalador contiene el motor y crea accesos directos en el escritorio.` },
       { t: 'Abra StarkLLM', v: 'Haga clic en el acceso directo de StarkLLM. La aplicación inicia su motor y comprueba Ollama.' },
       { t: 'Instale Ollama si falta', v: 'Si Ollama no está instalado, la ventana ofrece «Instalar Ollama por mí»: StarkLLM descarga el instalador oficial desde ollama.com (unos 2 GB), comprueba su firma y lo instala; no hacen falta derechos de administrador. También puede instalar Ollama usted mismo desde ollama.com.' },
-      { t: 'Espere al primer arranque', v: 'StarkLLM descarga los modelos de IA (por defecto qwen2.5:7b y nomic-embed-text, unos 5 GB; si ya tiene en Ollama modelos adecuados, se usan esos), muestra el progreso y después se abre en su propia ventana. Si falta algo, la ventana indica qué y cómo solucionarlo (registros: %APPDATA%\\StarkLLM\\engine.log y engine-native.log).' },
+      { t: 'Espere al primer arranque', v: 'StarkLLM descarga los modelos de IA (un modelo de chat de la familia qwen3 que StarkLLM elige según el hardware de este PC, y nomic-embed-text; si ya tiene en Ollama modelos adecuados, se usan esos), muestra el progreso y después se abre en su propia ventana. Si falta algo, la ventana indica qué y cómo solucionarlo (registros: %APPDATA%\\StarkLLM\\engine.log y engine-native.log).' },
       { t: 'Cree un espacio de trabajo y añada un documento', v: 'StarkLLM inicia sesión por usted como usuario de este PC; no hace falta crear ninguna cuenta. Cree un espacio de trabajo, añada un documento y hágale una pregunta.' },
     ],
   },
@@ -86,7 +86,7 @@ export default {
       ['¿Qué diferencia hay entre el chat normal y el chat con documentos?', 'El chat normal se apoya solo en el conocimiento preentrenado del modelo. El chat con documentos usa RAG: primero busca en los documentos que usted ha subido, pasa los fragmentos relevantes al modelo y responde con citas verificables.'],
       ['¿Qué diferencia hay entre los documentos del espacio de trabajo y la base de conocimiento?', 'Los documentos del espacio de trabajo están aislados en un único proyecto. La base de conocimiento es una carpeta permanente y global de su equipo a la que puede hacer referencia cualquier chat.'],
       ['La ventana dice «StarkLLM no pudo iniciarse». ¿Qué hago?', 'StarkLLM inicia su propio motor y Ollama. Cuando un paso falla, la ventana enumera lo que falta (por ejemplo Ollama sin instalar, un puerto ocupado, un archivo de programa que Windows ha bloqueado o un error del motor con las últimas líneas del registro) y tiene un botón «Reintentar». Los registros están en %APPDATA%\\StarkLLM (engine.log y, para el motor, engine-native.log). La página de ayuda indica las soluciones.'],
-      ['¿Y si la aplicación se abre pero el chat no se conecta?', 'El chat necesita Ollama. Si la ventana decía «StarkLLM se está ejecutando sin su entorno de IA», instale o inicie Ollama y pulse «Reintentar»; entonces StarkLLM descarga los modelos (qwen2.5:7b y nomic-embed-text). El motor habla con Ollama en su PC en 127.0.0.1:11434.'],
+      ['¿Y si la aplicación se abre pero el chat no se conecta?', 'El chat necesita Ollama. Si la ventana decía «StarkLLM se está ejecutando sin su entorno de IA», instale o inicie Ollama y pulse «Reintentar»; entonces StarkLLM descarga los modelos (un modelo de chat qwen3 acorde con el hardware del PC, y nomic-embed-text). El motor habla con Ollama en su PC en 127.0.0.1:11434.'],
       ['¿Puedo inspeccionar el código fuente?', 'Sí. StarkLLM es totalmente de código abierto en GitHub, en StarkChristian/StarkLLM, con licencia Apache 2.0.'],
       ['¿Dónde puedo enviar comentarios o colaborar?', 'Agradecemos sus comentarios. Escriba a info@starkllm.com o abra una incidencia (issue) en el repositorio de GitHub.'],
     ],
@@ -96,7 +96,7 @@ export default {
     lede: 'Una sola línea en PowerShell descarga la última versión desde GitHub, comprueba su suma SHA-256 y su firma (Christian Stark, Certum) y solo entonces instala StarkLLM para su usuario. Sin permisos de administrador.',
     winH: 'Windows (PowerShell)',
     safeH: 'Más seguro: descargar, leer y después ejecutar',
-    safeText: 'Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version 2.7.0 elige una versión concreta.',
+    safeText: `Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version ${V} elige una versión concreta.`,
     macH: 'macOS',
     soon: 'Próximamente',
     macText: 'La versión para Mac está en desarrollo. Entonces este comando la instalará del mismo modo, tras comprobar la firma y la notarización de Apple. Hasta entonces solo indica que la versión para Mac está en camino.',

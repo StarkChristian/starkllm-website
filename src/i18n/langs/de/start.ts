@@ -38,7 +38,7 @@ export default {
   },
   tour: {
     h2: 'So sieht es aus.',
-    lede: 'Kurze, stumme Clips aus StarkLLM 2.6.0, mit Untertiteln. Nur Demo-Daten.',
+    lede: 'Kurze, stumme Clips aus StarkLLM, mit Untertiteln. Nur Demo-Daten.',
   },
   privacy: {
     h2: 'Ihre Daten bleiben hier.',
@@ -78,7 +78,6 @@ export default {
   download: {
     h2: 'Kostenlos. Quelloffen. Ihres.',
     lede: 'Ein Installer mit allem, was er braucht. StarkLLM kann Ollama für Sie installieren und lädt die KI-Modelle einmal herunter (etwa 5 GB).',
-    req: 'Windows 10 oder 11 (64 Bit) · 16 GB RAM empfohlen · 15 GB freier Speicher',
     btn: 'StarkLLM {v} herunterladen',
     all: 'Prüfsummen und Installation',
     size: 'Installer',

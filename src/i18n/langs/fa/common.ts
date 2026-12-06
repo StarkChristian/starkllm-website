@@ -39,8 +39,8 @@ export default {
     { icon: 'code', k: 'در GitHub', v: 'تک‌تک خطوط کد منبع' },
   ],
   media: {
-    shotPending: `تصویر صفحه از StarkLLM ${L('2.6.0')} به‌زودی اضافه می‌شود`,
-    videoPending: `ویدیو از StarkLLM ${L('2.6.0')} به‌زودی اضافه می‌شود`,
+    shotPending: `تصویر صفحه از StarkLLM به‌زودی اضافه می‌شود`,
+    videoPending: `ویدیو از StarkLLM به‌زودی اضافه می‌شود`,
     pause: 'توقف ویدیو',
     play: 'پخش ویدیو',
     controls: 'کنترل‌های ویدیو',

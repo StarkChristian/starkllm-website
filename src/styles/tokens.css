@@ -1,29 +1,39 @@
-/* StarkLLM design tokens (2026 redesign): "calm, precise, trustworthy".
-   Two bases (warm off-white, deep ink), the StarkLLM violet (#8c14fc family) as the only accent, gold for tiny details.
-   Colours are OKLCH. Light and dark come from light-dark(): it follows `color-scheme`, which follows the system
-   (prefers-color-scheme) unless the visitor picked a theme (html[data-theme], kept in localStorage by the toggle). */
+/* StarkLLM design tokens, plan "Bright desk" (owner, 6 Dec 2026). One file for every colour, type, space and shape value.
+   Light: paper and ink, one purple. Marker yellow ONLY behind deadlines and amounts; green ONLY for "on this PC";
+   red ONLY for warnings. Dark: deep ink with a light violet accent.
+   Light and dark come from light-dark(): it follows `color-scheme`, which follows the system (prefers-color-scheme)
+   unless the visitor picked a theme (html[data-theme], kept in localStorage by the toggle).
+   Layout rules use logical properties (margin-inline, padding-block, inset-inline-start ...) so ar/fa pages mirror. */
 :root {
   color-scheme: light dark;
 
   /* ---- colour ---------------------------------------------------------------------------------------------------- */
-  --bg:          light-dark(oklch(98.4% 0.006 85),  oklch(15.5% 0.018 290));
-  --bg-2:        light-dark(oklch(96.3% 0.009 85),  oklch(18.2% 0.022 290));
-  --surface:     light-dark(oklch(100% 0 0),        oklch(20.5% 0.024 290));
-  --surface-2:   light-dark(oklch(97.2% 0.007 85),  oklch(24% 0.027 290));
-  --line:        light-dark(oklch(90% 0.01 85),     oklch(30% 0.026 290));
-  --line-strong: light-dark(oklch(81% 0.013 85),    oklch(40% 0.03 290));
-  --fg:          light-dark(oklch(21% 0.025 290),   oklch(96% 0.008 290));
-  --fg-2:        light-dark(oklch(40% 0.022 290),   oklch(80% 0.014 290));
-  --fg-3:        light-dark(oklch(50% 0.018 290),   oklch(68% 0.016 290));
-  /* The brand violet fills buttons in both themes (white text stays above 4.5:1); --accent is the violet for text. */
-  --brand:       oklch(53.5% 0.285 298);
-  --brand-hover: oklch(47.5% 0.265 298);
-  --on-brand:    oklch(100% 0 0);
-  --accent:      light-dark(oklch(50% 0.27 298),    oklch(75% 0.17 300));
-  --accent-soft: light-dark(oklch(95.5% 0.03 300),  oklch(27% 0.075 300));
-  --accent-line: light-dark(oklch(84% 0.08 300),    oklch(42% 0.14 300));
-  --gold:        light-dark(oklch(62% 0.12 82),     oklch(80% 0.13 88));
-  --danger:      light-dark(oklch(52% 0.19 25),     oklch(72% 0.15 25));
+  /*                      light                     dark */
+  --paper:       #F6F4EF;
+  --ink:         #1A1726;
+  --bg:          light-dark(#F6F4EF,               #0D0C13);   /* paper / deep ink */
+  --bg-2:        light-dark(#EFECE5,               #121019);
+  --surface:     light-dark(#FFFFFF,               #16141F);
+  --surface-2:   light-dark(#FBFAF7,               #1D1A29);
+  --line:        light-dark(#E3DFD6,               #2A2638);
+  --line-strong: light-dark(#CFC9BD,               #3B364D);
+  --fg:          light-dark(#1A1726,               #F3F1F8);   /* ink */
+  --fg-2:        light-dark(#3F3B4D,               #CBC6D8);
+  --fg-3:        light-dark(#5E5A6B,               #A39DB3);
+  /* The purple fills buttons in both themes (white text on #6A11D6 is about 7:1); --accent is the purple for text. */
+  --brand:       #6A11D6;
+  --brand-hover: #4A0FB0;
+  --on-brand:    #FFFFFF;
+  --accent:      light-dark(#6A11D6,               #B78CFF);
+  --accent-soft: light-dark(#F0E7FE,               #241A3D);
+  --accent-line: light-dark(#D6C2FA,               #4B3577);
+  /* Marker: the yellow behind a deadline or an amount, nothing else. Text on it is always ink. */
+  --marker:      #FFE17A;
+  --on-marker:   #1A1726;
+  /* Green: "on this PC" only. Red: warnings only. */
+  --local:       light-dark(#1D7A4C,               #5CC48D);
+  --danger:      light-dark(#B8322A,               #F07A6E);
+  --gold:        light-dark(oklch(62% 0.12 82),    oklch(80% 0.13 88));   /* tiny details (older pages) */
   --focus:       var(--accent);
 
   /* ---- type ------------------------------------------------------------------------------------------------------ */
@@ -100,22 +110,22 @@
 /* Browsers without light-dark() (before 2024): plain values, dark by prefers-color-scheme. The toggle needs light-dark(). */
 @supports not (color: light-dark(#000, #fff)) {
   :root {
-    --bg: oklch(98.4% 0.006 85); --bg-2: oklch(96.3% 0.009 85); --surface: oklch(100% 0 0); --surface-2: oklch(97.2% 0.007 85);
-    --line: oklch(90% 0.01 85); --line-strong: oklch(81% 0.013 85); --fg: oklch(21% 0.025 290); --fg-2: oklch(40% 0.022 290);
-    --fg-3: oklch(50% 0.018 290); --accent: oklch(50% 0.27 298); --accent-soft: oklch(95.5% 0.03 300);
-    --accent-line: oklch(84% 0.08 300); --gold: oklch(62% 0.12 82); --danger: oklch(52% 0.19 25);
-    --shadow-color: oklch(35% 0.04 290 / 0.10);
+    --bg: #F6F4EF; --bg-2: #EFECE5; --surface: #FFFFFF; --surface-2: #FBFAF7; --line: #E3DFD6; --line-strong: #CFC9BD;
+    --fg: #1A1726; --fg-2: #3F3B4D; --fg-3: #5E5A6B; --accent: #6A11D6; --accent-soft: #F0E7FE; --accent-line: #D6C2FA;
+    --local: #1D7A4C; --danger: #B8322A; --gold: oklch(62% 0.12 82); --shadow-color: oklch(35% 0.04 290 / 0.10);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: oklch(15.5% 0.018 290); --bg-2: oklch(18.2% 0.022 290); --surface: oklch(20.5% 0.024 290); --surface-2: oklch(24% 0.027 290);
-      --line: oklch(30% 0.026 290); --line-strong: oklch(40% 0.03 290); --fg: oklch(96% 0.008 290); --fg-2: oklch(80% 0.014 290);
-      --fg-3: oklch(68% 0.016 290); --accent: oklch(75% 0.17 300); --accent-soft: oklch(27% 0.075 300);
-      --accent-line: oklch(42% 0.14 300); --gold: oklch(80% 0.13 88); --danger: oklch(72% 0.15 25);
-      --shadow-color: oklch(5% 0.02 290 / 0.55);
+      --bg: #0D0C13; --bg-2: #121019; --surface: #16141F; --surface-2: #1D1A29; --line: #2A2638; --line-strong: #3B364D;
+      --fg: #F3F1F8; --fg-2: #CBC6D8; --fg-3: #A39DB3; --accent: #B78CFF; --accent-soft: #241A3D; --accent-line: #4B3577;
+      --local: #5CC48D; --danger: #F07A6E; --gold: oklch(80% 0.13 88); --shadow-color: oklch(5% 0.02 290 / 0.55);
     }
   }
 }
+
+/* The two marked kinds of text of the plan, for any page: a deadline or an amount (marker), and "on this PC" (green). */
+.mark-due { background: var(--marker); color: var(--on-marker); padding-inline: 0.25em; border-radius: 0.2em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.on-pc { color: var(--local); font-weight: 560; }
 
 /* Arabic and Persian pages: Vazirmatn (self-hosted) first, then the Arabic-script fonts of Windows (Segoe UI, Tahoma).
    No negative letter-spacing: it breaks the joining of Arabic letters. */

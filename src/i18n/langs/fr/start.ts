@@ -39,7 +39,7 @@ export default {
   },
   tour: {
     h2: 'Voir en action.',
-    lede: 'Courts extraits muets de StarkLLM 2.6.0, sous-titrés. Uniquement des données de démonstration.',
+    lede: 'Courts extraits muets de StarkLLM, sous-titrés. Uniquement des données de démonstration.',
   },
   privacy: {
     h2: 'Vos données restent ici.',
@@ -79,7 +79,6 @@ export default {
   download: {
     h2: 'Gratuit. Open source. À vous.',
     lede: 'Un seul installeur avec tout ce qu’il faut. StarkLLM peut installer Ollama pour vous, puis télécharge une fois les modèles d’IA (environ 5 Go).',
-    req: 'Windows 10 ou 11 (64 bits) · 16 Go de RAM recommandés · 15 Go d’espace disque libre',
     btn: 'Télécharger StarkLLM {v}',
     all: 'Sommes de contrôle et étapes d’installation',
     size: 'Installeur',
