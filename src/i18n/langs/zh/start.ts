@@ -8,7 +8,7 @@ export default {
     news: '2.7.0新功能',
     newsText: 'StarkLLM现在支持十种语言',
     h1: ['向您的文档提问。', '文档留在您的电脑上。'],
-    lede: 'StarkLLM在您的Windows电脑上阅读您的信件、合同和书籍，找出截止日期和金额，并在回答时注明它们所在的页面。AI模型通过Ollama在您的电脑上运行。除非您开启，否则不会有任何内容上网。',
+    lede: 'StarkLLM是一款在您自己的电脑上运行的AI助手：它阅读您的信件和文档，回答问题时注明出处页码，并且可以完全离线工作。',
     cta1: '下载Windows版',
     cta2: '看看它如何工作',
     meta: '版本{v} · {mb} MB · Windows 10和11 · 免费，Apache 2.0',

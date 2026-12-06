@@ -13,6 +13,7 @@ import { lucy, fill } from '../i18n/lucy';
 import { RELEASE } from '../data/release';
 import { rel260 } from '../i18n/release260';
 import { rel270 } from '../i18n/release270';
+import { start } from '../i18n/site';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = download[lang];
@@ -39,7 +40,8 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
     {pill && <a class="news-pill" href={localePath(lang, '/changelog') + (has270 ? '#v2-7-0' : '')}><b>{pill.tag}</b>{pill.pill}<Icon name="arrow" size={15} /></a>}
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
-    <p class="lede">{c.hero.lede}</p>
+    <p class="lede">{start[lang].hero.lede}</p>
+    <p class="lede lede-2">{c.hero.lede}</p>
     <LucySay class="lucy-news" lang={lang} state="celebrate" size={84} uid="lucy-news" text={`${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`} />
   </header>
 </div>

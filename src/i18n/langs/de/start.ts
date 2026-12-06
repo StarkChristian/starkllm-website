@@ -7,7 +7,7 @@ export default {
     news: 'Neu in 2.7.0',
     newsText: 'StarkLLM spricht jetzt zehn Sprachen',
     h1: ['Fragen Sie Ihre Dokumente.', 'Behalten Sie sie auf Ihrem PC.'],
-    lede: 'StarkLLM liest Ihre Briefe, Verträge und Bücher auf Ihrem Windows-PC, findet Fristen und Beträge und antwortet mit der Seite, auf der sie stehen. Die KI-Modelle laufen über Ollama auf Ihrem PC. Online geht nur, was Sie einschalten.',
+    lede: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet auch ganz ohne Internet weiter.',
     cta1: 'Für Windows herunterladen',
     cta2: 'So sieht es aus',
     meta: 'Version {v} · {mb} MB · Windows 10 und 11 · Kostenlos, Apache 2.0',
