@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import PrivacyDiagram from './PrivacyDiagram.astro';
 import TrustBar from './TrustBar.astro';
+import RequirementsBox from './RequirementsBox.astro';
 import Faq from './Faq.astro';
 import { start, media, common, fill } from '../i18n/site';
 import { localePath, languages, type Lang } from '../i18n/ui';
@@ -153,11 +154,11 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
         <div class="stack" style="--flow:var(--space-s)">
           <h2 id="dl-h" style="font-size:var(--step-4)">{c.download.h2}</h2>
           <p>{c.download.lede}</p>
-          <p class="small">{c.download.req}</p>
           <div class="btn-row" style="margin-top:var(--space-m)">
             <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
             <a class="btn" href={L('/download')}>{c.download.all}</a>
           </div>
+          <RequirementsBox lang={lang} id="home-req-h" />
         </div>
         <div class="stack" style="--flow:var(--space-s)">
           <ul class="facts">

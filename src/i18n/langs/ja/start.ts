@@ -78,7 +78,6 @@ export default {
   download: {
     h2: '無料。オープンソース。あなたのもの。',
     lede: '必要なものがすべて入った1つのインストーラーです。StarkLLMがOllamaをインストールし、その後AIモデルを一度だけダウンロードします（約5 GB）。',
-    req: 'Windows 10または11（64ビット）· 推奨RAM 16 GB · 空きディスク容量15 GB',
     btn: 'StarkLLM {v}をダウンロード',
     all: 'チェックサムとインストール手順',
     size: 'インストーラー',

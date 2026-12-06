@@ -1,0 +1,17 @@
+{
+  "_about": [
+    "System requirements shown in the box under the download button (src/components/RequirementsBox.astro).",
+    "The only place these numbers are typed; the page texts (src/i18n/requirements.ts) only hold the words around them.",
+    "Source: app repo StarkChristian/StarkLLM, main, 6 Dec 2026:",
+    "- ram_gb.min 8: backend/app/services/llm_service.py, qwen3:4b (smallest tier model, core/model_tiers.json 'cpu') min_ram 8 GB.",
+    "- ram_gb.good 16: llm_service.py, qwen3:8b (next tier) min_ram 16 GB; README 'Recommended: 16 GB+ System RAM'.",
+    "- disk_free_gb 15: README 'at least 15 GB free space for the app, the engine and the model weights'.",
+    "- gpu.required false: model_tiers.json has a processor tier (ram_gb 0); a graphics card only moves the PC to a faster tier.",
+    "- windows 10/11, 64-bit: README 'Windows 10 or 11 (64-bit)'."
+  ],
+  "windows": [10, 11],
+  "bits": 64,
+  "ram_gb": { "min": 8, "good": 16 },
+  "disk_free_gb": 15,
+  "gpu": { "required": false }
+}
