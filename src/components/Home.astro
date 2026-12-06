@@ -55,9 +55,9 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
       </div>
     </div>
     <figure class="hero-media shot">
-      {/* Until the clips are recorded again with the current app: a short "new video coming soon" loop (tools/coming-soon/make.sh). */}
-      <AppVideo name="v0-coming-soon" lang={lang} frame="window" />
-      <figcaption class="media-cap">{vids['v0-coming-soon'].title}</figcaption>
+      {/* No video before 2.8 (owner, 6 Dec 2026): a still of the app, a letter and the answer with its source. */}
+      <AppShot name="03-chat-sources" lang={lang} frame="window" loading="eager" />
+      <figcaption class="media-cap">{vids['v1-letter-answer'].title}</figcaption>
     </figure>
   </div>
 </section>

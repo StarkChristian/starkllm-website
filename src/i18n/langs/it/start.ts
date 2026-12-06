@@ -40,7 +40,7 @@ export default {
   },
   tour: {
     h2: 'Guardi come funziona.',
-    lede: 'Brevi clip senza audio di StarkLLM 2.6.0, con sottotitoli. Solo dati dimostrativi.',
+    lede: 'Brevi clip senza audio di StarkLLM, con sottotitoli. Solo dati dimostrativi.',
   },
   privacy: {
     h2: 'I Suoi dati restano qui.',

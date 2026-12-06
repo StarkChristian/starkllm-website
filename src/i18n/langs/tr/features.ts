@@ -4,7 +4,7 @@
 export default {
   meta: {
     title: 'Özellikler | StarkLLM',
-    description: 'StarkLLM 2.6.0’ın Windows bilgisayarınızda yaptığı her şey ve nerede durduğu: kaynaklı belgeler, mektuplar için gelen kutusu, bütün kitaplar, taramalar, görseller, kayıtlar, web araması, web görevleri, terminal, araçlar ve daha fazlası.',
+    description: 'StarkLLM’in Windows bilgisayarınızda yaptığı her şey ve nerede durduğu: kaynaklı belgeler, mektuplar için gelen kutusu, bütün kitaplar, taramalar, görseller, kayıtlar, web araması, web görevleri, terminal, araçlar ve daha fazlası.',
   },
   hero: {
     eyebrow: 'Özellikler',

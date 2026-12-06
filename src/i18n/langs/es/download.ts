@@ -7,8 +7,8 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'es-ES';
 
 export default {
-  meta: { title: 'Descarga | StarkLLM' },
-  hero: { eyebrow: 'Descarga', h1: 'Descargar StarkLLM', lede: 'Empiece con la Windows Research Beta.' },
+  meta: { title: 'Descarga | StarkLLM', description: `Descargue StarkLLM ${V} para Windows 10 y 11: un asistente de IA gratuito y de código abierto que responde a partir de sus documentos en su propio PC. Instalador, SHA-256, instalación y requisitos.` },
+  hero: { eyebrow: 'Descarga', h1: 'Descargar StarkLLM', lede: 'Gratis para Windows 10 y 11. Sus documentos se quedan en este PC.' },
   helpCallout: { h: '¿La instalación no funciona?', text: 'StarkLLM trae su propio motor; el único otro programa que necesita es Ollama para los modelos de IA, y también puede instalarlo por usted. La página de ayuda tiene una lista de comprobación con una prueba para cada paso y soluciones para los problemas más habituales.', link: 'Abrir Ayuda y solución de problemas' },
   release: {
     h2: 'Paquete de la versión',
@@ -96,7 +96,7 @@ export default {
     lede: 'Una sola línea en PowerShell descarga la última versión desde GitHub, comprueba su suma SHA-256 y su firma (Christian Stark, Certum) y solo entonces instala StarkLLM para su usuario. Sin permisos de administrador.',
     winH: 'Windows (PowerShell)',
     safeH: 'Más seguro: descargar, leer y después ejecutar',
-    safeText: 'Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version 2.7.0 elige una versión concreta.',
+    safeText: `Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version ${V} elige una versión concreta.`,
     macH: 'macOS',
     soon: 'Próximamente',
     macText: 'La versión para Mac está en desarrollo. Entonces este comando la instalará del mismo modo, tras comprobar la firma y la notarización de Apple. Hasta entonces solo indica que la versión para Mac está en camino.',

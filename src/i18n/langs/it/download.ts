@@ -6,8 +6,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'Download | StarkLLM', description: `Scarica StarkLLM v${V} per Windows: installer, checksum SHA-256, configurazione, requisiti e domande frequenti.` },
-  hero: { eyebrow: 'Download', h1: 'Scarica StarkLLM', lede: 'Cominci con la Windows Research Beta.' },
+  meta: { title: 'Download | StarkLLM', description: `Scarichi StarkLLM ${V} per Windows 10 e 11: un assistente IA gratuito e open source che risponde a partire dai Suoi documenti, sul Suo PC. Installer, SHA-256, installazione e requisiti.` },
+  hero: { eyebrow: 'Download', h1: 'Scarica StarkLLM', lede: 'Gratuito per Windows 10 e 11. I Suoi documenti restano su questo PC.' },
   helpCallout: { h: 'L\'installazione non funziona?', text: 'StarkLLM porta con sé il proprio motore; l\'unico altro programma di cui ha bisogno è Ollama per i modelli di IA, e può anche installarlo per Lei. La pagina Aiuto ha una lista di controllo con una prova per ogni passaggio e le soluzioni per i problemi più comuni.', link: 'Apri Aiuto e risoluzione dei problemi' },
   release: {
     h2: 'Pacchetto di rilascio',
@@ -95,7 +95,7 @@ export default {
     lede: 'Una sola riga in PowerShell scarica l’ultima versione da GitHub, ne verifica la somma SHA-256 e la firma (Christian Stark, Certum) e solo allora installa StarkLLM per il Suo utente. Senza diritti di amministratore.',
     winH: 'Windows (PowerShell)',
     safeH: 'Più sicuro: scaricare, leggere, poi eseguire',
-    safeText: 'Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version 2.7.0 sceglie una versione precisa.',
+    safeText: `Scarichi lo script, lo legga e poi lo esegua. -NoRun si limita a scaricare e verificare il programma di installazione; -Version ${V} sceglie una versione precisa.`,
     macH: 'macOS',
     soon: 'Prossimamente',
     macText: 'La versione per Mac è in fase di sviluppo. Allora questo comando la installerà allo stesso modo, dopo aver verificato la firma e la notarizzazione di Apple. Fino ad allora segnala soltanto che la versione per Mac è in arrivo.',

@@ -6,8 +6,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'Téléchargement | StarkLLM', description: `Téléchargez StarkLLM v${V} pour Windows : installeur, sommes de contrôle SHA-256, installation, prérequis et questions fréquentes.` },
-  hero: { eyebrow: 'Téléchargement', h1: 'Télécharger StarkLLM', lede: 'Commencez avec la Windows Research Beta.' },
+  meta: { title: 'Téléchargement | StarkLLM', description: `Téléchargez StarkLLM ${V} pour Windows 10 et 11 : un assistant IA gratuit et open source qui répond à partir de vos documents, sur votre propre PC. Installeur, SHA-256, installation et prérequis.` },
+  hero: { eyebrow: 'Téléchargement', h1: 'Télécharger StarkLLM', lede: 'Gratuit pour Windows 10 et 11. Vos documents restent sur ce PC.' },
   helpCallout: { h: 'L’installation ne fonctionne pas ?', text: 'StarkLLM apporte son propre moteur ; le seul autre programme dont il a besoin est Ollama, pour les modèles d’IA, et il peut l’installer pour vous. La page d’aide propose une liste de contrôle avec un test pour chaque étape et des solutions aux problèmes les plus courants.', link: 'Ouvrir l’aide et le dépannage' },
   release: {
     h2: 'Paquet de la version',
@@ -95,7 +95,7 @@ export default {
     lede: 'Une seule ligne dans PowerShell télécharge la dernière version depuis GitHub, vérifie sa somme SHA-256 et sa signature (Christian Stark, Certum), puis seulement installe StarkLLM pour votre utilisateur. Aucun droit d’administrateur n’est nécessaire.',
     winH: 'Windows (PowerShell)',
     safeH: 'Plus sûr : télécharger, lire, puis exécuter',
-    safeText: 'Téléchargez le script, lisez-le, puis exécutez-le. -NoRun se contente de télécharger et de vérifier le programme d’installation ; -Version 2.7.0 choisit une version précise.',
+    safeText: `Téléchargez le script, lisez-le, puis exécutez-le. -NoRun se contente de télécharger et de vérifier le programme d’installation ; -Version ${V} choisit une version précise.`,
     macH: 'macOS',
     soon: 'Bientôt disponible',
     macText: 'La version Mac est en cours de développement. Cette commande l’installera alors de la même manière, après avoir vérifié la signature et la notarisation d’Apple. D’ici là, elle indique seulement que la version Mac arrive.',

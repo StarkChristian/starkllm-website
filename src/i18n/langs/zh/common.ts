@@ -38,8 +38,8 @@ export default {
     { icon: 'code', k: '在GitHub上', v: '源代码的每一行' },
   ],
   media: {
-    shotPending: 'StarkLLM 2.6.0的截图即将补上',
-    videoPending: 'StarkLLM 2.6.0的视频即将补上',
+    shotPending: 'StarkLLM的截图即将补上',
+    videoPending: 'StarkLLM的视频即将补上',
     pause: '暂停视频',
     play: '播放视频',
     controls: '视频控件',

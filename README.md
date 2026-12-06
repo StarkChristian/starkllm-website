@@ -58,7 +58,7 @@ Adding a language: add `src/data/lucy-faq/<lang>.json`, the `chat` block and tou
 
 ## Release data
 
-Version, download links, sizes and SHA-256 come from the latest GitHub release of `StarkChristian/StarkLLM` when the site is built (`src/data/release.ts`). A new release needs no text edits; rebuild and deploy. `src/data/release.json` is the fallback for offline builds (`STARKLLM_OFFLINE=1`); refresh it with `node tools/update_release.mjs`.
+Version, date, download link, size and SHA-256 come from the latest GitHub release of `StarkChristian/StarkLLM`: `tools/fetch_release.mjs` runs before every `npm run build` and `npm run dev` and writes `src/data/release.json` (not in git); `src/data/release.ts` hands it to the pages. A new release needs no text edits; rebuild and deploy. If GitHub cannot be reached, the build stops: there is no offline fallback, so old numbers can never be shown. `GITHUB_TOKEN` or `GH_TOKEN`, if set, avoids the rate limit. The page itself makes no request to GitHub.
 
 ## Rules
 

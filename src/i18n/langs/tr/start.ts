@@ -40,7 +40,7 @@ export default {
   },
   tour: {
     h2: 'Nasıl çalıştığını izleyin.',
-    lede: 'StarkLLM 2.6.0’dan altyazılı, sessiz kısa videolar. Yalnızca örnek veriler.',
+    lede: 'StarkLLM’den altyazılı, sessiz kısa videolar. Yalnızca örnek veriler.',
   },
   privacy: {
     h2: 'Verileriniz burada kalır.',

@@ -18,8 +18,8 @@ Approved`;
 
 const downloadBase = {
   en: {
-    meta: { title: 'Download | StarkLLM' },
-    hero: { eyebrow: 'Download', h1: 'Download StarkLLM', lede: 'Get started with the Windows Research Beta.' },
+    meta: { title: 'Download | StarkLLM', description: `Download StarkLLM ${V} for Windows 10 and 11: a free, open-source AI assistant that answers from your documents on your own PC. Installer, SHA-256, setup and requirements.` },
+    hero: { eyebrow: 'Download', h1: 'Download StarkLLM', lede: 'Free for Windows 10 and 11. Your documents stay on this PC.' },
     helpCallout: { h: 'Installation not working?', text: 'StarkLLM brings its own engine; the only other program it needs is Ollama for the AI models, and it can install Ollama for you. The Help page has a checklist with a test for every step and fixes for the most common problems.', link: 'Open Help & Troubleshooting' },
     release: {
       h2: 'Release package',
@@ -107,7 +107,7 @@ const downloadBase = {
       lede: 'One line in PowerShell downloads the latest release from GitHub, checks its SHA-256 checksum and its signature (Christian Stark, Certum) and only then installs StarkLLM for your user. No administrator rights needed.',
       winH: 'Windows (PowerShell)',
       safeH: 'Safer: download, read, then run',
-      safeText: 'Download the script, read it, then run it. -NoRun only downloads and verifies the installer; -Version 2.7.0 picks a release.',
+      safeText: `Download the script, read it, then run it. -NoRun only downloads and verifies the installer; -Version ${V} picks a release.`,
       macH: 'macOS',
       soon: 'Coming soon',
       macText: 'The Mac version is being built. This command will then install it the same way, after checking Apple’s signature and notarization. Until then it only says that the Mac version is coming.',
@@ -118,8 +118,8 @@ const downloadBase = {
     contribute: { h2: 'Contribute and suggest improvements', text: 'StarkLLM is an open, evolving project. If you hit a bug, have a feature idea or want to inspect the source:', repo: 'Browse the source code and open issues.', mail: 'Email' },
   },
   de: {
-    meta: { title: 'Download | StarkLLM', description: `StarkLLM v${V} für Windows herunterladen: Installer, SHA-256-Prüfsummen, Einrichtung, Voraussetzungen und FAQ.` },
-    hero: { eyebrow: 'Download', h1: 'StarkLLM herunterladen', lede: 'Starten Sie mit der Windows Research Beta.' },
+    meta: { title: 'Download | StarkLLM', description: `StarkLLM ${V} für Windows 10 und 11 herunterladen: ein kostenloser Open-Source-KI-Assistent, der aus Ihren Dokumenten auf Ihrem eigenen PC antwortet. Installer, SHA-256, Einrichtung und Voraussetzungen.` },
+    hero: { eyebrow: 'Download', h1: 'StarkLLM herunterladen', lede: 'Kostenlos für Windows 10 und 11. Ihre Dokumente bleiben auf diesem PC.' },
     helpCallout: { h: 'Die Installation klappt nicht?', text: 'StarkLLM bringt seine eigene Engine mit; das einzige weitere Programm ist Ollama für die KI-Modelle, und auch das kann StarkLLM für Sie installieren. Die Hilfe-Seite hat eine Checkliste mit Test pro Schritt und Lösungen für die häufigsten Probleme.', link: 'Hilfe & Problemlösung öffnen' },
     release: {
       h2: 'Release-Paket',
@@ -207,7 +207,7 @@ const downloadBase = {
       lede: 'Eine Zeile in PowerShell lädt das neueste Release von GitHub, prüft die SHA-256-Prüfsumme und die Signatur (Christian Stark, Certum) und installiert StarkLLM erst dann für Ihren Benutzer. Ohne Administratorrechte.',
       winH: 'Windows (PowerShell)',
       safeH: 'Sicherer: herunterladen, lesen, dann ausführen',
-      safeText: 'Laden Sie das Skript herunter, lesen Sie es und führen Sie es dann aus. -NoRun lädt und prüft den Installer nur; -Version 2.7.0 wählt ein bestimmtes Release.',
+      safeText: `Laden Sie das Skript herunter, lesen Sie es und führen Sie es dann aus. -NoRun lädt und prüft den Installer nur; -Version ${V} wählt ein bestimmtes Release.`,
       macH: 'macOS',
       soon: 'Demnächst',
       macText: 'Die Mac-Version entsteht gerade. Dann installiert dieser Befehl sie genauso, nachdem er Apples Signatur und Notarisierung geprüft hat. Bis dahin meldet er nur, dass die Mac-Version kommt.',

@@ -7,8 +7,8 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'ja-JP';
 
 export default {
-  meta: { title: 'ダウンロード | StarkLLM', description: `Windows用StarkLLM v${V} のダウンロード：インストーラー、SHA-256チェックサム、セットアップ、動作要件、よくある質問。` },
-  hero: { eyebrow: 'ダウンロード', h1: 'StarkLLMをダウンロード', lede: 'Windows Research Betaから始めましょう。' },
+  meta: { title: 'ダウンロード | StarkLLM', description: `Windows 10・11用StarkLLM ${V}のダウンロード：お使いのPC上で、あなたの文書をもとに答える無料・オープンソースのAIアシスタントです。インストーラー、SHA-256、セットアップ、動作要件。` },
+  hero: { eyebrow: 'ダウンロード', h1: 'StarkLLMをダウンロード', lede: 'Windows 10・11向けで、無料です。文書はこのPCの中にとどまります。' },
   helpCallout: { h: 'インストールがうまくいきませんか？', text: 'StarkLLMは独自のエンジンを内蔵しています。ほかに必要なプログラムはAIモデル用のOllamaだけで、OllamaもStarkLLMが代わりにインストールできます。ヘルプページには、手順ごとの確認方法を載せたチェックリストと、よくある問題の解決策があります。', link: 'ヘルプとトラブルシューティングを開く' },
   release: {
     h2: 'リリースパッケージ',
@@ -96,7 +96,7 @@ export default {
     lede: 'PowerShellで1行実行するだけで、GitHubから最新リリースをダウンロードし、SHA-256チェックサムと署名（Christian Stark、Certum）を確認したうえで、お使いのユーザーにStarkLLMをインストールします。管理者権限は不要です。',
     winH: 'Windows（PowerShell）',
     safeH: 'より安全な方法：ダウンロードして内容を読んでから実行',
-    safeText: 'スクリプトをダウンロードして内容を確認してから実行してください。-NoRunはインストーラーのダウンロードと検証だけを行い、-Version 2.7.0で特定のリリースを指定できます。',
+    safeText: `スクリプトをダウンロードして内容を確認してから実行してください。-NoRunはインストーラーのダウンロードと検証だけを行い、-Version ${V}で特定のリリースを指定できます。`,
     macH: 'macOS',
     soon: '近日公開',
     macText: 'Mac版は現在開発中です。公開後は、このコマンドがAppleの署名と公証を確認したうえで、同じ方法でインストールします。それまでは、Mac版が近日公開であることだけを表示します。',

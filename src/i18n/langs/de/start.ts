@@ -38,7 +38,7 @@ export default {
   },
   tour: {
     h2: 'So sieht es aus.',
-    lede: 'Kurze, stumme Clips aus StarkLLM 2.6.0, mit Untertiteln. Nur Demo-Daten.',
+    lede: 'Kurze, stumme Clips aus StarkLLM, mit Untertiteln. Nur Demo-Daten.',
   },
   privacy: {
     h2: 'Ihre Daten bleiben hier.',

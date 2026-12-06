@@ -7,8 +7,8 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'zh-CN';
 
 export default {
-  meta: { title: '下载 | StarkLLM' },
-  hero: { eyebrow: '下载', h1: '下载StarkLLM', lede: '从Windows Research Beta开始使用。' },
+  meta: { title: '下载 | StarkLLM', description: `下载适用于Windows 10和11的StarkLLM ${V}：免费开源的AI助手，在您自己的电脑上根据您的文档作答。安装程序、SHA-256校验值、安装步骤和系统要求。` },
+  hero: { eyebrow: '下载', h1: '下载StarkLLM', lede: '免费，适用于Windows 10和11。您的文档留在这台电脑上。' },
   helpCallout: { h: '安装不成功？', text: 'StarkLLM自带运行引擎；唯一还需要的程序是用于AI模型的Ollama，而StarkLLM也可以为您安装它。帮助页面提供一份检查清单，每一步都有对应的测试，并列出最常见问题的解决方法。', link: '打开帮助与故障排除' },
   release: {
     h2: '发布包',
@@ -96,7 +96,7 @@ export default {
     lede: '在PowerShell中只需一行命令：从GitHub下载最新版本，校验其SHA-256校验和与签名（Christian Stark，Certum），然后才为您的用户安装StarkLLM。无需管理员权限。',
     winH: 'Windows（PowerShell）',
     safeH: '更安全的方式：先下载、阅读，再运行',
-    safeText: '先下载脚本并阅读，然后再运行。-NoRun只下载并校验安装程序；-Version 2.7.0可指定某个版本。',
+    safeText: `先下载脚本并阅读，然后再运行。-NoRun只下载并校验安装程序；-Version ${V}可指定某个版本。`,
     macH: 'macOS',
     soon: '即将推出',
     macText: 'Mac版正在开发中。届时此命令会以同样的方式安装它，并先校验Apple的签名与公证。在此之前，它只会提示Mac版即将推出。',

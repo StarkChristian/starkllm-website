@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: '機能 | StarkLLM',
-    description: 'StarkLLM 2.6.0がお使いのWindows PC上でできること、そしてその限界：出典付きのドキュメント、手紙の受信トレイ、本1冊まるごと、スキャン、画像、録音、ウェブ検索、ウェブタスク、ターミナル、ツールなど。',
+    description: 'StarkLLMがお使いのWindows PC上でできること、そしてその限界：出典付きのドキュメント、手紙の受信トレイ、本1冊まるごと、スキャン、画像、録音、ウェブ検索、ウェブタスク、ターミナル、ツールなど。',
   },
   hero: {
     eyebrow: '機能',

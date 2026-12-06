@@ -7,8 +7,8 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'İndir | StarkLLM' },
-  hero: { eyebrow: 'İndir', h1: 'StarkLLM’i indirin', lede: 'Windows Research Beta ile başlayın.' },
+  meta: { title: 'İndir | StarkLLM', description: `Windows 10 ve 11 için StarkLLM ${V} sürümünü indirin: belgelerinizden kendi bilgisayarınızda yanıt veren ücretsiz, açık kaynaklı bir yapay zekâ asistanı. Yükleyici, SHA-256, kurulum ve gereksinimler.` },
+  hero: { eyebrow: 'İndir', h1: 'StarkLLM’i indirin', lede: 'Windows 10 ve 11 için ücretsiz. Belgeleriniz bu bilgisayarda kalır.' },
   helpCallout: { h: 'Kurulum çalışmıyor mu?', text: 'StarkLLM kendi motorunu beraberinde getirir; ihtiyaç duyduğu tek diğer program yapay zekâ modelleri için Ollama’dır ve StarkLLM, Ollama’yı da sizin için kurabilir. Yardım sayfasında her adım için bir testin yer aldığı bir kontrol listesi ve en sık görülen sorunların çözümleri bulunur.', link: 'Yardım ve sorun gidermeyi açın' },
   release: {
     h2: 'Sürüm paketi',
@@ -96,7 +96,7 @@ export default {
     lede: 'PowerShell’de tek bir satır, en son sürümü GitHub’dan indirir, SHA-256 sağlama toplamını ve imzasını (Christian Stark, Certum) doğrular ve StarkLLM’i ancak bundan sonra kullanıcınız için kurar. Yönetici hakları gerekmez.',
     winH: 'Windows (PowerShell)',
     safeH: 'Daha güvenli: indirin, okuyun, sonra çalıştırın',
-    safeText: 'Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version 2.7.0 belirli bir sürümü seçer.',
+    safeText: `Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version ${V} belirli bir sürümü seçer.`,
     macH: 'macOS',
     soon: 'Çok yakında',
     macText: 'Mac sürümü geliştiriliyor. Hazır olduğunda bu komut onu da aynı şekilde, Apple imzasını ve noter onayını (notarization) doğruladıktan sonra kuracak. O zamana kadar yalnızca Mac sürümünün yolda olduğunu söyler.',
