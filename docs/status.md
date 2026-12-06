@@ -19,15 +19,14 @@ Update it in the same PR as the work. Newest stage first. "Blocked on" names who
 
 ### Open
 
-- Inter (Latin) is not added yet: the font file is not on the server, and getting it is a download from the internet
-  (npm `@fontsource-variable/inter`, SIL OFL). Latin pages keep the self-hosted Geist until then. Vazirmatn (fa, ar)
-  and system fonts (zh, ja) are in place. **Blocked on: coordinator/owner OK to fetch the Inter package.**
+- Fonts: **Geist kept; Inter not added** (change from the plan, coordinator 6 Dec 2026: no font download). Latin
+  pages use the self-hosted Geist (OFL); Vazirmatn (fa, ar) and system fonts (zh, ja) as planned. No font from another host.
 - The older prerequisites list and the help page still type RAM and disk figures into the text (10 languages);
   they match `requirements.json` today. Move them to the data file in stage 2.
-- Setup texts still name `qwen2.5:7b` as the default model; the app (2.7) picks `qwen3:4b` / `qwen3:8b` / `qwen3:14b`
-  by hardware tier (`backend/app/core/model_tiers.json`). Text update in stage 2. **Owner of task: website agent.**
-- PR #51 (media recorded again, hero clips) is open; with the owner's "no video before 2.8" its clips should wait.
-  **Blocked on: coordinator decision.**
+- Model names: the download setup step, its FAQ answer and the help checklist step now say that the app picks a qwen3
+  chat model to match the hardware (no model sizes), in all 10 languages. The help troubleshooting answers and the
+  manual still name qwen2.5 models; stage 2. **Owner of task: website agent.**
+- PR #51 (media recorded again, hero clips): **held by the coordinator until after 2.8; leave it alone.**
 
 ### Blocked
 
