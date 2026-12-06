@@ -1,6 +1,6 @@
 /* Self-hosted variable fonts; the site loads no font (and nothing else) from another host.
-   Plan "Bright desk": Inter for Latin, Vazirmatn for fa/ar, system fonts for zh/ja. Inter is not here yet (its files
-   must be fetched from npm, @fontsource-variable/inter, SIL OFL; waiting for an OK); until then Latin pages keep Geist.
+   Plan "Bright desk": Inter for Latin, Vazirmatn for fa/ar, system fonts for zh/ja. Change from the plan (coordinator,
+   6 Dec 2026): Geist kept for Latin, Inter not added (no font download).
    Self-hosted variable fonts. SIL OFL, see src/assets/fonts/LICENSE-geist-OFL.txt
    Geist comes from @fontsource-variable/geist 5.3.0 (files/geist-latin-wght-normal.woff2 and files/geist-latin-ext-wght-normal.woff2),
    with the unicode-range values of that package's wght.css.
