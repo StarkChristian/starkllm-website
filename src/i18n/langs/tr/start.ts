@@ -80,7 +80,6 @@ export default {
   download: {
     h2: 'Ücretsiz. Açık kaynaklı. Sizin.',
     lede: 'İhtiyaç duyduğu her şeyi içeren tek bir yükleyici. StarkLLM Ollama’yı sizin için kurabilir, ardından yapay zekâ modellerini bir kez indirir (yaklaşık 5 GB).',
-    req: 'Windows 10 veya 11 (64 bit) · 16 GB RAM önerilir · 15 GB boş disk alanı',
     btn: 'StarkLLM {v} sürümünü indirin',
     all: 'Sağlama toplamları ve kurulum adımları',
     size: 'Yükleyici',

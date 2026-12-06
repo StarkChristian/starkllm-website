@@ -80,7 +80,6 @@ export default {
   download: {
     h2: 'Gratuito. Open source. Suo.',
     lede: 'Un solo installer con tutto il necessario. StarkLLM può installare Ollama per Lei, poi scarica una volta i modelli di IA (circa 5 GB).',
-    req: 'Windows 10 o 11 (64 bit) · 16 GB di RAM consigliati · 15 GB di spazio libero su disco',
     btn: 'Scarica StarkLLM {v}',
     all: 'Checksum e passaggi di installazione',
     size: 'Installer',
