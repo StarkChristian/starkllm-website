@@ -1,0 +1,272 @@
+---
+// Concept A, "Cinematic product story": a dark hero with a live app window built in HTML/CSS (a letter drops in, is
+// read line by line, the answer is typed with its source chip), then scroll-driven chapters (CSS view timelines),
+// a bento grid with a pointer glow, privacy, phone, download. Without JS, with reduced motion or without scroll
+// timelines every part shows its finished state.
+import '../../styles/modern-a.css';
+import Icon from '../Icon.astro';
+import { start, common, desk, fill } from '../../i18n/site';
+import { modern } from '../../i18n/modern';
+import { localePath, languages, dirOf, type Lang } from '../../i18n/ui';
+import { newsPill, rel280 } from '../../i18n/release280';
+import { stepDrawing } from '../../lib/drawings';
+import { marked, shot } from '../../lib/modern';
+import { RELEASE, V, SIZE_MB } from '../../data/release';
+
+const { lang } = Astro.props as { lang: Lang };
+const c = start[lang];
+const d = desk[lang];
+const cm = common[lang];
+const m = modern(lang);
+const rtl = dirOf(lang) === 'rtl';
+const L = (p: string) => localePath(lang, p);
+const pill = newsPill(lang);
+const r280 = rel280[lang] ?? rel280.en!;
+const loc = languages[lang].locale.replace('_', '-');
+const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
+const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
+const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
+const F = d.slip.fields;
+const lines = [d.letter.amount, d.letter.due, d.letter.account, d.letter.object];
+const chips = [F.amount, F.due, F.account, F.object];
+const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: await shot(t.shot, lang, t.size === 'w4' ? 900 : 640) })));
+---
+<section class="a-hero" aria-labelledby="a-h1">
+  <div class="a-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="a-gridlines" aria-hidden="true"></div>
+  <div class="m-wrap a-hero-in">
+    {pill && <a class="m-pill a-in" style="--d:0" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
+    <h1 id="a-h1" class="a-h1"><span class="a-in" style="--d:1">{c.hero.h1[0]}</span> <span class="m-grad a-in" style="--d:2">{c.hero.h1[1]}</span></h1>
+    <p class="m-lede a-lede a-in" style="--d:3">{c.hero.lede}</p>
+    <div class="a-ctas a-in" style="--d:4">
+      <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
+      <a class="m-btn" href="#story">{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
+    </div>
+    <p class="a-meta a-in" style="--d:5">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+  </div>
+
+  <div class="m-wrap a-stage">
+    <div class="a-glow" aria-hidden="true"></div>
+    <figure class="a-win" data-awin aria-label={m.a.win}>
+      <div class="a-bar">
+        <span class="a-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="a-title"><img src="/assets/logo-f-dark.svg" width="16" height="16" alt="" />StarkLLM</span>
+        <span class="a-state"><span class="a-st1">{m.a.reading}</span><span class="a-st2"><i aria-hidden="true"></i>{m.a.local}</span></span>
+      </div>
+      <div class="a-body">
+        <div class="a-side" aria-hidden="true">
+          <span class="on"><Icon name="inbox" size={18} /></span><span><Icon name="chat" size={18} /></span><span><Icon name="doc" size={18} /></span><span><Icon name="search" size={18} /></span><span class="end"><Icon name="lock" size={18} /></span>
+        </div>
+        <div class="a-doc">
+          <span class="a-toast" aria-hidden="true"><Icon name="check" size={14} />{m.a.added}</span>
+          <article class="a-paper" aria-label={d.letter.aria}>
+            <div class="a-from"><b>{d.letter.from1}</b><span>{d.letter.from2}</span></div>
+            <p class="a-subj">{d.letter.subj}</p>
+            <p class="a-l" style="--i:0">{d.letter.p1}</p>
+            {lines.map((s, i) => <p class="a-l" style={`--i:${i + 1}`} set:html={marked(s)} />)}
+            <span class="a-scan" aria-hidden="true"></span>
+          </article>
+          <ul class="a-fields">
+            {chips.map((f, i) => <li style={`--i:${i + 1}`}><span>{f.k}</span><b>{f.v}</b></li>)}
+          </ul>
+        </div>
+        <div class="a-chat">
+          <p class="a-q">{d.reply.demoq}</p>
+          <div class="a-ans">
+            <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
+            <div>
+              <p data-type>{d.reply.demoa}</p>
+              <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
+            </div>
+          </div>
+          <div class="a-input" aria-hidden="true"><span>{m.a.ask}</span><i><Icon name="arrow" size={16} /></i></div>
+        </div>
+      </div>
+    </figure>
+    <script is:inline>(function(){var w=document.currentScript.previousElementSibling;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){w.classList.add('play');w.dataset.t0=String(performance.now())}})()</script>
+    <div class="a-under">
+      <p>{d.slip.demo}</p>
+      <button type="button" class="a-replay" data-replay hidden><Icon name="play" size={14} />{m.replay}</button>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec a-promises" aria-labelledby="a-prom-h">
+  <div class="m-wrap">
+    <div class="m-head rv"><p class="m-eb">{d.paper.envelopes.join(' · ')}</p><h2 id="a-prom-h" class="m-h2">{d.paper.h2}</h2><p class="m-lede">{d.paper.p3}</p></div>
+    <ol class="a-prom">
+      {c.promises.items.map((p, i) => (
+        <li class="rv"><span class="a-pn" aria-hidden="true">{(i + 1).toLocaleString(loc).padStart(2, (0).toLocaleString(loc))}</span><div><p class="m-eb">{p.k}</p><h3>{p.title}</h3><p>{p.text}</p></div></li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<section class="m-sec a-story" id="story" aria-labelledby="a-story-h">
+  <div class="m-wrap a-story-in">
+    <div class="a-stick">
+      <div class="m-head"><p class="m-eb">01 — 04</p><h2 id="a-story-h" class="m-h2">{d.how.h2}</h2><p class="m-lede">{d.how.lede}</p></div>
+      <div class="a-screen" aria-hidden="true">
+        {d.how.steps.map((s, i) => <div class="a-fig" data-n={i} set:html={stepDrawing((i + 1) as 1 | 2 | 3 | 4, rtl)} />)}
+        <div class="a-prog"><i></i></div>
+      </div>
+    </div>
+    <ol class="a-steps">
+      {d.how.steps.map((s, i) => (
+        <li class="a-step" data-step={i}>
+          <span class="a-sn">{(i + 1).toLocaleString(loc)}</span>
+          <h3>{s.t}</h3>
+          <p>{s.p}</p>
+          <div class="a-fig-m" aria-hidden="true" set:html={stepDrawing((i + 1) as 1 | 2 | 3 | 4, rtl)} />
+        </li>
+      ))}
+    </ol>
+  </div>
+  <div class="m-wrap">
+    <dl class="a-reply rv">
+      <div><dt>{d.reply.q}</dt><dd>{d.reply.demoq}</dd></div>
+      <div class="ans"><dt>{d.reply.a}</dt><dd>{d.reply.demoa}</dd></div>
+      <div><dt>{d.reply.src}</dt><dd><span class="a-src on"><Icon name="doc" size={14} />{d.reply.demosrc}</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="m-sec a-bento-sec" id="features" aria-labelledby="a-feat-h">
+  <div class="m-wrap">
+    <div class="m-head rv"><h2 id="a-feat-h" class="m-h2">{c.bento.h2}</h2><p class="m-lede">{c.bento.lede}</p></div>
+    <div class="a-bento" data-glow>
+      {tiles.map((t) => (
+        <article class:list={['a-tile rv', t.size]}>
+          <div class="a-tc"><p class="m-eb">{t.tag}</p><h3>{t.title}</h3><p>{t.text}</p></div>
+          {t.img && <div class="a-shot"><img src={t.img.src} srcset={t.img.srcset} sizes={t.size === 'w4' ? '(max-width: 860px) 92vw, 760px' : '(max-width: 860px) 92vw, 520px'} width={t.img.w} height={t.img.h} alt={t.img.alt} loading="lazy" decoding="async" /></div>}
+        </article>
+      ))}
+    </div>
+    <a class="m-more" href={L('/features')}>{c.bento.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+  </div>
+</section>
+
+<section class="m-sec a-priv" id="privacy" aria-labelledby="a-priv-h">
+  <div class="a-orb" aria-hidden="true"></div>
+  <div class="m-wrap">
+    <div class="m-head rv"><p class="m-eb">{cm.nav.privacy}</p><h2 id="a-priv-h" class="m-h2">{c.privacy.h2}</h2><p class="m-lede">{c.privacy.lede}</p></div>
+    <div class="a-trays">
+      <div class="a-tray pc rv-l"><h3><Icon name="pc" size={20} />{c.privacy.pcTitle}</h3><p class="a-sub">{c.privacy.pcSub}</p><ul>{c.privacy.pc.map((x) => <li><Icon name="check" size={16} />{x}</li>)}</ul></div>
+      <div class="a-tray net rv"><h3><Icon name="globe" size={20} />{c.privacy.netTitle}</h3><p class="a-sub">{c.privacy.netSub}</p><ul>{c.privacy.net.map((x) => <li><span class="a-off" aria-hidden="true"></span><b>{x.k}</b><span>{x.v}</span></li>)}</ul></div>
+    </div>
+    <div class="a-levels rv">
+      <p class="a-lv-h">{d.privacy.switchH}</p>
+      <ol>{r280.levels.map((l, i) => <li class:list={[i === 0 && 'on']}>{l}</li>)}</ol>
+      <p class="a-sub">{d.privacy.switchNote}</p>
+    </div>
+    <a class="m-more" href={L('/privacy')}>{c.privacy.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+  </div>
+</section>
+
+<section class="m-sec a-phone" aria-labelledby="a-phone-h">
+  <div class="m-wrap a-phone-in">
+    <div class="m-head rv"><p class="m-eb">{c.phone.badge}</p><h2 id="a-phone-h" class="m-h2">{c.phone.h2}</h2><p class="m-lede">{c.phone.lede}</p></div>
+    <div class="a-ph-cards">
+      <article class="rv"><Icon name="home" size={22} /><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></article>
+      <article class="rv"><Icon name="relay" size={22} /><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec a-who" aria-labelledby="a-who-h">
+  <div class="m-wrap">
+    <h2 id="a-who-h" class="m-h2 rv">{c.audience.h2}</h2>
+    <ul class="a-who-list">{c.audience.items.map((a) => <li class="rv"><h3>{a.title}</h3><p>{a.text}</p></li>)}</ul>
+  </div>
+</section>
+
+<section class="m-sec a-dl" id="download" aria-labelledby="a-dl-h">
+  <div class="m-wrap">
+    <div class="m-dl-card rv">
+      <img class="m-dl-logo" src="/assets/logo-f-dark.svg" width="72" height="72" alt="" loading="lazy" />
+      <h2 id="a-dl-h" class="m-h2">{c.download.h2}</h2>
+      <p class="m-lede">{c.download.lede}</p>
+      <div class="m-ctas">
+        <a class="m-btn pri" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
+        <a class="m-btn" href={L('/download')}>{c.download.all}</a>
+      </div>
+      <p class="m-sub">{d.dl.mac}</p>
+      <dl class="m-facts">
+        <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
+        <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+      </dl>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec a-faq" aria-labelledby="a-faq-h">
+  <div class="m-wrap m-faq-in">
+    <h2 id="a-faq-h" class="m-h2 rv">{c.faq.h2}</h2>
+    <div class="m-qa">{c.faq.items.map(([q, a]) => <details class="rv"><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
+  </div>
+</section>
+
+<script>
+  // Hero: types the answer once the letter has been read (timing follows the CSS of .a-win.play), then offers replay.
+  const win = document.querySelector<HTMLElement>('[data-awin]');
+  const replay = document.querySelector<HTMLButtonElement>('[data-replay]');
+  const p = win?.querySelector<HTMLElement>('[data-type]');
+  if (win && p) {
+    const full = p.textContent ?? '';
+    let timer = 0;
+    const type = (delay: number) => {
+      clearTimeout(timer);
+      p.innerHTML = '';
+      const vis = document.createElement('span');
+      const rest = document.createElement('span');
+      rest.className = 'a-rest';
+      rest.textContent = full;
+      p.append(vis, rest);
+      const chars = Array.from(full);
+      let i = 0;
+      const step = () => {
+        i = Math.min(chars.length, i + 2);
+        vis.textContent = chars.slice(0, i).join('');
+        rest.textContent = chars.slice(i).join('');
+        if (i < chars.length) timer = window.setTimeout(step, 26);
+        else { p.textContent = full; if (replay) replay.hidden = false; }
+      };
+      timer = window.setTimeout(step, delay);
+    };
+    if (win.classList.contains('play')) {
+      const t0 = Number(win.dataset.t0 || performance.now());
+      type(Math.max(0, 4300 - (performance.now() - t0)));
+      replay?.addEventListener('click', () => {
+        replay.hidden = true;
+        win.classList.remove('play');
+        void win.offsetWidth;
+        win.classList.add('play');
+        type(4300);
+      });
+    }
+  }
+
+  // Story: the picture on the sticky screen follows the step in the middle of the window.
+  const screen = document.querySelector<HTMLElement>('.a-screen');
+  if (screen && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) screen.dataset.on = (e.target as HTMLElement).dataset.step;
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    document.querySelectorAll('.a-step').forEach((s) => io.observe(s));
+    screen.dataset.on = '0';
+  }
+
+  // Bento: a soft light follows the pointer (fine pointers only).
+  const bento = document.querySelector<HTMLElement>('[data-glow]');
+  if (bento && matchMedia('(pointer: fine)').matches) {
+    bento.addEventListener('pointermove', (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>('.a-tile');
+      if (!t) return;
+      const r = t.getBoundingClientRect();
+      t.style.setProperty('--x', `${e.clientX - r.left}px`);
+      t.style.setProperty('--y', `${e.clientY - r.top}px`);
+    });
+  }
+</script>

@@ -1,0 +1,201 @@
+---
+// Concept C, "Spatial / 3D": a WebGL hero with the logo knot in 3D (plain WebGL, loaded after the page is idle, about
+// 5 KB), turning slowly and following the pointer; documents fly into a stylised PC as you scroll and stay there; depth,
+// parallax and glass cards down the page. Static fallback: the logo picture (no WebGL, reduced motion, no JS).
+import '../../styles/modern-c.css';
+import Icon from '../Icon.astro';
+import { start, common, desk, fill } from '../../i18n/site';
+import { modern } from '../../i18n/modern';
+import { localePath, languages, type Lang } from '../../i18n/ui';
+import { newsPill, rel280 } from '../../i18n/release280';
+import { shot } from '../../lib/modern';
+import { RELEASE, V, SIZE_MB } from '../../data/release';
+
+const { lang } = Astro.props as { lang: Lang };
+const c = start[lang];
+const d = desk[lang];
+const cm = common[lang];
+const m = modern(lang);
+const L = (p: string) => localePath(lang, p);
+const pill = newsPill(lang);
+const r280 = rel280[lang] ?? rel280.en!;
+const loc = languages[lang].locale.replace('_', '-');
+const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
+const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
+const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
+const F = d.slip.fields;
+const docs = d.paper.envelopes;
+const docIcons = ['doc', 'list', 'shield', 'book'];
+const picks = ['02-inbox', '04-source-page', '05-scam-warning', '07-image-question', '09-web-task', '10-terminal'];
+const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.shot)).map(async (t) => ({ ...t, img: await shot(t.shot, lang, 640) })));
+---
+<section class="c-hero" aria-labelledby="c-h1" data-hero>
+  <div class="c-sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
+  <div class="m-wrap c-hero-in">
+    <div class="c-copy">
+      {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
+      <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
+      <p class="m-lede">{c.hero.lede}</p>
+      <div class="c-ctas">
+        <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
+        <a class="m-btn" href="#never">{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
+      </div>
+      <p class="c-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+    </div>
+    <div class="c-knot" data-knot>
+      <div class="c-halo" aria-hidden="true"></div>
+      <img class="c-fallback" src="/assets/logo-f-dark.svg" width="440" height="440" alt={m.c.logo} fetchpriority="high" />
+      <canvas class="c-gl" aria-hidden="true"></canvas>
+      <div class="c-floats" aria-hidden="true">
+        <span class="c-f f1" style="--z:1.4"><Icon name="doc" size={15} />{F.due.k} · {F.due.v}</span>
+        <span class="c-f f2" style="--z:0.8"><Icon name="lock" size={15} />{m.c.pc}</span>
+        <span class="c-f f3" style="--z:1.1"><Icon name="check" size={15} />{F.amount.k} · {F.amount.v}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="c-never" id="never" aria-labelledby="c-never-h">
+  <div class="c-stage">
+    <div class="m-wrap c-never-in">
+      <div class="c-never-copy">
+        <p class="m-eb">{cm.nav.privacy}</p>
+        <h2 id="c-never-h" class="m-h2">{m.c.h2}</h2>
+        <p class="m-lede">{m.c.lede}</p>
+      </div>
+      <div class="c-scene" aria-hidden="true">
+        <div class="c-cloud"><Icon name="globe" size={22} /><span>{m.c.cloud}</span><s>{m.c.blocked}</s></div>
+        <div class="c-pc">
+          <div class="c-mon">
+            <div class="c-scr">
+              <p class="c-scr-h"><img src="/assets/logo-f-dark.svg" width="16" height="16" alt="" loading="lazy" />StarkLLM</p>
+              <ul>{docs.map((x, i) => <li style={`--i:${i}`}><Icon name={docIcons[i % 4]} size={14} /><span>{x}</span><em>✓ {m.c.read}</em></li>)}</ul>
+            </div>
+          </div>
+          <div class="c-neck"></div><div class="c-foot"></div>
+        </div>
+        {docs.map((x, i) => <div class={`c-doc d${i}`} style={`--i:${i}`}><i></i><i></i><i></i><b>{x}</b></div>)}
+      </div>
+    </div>
+  </div>
+  <ul class="m-sr">{docs.map((x) => <li>{x}</li>)}</ul>
+</section>
+
+<section class="m-sec c-how" aria-labelledby="c-how-h">
+  <div class="c-par" aria-hidden="true"><i class="p1"></i><i class="p2"></i></div>
+  <div class="m-wrap">
+    <div class="m-head"><h2 id="c-how-h" class="m-h2">{d.how.h2}</h2><p class="m-lede">{d.how.lede}</p></div>
+    <ol class="c-steps">
+      {d.how.steps.map((s, i) => <li class="c-glass rv" style={`--i:${i}`}><span class="c-sn">{(i + 1).toLocaleString(loc)}</span><h3>{s.t}</h3><p>{s.p}</p></li>)}
+    </ol>
+  </div>
+</section>
+
+<section class="m-sec c-feat" id="features" aria-labelledby="c-feat-h">
+  <div class="m-wrap">
+    <div class="m-head"><h2 id="c-feat-h" class="m-h2">{c.bento.h2}</h2><p class="m-lede">{c.bento.lede}</p></div>
+    <div class="c-cards" data-tilt>
+      {cards.map((t) => (
+        <article class="c-card c-glass rv">
+          <div class="c-card-in">
+            <p class="m-eb">{t.tag}</p><h3>{t.title}</h3><p>{t.text}</p>
+            {t.img && <img src={t.img.src} srcset={t.img.srcset} sizes="(max-width: 760px) 90vw, 420px" width={t.img.w} height={t.img.h} alt={t.img.alt} loading="lazy" decoding="async" />}
+          </div>
+        </article>
+      ))}
+    </div>
+    <a class="m-more" href={L('/features')}>{c.bento.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+  </div>
+</section>
+
+<section class="m-sec c-priv" id="privacy" aria-labelledby="c-priv-h">
+  <div class="m-wrap">
+    <div class="m-head"><h2 id="c-priv-h" class="m-h2">{c.privacy.h2}</h2><p class="m-lede">{c.privacy.lede}</p></div>
+    <div class="c-layers">
+      <div class="c-layer back c-glass rv"><h3><Icon name="globe" size={20} />{c.privacy.netTitle}</h3><p class="c-sub">{c.privacy.netSub}</p><ul>{c.privacy.net.map((x) => <li><b>{x.k}</b><span>{x.v}</span></li>)}</ul></div>
+      <div class="c-layer front c-glass rv"><h3><Icon name="pc" size={20} />{c.privacy.pcTitle}</h3><p class="c-sub">{c.privacy.pcSub}</p><ul>{c.privacy.pc.map((x) => <li><Icon name="check" size={15} />{x}</li>)}</ul>
+        <div class="c-lv"><span>{d.privacy.switchH}</span><ol>{r280.levels.map((l, i) => <li class:list={[i === 0 && 'on']}>{l}</li>)}</ol></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec c-phone" aria-labelledby="c-phone-h">
+  <div class="m-wrap c-phone-in">
+    <div class="m-head"><p class="m-eb">{c.phone.badge}</p><h2 id="c-phone-h" class="m-h2">{c.phone.h2}</h2><p class="m-lede">{c.phone.lede}</p></div>
+    <div class="c-ph">
+      <article class="c-glass rv"><Icon name="home" size={22} /><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></article>
+      <article class="c-glass rv"><Icon name="relay" size={22} /><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec" id="download" aria-labelledby="c-dl-h">
+  <div class="m-wrap">
+    <div class="m-dl-card c-slab rv">
+      <img class="m-dl-logo" src="/assets/logo-f-dark.svg" width="72" height="72" alt="" loading="lazy" />
+      <h2 id="c-dl-h" class="m-h2">{c.download.h2}</h2>
+      <p class="m-lede">{c.download.lede}</p>
+      <div class="m-ctas">
+        <a class="m-btn pri" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
+        <a class="m-btn" href={L('/download')}>{c.download.all}</a>
+      </div>
+      <p class="m-sub">{d.dl.mac}</p>
+      <dl class="m-facts">
+        <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
+        <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+      </dl>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+    </div>
+  </div>
+</section>
+
+<section class="m-sec" aria-labelledby="c-faq-h">
+  <div class="m-wrap m-faq-in">
+    <h2 id="c-faq-h" class="m-h2">{c.faq.h2}</h2>
+    <div class="m-qa">{c.faq.items.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
+  </div>
+</section>
+
+<script>
+  const knot = document.querySelector<HTMLElement>('[data-knot]');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // pointer depth for the floating chips (and the knot, once WebGL runs)
+  const ptr = { x: 0, y: 0 };
+  if (knot && !calm && matchMedia('(pointer: fine)').matches) {
+    addEventListener('pointermove', (e) => {
+      ptr.x = (e.clientX / innerWidth) * 2 - 1;
+      ptr.y = (e.clientY / innerHeight) * 2 - 1;
+      knot.style.setProperty('--px', ptr.x.toFixed(3));
+      knot.style.setProperty('--py', ptr.y.toFixed(3));
+    }, { passive: true });
+  }
+  // WebGL knot: only with motion allowed and a WebGL context; loaded when the page is idle
+  const canvas = knot?.querySelector<HTMLCanvasElement>('canvas');
+  const start = () => {
+    if (!canvas) return;
+    import('../../scripts/modern-c-gl').then(({ runKnot }) => {
+      if (runKnot(canvas, ptr)) knot!.classList.add('gl-on');
+    });
+  };
+  if (canvas && !calm) {
+    const go = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 1200 }) : setTimeout(start, 300));
+    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+  }
+  // glass cards lean towards the pointer
+  const cards = document.querySelector<HTMLElement>('[data-tilt]');
+  if (cards && !calm && matchMedia('(pointer: fine)').matches) {
+    cards.addEventListener('pointermove', (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>('.c-card');
+      if (!t) return;
+      const r = t.getBoundingClientRect();
+      t.style.setProperty('--rx', `${(((e.clientY - r.top) / r.height) - 0.5) * -8}deg`);
+      t.style.setProperty('--ry', `${(((e.clientX - r.left) / r.width) - 0.5) * 10}deg`);
+    });
+    cards.addEventListener('pointerout', (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>('.c-card');
+      if (t && !t.contains(e.relatedTarget as Node)) { t.style.removeProperty('--rx'); t.style.removeProperty('--ry'); }
+    });
+  }
+</script>

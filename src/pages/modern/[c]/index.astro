@@ -1,0 +1,8 @@
+---
+// Modern home concepts A, B, C in English: /modern/a/, /modern/b/, /modern/c/ (design preview, not indexed).
+import ModernHome from '../../../components/modern/ModernHome.astro';
+export function getStaticPaths() {
+  return (['a', 'b', 'c'] as const).map((c) => ({ params: { c } }));
+}
+---
+<ModernHome lang="en" concept={Astro.params.c as 'a' | 'b' | 'c'} />

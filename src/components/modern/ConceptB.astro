@@ -1,0 +1,212 @@
+---
+// Concept B, "Interactive playground": the visitor tries the product in the page, all scripted and local (no AI,
+// no network): three sample letters with reading, deadline and scam warning; the privacy switch with a network
+// drawing whose outside lines are cut; the 23 app themes applied to the whole page. The first state of each demo is
+// rendered on the server, so the page reads fully without JavaScript.
+import '../../styles/modern-b.css';
+import Icon from '../Icon.astro';
+import { start, common, desk, fill } from '../../i18n/site';
+import { modern, THEMES, themeNames } from '../../i18n/modern';
+import { localePath, languages, type Lang } from '../../i18n/ui';
+import { newsPill, rel280 } from '../../i18n/release280';
+import { marked } from '../../lib/modern';
+import { RELEASE, V, SIZE_MB } from '../../data/release';
+
+const { lang } = Astro.props as { lang: Lang };
+const c = start[lang];
+const d = desk[lang];
+const cm = common[lang];
+const m = modern(lang);
+const L = (p: string) => localePath(lang, p);
+const pill = newsPill(lang);
+const r280 = rel280[lang] ?? rel280.en!;
+const loc = languages[lang].locale.replace('_', '-');
+const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
+const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
+const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
+const F = d.slip.fields;
+
+// letter 1 is the sample letter of the 2026 home (desk.ts); 2 and 3 come from modern.ts. dl: the field that is the deadline.
+const letters = [
+  {
+    tab: m.b.tab1, from: d.letter.from1, subj: d.letter.subj,
+    lines: [d.letter.p1, d.letter.amount, d.letter.due, d.letter.account, d.letter.object],
+    fields: [{ k: F.amount.k, v: F.amount.v, line: 1 }, { k: F.due.k, v: F.due.v, line: 2 }, { k: F.account.k, v: F.account.v, line: 3 }, { k: F.object.k, v: F.object.v, line: 4 }],
+    dl: 1, q: d.reply.demoq, a: d.reply.demoa, src: d.reply.demosrc, warn: undefined as string | undefined,
+  },
+  { ...m.b.letters[0], dl: 1 },
+  { ...m.b.letters[1], dl: 2 },
+].map((l) => ({ ...l, html: l.lines.map(marked) }));
+const first = letters[0];
+const names = themeNames(lang);
+const netIcons = ['search', 'web', 'download', 'relay', 'globe'];
+const featIcons: Record<string, string> = { '02-inbox': 'inbox', '04-source-page': 'doc', '05-scam-warning': 'shield', '06-book-summary': 'book', '07-image-question': 'image', '08-recording': 'mic', '09-web-task': 'web', '10-terminal': 'terminal', '11-compare-models': 'compare' };
+const ui = { found: m.b.found, deadline: m.b.deadline, safe: m.b.safe, warnH: m.b.warnH, ask: m.b.ask, src: m.b.src, states: m.b.states };
+---
+<section class="b-hero" aria-labelledby="b-h1">
+  <div class="m-wrap b-hero-grid">
+  <div class="b-hero-in">
+    {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
+    <h1 id="b-h1" class="b-h1">{c.hero.h1[0]} <span class="b-acc">{c.hero.h1[1]}</span></h1>
+    <p class="m-lede">{c.hero.lede}</p>
+    <div class="b-ctas">
+      <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
+      <a class="m-btn" href="#try"><Icon name="play" size={16} />{m.b.h2}</a>
+    </div>
+    <p class="b-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+  </div>
+  <div class="b-deck" aria-label={m.b.pick}>
+    {letters.map((l, i) => (
+      <a class:list={['b-dcard', l.warn && 'scam']} href="#try" data-open={i} style={`--i:${i}`}>
+        <span class="b-dhead"><span class="b-ti"><Icon name={l.warn ? 'shield' : 'doc'} size={16} /></span><b>{l.tab}</b>{l.warn && <span class="b-tw" aria-hidden="true">!</span>}</span>
+        <span class="b-dfrom">{l.from}</span>
+        <span class="b-dsub">{l.subj}</span>
+        <span class="b-dl"><span>{l.fields[l.dl].k}</span><b>{l.fields[l.dl].v}</b></span>
+        <span class="b-dbars" aria-hidden="true"><i></i><i></i><i></i></span>
+      </a>
+    ))}
+  </div>
+  </div>
+</section>
+
+<section class="b-sec b-try" id="try" aria-labelledby="b-try-h">
+  <div class="m-wrap">
+    <div class="b-head"><p class="m-eb">{m.b.pick}</p><h2 id="b-try-h" class="m-h2">{m.b.h2}</h2><p class="m-lede">{m.b.lede}</p></div>
+    <div class="b-lab" data-lab>
+      <div class="b-tabs" role="tablist" aria-label={m.b.pick}>
+        {letters.map((l, i) => (
+          <button type="button" role="tab" id={`b-tab-${i}`} aria-controls="b-panel" aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-i={i}>
+            <span class="b-ti"><Icon name={l.warn ? 'shield' : 'doc'} size={18} /></span>
+            <span class="b-tt"><b>{l.tab}</b><span>{l.from}</span></span>
+            {l.warn && <span class="b-tw" aria-hidden="true">!</span>}
+          </button>
+        ))}
+      </div>
+      <div class="b-panel run" id="b-panel" role="tabpanel" aria-labelledby="b-tab-0">
+        <article class="b-paper">
+          <div class="b-from"><b data-f="from">{first.from}</b><span data-f="subj">{first.subj}</span></div>
+          <div class="b-lines" data-f="lines">{first.html.map((h, i) => <p class="b-l" style={`--i:${i}`} set:html={h} />)}</div>
+          <span class="b-scan" aria-hidden="true"></span>
+        </article>
+        <div class="b-out">
+          <p class="b-out-h"><Icon name="check" size={15} />{m.b.found}</p>
+          <dl class="b-fields" data-f="fields">{first.fields.map((f, i) => <div class:list={[i === first.dl && 'dl']} style={`--i:${i}`}><dt>{f.k}</dt><dd>{f.v}</dd></div>)}</dl>
+          <div class="b-verdict" data-f="verdict" aria-live="polite">
+            <p class="b-safe"><Icon name="shield" size={18} />{m.b.safe}</p>
+          </div>
+          <div class="b-ask">
+            <button type="button" class="b-qbtn" data-ask><span>{m.b.ask}</span><b data-f="q">{first.q}</b></button>
+            <div class="b-ans" data-f="ans" aria-live="polite">
+              <p data-f="a">{first.a}</p>
+              <span class="b-chip"><Icon name="doc" size={14} /><span data-f="src">{first.src}</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="b-note">{d.slip.demo}</p>
+  </div>
+  <script type="application/json" id="b-data" set:html={JSON.stringify({ letters, ui }).replace(/</g, '\\u003c')} />
+</section>
+
+<section class="b-sec b-priv" id="privacy" aria-labelledby="b-priv-h">
+  <div class="m-wrap">
+    <div class="b-head"><p class="m-eb">{cm.nav.privacy}</p><h2 id="b-priv-h" class="m-h2">{d.privacy.switchH}</h2><p class="m-lede">{m.b.switchLede}</p></div>
+    <div class="b-netbox" data-net data-level="0">
+      <fieldset class="b-seg">
+        <legend class="m-sr">{d.privacy.switchH}</legend>
+        {r280.levels.map((l, i) => <label><input type="radio" name="b-level" value={i} checked={i === 0} /><span><Icon name={i === 0 ? 'globe' : i === 1 ? 'offline' : 'lock'} size={16} />{l}</span></label>)}
+        <i class="b-seg-thumb" aria-hidden="true"></i>
+      </fieldset>
+      <div class="b-net">
+        <svg class="b-wires" aria-hidden="true"></svg>
+        <ul class="b-outs">
+          {c.privacy.net.map((x, i) => <li data-k={i}><span class="b-oi"><Icon name={netIcons[i]} size={18} /></span><b>{x.k}</b><span class="b-ov">{x.v}</span></li>)}
+        </ul>
+        <div class="b-pc">
+          <p class="b-pc-h"><Icon name="pc" size={20} />{m.b.pc}</p>
+          <ul>
+            {m.b.local.map((x) => <li class="ok"><Icon name="check" size={14} />{x}</li>)}
+            <li class="lk"><Icon name="lock" size={14} />{m.b.clip}</li>
+            <li class="lk"><Icon name="lock" size={14} />{m.b.folder}</li>
+          </ul>
+        </div>
+      </div>
+      <p class="b-status" role="status" data-status>{m.b.states[0]}</p>
+      <p class="b-note">{d.privacy.switchNote}</p>
+    </div>
+  </div>
+</section>
+
+<section class="b-sec b-themes" id="themes" aria-labelledby="b-th-h">
+  <div class="m-wrap b-th-in">
+    <div>
+      <div class="b-head"><p class="m-eb">{m.b.themeNow}</p><h2 id="b-th-h" class="m-h2">{m.b.themesH}</h2><p class="m-lede">{m.b.themesLede}</p></div>
+      <div class="b-th-grid" role="radiogroup" aria-label={m.b.themesH} data-themes>
+        {THEMES.map((t, i) => (
+          <button type="button" role="radio" aria-checked={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-t={JSON.stringify(t)} style={`--sw-bg:${t[2]};--sw-card:${t[3]};--sw-acc:${t[6]};--sw-tx:${t[4]}`}>
+            <span class="b-sw" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="b-swn">{names[i]}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+    <div class="b-mini" aria-hidden="true">
+      <div class="b-mini-bar"><i></i><i></i><i></i><span>StarkLLM · <span data-tname>{names[0]}</span></span></div>
+      <div class="b-mini-body">
+        <div class="b-mini-side"><span class="on"></span><span></span><span></span><span></span></div>
+        <div class="b-mini-chat">
+          <p class="b-mini-q">{d.reply.demoq}</p>
+          <p class="b-mini-a">{d.reply.demoa}</p>
+          <span class="b-chip"><Icon name="doc" size={13} />{d.reply.demosrc}</span>
+          <div class="b-mini-in"><span>…</span><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="b-sec b-feat" id="features" aria-labelledby="b-feat-h">
+  <div class="m-wrap">
+    <div class="b-head"><h2 id="b-feat-h" class="m-h2">{m.b.more}</h2><p class="m-lede">{c.bento.lede}</p></div>
+    <ul class="b-cards">
+      {c.bento.items.map((t) => <li><span class="b-ci"><Icon name={featIcons[t.shot] ?? 'doc'} size={20} /></span><p class="m-eb">{t.tag}</p><h3>{t.title}</h3><p>{t.text}</p></li>)}
+    </ul>
+    <a class="m-more" href={L('/features')}>{c.bento.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+  </div>
+</section>
+
+<section class="b-sec" id="download" aria-labelledby="b-dl-h">
+  <div class="m-wrap">
+    <div class="m-dl-card">
+      <img class="m-dl-logo" src="/assets/logo-f-dark.svg" width="72" height="72" alt="" loading="lazy" />
+      <h2 id="b-dl-h" class="m-h2">{c.download.h2}</h2>
+      <p class="m-lede">{c.download.lede}</p>
+      <div class="m-ctas">
+        <a class="m-btn pri" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
+        <a class="m-btn" href={L('/download')}>{c.download.all}</a>
+      </div>
+      <p class="m-sub">{d.dl.mac}</p>
+      <dl class="m-facts">
+        <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
+        <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+      </dl>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+    </div>
+  </div>
+</section>
+
+<section class="b-sec" aria-labelledby="b-faq-h">
+  <div class="m-wrap m-faq-in">
+    <h2 id="b-faq-h" class="m-h2">{c.faq.h2}</h2>
+    <div class="m-qa">{c.faq.items.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>
+  </div>
+</section>
+
+<script>
+  import { initLab, initNet, initThemes } from '../../scripts/modern-b';
+  initLab();
+  initNet();
+  initThemes();
+</script>

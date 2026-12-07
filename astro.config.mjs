@@ -5,6 +5,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: 'https://www.starkllm.com',
   trailingSlash: 'ignore',
+  cacheDir: './.astro-cache',
   build: { format: 'preserve' },
   i18n: {
     defaultLocale: 'en',

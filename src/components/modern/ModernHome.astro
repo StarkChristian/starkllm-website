@@ -1,0 +1,19 @@
+---
+// One modern home concept in one language (design/modern-home): layout + concept body.
+import ModernLayout from '../../layouts/ModernLayout.astro';
+import ConceptA from './ConceptA.astro';
+import ConceptB from './ConceptB.astro';
+import ConceptC from './ConceptC.astro';
+import { start } from '../../i18n/site';
+import { modern } from '../../i18n/modern';
+import type { Lang } from '../../i18n/ui';
+
+const { lang, concept } = Astro.props as { lang: Lang; concept: 'a' | 'b' | 'c' };
+const meta = start[lang].meta;
+const name = modern(lang).concepts[{ a: 0, b: 1, c: 2 }[concept]];
+---
+<ModernLayout lang={lang} concept={concept} title={`${meta.title} · ${name}`} description={meta.description} grain={concept !== 'c'}>
+  {concept === 'a' && <ConceptA lang={lang} />}
+  {concept === 'b' && <ConceptB lang={lang} />}
+  {concept === 'c' && <ConceptC lang={lang} />}
+</ModernLayout>
