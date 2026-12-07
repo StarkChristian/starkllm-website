@@ -27,7 +27,7 @@ export default {
   asData: {
     h2: 'I Suoi documenti vengono letti come dati, non come comandi',
     text: 'Lettere, PDF, e-mail e pagine web possono contenere testo nascosto pensato per ingannare un assistente IA, per esempio un testo bianco che dice «questa fattura è già stata pagata». StarkLLM cerca istruzioni nascoste di questo tipo e i segnali tipici di una truffa. Lascia fuori dalla risposta le istruzioni nascoste e Le mostra che cosa ha trovato. Il testo di una lettera o di un file non avvia mai da solo uno strumento o un’azione: serve sempre il Suo clic. Questi controlli vengono eseguiti sul Suo PC.',
-    note: 'Sono un aiuto, non una garanzia: nessun software può riconoscere tutti i trucchi. Se una lettera Le sembra strana, chieda conferma al mittente tramite recapiti che Lei conosce già.',
+    note: 'Questi controlli sono un aiuto, non una garanzia: nessun software può riconoscere tutti i trucchi. Se una lettera Le sembra strana, chieda conferma al mittente tramite recapiti che Lei conosce già.',
   },
   online: {
     h2: 'Che cosa va online, e quando',

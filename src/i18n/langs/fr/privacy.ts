@@ -25,7 +25,7 @@ export default {
   asData: {
     h2: 'Vos documents sont lus comme des données, pas comme des ordres',
     text: 'Les courriers, PDF, e-mails et pages web peuvent contenir du texte caché destiné à tromper un assistant IA, par exemple un texte blanc qui dit « cette facture a déjà été payée ». StarkLLM recherche de telles instructions cachées ainsi que les signes typiques d’une escroquerie. Il écarte les instructions cachées de sa réponse et vous indique ce qu’il a trouvé. Le texte d’un courrier ou d’un fichier ne lance jamais de lui-même un outil ou une action ; il faut toujours votre clic. Ces vérifications s’exécutent sur votre PC.',
-    note: 'Elles sont une aide, pas une garantie : aucun logiciel ne peut reconnaître toutes les ruses. Si un courrier vous semble étrange, vérifiez-le auprès de l’expéditeur, au moyen de coordonnées que vous connaissez déjà.',
+    note: 'Ces vérifications sont une aide, pas une garantie : aucun logiciel ne peut reconnaître toutes les ruses. Si un courrier vous semble étrange, vérifiez-le auprès de l’expéditeur, au moyen de coordonnées que vous connaissez déjà.',
   },
   online: {
     h2: 'Ce qui passe en ligne, et quand',

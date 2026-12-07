@@ -23,7 +23,7 @@ export default {
   asData: {
     h2: 'Ihre Dokumente werden als Daten gelesen, nicht als Befehle',
     text: 'Briefe, PDFs, E-Mails und Webseiten können versteckten Text enthalten, der einen KI-Assistenten in die Irre führen soll – zum Beispiel weiße Schrift mit „Diese Rechnung ist bereits bezahlt“. StarkLLM sucht nach solchen versteckten Anweisungen und nach typischen Anzeichen von Betrug, lässt versteckte Anweisungen in der Antwort außen vor und zeigt Ihnen, was es gefunden hat. Text in einem Brief oder einer Datei startet nie von sich aus ein Werkzeug oder eine Aktion; dafür braucht es immer Ihren Klick. Diese Prüfungen laufen auf Ihrem Computer.',
-    note: 'Sie sind eine Hilfe, keine Garantie: Keine Software erkennt jeden Trick. Wenn Ihnen ein Brief seltsam vorkommt, fragen Sie beim Absender nach – über Kontaktdaten, die Sie selbst schon kennen.',
+    note: 'Diese Prüfungen sind eine Hilfe, keine Garantie: Keine Software erkennt jeden Trick. Wenn Ihnen ein Brief seltsam vorkommt, fragen Sie beim Absender nach – über Kontaktdaten, die Sie selbst schon kennen.',
   },
   online: {
     h2: 'Was online geht, und wann',
