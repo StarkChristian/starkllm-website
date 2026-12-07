@@ -34,7 +34,7 @@ html.m-d .c-hero { background: transparent; }
 .d-dl h3 { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); }
 .d-dl .m-btn { justify-self: stretch; justify-content: center; }
 .d-dl .m-btn.pri { margin-block-start: 0.6rem; }
-.d-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0.6rem 0 0; width: 100%; }
+.d-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; margin: 0.6rem 0 0; width: 100%; }
 .d-facts div { padding: 0.55rem 0.8rem; border-radius: 12px; background: color-mix(in srgb, var(--t-text) 5%, transparent); border: 1px solid var(--m-line); min-width: 0; }
 .d-facts dt { color: var(--m-fg3); font-size: 0.78rem; }
 .d-facts dd { margin: 0; font-size: 0.9rem; overflow-wrap: anywhere; }
@@ -93,3 +93,12 @@ html.m-b .site-foot a { color: var(--fg-2); }
 .d-offv li span { align-self: center; }
 @media (max-width: 1080px) { .d-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .d-steps, .d-pair { grid-template-columns: minmax(0, 1fr); } }
+
+/* the live home (SiteLayout) uses the same headings as the D preview: weight 650, D line height and tracking */
+html.m-d.m-d main { font: 400 1rem/var(--m-lh) var(--m-font); }
+html.m-d.m-d main :is(h1, h2, h3) { font-weight: 650; line-height: var(--m-h-lh); letter-spacing: var(--m-track); }
+:where(html.m-d) main :is(b, strong) { font-weight: 700; color: inherit; }
+html.m-d.m-d main .m-h2 { font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem); }
+.d-facts .m-pend { white-space: normal; }
+.d-dl { min-width: 0; }
+.d-dl .m-btn { white-space: normal; text-align: center; max-width: 100%; }
