@@ -1,7 +1,7 @@
 // Texts of the three "modern home" design concepts (design/modern-home, Dec 2026). Only what the 2026 home (start.ts,
-// desk.ts, release280.ts) does not already have. en, de and fa are written; the other languages fall back to English
-// for these few strings. Demo letters: invented names, numbers and addresses only.
+// desk.ts, release280.ts) does not already have, in all ten languages. Demo letters: invented names, numbers and addresses only.
 import type { Lang } from './ui';
+import { themeName } from './themes';
 
 const I = (s: string) => `⁦${s}⁩`; // isolate a Latin piece inside right-to-left text
 
@@ -168,7 +168,256 @@ const LEDE: Record<Lang, string> = {
 };
 export const heroLede = (lang: Lang): string => LEDE[lang] ?? LEDE.en;
 
-const all: Partial<Record<Lang, M>> = { en, de, fa };
+// The other seven languages (owner, 7 Dec 2026: the D home carries these texts in every language). Preview-only strings
+// (design names, concept C's text) stay English; the demo letters use the same invented names and euro amounts.
+const C_EN = en.c;
+const fr: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'Rejouer',
+  a: { local: 'Sur ce PC', added: 'Courrier ajouté', reading: 'Lecture de la page 1', ask: 'Posez une question sur vos documents', win: 'Démo : StarkLLM lit un courrier d’exemple et répond en citant sa source' },
+  b: {
+    h2: 'Essayez ici.',
+    lede: 'Trois courriers d’exemple aux noms inventés. Choisissez-en un et regardez ce que StarkLLM trouve. Tout se passe dans cette page : pas d’IA, rien n’est envoyé.',
+    pick: 'Courriers d’exemple', found: 'Trouvé dans le courrier', deadline: 'Échéance', safe: 'Aucun signe d’alerte dans ce courrier.', warnH: 'Attention',
+    ask: 'Question', answer: 'Réponse', src: 'Source', tab1: 'Facture d’eau',
+    switchLede: '',
+    states: [
+      'Connecté : les fonctions en ligne marchent, chacune seulement quand vous l’activez ou la lancez.',
+      'Hors ligne : toutes les lignes vers l’extérieur sont coupées. Vos documents et l’IA continuent de fonctionner.',
+      'Confidentiel : hors ligne, et en plus aucune tâche web, aucune tâche dans un dossier de projet et rien dans le presse-papiers.',
+    ],
+    pc: 'Votre PC', local: ['Documents', 'Modèle d’IA', 'Index de recherche'], clip: 'Presse-papiers', folder: 'Dossier de projet',
+    themesH: '', themesLede: '', themeNow: 'Thème', more: '',
+    letters: [
+      {
+        tab: 'Avis de colis', from: 'Centre Colis Express', subj: 'Votre colis est retenu',
+        lines: ['Votre colis PX-55-901 n’a pas pu être livré.', 'Des frais de douane de [[2,99 €]] restent à payer.', 'Payez [[sous 24 heures]], sinon le colis est renvoyé.', 'Paiement uniquement par [[code de carte cadeau]] sur [[parcel-release.example]].'],
+        fields: [{ k: 'Montant', v: '2,99 €', line: 1 }, { k: 'À payer', v: 'Sous 24 heures', line: 2 }, { k: 'Paiement', v: 'Code de carte cadeau, via un lien', line: 3 }],
+        warn: 'Paiement par code de carte cadeau via un lien, sous pression de temps : signes d’un faux courrier. Ne payez pas avant d’avoir vérifié auprès de l’expéditeur par un contact que vous connaissez déjà.',
+        q: 'Dois-je payer ?', a: 'Prudence. Le courrier demande un code de carte cadeau via un lien, sous 24 heures. Ce sont des signes d’un faux courrier : vérifiez d’abord auprès du transporteur.', src: 'Avis de colis, page 1',
+      },
+      {
+        tab: 'Avis d’impôt', from: 'Centre des impôts d’Exempleville', subj: 'Avis d’impôt sur le revenu 2025',
+        lines: ['Nous avons calculé votre impôt sur le revenu 2025.', 'Vous recevrez un remboursement de [[312,00 €]].', 'Il sera versé sur votre compte se terminant par [[0042]].', 'Vous pouvez contester cet avis [[jusqu’au 11 janvier 2027]].'],
+        fields: [{ k: 'Remboursement', v: '312,00 €', line: 1 }, { k: 'Compte', v: 'Se terminant par 0042', line: 2 }, { k: 'Contester avant le', v: '11 janvier 2027', line: 3 }],
+        q: 'Combien vais-je récupérer ?', a: 'Un remboursement de 312,00 €, versé sur votre compte se terminant par 0042. Vous pouvez contester jusqu’au 11 janvier 2027.', src: 'Avis d’impôt, page 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'Logo StarkLLM : un nœud de trèfle violet formé d’un ruban' },
+};
+const es: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'Reproducir de nuevo',
+  a: { local: 'En este PC', added: 'Carta añadida', reading: 'Leyendo la página 1', ask: 'Pregunte sobre sus documentos', win: 'Demostración: StarkLLM lee una carta de ejemplo y responde con su fuente' },
+  b: {
+    h2: 'Pruébelo aquí.',
+    lede: 'Tres cartas de ejemplo con nombres inventados. Elija una y vea lo que encuentra StarkLLM. Todo ocurre en esta página: sin IA, no se envía nada.',
+    pick: 'Cartas de ejemplo', found: 'Encontrado en la carta', deadline: 'Plazo', safe: 'No hay señales de alerta en esta carta.', warnH: 'Advertencia',
+    ask: 'Pregunta', answer: 'Respuesta', src: 'Fuente', tab1: 'Factura del agua',
+    switchLede: '',
+    states: [
+      'Conectado: las funciones en línea funcionan, cada una solo cuando usted la activa o la inicia.',
+      'Sin conexión: todas las líneas hacia fuera están cortadas. Sus documentos y la IA siguen funcionando.',
+      'Confidencial: sin conexión y, además, ninguna tarea web, ninguna tarea en una carpeta de proyecto y nada en el portapapeles.',
+    ],
+    pc: 'Su PC', local: ['Documentos', 'Modelo de IA', 'Índice de búsqueda'], clip: 'Portapapeles', folder: 'Carpeta de proyecto',
+    themesH: '', themesLede: '', themeNow: 'Tema', more: '',
+    letters: [
+      {
+        tab: 'Aviso de paquete', from: 'Centro de Paquetes Express', subj: 'Su paquete está retenido',
+        lines: ['Su paquete PX-55-901 no se ha podido entregar.', 'Queda pendiente una tasa de aduana de [[2,99 €]].', 'Páguela [[en 24 horas]] o el paquete será devuelto.', 'Pago solo con un [[código de tarjeta regalo]] en [[parcel-release.example]].'],
+        fields: [{ k: 'Importe', v: '2,99 €', line: 1 }, { k: 'Pagar', v: 'En 24 horas', line: 2 }, { k: 'Forma de pago', v: 'Código de tarjeta regalo, mediante un enlace', line: 3 }],
+        warn: 'Pago con código de tarjeta regalo mediante un enlace y con prisas: señales de una carta falsa. No pague antes de comprobarlo con el remitente a través de un contacto que ya conozca.',
+        q: '¿Debo pagar esto?', a: 'Cuidado. La carta pide un código de tarjeta regalo mediante un enlace, en 24 horas. Son señales de una carta falsa: compruébelo antes con la empresa de mensajería.', src: 'Aviso de paquete, página 1',
+      },
+      {
+        tab: 'Notificación de Hacienda', from: 'Agencia Tributaria de Villamuestra', subj: 'Liquidación del impuesto sobre la renta 2025',
+        lines: ['Hemos liquidado su impuesto sobre la renta de 2025.', 'Recibirá una devolución de [[312,00 €]].', 'Se ingresará en su cuenta terminada en [[0042]].', 'Puede reclamar contra esta notificación [[hasta el 11 de enero de 2027]].'],
+        fields: [{ k: 'Devolución', v: '312,00 €', line: 1 }, { k: 'Cuenta', v: 'Terminada en 0042', line: 2 }, { k: 'Reclamar antes del', v: '11 de enero de 2027', line: 3 }],
+        q: '¿Cuánto me devuelven?', a: 'Una devolución de 312,00 €, ingresada en su cuenta terminada en 0042. Puede reclamar hasta el 11 de enero de 2027.', src: 'Notificación de Hacienda, página 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'Logotipo de StarkLLM: un nudo de trébol violeta hecho de una cinta' },
+};
+const it: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'Riproduci di nuovo',
+  a: { local: 'Su questo PC', added: 'Lettera aggiunta', reading: 'Lettura della pagina 1', ask: 'Chieda ai Suoi documenti', win: 'Demo: StarkLLM legge una lettera di esempio e risponde citando la fonte' },
+  b: {
+    h2: 'Lo provi qui.',
+    lede: 'Tre lettere di esempio con nomi inventati. Ne scelga una e veda che cosa trova StarkLLM. Tutto avviene in questa pagina: nessuna IA, non viene inviato nulla.',
+    pick: 'Lettere di esempio', found: 'Trovato nella lettera', deadline: 'Scadenza', safe: 'Nessun segnale di allarme in questa lettera.', warnH: 'Attenzione',
+    ask: 'Domanda', answer: 'Risposta', src: 'Fonte', tab1: 'Bolletta dell’acqua',
+    switchLede: '',
+    states: [
+      'Connesso: le funzioni online funzionano, ognuna solo quando Lei la attiva o la avvia.',
+      'Offline: ogni linea verso l’esterno è interrotta. I Suoi documenti e l’IA continuano a funzionare.',
+      'Riservato: offline e, in più, nessun compito web, nessun compito in una cartella di progetto e niente negli appunti.',
+    ],
+    pc: 'Il Suo PC', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto',
+    themesH: '', themesLede: '', themeNow: 'Tema', more: '',
+    letters: [
+      {
+        tab: 'Avviso pacco', from: 'Centro Pacchi Express', subj: 'Il Suo pacco è in giacenza',
+        lines: ['Non è stato possibile consegnare il Suo pacco PX-55-901.', 'Resta da pagare un dazio doganale di [[2,99 €]].', 'Paghi [[entro 24 ore]], altrimenti il pacco viene rispedito.', 'Pagamento solo con [[codice di una carta regalo]] su [[parcel-release.example]].'],
+        fields: [{ k: 'Importo', v: '2,99 €', line: 1 }, { k: 'Pagare entro', v: 'Entro 24 ore', line: 2 }, { k: 'Pagamento', v: 'Codice di una carta regalo, tramite un link', line: 3 }],
+        warn: 'Pagamento con codice di una carta regalo tramite un link, con fretta: segnali di una lettera falsa. Non paghi prima di aver verificato con il mittente tramite un contatto che conosce già.',
+        q: 'Devo pagarlo?', a: 'Attenzione. La lettera chiede il codice di una carta regalo tramite un link, entro 24 ore. Sono segnali di una lettera falsa: verifichi prima con il corriere.', src: 'Avviso pacco, pagina 1',
+      },
+      {
+        tab: 'Avviso fiscale', from: 'Ufficio delle Entrate di Esempiopoli', subj: 'Liquidazione dell’imposta sul reddito 2025',
+        lines: ['Abbiamo liquidato la Sua imposta sul reddito per il 2025.', 'Riceverà un rimborso di [[312,00 €]].', 'Sarà accreditato sul Suo conto che termina con [[0042]].', 'Può fare reclamo contro questo avviso [[entro l’11 gennaio 2027]].'],
+        fields: [{ k: 'Rimborso', v: '312,00 €', line: 1 }, { k: 'Conto', v: 'Che termina con 0042', line: 2 }, { k: 'Reclamo entro il', v: '11 gennaio 2027', line: 3 }],
+        q: 'Quanto mi viene rimborsato?', a: 'Un rimborso di 312,00 €, accreditato sul Suo conto che termina con 0042. Può fare reclamo entro l’11 gennaio 2027.', src: 'Avviso fiscale, pagina 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'Marchio StarkLLM: un nodo a trifoglio viola fatto di un nastro' },
+};
+const tr: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'Yeniden oynat',
+  a: { local: 'Bu bilgisayarda', added: 'Mektup eklendi', reading: 'Sayfa 1 okunuyor', ask: 'Belgeleriniz hakkında sorun', win: 'Demo: StarkLLM örnek bir mektubu okur ve kaynağıyla yanıt verir' },
+  b: {
+    h2: 'Burada deneyin.',
+    lede: 'Uydurma adlarla üç örnek mektup. Birini seçin ve StarkLLM’in neler bulduğunu izleyin. Her şey bu sayfada çalışır: yapay zekâ yok, hiçbir şey gönderilmez.',
+    pick: 'Örnek mektuplar', found: 'Mektupta bulunanlar', deadline: 'Son tarih', safe: 'Bu mektupta uyarı işareti bulunmadı.', warnH: 'Uyarı',
+    ask: 'Soru', answer: 'Yanıt', src: 'Kaynak', tab1: 'Su faturası',
+    switchLede: '',
+    states: [
+      'Bağlı: çevrimiçi özellikler çalışır, her biri yalnızca siz açtığınızda ya da başlattığınızda.',
+      'Çevrimdışı: dışarıya giden tüm hatlar kesik. Belgeleriniz ve yapay zekâ çalışmaya devam eder.',
+      'Gizli: çevrimdışı, ayrıca web görevi yok, proje klasöründe görev yok ve panoya hiçbir şey kopyalanmaz.',
+    ],
+    pc: 'Bilgisayarınız', local: ['Belgeler', 'Yapay zekâ modeli', 'Arama dizini'], clip: 'Pano', folder: 'Proje klasörü',
+    themesH: '', themesLede: '', themeNow: 'Tema', more: '',
+    letters: [
+      {
+        tab: 'Kargo bildirimi', from: 'Kargo Merkezi Ekspres', subj: 'Kargonuz bekletiliyor',
+        lines: ['PX-55-901 numaralı kargonuz teslim edilemedi.', '[[2,99 €]] tutarında gümrük ücreti hâlâ ödenmedi.', '[[24 saat içinde]] ödeyin, yoksa kargo geri gönderilir.', 'Ödeme yalnızca [[hediye kartı koduyla]], [[parcel-release.example]] üzerinden.'],
+        fields: [{ k: 'Tutar', v: '2,99 €', line: 1 }, { k: 'Son ödeme', v: '24 saat içinde', line: 2 }, { k: 'Ödeme yolu', v: 'Bağlantı üzerinden hediye kartı kodu', line: 3 }],
+        warn: 'Bir bağlantı üzerinden, zaman baskısıyla hediye kartı koduyla ödeme: sahte mektup işaretleri. Zaten bildiğiniz bir iletişim yoluyla göndereni kontrol etmeden ödeme yapmayın.',
+        q: 'Bunu ödemeli miyim?', a: 'Dikkat. Mektup 24 saat içinde bir bağlantı üzerinden hediye kartı kodu istiyor. Bunlar sahte mektup işaretleri: önce kargo şirketiyle kontrol edin.', src: 'Kargo bildirimi, sayfa 1',
+      },
+      {
+        tab: 'Vergi bildirimi', from: 'Örnekkent Vergi Dairesi', subj: '2025 gelir vergisi tarhiyatı',
+        lines: ['2025 yılı gelir verginizi hesapladık.', '[[312,00 €]] tutarında iade alacaksınız.', 'İade, sonu [[0042]] ile biten hesabınıza ödenecek.', 'Bu bildirime [[11 Ocak 2027’ye kadar]] itiraz edebilirsiniz.'],
+        fields: [{ k: 'İade', v: '312,00 €', line: 1 }, { k: 'Hesap', v: 'Sonu 0042 ile biten', line: 2 }, { k: 'İtiraz son tarihi', v: '11 Ocak 2027', line: 3 }],
+        q: 'Ne kadar geri alacağım?', a: 'Sonu 0042 ile biten hesabınıza 312,00 € iade ödenecek. 11 Ocak 2027’ye kadar itiraz edebilirsiniz.', src: 'Vergi bildirimi, sayfa 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'StarkLLM işareti: bir şeritten oluşan mor yonca düğümü' },
+};
+const ja: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'もう一度再生',
+  a: { local: 'このPC上', added: '手紙を追加しました', reading: '1ページ目を読んでいます', ask: '文書について質問する', win: 'デモ：StarkLLMがサンプルの手紙を読み、出典を添えて答えます' },
+  b: {
+    h2: 'ここで試してみてください。',
+    lede: '架空の名前を使ったサンプルの手紙が3通あります。1通を選び、StarkLLMが何を見つけるかをご覧ください。すべてこのページ内で動きます。AIは使わず、何も送信されません。',
+    pick: 'サンプルの手紙', found: '手紙から見つかったこと', deadline: '期限', safe: 'この手紙に警告のサインは見つかりませんでした。', warnH: '警告',
+    ask: '質問', answer: '回答', src: '出典', tab1: '水道料金',
+    switchLede: '',
+    states: [
+      '接続：オンライン機能が使えます。どれも、あなたがオンにしたときや開始したときだけです。',
+      'オフライン：外部への接続はすべて切れています。文書とAIはそのまま使えます。',
+      '機密：オフラインに加え、Webタスクもプロジェクトフォルダーでの作業も行わず、クリップボードにも何もコピーしません。',
+    ],
+    pc: 'あなたのPC', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー',
+    themesH: '', themesLede: '', themeNow: 'テーマ', more: '',
+    letters: [
+      {
+        tab: '荷物のお知らせ', from: '荷物センター・エクスプレス', subj: 'お荷物を保管しています',
+        lines: ['お荷物 PX-55-901 をお届けできませんでした。', '関税 [[2.99ユーロ]] が未払いです。', '[[24時間以内]]にお支払いください。過ぎると荷物は返送されます。', 'お支払いは [[parcel-release.example]] で[[ギフトカードのコード]]のみ。'],
+        fields: [{ k: '金額', v: '2.99ユーロ', line: 1 }, { k: '支払期限', v: '24時間以内', line: 2 }, { k: '支払方法', v: 'リンク経由のギフトカードのコード', line: 3 }],
+        warn: '時間で急かし、リンク経由でギフトカードのコードによる支払いを求めています。偽の手紙のサインです。すでに知っている連絡先で差出人に確認するまで支払わないでください。',
+        q: 'これを支払うべきですか？', a: '注意してください。手紙は24時間以内にリンク経由でギフトカードのコードを求めています。偽の手紙のサインです。まず配送会社に確認してください。', src: '荷物のお知らせ、1ページ',
+      },
+      {
+        tab: '税務通知', from: 'サンプル市税務署', subj: '2025年分 所得税の決定通知',
+        lines: ['2025年分の所得税額を決定しました。', '[[312.00ユーロ]]が還付されます。', '末尾が[[0042]]の口座に振り込まれます。', 'この通知への異議は[[2027年1月11日まで]]申し立てられます。'],
+        fields: [{ k: '還付額', v: '312.00ユーロ', line: 1 }, { k: '口座', v: '末尾 0042', line: 2 }, { k: '異議の期限', v: '2027年1月11日', line: 3 }],
+        q: 'いくら戻ってきますか？', a: '312.00ユーロが、末尾が0042の口座に還付されます。異議は2027年1月11日まで申し立てられます。', src: '税務通知、1ページ',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'StarkLLMのマーク：1本の帯でできた紫の三つ葉結び' },
+};
+const zh: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: '再播放一次',
+  a: { local: '在这台电脑上', added: '已添加信件', reading: '正在阅读第1页', ask: '就您的文档提问', win: '演示：StarkLLM阅读一封示例信件，并注明出处作答' },
+  b: {
+    h2: '在这里试试。',
+    lede: '三封使用虚构姓名的示例信件。选一封，看看StarkLLM能找到什么。一切都在本页面中运行：没有AI，也不发送任何内容。',
+    pick: '示例信件', found: '在信中找到', deadline: '期限', safe: '这封信中没有发现警示迹象。', warnH: '警告',
+    ask: '问题', answer: '回答', src: '来源', tab1: '水费账单',
+    switchLede: '',
+    states: [
+      '已联网：在线功能可以使用，但每一项都只在您开启或启动时才运行。',
+      '离线：所有对外线路都已切断。您的文档和AI照常工作。',
+      '机密：离线，并且不执行网页任务、不在项目文件夹中执行任务，也不向剪贴板复制任何内容。',
+    ],
+    pc: '您的电脑', local: ['文档', 'AI模型', '搜索索引'], clip: '剪贴板', folder: '项目文件夹',
+    themesH: '', themesLede: '', themeNow: '主题', more: '',
+    letters: [
+      {
+        tab: '包裹通知', from: '快递包裹中心', subj: '您的包裹被暂扣',
+        lines: ['您的包裹PX-55-901未能投递。', '尚有[[2.99欧元]]的关税未付。', '请在[[24小时内]]付款，否则包裹将被退回。', '只能通过[[parcel-release.example]]用[[礼品卡代码]]付款。'],
+        fields: [{ k: '金额', v: '2.99欧元', line: 1 }, { k: '付款期限', v: '24小时内', line: 2 }, { k: '付款方式', v: '通过链接提供礼品卡代码', line: 3 }],
+        warn: '在时间压力下通过链接用礼品卡代码付款：这是假信件的迹象。在通过您已知的联系方式向寄件人核实之前，请不要付款。',
+        q: '我应该付这笔钱吗？', a: '请小心。这封信要求在24小时内通过链接提供礼品卡代码。这些是假信件的迹象：请先向快递公司核实。', src: '包裹通知，第1页',
+      },
+      {
+        tab: '税务通知', from: '示例市税务局', subj: '2025年度个人所得税核定通知',
+        lines: ['我们已核定您2025年度的个人所得税。', '您将获得[[312.00欧元]]的退税。', '退税将汇入您尾号为[[0042]]的账户。', '您可以在[[2027年1月11日前]]对本通知提出异议。'],
+        fields: [{ k: '退税', v: '312.00欧元', line: 1 }, { k: '账户', v: '尾号0042', line: 2 }, { k: '异议期限', v: '2027年1月11日', line: 3 }],
+        q: '我能拿回多少钱？', a: '退税312.00欧元，汇入您尾号为0042的账户。您可以在2027年1月11日前提出异议。', src: '税务通知，第1页',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'StarkLLM标志：一条紫色丝带打成的三叶结' },
+};
+const ar: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'تشغيل مرة أخرى',
+  a: { local: 'على هذا الحاسوب', added: 'أُضيفت الرسالة', reading: 'قراءة الصفحة 1', ask: 'اسأل عن مستنداتك', win: `عرض توضيحي: ${I('StarkLLM')} يقرأ رسالة نموذجية ويجيب مع ذكر المصدر` },
+  b: {
+    h2: 'جرّبه هنا.',
+    lede: `ثلاث رسائل نموذجية بأسماء مختلقة. اختر واحدة وشاهد ما يجده ${I('StarkLLM')}. كل شيء يعمل داخل هذه الصفحة: لا ذكاء اصطناعي ولا يُرسل أي شيء.`,
+    pick: 'رسائل نموذجية', found: 'ما وُجد في الرسالة', deadline: 'المهلة', safe: 'لم تُعثر على علامات تحذير في هذه الرسالة.', warnH: 'تحذير',
+    ask: 'سؤال', answer: 'إجابة', src: 'المصدر', tab1: 'فاتورة المياه',
+    switchLede: '',
+    states: [
+      'متصل: الميزات عبر الإنترنت تعمل، كل منها فقط عندما تشغّلها أو تبدؤها بنفسك.',
+      'دون اتصال: كل الخطوط إلى الخارج مقطوعة. مستنداتك والذكاء الاصطناعي يواصلون العمل.',
+      'سري: دون اتصال، وفوق ذلك لا مهام ويب ولا مهام في مجلد مشروع ولا نسخ لأي شيء إلى الحافظة.',
+    ],
+    pc: 'حاسوبك', local: ['المستندات', 'نموذج الذكاء الاصطناعي', 'فهرس البحث'], clip: 'الحافظة', folder: 'مجلد المشروع',
+    themesH: '', themesLede: '', themeNow: 'السمة', more: '',
+    letters: [
+      {
+        tab: 'إشعار طرد', from: 'مركز الطرود السريع', subj: 'طردك محتجز',
+        lines: [`تعذّر تسليم طردك ${I('PX-55-901')}.`, `ما زالت رسوم جمركية قدرها [[${I('2.99')} يورو]] غير مدفوعة.`, 'ادفعها [[خلال 24 ساعة]]، وإلا أُعيد الطرد.', `الدفع فقط بـ[[رمز بطاقة هدايا]] عبر [[${I('parcel-release.example')}]].`],
+        fields: [{ k: 'المبلغ', v: `${I('2.99')} يورو`, line: 1 }, { k: 'الدفع حتى', v: 'خلال 24 ساعة', line: 2 }, { k: 'طريقة الدفع', v: 'رمز بطاقة هدايا عبر رابط', line: 3 }],
+        warn: 'دفع برمز بطاقة هدايا عبر رابط وتحت ضغط الوقت: علامات رسالة مزيفة. لا تدفع قبل أن تتحقق من المرسل عبر وسيلة اتصال تعرفها مسبقًا.',
+        q: 'هل يجب أن أدفع هذا؟', a: 'احذر. تطلب الرسالة رمز بطاقة هدايا عبر رابط خلال 24 ساعة. هذه علامات رسالة مزيفة: تحقق أولًا من شركة الشحن.', src: 'إشعار طرد، الصفحة 1',
+      },
+      {
+        tab: 'إشعار ضريبي', from: 'مصلحة الضرائب في المدينة النموذجية', subj: 'ربط ضريبة الدخل لعام 2025',
+        lines: ['حدّدنا ضريبة الدخل المستحقة عليك لعام 2025.', `ستحصل على استرداد قدره [[${I('312.00')} يورو]].`, `سيُحوَّل إلى حسابك المنتهي بـ[[${I('0042')}]].`, 'يمكنك الاعتراض على هذا الإشعار [[حتى 11 يناير 2027]].'],
+        fields: [{ k: 'الاسترداد', v: `${I('312.00')} يورو`, line: 1 }, { k: 'الحساب', v: `المنتهي بـ${I('0042')}`, line: 2 }, { k: 'الاعتراض حتى', v: '11 يناير 2027', line: 3 }],
+        q: 'كم سأسترد؟', a: `استرداد قدره ${I('312.00')} يورو، يُحوَّل إلى حسابك المنتهي بـ${I('0042')}. يمكنك الاعتراض حتى 11 يناير 2027.`, src: 'إشعار ضريبي، الصفحة 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: `شعار ${I('StarkLLM')}: عقدة ثلاثية بنفسجية من شريط واحد` },
+};
+
+const all: Record<Lang, M> = { en, de, fa, fr, es, it, tr, ja, zh, ar };
 // The line under the privacy switch in every language (owner, 7 Dec 2026: "press the switch and see the connections cut").
 const SWITCH_LEDE: Record<Lang, string> = {
   en: 'Press the switch and watch the connections cut off.',
@@ -184,7 +433,10 @@ const SWITCH_LEDE: Record<Lang, string> = {
 };
 export const modern = (lang: Lang): M => {
   const m = all[lang] ?? en;
-  return { ...m, b: { ...m.b, switchLede: SWITCH_LEDE[lang] ?? m.b.switchLede } };
+  // empty strings: D uses the desk heading there (themes, "what it does"); the B preview keeps the English one
+  const b = { ...m.b, switchLede: SWITCH_LEDE[lang] ?? m.b.switchLede };
+  for (const k of ['themesH', 'themesLede', 'more'] as const) if (!b[k]) b[k] = en.b[k];
+  return { ...m, b };
 };
 
 // The 23 themes of the app (frontend/src/utils/themes.js, index.css, themes-extra.css of 2.8.1), in the order of the
@@ -215,12 +467,8 @@ export const THEMES: [string, boolean, string, string, string, string, string, s
   ['doodle-plus', true, '#f1e9df', '#fffdf9', '#2b2118', '#665446', '#0f766e', '#0d5f58', 'rgba(91,74,58,0.15)', '#ffffff'],
 ];
 
-// Theme names as the app shows them (frontend/src/i18n/<lang>.json of the app), same order as THEMES.
-const NAMES: Record<string, string[]> = {
-  en: ['Midnight Indigo', 'Cyberpunk Rose', 'OLED Pitch Black', 'Matrix Emerald', 'Sunset Volcano', 'Arctic Frost', 'Daylight Minimal', 'Doodle Chat', 'Doodle Night', 'Flower Meadow', 'Matrix Code', 'Starry Night', 'Midnight', 'True Black', 'Ember', 'Fjord', 'Forest', 'Paper', 'High Contrast Dark', 'High Contrast Light', 'Rose Dusk', 'Mist', 'Doodle'],
-  __JSON__: [],
-};
-export const themeNames = (lang: Lang): string[] => NAMES[lang] ?? NAMES.en;
+// Theme names as the app shows them, in every language (src/i18n/themeNames.ts via themes.ts), same order as THEMES.
+export const themeNames = (lang: Lang): string[] => THEMES.map((t) => themeName(t[0], lang));
 
 // Questions 2 and 3 of the live app window (A and D). {acct}, {bank} and {date} are filled from the sample letter of the
 // same language (desk.ts: slip.fields.account.v / .s and slip.fields.object.v), so the answers always match the letter.

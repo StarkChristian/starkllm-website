@@ -73,7 +73,7 @@ html.b-vt::view-transition-old(root), html.b-vt::view-transition-new(root) { ani
 .b-paper { position: relative; overflow: hidden; padding: 1.6rem 1.7rem; border-radius: 14px; background: #faf8f3; color: #1d1a26; font-size: 0.95rem; line-height: 1.6; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6); }
 :is(:lang(fa), :lang(ar)) .b-paper { line-height: 1.9; }
 .b-from { display: grid; gap: 0.1rem; padding-block-end: 0.9rem; margin-block-end: 0.9rem; border-bottom: 1px dashed #d8d2c4; }
-.b-from b { font-size: 1.05rem; }
+.b-from b { font-size: 1.05rem; color: #1d1a26; }
 .b-from span { font-weight: 600; color: #4b4658; font-size: 0.9rem; }
 .b-l + .b-l { margin-block-start: 0.5rem; }
 .b-paper mark { background: linear-gradient(transparent 10%, #ffe17a 10%, #ffe17a 92%, transparent 92%) no-repeat; background-size: 100% 100%; padding-inline: 2px; border-radius: 2px; font-weight: 650; }

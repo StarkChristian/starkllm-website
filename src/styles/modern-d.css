@@ -65,7 +65,7 @@ html.m-b {
 html.m-b .site-foot a { color: var(--fg-2); }
 
 /* live home only (ConceptD full): promises, phone, who it is for, requirements and "Is your PC enough?" */
-.d-prom { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.d-prom { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .d-prom .d-tile, .d-who-grid .d-tile { gap: 0.55rem; }
 .d-phone .phfigs { margin-top: 0; }
 .d-phone .phfigs figure { padding: 1.5rem; }
@@ -74,5 +74,22 @@ html.m-b .site-foot a { color: var(--fg-2); }
 .d-check { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1.5rem; align-items: start; color: var(--m-fg); }
 .d-check .req-box { margin: 0; max-inline-size: none; }
 .d-check .pccheck { margin: 0; max-width: none; }
-@media (max-width: 1080px) { .d-prom { grid-template-columns: repeat(2, minmax(0, 1fr)); } .d-who-grid { grid-template-columns: minmax(0, 1fr); } .d-check { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1080px) { .d-prom { grid-template-columns: minmax(0, 1fr); } .d-who-grid { grid-template-columns: minmax(0, 1fr); } .d-check { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 700px) { .d-prom { grid-template-columns: minmax(0, 1fr); } }
+
+/* full home: trust facts under the hero, the four steps under the live window, paper pair, fuller privacy tile */
+.d-trust { margin-block: -1rem 1rem; }
+.d-trust .trust { justify-content: center; }
+.d-steps { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.d-steps .d-tile { gap: 0.5rem; }
+.d-steps .fig { color: var(--t-hi, var(--accent)); max-width: 180px; }
+.d-steps .fig svg { width: 100%; height: auto; }
+.d-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; margin-block: 0 1.6rem; color: var(--m-fg2); }
+.d-pair p { margin: 0; }
+.d-pair .d-state { color: var(--m-fg); font-weight: 600; }
+.d-priv h4 { margin: 0 0 0.2rem; font-size: 0.95rem; }
+.d-priv .d-two > div { display: grid; gap: 0.35rem; align-content: start; }
+.d-offv li { align-items: baseline; flex-wrap: wrap; column-gap: 0.4rem; }
+.d-offv li span { align-self: center; }
+@media (max-width: 1080px) { .d-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .d-steps, .d-pair { grid-template-columns: minmax(0, 1fr); } }

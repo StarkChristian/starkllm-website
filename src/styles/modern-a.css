@@ -66,7 +66,7 @@
 }
 :is(:lang(fa), :lang(ar)) .a-paper { line-height: 1.85; }
 .a-from { display: flex; flex-direction: column; margin-block-end: 0.7rem; }
-.a-from b { font-size: 0.95rem; }
+.a-from b { font-size: 0.95rem; color: #1b1726; }
 .a-from span { font-size: 0.75rem; color: #6a6478; }
 .a-subj { font-weight: 650; margin-block-end: 0.55rem; }
 .a-l + .a-l { margin-block-start: 0.35rem; }
