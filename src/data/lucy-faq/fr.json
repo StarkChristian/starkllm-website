@@ -385,7 +385,7 @@
     "Quelles caractéristiques doit avoir mon PC ?"
    ],
    "page": "/fr/download",
-   "match": "Au minimum 8 Go de RAM pour les modèles 3B, 16 Go de RAM pour les modèles 7B"
+   "match": "Au minimum 8 Go de RAM (16 Go recommandés) et 15 Go d’espace disque libre"
   },
   {
    "id": "os",

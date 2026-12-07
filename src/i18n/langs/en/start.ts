@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Local', title: 'It runs on your PC.', text: 'Documents, chats, the search index and the AI models stay on your own disk and your own graphics card. No account on a server, no telemetry.' },
       { k: 'With sources', title: 'Every answer shows its source.', text: 'Answers about your documents name the file and the page. One click opens the page with the passage marked, so you can check before you act.' },
-      { k: 'Built to ask first', title: 'Built to ask before it acts.', text: 'Web tasks and the terminal show each step and are built to ask before important steps. This is no guarantee: watch the task and use Stop.' },
+      { k: 'Built to ask first', title: 'Built to ask before it acts.', text: 'Web tasks and the terminal show every step. The terminal asks before every change; web tasks are built to ask before important steps. This is no guarantee: watch the task and use Stop.' },
     ],
   },
   bento: {
@@ -62,7 +62,7 @@ export default {
   },
   phone: {
     h2: 'Your phone asks. Your PC answers.',
-    lede: 'The StarkLLM app for Android sends your questions and photos of letters to your PC and shows the answers with their sources. The documents and the AI model stay on the PC. The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.',
+    lede: 'The StarkLLM app for Android sends your questions and photos of letters to your PC and shows the answers with their sources. The documents and the AI model stay on the PC. The Android app is on Google Play in a test phase. Send your e-mail address to info@starkllm.com to get the link.',
     home: { title: 'At home, directly', text: 'Over your home network, encrypted, and only to the PC it was paired with.' },
     away: { title: 'Away from home, directly or through the relay', text: 'Only for a phone you allowed. A direct connection is tried first, the relay is the fallback. Encrypted from the phone to your PC: the relay passes on bytes it cannot read.' },
     badge: 'Android · preview',
@@ -74,12 +74,12 @@ export default {
       { title: 'Households', text: 'Bills, reminders and tax letters of the family in one place, with the next deadline on the start page.' },
       { title: 'Freelancers', text: 'Contracts, invoices and notices: amounts and dates with the page they come from, nothing uploaded.' },
       { title: 'Students and researchers', text: 'Whole books, papers and lecture recordings, with answers that cite the page.' },
-      { title: 'Small offices', text: 'Several user accounts on one PC, encryption of stored data and encrypted backups. Nothing needs a cloud.' },
+      { title: 'Small offices', text: 'Several user accounts on one PC, encryption of stored data and encrypted backups. Nothing needs a cloud. The first account is the administrator and can back up all documents, also those of other accounts.' },
     ],
   },
   download: {
     h2: 'Free. Open source. Yours.',
-    lede: 'One installer for the app. StarkLLM can then install Ollama for you and downloads the AI models once (about 5 GB).',
+    lede: 'One installer for the app. StarkLLM can then install Ollama for you and downloads the AI models once (about 3 to 10 GB).',
     btn: 'Download StarkLLM {v}',
     all: 'Checksums and install steps',
     size: 'Installer',
@@ -91,10 +91,10 @@ export default {
     h2: 'Questions, answered.',
     items: [
       ['Is StarkLLM free?', 'Yes. StarkLLM is free and open source under the Apache 2.0 license, for personal, research and commercial use. There is no online account to create (StarkLLM uses local accounts on your PC), no subscription and no paid tier.'],
-      ['Does anything leave my PC?', 'Not unless you switch it on. Web search, web tasks, cloud models, imports from the web, market prices, the phone relay and the update check are off until you turn them on or start them. Settings › Privacy & network lists every connection, and the Offline level of the privacy switch refuses all of them.'],
-      ['What does my PC need?', 'Windows 10 or 11 (64-bit), 16 GB of RAM (8 GB at least), 15 GB of free disk space and Ollama, which StarkLLM can install for you. An NVIDIA graphics card with 8 GB of video memory makes answers much faster; integrated AMD Radeon and Intel Arc or Iris graphics are used too.'],
+      ['Does anything leave my PC?', 'Not unless you switch it on. Web search, web tasks, cloud models, imports from the web, market prices, the phone relay, the update check and the other connections listed on the Privacy page are off until you turn them on or start them. Settings › Privacy & network lists every connection, and the Offline level of the privacy switch refuses all of them. Commands you allow in the terminal and tool servers you add run as your own programs and are not covered by that list.'],
+      ['What does my PC need?', 'Windows 10 or 11 (64-bit), 16 GB of RAM (8 GB at least), 15 GB of free disk space and Ollama, which StarkLLM can install for you. A graphics card is optional, but strongly recommended: an NVIDIA card with 8 GB of video memory makes answers much faster; integrated AMD Radeon and Intel Arc or Iris graphics are used too. Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done.'],
       ['Do I need Docker?', 'No. Since version 2.2 StarkLLM brings its own engine inside the installer. Docker Desktop is an option for advanced users, nothing more.'],
-      ['Is there a phone app?', 'Yes, for Android, as a preview. It works together with your PC: the documents and the AI model stay on the PC. There is no iPhone app. The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.'],
+      ['Is there a phone app?', 'Yes, for Android, as a preview. It works together with your PC: the documents and the AI model stay on the PC. There is no iPhone app. The Android app is on Google Play in a test phase. Send your e-mail address to info@starkllm.com to get the link.'],
       ['Can I trust the answers?', 'Check them. The AI models are small local models and can be wrong. That is why every answer about your documents names its source, and a quotation that is not in your documents is flagged under the answer.'],
     ],
   },

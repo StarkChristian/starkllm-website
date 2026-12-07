@@ -1,9 +1,9 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
   since: 'dès la 2.8',
-  path: 'Paramètres → Apparence',
+  path: 'Paramètres › Apparence',
   strip: {
     h2: 'Choisissez votre style',
     text: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose {n} thèmes. Vous en choisissez un dans {path}, et le changement s’applique aussitôt.',
@@ -11,7 +11,7 @@ export default {
   },
   page: {
     title: 'Thèmes | StarkLLM',
-    description: 'Les {n} thèmes de StarkLLM 2.8, chacun avec une image : sombres, clairs, à contraste élevé et à motifs. Vous en choisissez un dans Paramètres → Apparence.',
+    description: 'Les {n} thèmes de StarkLLM 2.8, chacun avec une image : sombres, clairs, à contraste élevé et à motifs. Vous en choisissez un dans Paramètres › Apparence.',
     h1: 'Thèmes',
     lede: 'StarkLLM propose {n} thèmes. Vous en choisissez un dans {path} ; le changement s’applique aussitôt et reste en place au prochain démarrage. Chaque image montre la page d’accueil de StarkLLM 2.8 dans ce thème.',
     groups: { dark: 'Sombres', light: 'Clairs', contrast: 'Contraste élevé', pattern: 'À motifs' },

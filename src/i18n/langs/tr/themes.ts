@@ -1,9 +1,9 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
   since: '2.8 ile',
-  path: 'Ayarlar → Görünüm',
+  path: 'Ayarlar › Görünüm',
   strip: {
     h2: 'Görünümünüzü seçin',
     text: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de {n} tema var. {path} bölümünden birini seçtiğinizde değişiklik hemen görünür.',
@@ -11,7 +11,7 @@ export default {
   },
   page: {
     title: 'Temalar | StarkLLM',
-    description: 'StarkLLM 2.8’in {n} teması, her biri bir resimle: koyu, açık, yüksek kontrastlı ve desenli temalar. Ayarlar → Görünüm bölümünden birini seçebilirsiniz.',
+    description: 'StarkLLM 2.8’in {n} teması, her biri bir resimle: koyu, açık, yüksek kontrastlı ve desenli temalar. Ayarlar › Görünüm bölümünden birini seçebilirsiniz.',
     h1: 'Temalar',
     lede: 'StarkLLM’de {n} tema var. {path} bölümünden birini seçtiğinizde değişiklik hemen görünür ve bir sonraki açılışta da korunur. Her resim, StarkLLM 2.8’in başlangıç sayfasını o temayla gösterir.',
     groups: { dark: 'Koyu', light: 'Açık', contrast: 'Yüksek kontrast', pattern: 'Desenli' },

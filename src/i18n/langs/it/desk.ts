@@ -2,7 +2,7 @@
 // sono dati dimostrativi con nomi e numeri inventati. [[...]] segna la parte di una riga della lettera che la scheda evidenzia.
 export default {
   hero: { cta2: 'Guardi come funziona' },
-  dl: { mac: 'Windows 10 e 11. La versione per Mac è in fase di sviluppo.' },
+  dl: { mac: 'Windows 10 e 11. Mac: in arrivo. La versione per Mac è in fase di test e uscirà quando la firma di Apple sarà completata.' },
   letter: {
     aria: 'Lettera di esempio',
     from1: 'Acque di Valgrigia',
@@ -82,7 +82,7 @@ export default {
     wait: 'Risponda alle domande e il risultato comparirà qui.',
     ok: 'Il Suo PC basta. StarkLLM sceglie un modello adatto.',
     slow: 'Funziona, con il modello più piccolo. Le risposte richiedono più tempo; con {good} di memoria è più veloce.',
-    noOs: 'StarkLLM richiede Windows 10 o 11 (64 bit). La versione per Mac è in fase di sviluppo.',
+    noOs: 'StarkLLM richiede Windows 10 o 11 (64 bit). Mac: in arrivo. La versione per Mac è in fase di test e uscirà quando la firma di Apple sarà completata.',
     noRam: 'Con meno di {min} di memoria i modelli di IA non ci stanno.',
     noDisk: 'Liberi prima {disk}: l’app, il motore e i modelli hanno bisogno di questo spazio.',
     unknown: 'Controlli in Impostazioni › Sistema › Informazioni, poi risponda di nuovo.',

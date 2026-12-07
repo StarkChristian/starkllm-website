@@ -64,20 +64,29 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   // phones: also the text itself. Each line's own boxes count (a Range over the text), not the whole block, so a short
   // right-to-left line leaves the left corner free while a line that runs under her does not.
   const MEDIA = 'img,picture,video,svg:not(.lucy),pre,table';
-  function hitsText(el: Element, r: { x: number; y: number; w: number; h: number }) {
-    for (const n of Array.from(el.childNodes)) {
-      if (n.nodeType !== 3 || !n.textContent?.trim()) continue;
+  // phones: the line boxes of every visible text in the band where she can stand (bottom of the screen), read once per
+  // settle. Nested inline text (strong, a, bdi inside a paragraph) counts too, not only the text right under a sampled point.
+  let lines: DOMRect[] = [];
+  function readLines() {
+    lines = [];
+    const top = innerHeight - M - size() * ASPECT - 240 - 8;
+    const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+      const el = n.parentElement;
+      if (!el || !n.textContent?.trim() || el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host,script,style,noscript')) continue;
+      const pr = el.getBoundingClientRect();
+      if (pr.bottom < top || pr.top > innerHeight || !pr.width) continue;
       const g = document.createRange();
       g.selectNodeContents(n);
-      for (const b of Array.from(g.getClientRects())) {
-        if (b.right > r.x - 4 && b.left < r.x + r.w + 4 && b.bottom > r.y - 4 && b.top < r.y + r.h + 4) return true;
-      }
+      for (const b of Array.from(g.getClientRects())) if (b.width && b.bottom > top && b.top < innerHeight) lines.push(b);
     }
-    return false;
   }
+  const hitsText = (r: { x: number; y: number; w: number; h: number }) =>
+    lines.some((b) => b.right > r.x - 4 && b.left < r.x + r.w + 4 && b.bottom > r.y - 4 && b.top < r.y + r.h + 4);
   function free(s: number, l: number) {
     const w = size(), h = w * ASPECT, d = docked(w, s, l, false), phone = narrow();
     const box = { x: d.x, y: d.y, w, h }, seen = new Set<Element>();
+    if (phone && hitsText(box)) return false;
     const steps = phone ? [0, 1 / 3, 2 / 3, 1] : [0, 0.5, 1];
     for (const fx of steps) for (const fy of steps) {
       const x = Math.min(innerWidth - 1, Math.max(0, d.x + fx * w)), y = Math.min(innerHeight - 1, Math.max(0, d.y + fy * h));
@@ -85,13 +94,14 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
         if (seen.has(el) || el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host')) continue;
         seen.add(el);
         if (el.closest(BLOCK)) return false;
-        if (phone && (el.closest(MEDIA) || hitsText(el, box))) return false;
+        if (phone && el.closest(MEDIA)) return false;
       }
     }
     return true;
   }
   function settle() {
     if (open || p < 1 || document.hidden) return;
+    if (narrow()) readLines();
     const options: [number, number][] = [[home, 0], [home, 80], [home, 160], [-home, 0], [-home, 80], [-home, 160], [home, 240], [-home, 240]];
     const pick = options.find(([s, l]) => free(s, l));
     const t = !pick && narrow();

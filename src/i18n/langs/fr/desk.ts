@@ -2,7 +2,7 @@
 // sont des données de démonstration avec des noms et des numéros inventés. [[...]] marque la partie d’une ligne que la fiche met en évidence.
 export default {
   hero: { cta2: 'Voir comment ça marche' },
-  dl: { mac: 'Windows 10 et 11. La version Mac est en cours de développement.' },
+  dl: { mac: 'Windows 10 et 11. Mac : bientôt disponible. La version Mac est en cours de test et sortira une fois la signature d’Apple terminée.' },
   letter: {
     aria: 'Courrier d’exemple',
     from1: 'Eaux de Valgris',
@@ -82,7 +82,7 @@ export default {
     wait: 'Répondez aux questions et le résultat s’affichera ici.',
     ok: 'Votre PC suffit. StarkLLM choisit un modèle qui lui convient.',
     slow: 'Ça fonctionne, avec le plus petit modèle. Les réponses sont plus lentes ; avec {good} de mémoire, ce sera plus rapide.',
-    noOs: 'StarkLLM a besoin de Windows 10 ou 11 (64 bits). La version Mac est en cours de développement.',
+    noOs: 'StarkLLM a besoin de Windows 10 ou 11 (64 bits). Mac : bientôt disponible. La version Mac est en cours de test et sortira une fois la signature d’Apple terminée.',
     noRam: 'Avec moins de {min} de mémoire, les modèles d’IA ne tiennent pas.',
     noDisk: 'Libérez d’abord {disk} : l’application, le moteur et les modèles ont besoin de cette place.',
     unknown: 'Vérifiez dans Paramètres › Système › Informations système, puis répondez de nouveau.',

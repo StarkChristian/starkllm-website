@@ -2,7 +2,7 @@
 // uydurma ad ve numaralar içeren demo verileridir. [[...]] mektup satırının, okuma fişinin öne çıkardığı kısmını işaretler.
 export default {
   hero: { cta2: 'Nasıl çalıştığını izleyin' },
-  dl: { mac: 'Windows 10 ve 11. Mac sürümü geliştiriliyor.' },
+  dl: { mac: 'Windows 10 ve 11. Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.' },
   letter: {
     aria: 'Örnek mektup',
     from1: 'Gri Vadi Su İdaresi',
@@ -82,7 +82,7 @@ export default {
     wait: 'Soruları yanıtlayın, sonuç burada görünsün.',
     ok: 'Bilgisayarınız yeterli. StarkLLM ona uygun bir model seçer.',
     slow: 'Çalışır, en küçük modelle. Yanıtlar daha uzun sürer; {good} bellek onu hızlandırır.',
-    noOs: 'StarkLLM için Windows 10 veya 11 (64 bit) gerekir. Mac sürümü geliştiriliyor.',
+    noOs: 'StarkLLM için Windows 10 veya 11 (64 bit) gerekir. Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.',
     noRam: '{min} altında bellekle yapay zekâ modelleri sığmaz.',
     noDisk: 'Önce {disk} boşaltın: uygulama, motor ve modeller bu yere ihtiyaç duyar.',
     unknown: 'Ayarlar › Sistem › Hakkında bölümünden bakın, sonra yeniden yanıtlayın.',

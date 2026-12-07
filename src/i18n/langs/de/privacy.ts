@@ -50,7 +50,7 @@ export default {
       { what: 'Handy zu Hause', host: 'Eingehend, von einem gekoppelten Handy in Ihrem Heimnetz', when: 'Nachdem Sie die Handy-Verbindung eingeschaltet und ein Handy gekoppelt haben', def: 'Aus' },
       { what: 'Handy unterwegs', host: 'relay.starkllm.com (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben', def: 'Aus' },
       { what: 'Handy unterwegs, direkt', host: 'Das gekoppelte Handy selbst (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben, solange „Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)“ an ist', def: 'Aus' },
-      { what: 'Router-Port für Handys', host: 'Nur der Router Ihres Heimnetzes (UPnP / NAT-PMP)', when: 'Nur nachdem Sie „Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)“ eingeschaltet haben', def: 'Aus' },
+      { what: 'Router-Port für Handys', host: 'Nur der Router Ihres Heimnetzes (UPnP / NAT-PMP: der Router öffnet einen Port selbst)', when: 'Nur nachdem Sie „Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)“ eingeschaltet haben', def: 'Aus' },
     ],
     note: 'Befehle, die Sie im Terminal erlauben, und Werkzeug-Server, die Sie hinzufügen, laufen als Ihre eigenen Programme: Sie stehen nicht in der Liste, und womit sie sich verbinden, entscheiden sie selbst. Ollama und Windows haben eigene Update-Prüfungen, die StarkLLM nicht steuert.',
   },
@@ -66,7 +66,7 @@ export default {
       { k: 'Passphrase beim Start', v: 'Eine optionale Passphrase mit Wiederherstellungsschlüssel. Die Passphrase wird nie gespeichert.' },
       { k: 'Verschlüsselte Sicherung', v: 'Eine Sicherungsdatei, die Sie überall aufbewahren können, auch in einem Cloud-Ordner; ohne Passphrase kann sie niemand lesen. Eine automatische wöchentliche Sicherung bewahrt mehrere Kopien auf.' },
     ],
-    limits: 'Er schützt nicht vor Schadsoftware, die als Sie läuft, während StarkLLM geöffnet ist. Die Windows-Laufwerksverschlüsselung (BitLocker) bleibt empfohlen: Es schützt auch die Programme und die Modelle.',
+    limits: 'Bei mehreren Konten auf einem PC ist das erste Konto der Administrator und kann alle Dokumente sichern, auch die anderer Konten. Die Verschlüsselung schützt nicht vor Schadsoftware, die als Sie läuft, während StarkLLM geöffnet ist. Die Windows-Laufwerksverschlüsselung (BitLocker) bleibt empfohlen: Sie schützt auch die Programme und die Modelle.',
   },
   signed: {
     h2: 'Signierte Programmdateien',
@@ -91,7 +91,7 @@ export default {
   },
   site: {
     h2: 'Und diese Website?',
-    text: 'Sie setzt keine Cookies, nutzt keine Webanalyse und lädt keine Schriften, Skripte oder Videos von fremden Servern. Lucy, die Assistentin auf diesen Seiten, antwortet in Ihrem Browser; Ihre Fragen werden nirgendwohin gesendet.',
+    text: 'Sie setzt keine Cookies, nutzt keine Webanalyse und lädt keine Schriften, Skripte oder Videos von fremden Servern. Lucy, die Helferin auf diesen Seiten (nicht das gleichnamige Browserfenster der Web-Aufgaben in der App), antwortet in Ihrem Browser; Ihre Fragen werden nirgendwohin gesendet.',
     link: 'Datenschutzerklärung dieser Website',
   },
 };

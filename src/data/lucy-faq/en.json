@@ -202,7 +202,7 @@
     "What are the licensing terms?"
    ],
    "page": "/download",
-   "match": "Licensed under Apache 2.0, free for personal, research and commercial use"
+   "match": "StarkLLM is free and open source (Apache 2.0), for personal, research and commercial use"
   },
   {
    "id": "leave",
@@ -298,7 +298,7 @@
     "What specs does my PC need?"
    ],
    "page": "/download",
-   "match": "Minimum 8 GB RAM for 3B models, 16 GB RAM for 7B models"
+   "match": "At least 8 GB of RAM (16 GB recommended) and 15 GB of free disk space"
   },
   {
    "id": "os",
@@ -623,7 +623,7 @@
     "Can it run commands or change files in my project?"
    ],
    "page": "/features",
-   "match": "It never leaves that folder and never reads keys or .env files"
+   "match": "It works only inside that folder and does not read or change password or key files"
   },
   {
    "id": "recordings",

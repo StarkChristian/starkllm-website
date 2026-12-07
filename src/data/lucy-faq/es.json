@@ -425,7 +425,7 @@
     "¿Qué especificaciones necesita mi PC?"
    ],
    "page": "/es/download",
-   "match": "Mínimo 8 GB de RAM para modelos de 3B y 16 GB de RAM para modelos de 7B"
+   "match": "Mínimo 8 GB de RAM (16 GB recomendados) y 15 GB libres en disco"
   },
   {
    "id": "os",

@@ -1,6 +1,6 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 const L = (s: string) => `⁦${s}⁩`;
 
 export default {
@@ -15,7 +15,7 @@ export default {
     title: 'پوسته‌ها | StarkLLM',
     description: `هر {n} پوستهٔ ${L('StarkLLM 2.8')} با تصویری از هر کدام: تیره، روشن، کنتراست بالا و پوسته‌های نقش‌دار. یکی را در «تنظیمات › ظاهر» انتخاب کنید.`,
     h1: 'پوسته‌ها',
-    lede: `${L('StarkLLM')} {n} پوسته دارد. یکی را در {path} انتخاب کنید؛ تغییر بی‌درنگ دیده می‌شود و برای اجرای بعدی هم می‌ماند. هر اسکرین‌شاتٔ آغاز ${L('StarkLLM 2.8')} را در همان پوسته نشان می‌دهد.`,
+    lede: `${L('StarkLLM')} {n} پوسته دارد. یکی را در {path} انتخاب کنید؛ تغییر بی‌درنگ دیده می‌شود و برای اجرای بعدی هم می‌ماند. هر اسکرین‌شات صفحهٔ آغاز ${L('StarkLLM 2.8')} را در همان پوسته نشان می‌دهد.`,
     groups: { dark: 'تیره', light: 'روشن', contrast: 'کنتراست بالا', pattern: 'نقش‌دار' },
     defaultDark: 'پوستهٔ تیرهٔ پیش‌فرض',
     defaultLight: 'پوستهٔ روشن پیش‌فرض',

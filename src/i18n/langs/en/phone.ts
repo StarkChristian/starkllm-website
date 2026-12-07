@@ -13,7 +13,7 @@ export default {
   does: {
     h2: 'What the phone does',
     items: [
-      { icon: 'chat', title: 'Ask about your documents', text: 'Workspaces and chats of your PC, answers that stream in with the documents they used as chips, and the warning for quotations that are not in your documents.' },
+      { icon: 'chat', title: 'Ask about your documents', text: 'Workspaces and chats of your PC, answers that appear as they are written, with the documents they used shown underneath, and the warning for quotations that are not in your documents.' },
       { icon: 'camera', title: 'Send letters', text: 'Take a photo of a letter or share a PDF from another app. Your PC reads it, including text in photos. Photos are deleted on the phone after sending.' },
       { icon: 'calendar', title: 'Deadlines', text: 'Overdue, today, this week, later. "Done" marks a deadline on the PC; a home-screen widget shows the next three.' },
       { icon: 'mic', title: 'Dictation', text: 'Hold the microphone button and speak. The speech model on your PC writes it down, not an online service.' },
@@ -28,7 +28,7 @@ export default {
       { t: 'Show the QR code', v: 'The code is valid for 5 minutes and works once.' },
       { t: 'Scan it with the app', v: 'The phone remembers the PC\'s certificate and from then on talks only to that PC.' },
     ],
-    note: 'Pairing works at home only, never through the relay. Several PCs can be paired, and Settings › Phone on the PC lists every phone with "Remove".',
+    note: 'One phone can be paired with several PCs, and Settings › Phone on the PC lists every phone with "Remove".',
   },
   connects: { h2: 'How it connects', levelsH: 'Per phone, you choose what it may do' },
   relay: {
@@ -46,9 +46,9 @@ export default {
       'Away from home works only while the PC is on, StarkLLM is running and the privacy switch is on Connected.',
       'Away from home, a direct encrypted connection is tried first, and the relay is the fallback. A direct connection depends on the networks and is not always possible.',
       'A question from the phone is answered on your PC without web search and without cloud models, also away from home.',
-      'Android 10 or newer. The app has no analytics, no crash reporting service and no Google Play services.',
+      'Android 10 or newer. The app has no analytics and no crash reporting service, and it does not use Google’s background services (Google Play services).',
     ],
   },
-  play: { h2: 'Getting the Android app', text: 'The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.' },
+  play: { h2: 'Getting the Android app', text: 'The Android app is on Google Play in a test phase. Send your e-mail address to info@starkllm.com to get the link.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

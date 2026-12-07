@@ -2,7 +2,7 @@
 // [[...]] 标出阅读单从信件该行中摘取的部分。
 export default {
   hero: { cta2: '看看它如何工作' },
-  dl: { mac: 'Windows 10和11。Mac版正在开发中。' },
+  dl: { mac: 'Windows 10和11。Mac：即将推出。Mac版正在测试中，Apple签名完成后即会发布。' },
   letter: {
     aria: '示例信件',
     from1: '青谷自来水公司',
@@ -82,7 +82,7 @@ export default {
     wait: '回答这些问题，结果就会显示在这里。',
     ok: '您的电脑够用。StarkLLM会选择适合它的模型。',
     slow: '可以运行，使用最小的模型。回答需要更长时间；有{good}内存会更快。',
-    noOs: 'StarkLLM需要Windows 10或11（64位）。Mac版正在开发中。',
+    noOs: 'StarkLLM需要Windows 10或11（64位）。Mac：即将推出。Mac版正在测试中，Apple签名完成后即会发布。',
     noRam: '内存少于{min}时，AI模型装不下。',
     noDisk: '请先腾出{disk}：应用、引擎和模型都需要。',
     unknown: '请在“设置 › 系统 › 系统信息”中查看，然后再回答。',

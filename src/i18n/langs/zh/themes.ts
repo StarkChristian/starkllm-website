@@ -1,9 +1,9 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
   since: '2.8 起',
-  path: '设置 → 外观',
+  path: '设置 › 外观',
   strip: {
     h2: '选择您喜欢的外观',
     text: '深色或浅色，沉静或活泼，还有为低视力用户准备的高对比度：StarkLLM 共有 {n} 款主题。在“{path}”中选择一款，立即生效。',
@@ -11,7 +11,7 @@ export default {
   },
   page: {
     title: '主题 | StarkLLM',
-    description: 'StarkLLM 2.8 的全部 {n} 款主题，每款均附图片：深色、浅色、高对比度以及带图案的主题。可在“设置 → 外观”中选择。',
+    description: 'StarkLLM 2.8 的全部 {n} 款主题，每款均附图片：深色、浅色、高对比度以及带图案的主题。可在“设置 › 外观”中选择。',
     h1: '主题',
     lede: 'StarkLLM 共有 {n} 款主题。在“{path}”中选择一款即可立即生效，下次启动时也会保留。每张图片展示的是 StarkLLM 2.8 在该主题下的起始页。',
     groups: { dark: '深色', light: '浅色', contrast: '高对比度', pattern: '带图案' },

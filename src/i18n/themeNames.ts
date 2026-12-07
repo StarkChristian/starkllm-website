@@ -1,4 +1,4 @@
-// The theme names in each language, exactly as the app shows them in Settings → Appearance (StarkLLM 2.8 themes,
+// The theme names in each language, exactly as the app shows them in Settings › Appearance (StarkLLM 2.8 themes,
 // branch feat/themes-281, frontend/src/i18n/<lang>.json and utils/themes.js). Regenerate from the app when names change.
 export const themeNames: Record<string, Record<string, string>> = {
   "en": {

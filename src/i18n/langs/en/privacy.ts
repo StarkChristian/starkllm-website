@@ -46,7 +46,7 @@ export default {
       { what: 'Cloud model providers', host: 'The provider you enter (for example OpenAI, DeepSeek, OpenRouter, Groq)', when: 'Every chat while such a provider is selected; the chat shows a badge', def: 'Off' },
       { what: 'Ollama cloud models', host: 'ollama.com (through Ollama)', when: 'Only if you pick a model whose name ends in "cloud" (for example ":cloud" or "-cloud")', def: 'Off' },
       { what: 'Market prices', host: 'Yahoo Finance, CoinGecko', when: 'Only after you switch the widget on', def: 'Off' },
-      { what: 'Letters from e-mail', host: 'The server of your mail provider (IMAP), always encrypted (TLS)', when: 'Every 15 minutes by default while StarkLLM runs, and on "Check now", once you added an account in Settings › Letters from e-mail', def: 'Off' },
+      { what: 'Letters from e-mail', host: 'Your mail provider’s server (IMAP), always encrypted (TLS)', when: 'Every 15 minutes by default while StarkLLM runs, and on "Check now", once you added an account in Settings › Letters from e-mail', def: 'Off' },
       { what: 'Installing a connection', host: 'registry.npmjs.org, pypi.org, files.pythonhosted.org, github.com', when: 'Only after you press Install in Settings › Connections', def: 'Off' },
       { what: 'Home Assistant', host: 'The Home Assistant address on your home network that you entered', when: 'Only after you added the connection in Settings › Connections', def: 'Off' },
       { what: 'Speech-recognition models', host: 'huggingface.co', when: 'First use of voice input or of a recording', def: 'Off until used' },
@@ -54,7 +54,7 @@ export default {
       { what: 'Phone at home', host: 'Incoming, from a paired phone on your home network', when: 'After you turned the phone link on and paired a phone', def: 'Off' },
       { what: 'Phone away from home', host: 'relay.starkllm.com (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home', def: 'Off' },
       { what: 'Phone away from home, directly', host: 'The paired phone itself (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home, while "Try a direct connection first (faster; the relay stays the fallback)" is on', def: 'Off' },
-      { what: 'Router port for phones', host: 'The router of your home network only (UPnP / NAT-PMP)', when: 'Only after you turn on "Open a port on the router for direct connections (UPnP / NAT-PMP)"', def: 'Off' },
+      { what: 'Router port for phones', host: 'The router of your home network only (UPnP / NAT-PMP: lets the router open a port automatically)', when: 'Only after you turn on "Open a port on the router for direct connections (UPnP / NAT-PMP)"', def: 'Off' },
     ],
     note: 'Commands you allow in Terminal and tool servers you add run as your own programs: they are not listed, and what they connect to is up to them. Ollama and Windows have their own update checks, which StarkLLM does not control.',
   },
@@ -64,13 +64,13 @@ export default {
   },
   atRest: {
     h2: 'Encryption on your PC',
-    lede: 'Optional, in Settings › Protection: for a lost laptop, another user on the same PC, or a backup in a cloud folder.',
+    lede: 'Optional (Settings › Protection). Useful if your laptop is lost, if others use the same PC, or if you keep backups in a cloud folder.',
     items: [
       { k: 'Encrypted on disk', v: 'Documents, chats, names and titles are encrypted on disk, and the search index can be locked too. The key is bound to your Windows account.' },
       { k: 'Start-up passphrase', v: 'An optional passphrase with a recovery key. The passphrase is never stored.' },
       { k: 'Encrypted backup', v: 'One backup file you can keep anywhere, also in a cloud folder; without the passphrase nobody can read it. An automatic weekly backup keeps several copies.' },
     ],
-    limits: 'It does not protect against malware that runs as you while StarkLLM is open. Windows drive encryption (BitLocker) is still recommended: it also covers the programs and the models.',
+    limits: 'With several accounts on one PC, the first account is the administrator and can back up all documents, also those of other accounts. It does not protect against malware that runs as you while StarkLLM is open. Windows drive encryption (BitLocker) is still recommended: it also covers the programs and the models.',
   },
   signed: {
     h2: 'Signed program files',
@@ -95,7 +95,7 @@ export default {
   },
   site: {
     h2: 'And this website?',
-    text: 'It sets no cookies, uses no analytics and loads no fonts, scripts or videos from other servers. Lucy, the assistant on these pages, answers in your browser; your questions are not sent anywhere.',
+    text: 'It sets no cookies, uses no analytics and loads no fonts, scripts or videos from other servers. Lucy, the helper on these pages (not the browser window of web tasks in the app, which has the same name), answers in your browser; your questions are not sent anywhere.',
     link: 'Privacy policy of this website',
   },
 };

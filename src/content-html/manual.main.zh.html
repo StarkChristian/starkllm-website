@@ -65,7 +65,7 @@
                     <li><strong>伊朗太阳历日期：</strong>波斯语界面显示伊朗太阳历日期；每个截止日期的公历日期也会显示：在收件箱和截止日期列表中显示在旁边，在其他地方作为提示显示。阿拉伯语仍使用公历。Android应用在波斯语下也显示伊朗太阳历日期。</li>
                     <li><strong>询问时的诈骗警告：</strong>当您询问哪些信件是诈骗时，收件箱标记过的每一封信件都会被检查，因此即使搜索没有找到那封信，红色警告也会出现。</li>
                     <li><strong>新标志和新配色：</strong>紫色的绳结，更平静的加载动画；安装程序、启动画面和Android应用中都使用新标志。</li>
-                    <li><strong>从终端安装：</strong>在Windows上，<code>install.ps1</code>会下载安装程序并核对其SHA-256；发布中附有<code>SHA256SUMS</code>。macOS的脚本已经准备好（Mac版正在开发中）。命令在<a href="/zh/download">下载页面</a>上。</li>
+                    <li><strong>从终端安装：</strong>在Windows上，<code>install.ps1</code>会下载安装程序并核对其SHA-256；发布中附有<code>SHA256SUMS</code>。Mac：即将推出。Mac版正在测试中，Apple签名完成后即会发布。命令在<a href="/zh/download">下载页面</a>上。</li>
                     <li><strong>聊天：</strong>输入框更圆润，只有一个“+”用于添加文件、图片和模板；新建聊天的选择更清楚；比较两个回答的功能可以关闭。工具结果用您提问的语言回答，内部标记会从回答中删除。</li>
                     <li><strong>工具和连接：</strong>关于您文件的问题会提供工具。工具调用会以卡片形式显示在聊天中，只有在您点击<em>确认并运行</em>后才会执行，除非您已允许该读取工具在本次会话中运行。移除工具服务器之前会先询问您。网页任务会干净地停止，其窗口会随主窗口一起关闭。</li>
                     <li><strong>回信和税务资料包</strong>使用正确的年份，并列出遗漏了哪些内容。</li>
@@ -134,16 +134,7 @@
 
             <section id="hardware">
                 <h2>4. 硬件要求</h2>
-                <div class="alert warning">
-                    <h4>硬件建议</h4>
-                    <p>StarkLLM是本地AI系统。推理速度和能力取决于您电脑的配置。独立显卡能显著加快回答的生成速度。</p>
-                </div>
-                <ul>
-                    <li><strong>基础/笔记本级别：</strong>新款CPU，8 GB内存。推荐使用轻量级4B模型（例如<code>qwen3:4b</code>）。可用于文档摘要，但处理长上下文时较慢。</li>
-                    <li><strong>标准级别（推荐）：</strong>Intel i7 / Ryzen 7，16–32 GB内存，NVIDIA RTX 3060 / 4060（8GB以上显存）。8B模型（例如<code>qwen3:8b</code>）推理快速流畅。14B模型需要更多显存，否则在这一级别上运行较慢。</li>
-                    <li><strong>高级用户级别：</strong>Intel i9 / Ryzen 9，32–64 GB内存，NVIDIA RTX 3090 / 4090（16–24GB显存）。可以运行更大的14B–32B模型，并使用很大的上下文窗口。</li>
-                    <li><strong>存储：</strong>快速的NVMe或SATA固态硬盘，至少有15 GB可用空间，用于应用、其引擎和默认模型；如果想保留多个较大的模型，请预留30–50 GB。</li>
-                </ul>
+                {{HARDWARE}}
             </section>
 
             <section id="software">
@@ -167,7 +158,7 @@
                 <ol>
                     <li>安装<code>StarkLLM-v{{V}}-Setup.exe</code>（推荐）。引擎包含在安装程序中；不需要Docker Desktop和WSL2。</li>
                     <li>启动StarkLLM。如果缺少Ollama，请选择 “为我安装 Ollama”，或者从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行安装。</li>
-                    <li>首次启动时，应用会下载AI模型（约5 GB），显示下载进度，然后在自己的窗口中显示StarkLLM。可选：在终端中自行拉取默认模型：
+                    <li>首次启动时，应用会下载AI模型（约3–10 GB），显示下载进度，然后在自己的窗口中显示StarkLLM。可选：在终端中自行拉取默认模型：
                         <div class="code-block">
                             ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
@@ -183,7 +174,7 @@
                 <p>StarkLLM v{{V}} 作为独立的桌面应用窗口运行（类似于Cursor和Claude Desktop）。请选择您喜欢的启动方式。自2.0.13起不再提供便携版，请使用安装程序：</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
-                    <strong>首次启动说明：</strong>首次启动时，桌面应用会启动其内置引擎和Ollama（它可以替您安装Ollama），并下载AI模型（约5 GB）；启动画面会显示每一个步骤。之后的启动只需几秒钟。
+                    <strong>首次启动说明：</strong>首次启动时，桌面应用会启动其内置引擎和Ollama（它可以替您安装Ollama），并下载AI模型（约3–10 GB）；启动画面会显示每一个步骤。之后的启动只需几秒钟。
                     如果缺少某个部分，窗口会说明缺少的是哪一个以及如何解决（日志：<code>%APPDATA%\StarkLLM\engine.log</code>和<code>engine-native.log</code>）。
                 </div>
 
@@ -361,7 +352,7 @@
 
             <section id="other-apps">
                 <h2>20. 从其他程序使用StarkLLM</h2>
-                <p>在<strong>设置 &rarr; 其他应用</strong>中，您可以允许这台电脑上的程序使用StarkLLM：例如VS Code和Cursor等编辑器、支持MCP的AI助手，或您自己的脚本。它们可以搜索您的文档并就文档提问。它们不能修改或删除任何内容。</p>
+                <p>在<strong>设置 &rsaquo; 其他应用</strong>中，您可以允许这台电脑上的程序使用StarkLLM：例如VS Code和Cursor等编辑器、支持MCP的AI助手，或您自己的脚本。它们可以搜索您的文档并就文档提问。它们不能修改或删除任何内容。</p>
                 <ul>
                     <li><strong>默认关闭。</strong>只有这台电脑上的程序可以连接，并且每个程序都需要一个您在该页面上创建的密钥。</li>
                     <li><strong>两种接入方式：</strong>一个MCP服务器和一个兼容OpenAI的API（<code>/v1</code>）。如果您以前使用过<code>/v1</code> API，现在它需要密钥。</li>
@@ -420,7 +411,7 @@
             <section id="languages">
                 <h2>25. 语言</h2>
                 <ul>
-                    <li><strong>界面：</strong>英语、德语、西班牙语、法语、意大利语和土耳其语（自v2.1.2起），阿拉伯语、波斯语、中文和日语（自v2.7.0起；阿拉伯语和波斯语从右到左显示，波斯语使用伊朗太阳历日期）。界面语言跟随您的系统语言（德语版Windows显示德语界面），也可以在设置 &rarr; 语言和区域中更改。</li>
+                    <li><strong>界面：</strong>英语、德语、西班牙语、法语、意大利语和土耳其语（自v2.1.2起），阿拉伯语、波斯语、中文和日语（自v2.7.0起；阿拉伯语和波斯语从右到左显示，波斯语使用伊朗太阳历日期）。界面语言跟随您的系统语言（德语版Windows显示德语界面），也可以在设置 &rsaquo; 语言和区域中更改。</li>
                     <li><strong>回答：</strong>您可以用中文提问：StarkLLM会要求模型用您提问的语言作答。每种语言的回答质量取决于您选择的本地模型；小模型在英语和德语上表现最好。</li>
                     <li><strong>信件：</strong>收件箱能识别英语、德语、法语、西班牙语、意大利语、土耳其语、阿拉伯语、波斯语、中文和日语的信件（信件类型、寄件方、金额、截止日期）。照片和扫描件按英语或德语文字识别；可以在设置 &rsaquo; 读取照片和扫描件中添加更多文字识别语言。其他语言的信件会被归档并且可以搜索，但不提取截止日期和金额。</li>
                     <li><strong>语音输出：</strong>内置英语和德语的本地Piper语音。</li>
@@ -453,11 +444,11 @@
             <section id="limitations">
                 <h2>28. 局限</h2>
                 <ul>
-                    <li>初次设置需要Ollama（StarkLLM可以替您安装），并下载约5 GB的AI模型。</li>
+                    <li>初次设置需要Ollama（StarkLLM可以替您安装），并下载约3–10 GB的AI模型。</li>
                     <li>回答速度和吞吐量取决于您的本地硬件。</li>
                     <li>文档检索质量取决于输入文字的格式和清晰程度。提问语言与文档语言不同、没有标点的超长文件（日志）以及同一文档的新旧版本混在一起，是遗漏事实的常见原因。</li>
 <li>默认的7B模型可能混淆相似的数值、算错或遗漏某个事实。做重要决定时，请核对所引用的来源。</li>
-<li>桌面应用首次启动时会下载约5 GB的AI模型，网速较慢时需要一些时间。第一个账户是管理员，可以备份整个数据库，包括其他账户的文档。</li>
+<li>桌面应用首次启动时会下载约3–10 GB的AI模型，网速较慢时需要一些时间。第一个账户是管理员，可以备份整个数据库，包括其他账户的文档。</li>
 <li>原因和解决办法请参阅<a href="/zh/help">帮助与故障排除</a>。</li>
                     <li>StarkLLM作为开源研究测试版（Research Beta），依据Apache 2.0许可证“按原样”提供。</li>
                 </ul>

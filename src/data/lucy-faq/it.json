@@ -448,7 +448,7 @@
     "Che specifiche deve avere il mio PC?"
    ],
    "page": "/it/download",
-   "match": "Minimo 8 GB di RAM per i modelli da 3B, 16 GB di RAM per quelli da 7B"
+   "match": "Minimo 8 GB di RAM (consigliati 16 GB) e 15 GB liberi su disco"
   },
   {
    "id": "os",

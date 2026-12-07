@@ -65,7 +65,7 @@
                     <li><strong>Hicri Şemsi tarihler:</strong> Farsça arayüz Hicri Şemsi tarihleri gösterir; her son tarihin Miladi tarihi de gösterilir: gelen kutusunda ve son tarih listesinde yanında, başka yerlerde araç ipucu olarak. Arapça arayüz Miladi takvimde kalır. Android uygulaması da Farsçada Hicri Şemsi tarihleri gösterir.</li>
                     <li><strong>Sorduğunuzda dolandırıcılık uyarıları:</strong> hangi mektupların dolandırıcılık olduğunu sorduğunuzda, gelen kutusunun işaretlediği her mektup kontrol edilir; böylece arama o mektubu getirmemiş olsa bile kırmızı uyarı görünür.</li>
                     <li><strong>Yeni logo ve renkler:</strong> mor bir düğüm, daha sakin bir yükleme animasyonu ve yükleyicide, açılış ekranında ve Android uygulamasında logo.</li>
-                    <li><strong>Terminalden kurulum:</strong> Windows’ta <code>install.ps1</code> yükleyiciyi indirir ve SHA-256 sağlama toplamını kontrol eder; <code>SHA256SUMS</code> GitHub’daki sürüme eklidir. macOS için bir betik hazırlandı (Mac sürümü geliştiriliyor). Komutlar <a href="/tr/download">indirme sayfasındadır</a>.</li>
+                    <li><strong>Terminalden kurulum:</strong> Windows’ta <code>install.ps1</code> yükleyiciyi indirir ve SHA-256 sağlama toplamını kontrol eder; <code>SHA256SUMS</code> GitHub’daki sürüme eklidir. Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak. Komutlar <a href="/tr/download">indirme sayfasındadır</a>.</li>
                     <li><strong>Sohbet:</strong> giriş kutusu daha yuvarlaktır ve dosyalar, görseller ve istem şablonları için tek bir &ldquo;+&rdquo; vardır; yeni bir sohbet için açık bir seçim vardır; iki yanıtın karşılaştırılması kapatılabilir. Araç sonuçları sorunuzun diliyle yanıtlanır ve iç işaretler yanıtlardan kaldırılır.</li>
                     <li><strong>Araçlar ve bağlantılar:</strong> dosyalarınızla ilgili sorular için araçlar sunulur. Bir araç çağrısı sohbette bir kart olarak görünür ve yalnızca <em>Onayla ve çalıştır</em>’a bastıktan sonra çalışır; o okuma aracına bu oturum için izin verdiyseniz bu adım atlanır. Bir araç sunucusunu kaldırmadan önce uygulama sorar. Web görevleri düzgün biçimde durur ve pencereleri ana pencereyle birlikte kapanır.</li>
                     <li><strong>Yanıt mektupları ve mali müşavir paketi</strong> doğru yılı esas alır ve dışarıda kalanları listeler.</li>
@@ -143,22 +143,7 @@
 
             <section id="hardware">
                 <h2>4. Gerekli donanım</h2>
-                <div class="alert warning">
-                    <h4>Donanım rehberi</h4>
-                    <p>StarkLLM yerel bir yapay zekâ sistemidir. Çıkarım hızı ve yeteneği bilgisayarınızın özelliklerine bağlıdır.
-                        Ayrı GPU’lar yanıt üretimini önemli ölçüde hızlandırır.</p>
-                </div>
-                <ul>
-                    <li><strong>Temel / dizüstü kademesi:</strong> Modern bir CPU, 8 GB RAM. Hafif 4B
-                        modeller için önerilir (örneğin <code>qwen3:4b</code>). Belge özetleri için kullanılabilir, ancak büyük
-                        bağlamda daha yavaştır.</li>
-                    <li><strong>Standart kademe (önerilen):</strong> Intel i7 / Ryzen 7, 16–32 GB RAM, NVIDIA RTX 3060
-                        / 4060 (8 GB+ VRAM). 8B modeller için (örneğin <code>qwen3:8b</code>) hızlı ve akıcı çıkarım sunar.
-                        14B modeller bu kademede daha fazla VRAM gerektirir veya yavaş çalışır.</li>
-                    <li><strong>İleri düzey kademe:</strong> Intel i9 / Ryzen 9, 32–64 GB RAM, NVIDIA RTX 3090 / 4090
-                        (16–24 GB VRAM). Geniş bağlam pencereleriyle daha büyük 14B–32B modelleri çalıştırmayı sağlar.</li>
-                    <li><strong>Depolama:</strong> Uygulama, motoru ve varsayılan modeller için en az 15 GB boş alanı olan hızlı bir NVMe veya SATA SSD; birkaç büyük modeli saklamak istiyorsanız 30–50 GB planlayın.</li>
-                </ul>
+                {{HARDWARE}}
             </section>
 
             <section id="software">
@@ -185,7 +170,7 @@
                 <ol>
                     <li><code>StarkLLM-v{{V}}-Setup.exe</code> dosyasını kurun (önerilir). Motor yükleyicinin bir parçasıdır; Docker Desktop ve WSL2 gerekmez.</li>
                     <li>StarkLLM’i başlatın. Ollama eksikse “Ollama’yı benim için kur” seçeneğini seçin ya da onu <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a> adresinden kendiniz kurun.</li>
-                    <li>Uygulama ilk başlatmada yapay zekâ modellerini (yaklaşık 5 GB) indirir, ilerlemeyi gösterir ve ardından StarkLLM’i kendi penceresinde gösterir. İsteğe bağlı: Varsayılan modelleri bir terminalde kendiniz çekin:
+                    <li>Uygulama ilk başlatmada yapay zekâ modellerini (yaklaşık 3-10 GB) indirir, ilerlemeyi gösterir ve ardından StarkLLM’i kendi penceresinde gösterir. İsteğe bağlı: Varsayılan modelleri bir terminalde kendiniz çekin:
                         <div class="code-block">
                             ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
@@ -202,14 +187,14 @@
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>İlk başlatma notu:</strong> Masaüstü uygulaması ilk başlatmada yerleşik motorunu ve Ollama’yı başlatır
-                    (Ollama’yı sizin için kurabilir) ve yapay zekâ modellerini (yaklaşık 5 GB) indirir; açılış ekranı her adımı gösterir. Sonraki başlatmalar saniyeler sürer.
+                    (Ollama’yı sizin için kurabilir) ve yapay zekâ modellerini (yaklaşık 3-10 GB) indirir; açılış ekranı her adımı gösterir. Sonraki başlatmalar saniyeler sürer.
                     Bir parça eksikse pencere hangisi olduğunu ve nasıl giderileceğini söyler (günlükler: <code>%APPDATA%\StarkLLM\engine.log</code> ve <code>engine-native.log</code>).
                 </div>
 
                 <div class="alert info" id="signature">
                     <h4>Yükleyicinin imzasını kontrol edin</h4>
                     <p>v2.1.2’den itibaren yükleyici, StarkLLM.exe ve kaldırma programı “Open Source Developer Christian Stark” tarafından imzalanmıştır (zaman damgalı Certum sertifikası); böylece Windows yayımcıyı doğrulayabilir. Kontrol etmek için <code>StarkLLM-v{{V}}-Setup.exe</code> dosyasına sağ tıklayın, <strong>Özellikler</strong>’i (Properties) seçin ve <strong>Dijital İmzalar</strong> (Digital Signatures) sekmesini açın. İmzalayan “Open Source Developer Christian Stark” olmalı ve <strong>Ayrıntılar</strong>’da (Details) Windows imzanın geçerli olduğunu bildirmelidir (“This digital signature is OK”). Ayrıca SHA-256 sağlama toplamını <a href="/tr/download">indirme sayfasındakiyle</a> karşılaştırın.</p>
-                    <p>SmartScreen veya Smart App Control yine de uyarırsa yalnızca ad ve sağlama toplamı eşleşiyorsa devam edin (SmartScreen’de: <strong>Daha fazla bilgi</strong> (More info) &rarr; <strong>Yine de çalıştır</strong> (Run anyway)). Eşleşmiyorsa dosyayı çalıştırmayın: Yeniden indirin ve <a href="mailto:info@starkllm.com">info@starkllm.com</a> adresinden bize yazın. StarkLLM’i yüklemek için Smart App Control’ü, SmartScreen’i veya diğer güvenlik ayarlarını asla kapatmayın.</p>
+                    <p>SmartScreen veya Smart App Control yine de uyarırsa yalnızca ad ve sağlama toplamı eşleşiyorsa devam edin (SmartScreen’de: <strong>Daha fazla bilgi</strong> (More info) &rsaquo; <strong>Yine de çalıştır</strong> (Run anyway)). Eşleşmiyorsa dosyayı çalıştırmayın: Yeniden indirin ve <a href="mailto:info@starkllm.com">info@starkllm.com</a> adresinden bize yazın. StarkLLM’i yüklemek için Smart App Control’ü, SmartScreen’i veya diğer güvenlik ayarlarını asla kapatmayın.</p>
                 </div>
 
                 <h3>Seçenek 1 &mdash; Windows masaüstü yükleyicisi (önerilir)</h3>
@@ -409,7 +394,7 @@
 
             <section id="other-apps">
                 <h2>20. StarkLLM’i diğer programlardan kullanma</h2>
-                <p><strong>Ayarlar &rarr; Diğer uygulamalar</strong> altında bu bilgisayardaki programların StarkLLM’i kullanmasına izin verebilirsiniz: VS Code ve Cursor gibi düzenleyiciler, MCP’yi destekleyen yapay zekâ asistanları veya kendi betikleriniz. Belgelerinizde arama yapabilir ve belgeler hakkında soru sorabilirler. Hiçbir şeyi değiştiremez veya silemezler.</p>
+                <p><strong>Ayarlar &rsaquo; Diğer uygulamalar</strong> altında bu bilgisayardaki programların StarkLLM’i kullanmasına izin verebilirsiniz: VS Code ve Cursor gibi düzenleyiciler, MCP’yi destekleyen yapay zekâ asistanları veya kendi betikleriniz. Belgelerinizde arama yapabilir ve belgeler hakkında soru sorabilirler. Hiçbir şeyi değiştiremez veya silemezler.</p>
                 <ul>
                     <li><strong>Varsayılan olarak kapalı.</strong> Yalnızca bu bilgisayardaki programlar bağlanabilir ve her biri için o sayfada oluşturduğunuz bir anahtar gerekir.</li>
                     <li><strong>İki giriş yolu:</strong> bir MCP sunucusu ve OpenAI uyumlu bir API (<code>/v1</code>). Daha önce <code>/v1</code> API’sini kullandıysanız artık bir anahtar gerektirir.</li>
@@ -468,7 +453,7 @@
             <section id="languages">
                 <h2>25. Diller</h2>
                 <ul>
-                    <li><strong>Arayüz:</strong> İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe (v2.1.2’den beri), Arapça, Farsça, Çince ve Japonca (v2.7.0’dan beri; Arapça ve Farsça sağdan sola, Farsça Hicri Şemsi tarihlerle). Dil, sistem dilinizi izler (Almanca bir Windows, Almanca arayüzü gösterir) ve Ayarlar &rarr; Dil ve Bölge bölümünden değiştirilebilir.</li>
+                    <li><strong>Arayüz:</strong> İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe (v2.1.2’den beri), Arapça, Farsça, Çince ve Japonca (v2.7.0’dan beri; Arapça ve Farsça sağdan sola, Farsça Hicri Şemsi tarihlerle). Dil, sistem dilinizi izler (Almanca bir Windows, Almanca arayüzü gösterir) ve Ayarlar &rsaquo; Dil ve Bölge bölümünden değiştirilebilir.</li>
                     <li><strong>Yanıtlar:</strong> StarkLLM, sorunuzun diliyle yanıt verir. Her dildeki yanıt kalitesi seçtiğiniz modele bağlıdır; küçük modeller en çok İngilizce ve Almancada güçlüdür.</li>
                     <li><strong>Mektuplar:</strong> gelen kutusu İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektupları anlar (mektup türleri, göndericiler, tutarlar, son tarihler). Fotoğraflar ve taramalar İngilizce veya Almanca metin olarak okunur; metin tanıma için diğer diller Ayarlar &rsaquo; Fotoğrafları ve taramaları okuma bölümünden eklenebilir. Diğer dillerdeki mektuplar kaydedilir ve aranabilir, ancak son tarih ve tutar çıkarılmaz.</li>
                     <li><strong>Sesli çıkış:</strong> İngilizce ve Almanca için yerel Piper sesleri dahildir.</li>
@@ -505,11 +490,11 @@
             <section id="limitations">
                 <h2>28. Sınırlamalar</h2>
                 <ul>
-                    <li>İlk kurulum, Ollama’yı (StarkLLM onu sizin için kurabilir) ve yaklaşık 5 GB’lık yapay zekâ modeli indirmeyi gerektirir.</li>
+                    <li>İlk kurulum, Ollama’yı (StarkLLM onu sizin için kurabilir) ve yaklaşık 3-10 GB’lık yapay zekâ modeli indirmeyi gerektirir.</li>
                     <li>Yanıt hızı ve verimlilik, yerel donanımınıza bağlıdır.</li>
                     <li>Belge erişim kalitesi, girdi metninin biçimine ve netliğine bağlıdır. Belgeden farklı bir dildeki sorular, noktalama işareti olmayan çok uzun dosyalar (günlükler) ve bir belgenin eski ve yeni sürümlerinin karışması, kaçırılan bilgilerin olağan nedenleridir.</li>
 <li>Varsayılan 7B model benzer değerleri karıştırabilir, yanlış hesaplayabilir veya bir bilgiyi kaçırabilir. Önemli kararlar için alıntılanan kaynağı kontrol edin.</li>
-<li>Masaüstü uygulamasının ilk başlatması yaklaşık 5 GB yapay zekâ modeli indirir; bu, yavaş bir bağlantıda biraz zaman alır. İlk hesap yöneticidir ve diğer hesapların belgeleri dahil tüm veritabanını yedekleyebilir.</li>
+<li>Masaüstü uygulamasının ilk başlatması yaklaşık 3-10 GB yapay zekâ modeli indirir; bu, yavaş bir bağlantıda biraz zaman alır. İlk hesap yöneticidir ve diğer hesapların belgeleri dahil tüm veritabanını yedekleyebilir.</li>
 <li>Nedenler ve çözümler için <a href="/tr/help">Yardım ve sorun giderme</a> sayfasına bakın.</li>
                     <li>StarkLLM, Apache 2.0 altında açık kaynaklı bir Research Beta olarak “olduğu gibi” sunulur.</li>
                 </ul>

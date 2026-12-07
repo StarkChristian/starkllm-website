@@ -239,7 +239,7 @@
     "Wie lauten die Lizenzbedingungen?"
    ],
    "page": "/de/download",
-   "match": "Lizenziert unter Apache 2.0, kostenlos für private, wissenschaftliche und kommerzielle Nutzung"
+   "match": "StarkLLM ist kostenlos und quelloffen (Apache 2.0), für private, wissenschaftliche und kommerzielle Nutzung"
   },
   {
    "id": "leave",
@@ -336,7 +336,7 @@
     "Welche Specs braucht mein PC?"
    ],
    "page": "/de/download",
-   "match": "Mindestens 8 GB RAM für 3B-Modelle, 16 GB RAM für 7B-Modelle"
+   "match": "Mindestens 8 GB RAM (empfohlen 16 GB) und 15 GB freien Speicherplatz"
   },
   {
    "id": "os",
@@ -651,7 +651,7 @@
     "Lassen sich Gespräche exportieren?"
    ],
    "page": "/de/manual",
-   "match": "StarkLLM bietet den Export mit einem Klick direkt aus der Chat-Kopfzeile"
+   "match": "StarkLLM exportiert einen Chat mit einem Klick aus der Leiste oben im Chat"
   },
   {
    "id": "delete",
@@ -681,7 +681,7 @@
     "Kann es Befehle ausführen oder Dateien in meinem Projekt ändern?"
    ],
    "page": "/de/features",
-   "match": "Es verlässt diesen Ordner nie und liest keine Schlüssel"
+   "match": "Es arbeitet nur in diesem Ordner und liest oder ändert keine Passwort- oder Schlüsseldateien"
   },
   {
    "id": "recordings",
@@ -691,7 +691,7 @@
     "Kann es Audio- oder Videodateien in Text umwandeln?"
    ],
    "page": "/de/features",
-   "match": "Besprechungen, Vorlesungen und Sprachmemos werden auf Ihrem PC mit Zeitangaben aufgeschrieben"
+   "match": "Besprechungen, Vorlesungen und Sprachmemos werden auf Ihrem PC in Text mit Zeitmarken umgewandelt"
   },
   {
    "id": "images",

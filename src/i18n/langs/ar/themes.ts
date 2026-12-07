@@ -1,6 +1,6 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 const L = (s: string) => `⁦${s}⁩`;
 
 export default {

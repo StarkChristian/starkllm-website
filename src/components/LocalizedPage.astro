@@ -9,6 +9,7 @@ import ThemesPage from './ThemesPage.astro';
 import { themesText, themeFill, themeOverview } from '../i18n/themes';
 import { hasThemes } from '../data/themesGate';
 import { manualModelsHtml } from '../i18n/manualModels';
+import { manualHardwareHtml } from '../i18n/hardware';
 import ChangelogPage from './ChangelogPage.astro';
 import AboutPage from './AboutPage.astro';
 import DownloadPage from './DownloadPage.astro';
@@ -80,7 +81,7 @@ const manualThemes = `<p>${escH(themeFill(tth.strip.text, lang))}</p>
   {def.kind === 'help' && <HelpPage lang={lang} />}
   {def.kind === 'tech' && <TechPage lang={lang} slug={def.slug!} />}
   {def.kind === 'manual' && <header class="wrap-wide page-hero manual-hero"><h1>{pageMeta[lang].manual.title.replace(/\s*\|\s*StarkLLM$/, '')}</h1></header>}
-  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V).replace('{{THEMES}}', manualThemes).replace('{{MODELS}}', manualModelsHtml(lang))} /></div>}
+  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V).replace('{{THEMES}}', manualThemes).replace('{{MODELS}}', manualModelsHtml(lang)).replace('{{HARDWARE}}', manualHardwareHtml(lang))} /></div>}
   {def.kind === 'contact' && <div class="wrap prose"><LegacyBody html={file('contact')} /></div>}
   {def.kind === 'legal' && (
     <div class="wrap">

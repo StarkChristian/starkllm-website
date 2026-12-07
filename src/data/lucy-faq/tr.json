@@ -1849,7 +1849,7 @@
     "Ekran kartım yoksa çalışır mı?"
    ],
    "page": "/tr/download",
-   "match": "3B modeller için en az 8 GB RAM, 7B modeller için 16 GB RAM"
+   "match": "En az 8 GB RAM (16 GB önerilir) ve 15 GB boş disk alanı"
   },
   {
    "id": "os",
@@ -1889,7 +1889,7 @@
     "İlk kez açınca ne olur?"
    ],
    "page": "/tr/download",
-   "match": "İlk başlatma, henüz sahip olmadığınız yapay zekâ modellerini (yaklaşık 5 GB)"
+   "match": "İlk başlatma, henüz sahip olmadığınız yapay zekâ modellerini (yaklaşık 3-10 GB)"
   },
   {
    "id": "languages",

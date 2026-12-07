@@ -3,7 +3,7 @@
 // [[...]] marks the part of a letter line that the reading slip picks out (rendered as <mark>).
 export default {
   hero: { cta2: 'See how it works' },
-  dl: { mac: 'Windows 10 and 11. The Mac version is being built.' },
+  dl: { mac: 'Windows 10 and 11. Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done.' },
   letter: {
     aria: 'Sample letter',
     from1: 'Greyvale Water',
@@ -64,7 +64,7 @@ export default {
     stopped: 'The task is stopped.',
     holdsH: 'Left to you',
     holds: ['Sign-in', 'Payment', 'Robot check'],
-    limits: 'Works best with a model of 14B or more. Smaller models stop more often without a result.',
+    limits: 'Works best with a larger AI model (14B, which needs a strong graphics card). With smaller models, tasks more often end without a result.',
   },
   phone: { home: 'At home', away: 'Away from home', phone: 'Phone', pc: 'PC', relay: 'Relay', drawHome: 'Drawing: the phone talks to the PC over the home network, encrypted.', drawAway: 'Drawing: away from home, the encrypted connection runs directly or through the relay.' },
   privacy: {
@@ -83,7 +83,7 @@ export default {
     wait: 'Answer the questions and the result appears here.',
     ok: 'Your PC is enough. StarkLLM picks a model that fits it.',
     slow: 'It runs, with the smallest model. Answers take longer; {good} of memory makes it faster.',
-    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). The Mac version is being built.',
+    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done.',
     noRam: 'With less than {min} of memory the AI models do not fit.',
     noDisk: 'Free {disk} first: the app, the engine and the models need it.',
     unknown: 'Check it in Settings › System › About, then answer again.',

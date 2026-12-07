@@ -2,7 +2,7 @@
 // sind Demo-Daten mit erfundenen Namen und Nummern. [[...]] markiert den Teil einer Briefzeile, den das Leseblatt aufgreift.
 export default {
   hero: { cta2: 'So funktioniert es' },
-  dl: { mac: 'Windows 10 und 11. Die Mac-Version entsteht gerade.' },
+  dl: { mac: 'Windows 10 und 11. Mac: demnächst. Die Mac-Version wird gerade getestet und erscheint, sobald die Signierung durch Apple abgeschlossen ist.' },
   letter: {
     aria: 'Beispielbrief',
     from1: 'Wasserwerk Grauwerder',
@@ -14,7 +14,7 @@ export default {
     p1: 'Ihr Verbrauch lag im vergangenen Jahr bei 142 Kubikmetern. Ihre Abschläge sind bereits abgezogen.',
     amount: 'Es ergibt sich ein offener Betrag von [[186,40 €]].',
     due: 'Bitte überweisen Sie ihn [[bis zum 15. Dezember 2026]]. Danach fallen Mahnkosten an.',
-    account: 'Bitte überweisen Sie auf das Konto [[0012 558 90]] bei der Musterbank, Verwendungszweck: Ihre Kundennummer.',
+    account: 'Unsere Bankverbindung: Konto [[0012 558 90]] bei der Musterbank. Verwendungszweck: Ihre Kundennummer.',
     object: 'Ein Widerspruch muss uns schriftlich [[bis zum 24. Dezember 2026]] erreichen.',
     bye: 'Mit freundlichen Grüßen',
     sign: 'Kundenabrechnung',
@@ -46,7 +46,7 @@ export default {
     h2: 'So funktioniert es',
     lede: 'Vier Schritte, und am Ende eine Seite, die Sie prüfen können.',
     steps: [
-      { t: 'Hinzufügen', p: 'Legen Sie eine PDF, eine Word-Datei, einen Scan, ein Foto oder eine Aufnahme ab. Ein Scanner-Ordner oder ein E-Mail-Ordner kann Briefe auch selbst liefern.' },
+      { t: 'Hinzufügen', p: 'Ziehen Sie eine PDF-Datei, eine Word-Datei, einen Scan, ein Foto oder eine Aufnahme hinein. Briefe können auch automatisch aus einem Scanner-Ordner oder einem E-Mail-Postfach kommen.' },
       { t: 'Lesen', p: 'Der Text wird auf Ihrem PC gelesen. Feste Regeln suchen Absender, Beträge, Konten und Termine und merken sich zu jedem Wert die Seite.' },
       { t: 'Fragen', p: 'Fragen Sie in Ihren eigenen Worten. StarkLLM sucht nach Wörtern und nach Bedeutung, und ein Modell auf Ihrem PC schreibt die Antwort.' },
       { t: 'Prüfen', p: 'Die Quellen stehen unter der Antwort. Ein Klick öffnet das Dokument auf dieser Seite mit markierter Stelle.' },
@@ -63,7 +63,7 @@ export default {
     stopped: 'Die Aufgabe ist gestoppt.',
     holdsH: 'Bleibt bei Ihnen',
     holds: ['Anmeldung', 'Zahlung', 'Roboter-Prüfung'],
-    limits: 'Am besten mit einem Modell ab 14B. Kleinere Modelle kommen öfter nicht zum Ziel.',
+    limits: 'Am besten mit einem größeren KI-Modell (ab 14B, braucht eine starke Grafikkarte). Mit kleineren Modellen enden Aufgaben öfter ohne Ergebnis.',
   },
   phone: { home: 'Zu Hause', away: 'Unterwegs', phone: 'Handy', pc: 'PC', relay: 'Relay', drawHome: 'Zeichnung: Das Handy spricht über das Heimnetz verschlüsselt mit dem PC.', drawAway: 'Zeichnung: Unterwegs läuft die verschlüsselte Verbindung direkt oder über das Relay.' },
   privacy: {
@@ -82,7 +82,7 @@ export default {
     wait: 'Beantworten Sie die Fragen, dann steht das Ergebnis hier.',
     ok: 'Ihr PC reicht. StarkLLM wählt ein Modell, das zu ihm passt.',
     slow: 'Es läuft, mit dem kleinsten Modell. Antworten dauern länger; {good} Arbeitsspeicher machen es schneller.',
-    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Die Mac-Version entsteht gerade.',
+    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Mac: demnächst. Die Mac-Version wird gerade getestet und erscheint, sobald die Signierung durch Apple abgeschlossen ist.',
     noRam: 'Mit weniger als {min} Arbeitsspeicher passen die KI-Modelle nicht.',
     noDisk: 'Machen Sie zuerst {disk} frei: App, Engine und Modelle brauchen den Platz.',
     unknown: 'Sehen Sie unter Einstellungen › System › Info nach und antworten Sie dann noch einmal.',

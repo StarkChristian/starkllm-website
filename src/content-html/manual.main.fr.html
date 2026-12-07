@@ -65,7 +65,7 @@
                     <li><strong>Dates du calendrier hégirien solaire :</strong> l’interface en persan affiche les dates du calendrier hégirien solaire ; la date grégorienne de chaque échéance est aussi affichée, à côté dans la boîte de réception et la liste des échéances, ailleurs dans une info-bulle. L’arabe reste au calendrier grégorien. L’application Android affiche aussi ces dates en persan.</li>
                     <li><strong>Alertes d’arnaque quand vous posez la question :</strong> quand vous demandez quels courriers sont une arnaque, chaque courrier signalé par la boîte de réception est vérifié ; l’avertissement rouge apparaît donc même si la recherche n’a pas trouvé ce courrier.</li>
                     <li><strong>Nouveau logo et nouvelles couleurs :</strong> un nœud violet, une animation de chargement plus calme, et le logo dans l’installeur, l’écran de démarrage et l’application Android.</li>
-                    <li><strong>Installation depuis le terminal :</strong> sous Windows, <code>install.ps1</code> télécharge l’installeur et vérifie sa somme SHA-256 ; <code>SHA256SUMS</code> est joint à la version publiée. Un script pour macOS a été préparé (la version Mac est en cours de développement). Les commandes figurent sur la <a href="/fr/download">page de téléchargement</a>.</li>
+                    <li><strong>Installation depuis le terminal :</strong> sous Windows, <code>install.ps1</code> télécharge l’installeur et vérifie sa somme SHA-256 ; <code>SHA256SUMS</code> est joint à la version publiée. Mac : bientôt disponible. La version Mac est en cours de test et sortira une fois la signature d’Apple terminée. Les commandes figurent sur la <a href="/fr/download">page de téléchargement</a>.</li>
                     <li><strong>Discussion :</strong> une zone de saisie plus arrondie avec un seul &laquo;&nbsp;+&nbsp;&raquo; pour les fichiers, les images et les modèles, un choix clair pour une nouvelle conversation, et la comparaison de deux réponses peut être désactivée. Les résultats des outils reçoivent une réponse dans la langue de votre question, et les marqueurs internes sont retirés des réponses.</li>
                     <li><strong>Outils et connexions :</strong> des outils sont proposés pour les questions sur vos fichiers. Un appel d’outil apparaît sous forme de carte dans la discussion et ne s’exécute qu’après un clic sur <em>Confirmer et exécuter</em>, sauf si vous avez autorisé cet outil de lecture pour cette session. Avant de retirer un serveur d’outils, l’application demande confirmation. Les tâches web s’arrêtent proprement, et leur fenêtre se ferme avec la fenêtre principale.</li>
                     <li><strong>Les lettres de réponse et le paquet pour le conseiller fiscal</strong> suivent la bonne année et indiquent ce qui a été laissé de côté.</li>
@@ -141,23 +141,7 @@
 
             <section id="hardware">
                 <h2>4. Matériel requis</h2>
-                <div class="alert warning">
-                    <h4>Conseils sur le matériel</h4>
-                    <p>StarkLLM est un système d’IA local. La vitesse d’inférence et les capacités dépendent des caractéristiques de votre PC.
-                        Les GPU dédiés génèrent les réponses nettement plus vite.</p>
-                </div>
-                <ul>
-                    <li><strong>Niveau de base / portable :</strong> processeur récent, 8 Go de RAM. Recommandé pour les modèles légers 4B
-                        (par exemple <code>qwen3:4b</code>). Utilisable pour des résumés de documents, mais plus lent avec un grand
-                        contexte.</li>
-                    <li><strong>Niveau standard (recommandé) :</strong> Intel i7 / Ryzen 7, 16 à 32 Go de RAM, NVIDIA RTX 3060
-                        / 4060 (8 Go ou plus de VRAM). Offre une inférence rapide et fluide pour les modèles 8B (par exemple <code>qwen3:8b</code>).
-                        Les modèles 14B demandent plus de VRAM ou seront lents à ce niveau.</li>
-                    <li><strong>Niveau utilisateur avancé :</strong> Intel i9 / Ryzen 9, 32 à 64 Go de RAM, NVIDIA RTX 3090 / 4090
-                        (16 à 24 Go de VRAM). Permet d’exécuter des modèles plus grands, de 14B à 32B, avec de vastes fenêtres de contexte.</li>
-                    <li><strong>Stockage :</strong> un SSD NVMe ou SATA rapide, avec au moins 15 Go d’espace libre pour l’application, son
-                        moteur et les modèles par défaut ; prévoyez 30 à 50 Go si vous voulez garder plusieurs modèles plus grands.</li>
-                </ul>
+                {{HARDWARE}}
             </section>
 
             <section id="software">
@@ -184,7 +168,7 @@
                 <ol>
                     <li>Installez <code>StarkLLM-v{{V}}-Setup.exe</code> (recommandé). Le moteur fait partie de l’installeur ; Docker Desktop et WSL2 ne sont pas nécessaires.</li>
                     <li>Lancez StarkLLM. Si Ollama manque, choisissez « Installer Ollama pour moi », ou installez-le vous-même depuis <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
-                    <li>Au premier démarrage, l’application télécharge les modèles d’IA (environ 5 Go), affiche la progression, puis affiche StarkLLM dans sa propre fenêtre. Facultatif : récupérez vous-même les modèles par défaut dans un terminal :
+                    <li>Au premier démarrage, l’application télécharge les modèles d’IA (environ 3 à 10 Go), affiche la progression, puis affiche StarkLLM dans sa propre fenêtre. Facultatif : récupérez vous-même les modèles par défaut dans un terminal :
                         <div class="code-block">
                             ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
@@ -201,14 +185,14 @@
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>Remarque sur le premier lancement :</strong> au premier démarrage, l’application de bureau démarre son moteur intégré et Ollama
-                    (elle peut installer Ollama pour vous) et télécharge les modèles d’IA (environ 5 Go) ; l’écran de démarrage montre chaque étape. Les démarrages suivants ne prennent que quelques secondes.
+                    (elle peut installer Ollama pour vous) et télécharge les modèles d’IA (environ 3 à 10 Go) ; l’écran de démarrage montre chaque étape. Les démarrages suivants ne prennent que quelques secondes.
                     S’il manque un élément, la fenêtre dit lequel et comment y remédier (journaux : <code>%APPDATA%\StarkLLM\engine.log</code> et <code>engine-native.log</code>).
                 </div>
 
                 <div class="alert info" id="signature">
                     <h4>Vérifier la signature de l’installeur</h4>
                     <p>Depuis la v2.1.2, l’installeur, StarkLLM.exe et le programme de désinstallation sont signés par « Open Source Developer Christian Stark » (certificat Certum avec horodatage), afin que Windows puisse vérifier l’éditeur. Pour le vérifier : clic droit sur <code>StarkLLM-v{{V}}-Setup.exe</code>, <strong>« Propriétés »</strong> (Properties), onglet <strong>« Signatures numériques »</strong> (Digital Signatures). Le signataire doit être « Open Source Developer Christian Stark », et <strong>« Détails »</strong> (Details) doit indiquer « Cette signature numérique est valide » (This digital signature is OK). Comparez aussi la somme de contrôle SHA-256 avec celle de la <a href="/fr/download">page de téléchargement</a>.</p>
-                    <p>Si SmartScreen ou Smart App Control affiche quand même un avertissement, ne continuez que si le nom et la somme de contrôle correspondent (dans SmartScreen : <strong>« Informations complémentaires »</strong> (More info) &rarr; <strong>« Exécuter quand même »</strong> (Run anyway)). Sinon, n’exécutez pas le fichier : téléchargez-le de nouveau et écrivez-nous à <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Ne désactivez jamais Smart App Control, SmartScreen ni d’autres réglages de sécurité pour installer StarkLLM.</p>
+                    <p>Si SmartScreen ou Smart App Control affiche quand même un avertissement, ne continuez que si le nom et la somme de contrôle correspondent (dans SmartScreen : <strong>« Informations complémentaires »</strong> (More info) &rsaquo; <strong>« Exécuter quand même »</strong> (Run anyway)). Sinon, n’exécutez pas le fichier : téléchargez-le de nouveau et écrivez-nous à <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Ne désactivez jamais Smart App Control, SmartScreen ni d’autres réglages de sécurité pour installer StarkLLM.</p>
                 </div>
 
                 <h3>Option 1 &mdash; Installeur de bureau Windows (recommandé)</h3>
@@ -407,7 +391,7 @@
 
             <section id="other-apps">
                 <h2>20. Utiliser StarkLLM depuis d’autres programmes</h2>
-                <p>Dans <strong>Paramètres &rarr; Autres applications</strong>, vous pouvez laisser des programmes de ce PC utiliser StarkLLM : des éditeurs comme VS Code et Cursor, des assistants IA compatibles MCP, ou vos propres scripts. Ils peuvent rechercher dans vos documents et leur poser des questions. Ils ne peuvent rien modifier ni supprimer.</p>
+                <p>Dans <strong>Paramètres &rsaquo; Autres applications</strong>, vous pouvez laisser des programmes de ce PC utiliser StarkLLM : des éditeurs comme VS Code et Cursor, des assistants IA compatibles MCP, ou vos propres scripts. Ils peuvent rechercher dans vos documents et leur poser des questions. Ils ne peuvent rien modifier ni supprimer.</p>
                 <ul>
                     <li><strong>Désactivé par défaut.</strong> Seuls les programmes de ce PC peuvent se connecter, et chacun a besoin d’une clé que vous créez sur cette page.</li>
                     <li><strong>Deux voies d’accès :</strong> un serveur MCP et une API compatible OpenAI (<code>/v1</code>). Si vous utilisiez déjà l’API <code>/v1</code>, elle demande désormais une clé.</li>
@@ -466,7 +450,7 @@
             <section id="languages">
                 <h2>25. Langues</h2>
                 <ul>
-                    <li><strong>Interface :</strong> anglais, allemand, espagnol, français, italien et turc (depuis la v2.1.2), arabe, persan, chinois et japonais (depuis la v2.7.0 ; arabe et persan de droite à gauche, persan avec les dates du calendrier hégirien solaire). La langue suit celle de votre système (un Windows en allemand affiche l’interface en allemand) et peut être modifiée dans Paramètres &rarr; Langue et région.</li>
+                    <li><strong>Interface :</strong> anglais, allemand, espagnol, français, italien et turc (depuis la v2.1.2), arabe, persan, chinois et japonais (depuis la v2.7.0 ; arabe et persan de droite à gauche, persan avec les dates du calendrier hégirien solaire). La langue suit celle de votre système (un Windows en allemand affiche l’interface en allemand) et peut être modifiée dans Paramètres &rsaquo; Langue et région.</li>
                     <li><strong>Réponses :</strong> StarkLLM répond dans la langue de votre question. La qualité des réponses dans chaque langue dépend du modèle que vous choisissez ; les petits modèles sont les plus performants en anglais et en allemand.</li>
                     <li><strong>Courriers :</strong> la boîte de réception comprend les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais (types de courriers, expéditeurs, montants, échéances). Les photos et les scans sont lus comme du texte anglais ou allemand ; d’autres langues de reconnaissance de texte peuvent être ajoutées dans Paramètres › Lecture des photos et des scans. Les courriers dans d’autres langues sont classés et peuvent être recherchés, mais sans échéances ni montants.</li>
                     <li><strong>Sortie vocale :</strong> des voix Piper locales pour l’anglais et l’allemand sont incluses.</li>
@@ -503,11 +487,11 @@
             <section id="limitations">
                 <h2>28. Limites</h2>
                 <ul>
-                    <li>L’installation initiale nécessite Ollama (StarkLLM peut l’installer pour vous) et le téléchargement d’environ 5 Go de modèles d’IA.</li>
+                    <li>L’installation initiale nécessite Ollama (StarkLLM peut l’installer pour vous) et le téléchargement d’environ 3 à 10 Go de modèles d’IA.</li>
                     <li>La vitesse de réponse et le débit dépendent de votre matériel local.</li>
                     <li>La qualité de la recherche dans les documents dépend de la mise en forme et de la clarté du texte d’entrée. Les questions posées dans une autre langue que celle du document, les très longs fichiers sans ponctuation (journaux) et le mélange d’anciennes et de nouvelles versions d’un document sont les causes habituelles d’informations manquées.</li>
 <li>Le modèle 7B par défaut peut confondre des valeurs proches, mal calculer ou manquer une information. Vérifiez la source citée pour les décisions importantes.</li>
-<li>Le premier démarrage de l’application de bureau télécharge environ 5 Go de modèles d’IA, ce qui prend un moment avec une connexion lente. Le premier compte est l’administrateur et peut sauvegarder toute la base de données, y compris les documents des autres comptes.</li>
+<li>Le premier démarrage de l’application de bureau télécharge environ 3 à 10 Go de modèles d’IA, ce qui prend un moment avec une connexion lente. Le premier compte est l’administrateur et peut sauvegarder toute la base de données, y compris les documents des autres comptes.</li>
 <li>Consultez <a href="/fr/help">Aide et dépannage</a> pour les causes et les solutions.</li>
                     <li>StarkLLM est fourni « en l’état », comme Research Beta open source sous licence Apache 2.0.</li>
                 </ul>

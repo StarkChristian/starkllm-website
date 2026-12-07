@@ -23,14 +23,14 @@
                 <li><a href="#workspace-vs-kb">16. Workspace vs Knowledge Base</a></li>
                 <li><a href="#switching-models">17. Switching models</a></li>
                 <li><a href="#voice">18. Voice features</a></li>
-                <li><a href="#local-tools">19. Using In-Process Local Tools (MCP Host)</a></li>
+                <li><a href="#local-tools">19. Built-in tools</a></li>
                 <li><a href="#other-apps">20. Using StarkLLM from other programs</a></li>
                 <li><a href="#themes">21. Customizing Themes &amp; Appearance</a></li>
                 <li><a href="#citations">22. Honest Citations &amp; Locators</a></li>
                 <li><a href="#folders">23. Chat Folders &amp; Organization</a></li>
                 <li><a href="#export">24. Multi-Format Conversation Export</a></li>
                 <li><a href="#languages">25. Languages</a></li>
-                <li><a href="#telemetry">26. Hardware Telemetry &amp; VRAM Monitor</a></li>
+                <li><a href="#telemetry">26. Hardware monitor</a></li>
                 <li><a href="#troubleshooting">27. Troubleshooting</a></li>
                 <li><a href="#limitations">28. Limitations</a></li>
                 <li><a href="#faq">29. Frequently Asked Questions</a></li>
@@ -42,10 +42,10 @@
                 <h2>New in 2.8.0</h2>
                 <p>StarkLLM 2.8.0 has a three-level privacy switch, answers more carefully about letters, and the browser window of its web tasks now has a name: Lucy by StarkLLM. Everything new in 2.7.0, 2.6.0 and 2.5.0 (below) is still part of the app.</p>
                 <ul>
-                    <li><strong>One switch for your privacy:</strong> A switch in the top bar of every page has three levels: <em>Connected</em>, <em>Offline</em> (the <em>Fully offline</em> mode you know) and <em>Confidential</em>. Confidential is offline too, and in addition starts no web task and no task in a project folder, and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. Switching away from Connected also ends downloads that are still running, and Settings lists what was stopped. Buttons that need the internet show a short note instead of starting, the Studio podcast uses the voices on this PC, and tool servers that were running start again when you return to Connected. The question at first start now appears in all ten app languages.</li>
+                    <li><strong>One switch for your privacy:</strong> A switch in the top bar of every page has three levels: <em>Connected</em>, <em>Offline</em> (the <em>Fully offline</em> mode you know) and <em>Confidential</em>. Confidential is offline too, and in addition starts no web task and no task in a project folder, and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. Switching away from Connected also ends downloads that are still running, and Settings lists what was stopped. Buttons that need the internet show a short note instead of starting, the Studio (which turns documents into a spoken podcast) uses the voices on this PC, and tool servers that were running start again when you return to Connected. The question at first start now appears in all ten app languages.</li>
                     <li><strong>Safer answers about letters:</strong> When a letter asks for payment by gift cards, vouchers or crypto, StarkLLM puts a clear warning in front of the answer. More often than before, it says plainly when no suitable document was found, instead of guessing. Hidden instructions in documents are still left out and reported. These warnings help you, but they cannot catch every scam.</li>
                     <li><strong>Prepared for what comes next:</strong> We follow new scam methods and attacks on AI assistants, and test every version against a growing set of sample attacks before release (see <a href="/about#road-h">What comes next</a> on the About page).</li>
-                    <li><strong>Lucy by StarkLLM:</strong> The browser window of web tasks now has a name. Web tasks work better with smaller AI models: they see a shorter view of the page and need fewer steps, and you are told before a task starts when the chosen model is not suited to it. A cookie banner asks you once and your answer is remembered; a terms box is ticked by you, and a newsletter box stays unticked. In Settings &rsaquo; Privacy &amp; network you can allow a tool that runs on this PC (for example n8n) by its exact address.</li>
+                    <li><strong>Lucy by StarkLLM:</strong> The browser window of web tasks now has a name. Web tasks work better with smaller AI models: they see a shorter view of the page and need fewer steps, and you are told before a task starts when the chosen model is not suited to it. A cookie banner asks you once and your answer is remembered; a terms box is ticked by you, and a newsletter box stays unticked. In Settings &rsaquo; Privacy &amp; network you can allow a program on this PC (for example n8n) to be opened by web tasks by entering its exact address.</li>
                     <li><strong>Ask about a selected text:</strong> Select text in an answer or a document and choose <em>Ask about this</em>: a small panel beside the chat answers your question about it. The chat itself goes on undisturbed.</li>
                     <li><strong>Persian and Arabic:</strong> In the message box and the search fields each line is written in its own direction, so a Persian or Arabic line and an English line can stand together. Mixed right-to-left and left-to-right text in answers keeps its order, and Word and PDF exports run right to left where the text does. Questions with a reference number find their letter in Persian and Arabic too.</li>
                     <li><strong>Your choice of calendar:</strong> Settings &rsaquo; Language &amp; Locale &rsaquo; Calendar: automatic (by language, as before), Gregorian, Solar Hijri or Islamic. Deadlines, the inbox, chats and exports follow your choice.</li>
@@ -65,10 +65,10 @@
                     <li><strong>Solar Hijri dates:</strong> the Persian interface shows Solar Hijri dates; the Gregorian date of each deadline is shown too, next to it in the inbox and the deadline list, elsewhere as a tooltip. Arabic stays Gregorian. The Android app shows Solar Hijri dates in Persian too.</li>
                     <li><strong>Scam warnings when you ask about them:</strong> when you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.</li>
                     <li><strong>New logo and colours:</strong> a violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.</li>
-                    <li><strong>Install from the terminal:</strong> on Windows, <code>install.ps1</code> downloads the installer and checks its SHA-256; <code>SHA256SUMS</code> is attached to the release. A script for macOS is prepared (the Mac version is being built). The commands are on the <a href="/download">download page</a>.</li>
+                    <li><strong>Install from the terminal:</strong> on Windows, <code>install.ps1</code> downloads the installer and checks its SHA-256; <code>SHA256SUMS</code> is attached to the release. Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done. The commands are on the <a href="/download">download page</a>.</li>
                     <li><strong>Chat:</strong> a rounder input box with one &ldquo;+&rdquo; for files, images and templates, a clear choice for a new chat, and comparing two answers can be turned off. Tool results are answered in the language of your question, and internal markers are removed from answers.</li>
                     <li><strong>Tools and connections:</strong> tools are offered for questions about your files. A tool call appears as a card in the chat and runs only after you press <em>Confirm and run</em>, unless you allowed that reading tool for this session. Removing a tool server asks first. Web tasks stop cleanly, and their window closes with the main window.</li>
-                    <li><strong>Reply letters and the tax package</strong> follow the right year and list what was left out.</li>
+                    <li><strong>Reply letters that StarkLLM drafts, and the tax package (a collection of your tax documents for your tax adviser),</strong> follow the right year and list what was left out.</li>
                     <li><strong>Android app:</strong> Solar Hijri dates in Persian, and a question or an upload is never sent twice when the connection breaks.</li>
                 </ul>
                 <p><strong>Known limit:</strong> for a photographed letter in Arabic, Persian, Chinese or Japanese, the date list may take the letter date for a due date (seen without the text-recognition language for it, Settings &rsaquo; Reading photos and scans). Check the dates of such letters against the paper.</p>
@@ -91,7 +91,7 @@
                     <li>In <strong>Settings › Phone</strong>, under <em>Phones away from home</em>, turn on <em>Also away from home (directly or through the relay)</em> for that phone. It is off by default.</li>
                     <li>Away from home (mobile data or another Wi-Fi), the app first tries a direct encrypted connection to this PC; the StarkLLM relay (<code>relay.starkllm.com</code>) is the fallback. A direct connection depends on the networks and is not always possible. The phone shows <em>Connected · away · direct</em> or <em>Connected · away · via relay</em>. At home the phone keeps using your home network directly.</li>
                 </ol>
-                <p><strong>What the relay can see:</strong> the phone checks this PC&rsquo;s own certificate, fixed at pairing, as at home, and the encryption runs from the phone to this PC. The relay therefore passes on encrypted bytes only: no question, answer, document, device token or account. It stores and logs no content. It sees which PC a connection is for, when, and how much data flows, and it keeps a random ID and a hash of a secret for each PC. Settings › Privacy &amp; network lists the connection to the relay and the phone connections that came through it.</p>
+                <p><strong>What the relay can see:</strong> the phone checks this PC&rsquo;s own certificate, fixed at pairing, as at home, and the encryption runs from the phone to this PC. The relay therefore passes on encrypted bytes only: no question, answer, document, device token or account. It stores and logs no content. It sees which PC a connection is for, when, how much data flows and the IP addresses of the phone and the PC (used only against misuse, not stored), and it keeps a random ID and a hash of a secret for each PC. Settings › Privacy &amp; network lists the connection to the relay and the phone connections that came through it.</p>
                 <p><strong>Limits:</strong></p>
                 <ul>
                     <li>The PC must be on, with StarkLLM running and not at the <em>Offline</em> level; <em>Offline</em> closes the connection to the relay.</li>
@@ -112,54 +112,34 @@
                     <li><strong>Compare models:</strong> <em>Compare models</em> asks a second local model the same question; you keep the better answer.</li>
                     <li><strong>Word and PDF:</strong> save a whole chat or a single answer as a Word document or a PDF, with its sources.</li>
                     <li><strong>Your own tool servers (MCP):</strong> in Settings › Local Tools you add MCP servers that run on this PC. Every tool is off until you turn it on. Each call waits for your yes in the chat, unless you allowed a reading tool without asking until StarkLLM is closed; tools that change, run, send or delete something ask every time.</li>
-                    <li><strong>Your Android phone (preview):</strong> Settings › Phone pairs the StarkLLM app for Android by QR code. The phone asks about your documents, sends photos of letters and shows your deadlines, over your home network, and since 2.6.0 also away from home if you allow it (see <a href="#phone-away">Your phone away from home</a>). The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.</li>
+                    <li><strong>Your Android phone (preview):</strong> Settings › Phone pairs the StarkLLM app for Android by QR code. The phone asks about your documents, sends photos of letters and shows your deadlines, over your home network, and since 2.6.0 also away from home if you allow it (see <a href="#phone-away">Your phone away from home</a>). The Android app is on Google Play in a test phase. Send your e-mail address to info@starkllm.com to get the link.</li>
                 </ul>
                 <p>Web tasks and Terminal work best with a local model of 14B or more (for example <code>qwen3:14b</code>); smaller models usually stop without doing harm, but finish few tasks.</p>
             </section>
 
             <section id="what-it-is">
                 <h2>1. What StarkLLM is</h2>
-                <p>StarkLLM is a private, local-first AI assistant designed for Windows. It provides a secure interface
-                    to chat with open-weight Large Language Models (LLMs) running directly on your machine. It also works as a private inbox for letters: it reads bills, tax notices, contracts and other letters, finds the sender, amounts and deadlines in them and files the letters of one sender together. Through
-                    Retrieval-Augmented Generation (RAG), it allows you to upload documents (PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF, with local OCR for scans and images), up to 100 MB; recordings up to 500 MB), storing them in a local vector database to provide source-grounded answers to your
-                    questions.</p>
+                <p>StarkLLM is a private AI assistant that runs on your Windows PC. The AI models (open models you can download for free) run on your own computer. It also works as a private inbox for letters: it reads bills, tax notices, contracts and other letters, finds the sender, amounts and deadlines in them and files the letters of one sender together. You can add documents (PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF, with local OCR for scans and images), up to 100 MB; recordings up to 500 MB); it searches them for the right passages and answers your questions with the source.</p>
             </section>
 
             <section id="who-it-is-for">
                 <h2>2. Who it is for</h2>
                 <p>StarkLLM is built for people who want to keep their letters, bills and contracts private, and for researchers, analysts, developers, and privacy-conscious professionals who need
-                    to interrogate sensitive documents without exposing them to third-party cloud providers. If you work
-                    under strict data governance policies or simply value data privacy, this tool is designed for you.
+                    to ask questions about sensitive documents without exposing them to third-party cloud providers. If you work
+                    under strict data protection rules or simply value data privacy, this tool is designed for you.
                 </p>
             </section>
 
             <section id="what-it-is-not">
                 <h2>3. What it is not for</h2>
                 <p>StarkLLM is <strong>not</strong> a cloud chatbot (like ChatGPT or Claude). It does not rely on remote
-                    server farms. It is also not a zero-configuration consumer app; the initial setup requires
-                    downloading AI models of several GB and Ollama to run them (StarkLLM can install it for you). If you want instant, low-effort AI and do
+                    server farms. The first setup takes a while: StarkLLM downloads several GB of AI models and needs Ollama to run them (it can install Ollama for you). If you want instant, low-effort AI and do
                     not mind cloud data transmission, a cloud subscription will be easier and faster.</p>
             </section>
 
             <section id="hardware">
                 <h2>4. Required hardware</h2>
-                <div class="alert warning">
-                    <h4>Hardware Guidance</h4>
-                    <p>StarkLLM is a local AI system. Inference speed and capability depend on your PC specifications.
-                        Dedicated GPUs provide significantly faster answer generation.</p>
-                </div>
-                <ul>
-                    <li><strong>Basic / Laptop Tier:</strong> Modern CPU, 8 GB RAM. Recommended for lightweight 4B
-                        models (e.g. <code>qwen3:4b</code>). Usable for document summaries, but slower on large
-                        context.</li>
-                    <li><strong>Standard Tier (Recommended):</strong> Intel i7 / Ryzen 7, 16–32 GB RAM, NVIDIA RTX 3060
-                        / 4060 (8GB+ VRAM). Offers fast, fluid inference for 8B models (e.g. <code>qwen3:8b</code>).
-                        14B models need more VRAM or will run slowly on this tier.</li>
-                    <li><strong>Power User Tier:</strong> Intel i9 / Ryzen 9, 32–64 GB RAM, NVIDIA RTX 3090 / 4090
-                        (16–24GB VRAM). Enables running larger 14B–32B models with extensive context windows.</li>
-                    <li><strong>Storage:</strong> Fast NVMe or SATA SSD with at least 15 GB of free space for the app, its
-                        engine and the default models; plan 30–50 GB if you want to keep several larger models.</li>
-                </ul>
+                {{HARDWARE}}
             </section>
 
             <section id="software">
@@ -186,31 +166,31 @@
                 <ol>
                     <li>Install <code>StarkLLM-v{{V}}-Setup.exe</code> (recommended). The engine is part of the installer; Docker Desktop and WSL2 are not needed.</li>
                     <li>Start StarkLLM. If Ollama is missing, choose &ldquo;Install Ollama for me&rdquo;, or install it yourself from <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
-                    <li>On its first start the app downloads the AI models (about 5 GB), shows the progress and then shows StarkLLM in its own window. Optional: pull the default models yourself in a terminal:
+                    <li>On its first start the app downloads the AI models (about 3 to 10 GB), shows the progress and then shows StarkLLM in its own window. Optional: pull the models yourself in a terminal (the chat model that fits your PC, see section 6, for example qwen3:4b):
                         <div class="code-block">
-                            ollama pull qwen3:8b<br>
+                            ollama pull qwen3:4b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
-<li>Developers can run the engine from the source code on GitHub instead, with <code>docker compose up --build -d</code> (needs Docker Desktop; see Option 2 in the next section).</li>
 </ol>
+<p>Developers can run the engine from the source code on GitHub instead, with <code>docker compose up --build -d</code> (needs Docker Desktop; see Option 2 in the next section).</p>
 <p>Each step has a test and a fix list on the <a href="/help">Help &amp; Troubleshooting</a> page.</p>
             </section>
 
             <section id="first-launch">
                 <h2>8. Launching StarkLLM (v{{V}} Native Desktop)</h2>
-                <p>StarkLLM v{{V}} runs as an independent, standalone desktop application window (similar to Cursor and Claude Desktop). Choose your preferred launch option. There has been no Portable version since 2.0.13; please use the installer:</p>
+                <p>StarkLLM v{{V}} runs in its own window like a normal Windows program. Use the installer (there is no portable version since 2.0.13). The launch options:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>First Launch Note:</strong> On its first start the desktop app starts its built-in engine and Ollama
-                    (it can install Ollama for you) and downloads the AI models (about 5 GB); the splash screen shows each step. Later starts take seconds.
+                    (it can install Ollama for you) and downloads the AI models (about 3 to 10 GB); the splash screen shows each step. Later starts take seconds.
                     If a part is missing, the window says which one and how to fix it (logs: <code>%APPDATA%\StarkLLM\engine.log</code> and <code>engine-native.log</code>).
                 </div>
 
                 <div class="alert info" id="signature">
                     <h4>Check the installer&rsquo;s signature</h4>
                     <p>Since v2.1.2 the installer, StarkLLM.exe and the uninstaller are signed by &ldquo;Open Source Developer Christian Stark&rdquo; (Certum certificate with timestamp), so Windows can verify the publisher. To check it: right-click <code>StarkLLM-v{{V}}-Setup.exe</code>, choose <strong>Properties</strong> and open <strong>Digital Signatures</strong>. The signer must be &ldquo;Open Source Developer Christian Stark&rdquo;, and <strong>Details</strong> must say &ldquo;This digital signature is OK&rdquo;. Also compare the SHA-256 checksum with the one on the <a href="/download">download page</a>.</p>
-                    <p>If SmartScreen or Smart App Control still warns, continue only if the name and the checksum match (in SmartScreen: <strong>More info</strong> &rarr; <strong>Run anyway</strong>). Otherwise do not run the file: download it again and tell us at <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Never turn off Smart App Control, SmartScreen or other security settings to install StarkLLM.</p>
+                    <p>If SmartScreen or Smart App Control still warns, continue only if the name and the checksum match (in SmartScreen: <strong>More info</strong> &rsaquo; <strong>Run anyway</strong>). Otherwise do not run the file: download it again and tell us at <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Never turn off Smart App Control, SmartScreen or other security settings to install StarkLLM.</p>
                 </div>
 
                 <h3>Option 1 &mdash; Windows Desktop Installer (Recommended)</h3>
@@ -232,32 +212,30 @@
                     <li><strong>Day 2:</strong> Experiment with model switching. Download a different model via Ollama
                         (e.g., try <code>qwen3:4b</code> vs <code>qwen3:8b</code> or <code>llama3.2</code>) and
                         compare how they answer the same document questions.</li>
-                    <li><strong>Day 3:</strong> Upload a complex multi-page report. Notice how semantic chunking breaks
-                        it down into logical blocks.</li>
+                    <li><strong>Day 3:</strong> Upload a long report. Ask about details on different pages and look at which pages the sources point to.</li>
                     <li><strong>Day 4:</strong> Organize. Create distinct workspaces for different projects (e.g.,
                         "Finances", "Codebase", "Legal").</li>
-                    <li><strong>Day 5+:</strong> Set up your Global Knowledge Base. Point StarkLLM to your permanent
-                        notes folder so you can query it across all chat sessions.</li>
+                    <li><strong>Day 5+:</strong> Set up your Knowledge Base: choose a folder with notes you keep, so every chat can use it.</li>
                 </ol>
             </section>
 
             <section id="workspaces">
                 <h2>10. Creating a workspace</h2>
-                <p>Workspaces isolate your data. In the left sidebar, click "New Workspace" to create a fresh context.
+                <p>Workspaces isolate your data. In the left sidebar, click "New Workspace" to start a new, separate area.
                     For example, you might create a "Legal Review" workspace and a separate "Market Research" workspace.
-                    Documents and chats in one workspace cannot cross-contaminate another.</p>
+                    Documents and chats of one workspace never mix with another.</p>
             </section>
 
             <section id="documents">
                 <h2>11. Uploading documents &amp; Best Practices</h2>
                 <p>Inside a workspace, click the "Upload files" button or drag-and-drop supported files (documents such as PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images up to 100 MB, and recordings such as MP3, M4A, WAV or the sound of a video up to 500 MB) into the designated area. StarkLLM processes the document in the
-                    background—extracting text, generating semantic chunks, and embedding vectors into local ChromaDB.
+                    background: it reads the text and prepares it for search.
                 </p>
 
                 <div class="alert info">
-                    <h4>RAG Best Practices</h4>
+                    <h4>Tips for good answers</h4>
                     <p>For high quality answers, ensure your documents contain clean text. Ask specific, targeted
-                        questions rather than vague prompts to help the retrieval engine locate the most relevant
+                        questions rather than vague prompts to help the search find the most relevant
                         sections.</p>
                 </div>
             </section>
@@ -277,7 +255,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Found by rules, not guessed</h4>
-                    <p>Senders, dates, amounts and bank accounts are found by fixed rules over the text on this PC, so each one is in the letter. The rules know letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese; a letter in another language is filed without facts. Check the letter before you act on it. StarkLLM explains what a letter says and where; it does not give legal advice.</p>
+                    <p>Senders, dates, amounts and bank accounts are found by fixed rules over the text on this PC, so each one is in the letter. The rules know letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese; a letter in another language is filed, but without sender, amounts and deadlines. Check the letter before you act on it. StarkLLM explains what a letter says and where; it does not give legal advice.</p>
                 </div>
             </section>
 
@@ -306,12 +284,10 @@
 
             <section id="knowledge-base">
                 <h2>15. Using Knowledge Base &amp; Best Practices</h2>
-                <p>The Knowledge Base feature allows you to map a local folder on your Windows host. StarkLLM reads
-                    supported documents (PDF, Word, Excel, PowerPoint, EPUB, text, Markdown, HTML, logs and images; not recordings) from it (one way: the files are never changed) and
-                    indexes them into a global vector collection. Unlike workspace-specific documents, the Knowledge
+                <p>For the Knowledge Base you choose a folder on your PC. StarkLLM reads
+                    supported documents (PDF, Word, Excel, PowerPoint, EPUB, text, Markdown, HTML, logs and images; not recordings) from it and prepares them for search. It only reads the files there and never changes or deletes them. Unlike workspace-specific documents, the Knowledge
                     Base acts as a global reference library that you can query from any chat session. The system polls
-                    the mapped folder every 30 seconds and re-indexes new or modified files automatically.
-                    Source files on your host are never deleted or modified.</p>
+                    the mapped folder every 30 seconds and re-indexes new or modified files automatically.</p>
 
                 <h3>How to add a Knowledge Base folder</h3>
                 <p>In the app, open <strong>Knowledge Base</strong> in the sidebar. Put documents into your knowledge base folder (its path is shown under <em>Your knowledge base folder</em>; <strong>Copy Path</strong> copies it), or click <strong>Add Folder</strong> to add another folder on this PC. StarkLLM reads new and changed files on its own; <strong>Sync Now</strong> does it immediately. You do not need a terminal for this.</p>
@@ -326,8 +302,7 @@
 
             <section id="workspace-vs-kb">
                 <h2>16. Workspace vs Knowledge Base</h2>
-                <p>StarkLLM offers two ways to contextualize the AI. Understanding the difference is critical to
-                    organizing your intelligence:</p>
+                <p>StarkLLM offers two ways to give the AI your documents:</p>
 
                 <div class="grid"
                     style="grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.5rem; margin-bottom: 2rem;">
@@ -336,7 +311,7 @@
                         <ul
                             style="padding-left: 1.2rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
                             <li>Tied strictly to one single workspace.</li>
-                            <li>Keeps work isolated to prevent context contamination.</li>
+                            <li>Keeps projects apart, so documents of one never show up in another.</li>
                             <li>Best for temporary or project-specific document sets.</li>
                         </ul>
                         <div
@@ -350,7 +325,7 @@
                         <h3 style="color: #d4af37; font-size: 1.3rem; margin-bottom: 0.8rem;">Knowledge Base</h3>
                         <ul
                             style="padding-left: 1.2rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
-                            <li>A persistent, global intelligence layer.</li>
+                            <li>A permanent library that every chat can use.</li>
                             <li>Available across all chats and workspaces simultaneously.</li>
                             <li>Best for permanent reference material and personal archives.</li>
                         </ul>
@@ -383,29 +358,29 @@
             </section>
 
             <section id="local-tools">
-                <h2>19. Using In-Process Local Tools (MCP Host)</h2>
-                <p>Phase 2 adds safe, in-process read-only tool calling. When an open-weight model determines that it needs more information to fulfill your request, it issues a structured tool call. StarkLLM provides three built-in tools:</p>
+                <h2>19. Built-in tools</h2>
+                <p>The AI can ask to use three built-in tools that only read. When the model needs more information for your request, it asks to use one of them:</p>
                 <ul>
-                    <li><code>list_workspace_files</code>: Discovers document names, file sizes, chunk counts, and upload timestamps in your current workspace without filesystem escapes.</li>
-                    <li><code>search_local_kb</code>: Executes a hybrid vector and BM25 search over your global Knowledge Base to find matching passages.</li>
-                    <li><code>fetch_cited_chunk</code>: Retrieves the exact stored passage text for any citation locator directly from Chroma collections.</li>
+                    <li><code>list_workspace_files</code>: lists the documents of the current workspace with name, size and upload time.</li>
+                    <li><code>search_local_kb</code>: searches your Knowledge Base for matching passages.</li>
+                    <li><code>fetch_cited_chunk</code>: shows the exact text of a passage a source points to.</li>
                 </ul>
 
-                <h3>Human-in-the-Loop Confirmation</h3>
-                <p>StarkLLM requires manual confirmation for every tool execution. When the model invokes a tool:</p>
+                <h3>You confirm each tool call</h3>
+                <p>StarkLLM asks you before every tool call, unless you allowed a reading tool for this session. When the model wants to use a tool:</p>
                 <ol>
-                    <li>A styled confirmation card appears in the chat stream showing the tool name and arguments.</li>
-                    <li>You can review the arguments, click into parameter fields to adjust values (e.g. refining a search query or increasing <code>top_k</code>), and click <strong>Confirm and run</strong>.</li>
-                    <li>If you prefer the model to proceed without running the tool, click <strong>Cancel</strong>. The pending call token is cancelled, and your chat session continues uninterrupted.</li>
+                    <li>A card appears in the chat that shows the tool and what it should do.</li>
+                    <li>You can check it, change the values (for example the search words) and click <strong>Confirm and run</strong>.</li>
+                    <li>If you prefer the model to continue without the tool, click <strong>Cancel</strong>. The chat simply goes on.</li>
                 </ol>
 
                 <div class="alert info">
-                    <h4>Security Architecture</h4>
-                    <p>Tool calls execute via <code>POST /api/v1/mcp/execute</code> with single-use server-side validation tokens. Unregistered direct calls are rejected with HTTP 403 Forbidden. Fenced <code>```tool_call```</code> patterns inside retrieved document chunks are automatically stripped before they reach the prompt, which makes prompt injection through documents harder (no technique removes that risk completely).</p>
+                    <h4>Safety</h4>
+                    <p>Each tool call can run only once and only after your yes. Text in your documents that looks like a command to a tool is removed before it reaches the AI. This makes tricks hidden in documents harder, but no technique removes that risk completely. Technical details are in the source code on GitHub.</p>
                 </div>
 
                 <h3>Tool servers you add</h3>
-                <p>Since 2.5.0 you can also add your own MCP tool servers in <strong>Settings › Local Tools</strong>. They run on this PC as programs you chose, with your rights. Every tool is off until you turn it on. Each call waits for your yes in the chat, unless you allowed a reading tool with <em>Allow this reading tool without asking until StarkLLM is closed</em>; tools that change, run, send or delete something ask every time. What such a program connects to is not controlled by StarkLLM and is not listed in Settings › Privacy &amp; network.</p>
+                <p>Since 2.5.0 you can also add your own tool servers (MCP, a common standard for connecting AI tools) in <strong>Settings › Local Tools</strong>. They run on this PC as programs you chose, with your rights. Every tool is off until you turn it on. Each call waits for your yes in the chat, unless you allowed a reading tool with <em>Allow this reading tool without asking until StarkLLM is closed</em>; tools that change, run, send or delete something ask every time. What such a program connects to is not controlled by StarkLLM and is not listed in Settings › Privacy &amp; network.</p>
             </section>
 
             <section id="other-apps">
@@ -433,14 +408,14 @@
 
             <section id="citations">
                 <h2>22. Honest Citations &amp; Locators</h2>
-                <p>Hallucinated citations are a significant issue in many RAG systems. StarkLLM eliminates guesswork with verifiable, honest locators flowing from ingestion to display:</p>
+                <p>Invented sources are a common problem of AI assistants. StarkLLM shows exactly where each source is, so you can check it:</p>
                 <ul>
-                    <li><strong>PDF Documents:</strong> Citations display the 1-indexed source page number: <code>report.pdf (Page 4)</code>.</li>
+                    <li><strong>PDF Documents:</strong> Sources show the page number: <code>report.pdf (Page 4)</code>.</li>
                     <li><strong>DOCX Documents:</strong> Citations group content by structural headings: <code>contract.docx (Section: 'Termination' Chunk 2)</code>.</li>
                     <li><strong>Text &amp; Markdown:</strong> Citations reference the precise semantic partition: <code>notes.md (Chunk 5)</code>.</li>
                     <li><strong>Images &amp; Vision:</strong> Scanned documents and images carry an <code>Image</code> locator.</li>
                 </ul>
-                <p>Headers are clearly formatted above AI responses, allowing you to cross-examine any claim against the original source file on your machine.</p>
+                <p>Sources are listed under each answer, so you can check any claim against the original file on your PC.</p>
             </section>
 
             <section id="folders">
@@ -456,13 +431,13 @@
 
             <section id="export">
                 <h2>24. Multi-Format Conversation Export</h2>
-                <p>Never lose your insights. StarkLLM provides one-click export directly from the chat header:</p>
+                <p>StarkLLM exports a chat with one click from the bar at the top of the chat:</p>
                 <ul>
                     <li><strong>Word (.docx) and PDF (since 2.5.0):</strong> A whole chat or a single answer, with the sources it is based on.</li>
-                    <li><strong>Markdown (.md):</strong> Formatted with full headings, code fences, source citations, timestamps, word count badges, and generation speed statistics.</li>
-                    <li><strong>Clean JSON (.json):</strong> Structured machine-readable export including message metadata, prompt parameters, citations, and model details for data pipelines.</li>
-                    <li><strong>Self-Contained HTML (.html):</strong> Standalone styled document with embedded dark mode aesthetics, perfect for sharing or browser-based "Print to PDF".</li>
-                    <li><strong>Plain Text (.txt):</strong> Stripped unformatted text for immediate copying into emails, notes, or scratchpads.</li>
+                    <li><strong>Markdown (.md):</strong> Formatted with full headings, code fences, source citations, times, word counts and answer speed.</li>
+                    <li><strong>Clean JSON (.json):</strong> For other programs: messages with their details, sources and the model used.</li>
+                    <li><strong>Self-Contained HTML (.html):</strong> A single HTML file in the dark style, good for sharing or for "Print to PDF" in the browser.</li>
+                    <li><strong>Plain Text (.txt):</strong> Plain text without formatting, to paste into e-mails or notes.</li>
                 </ul>
             </section>
 
@@ -478,11 +453,11 @@
 
             <section id="telemetry">
                 <h2>26. Hardware monitor</h2>
-                <p>Local AI requires clear visibility into system resources. The StarkLLM Dashboard provides real-time hardware telemetry:</p>
+                <p>The StarkLLM dashboard shows on your PC how much memory the AI uses. Nothing of it is sent anywhere.</p>
                 <ul>
-                    <li><strong>VRAM &amp; GPU Utilization:</strong> Monitor allocated video memory to ensure your chosen model (3B, 7B, 14B) fits comfortably within your GPU VRAM without spilling into system RAM.</li>
-                    <li><strong>System Health:</strong> Instant status indicators for the FastAPI backend, ChromaDB vector store, and Ollama inference daemon.</li>
-                    <li><strong>Workspace Metrics:</strong> Total indexed chunks, active documents, total conversations, and rapid-access links to your recent chat sessions.</li>
+                    <li><strong>Video memory:</strong> shows whether the chosen model fits into the memory of the graphics card; if it does not, answers get much slower.</li>
+                    <li><strong>Status:</strong> whether the app’s engine, the search database and Ollama are running.</li>
+                    <li><strong>Workspace:</strong> how many documents and chats there are, with links to your recent chats.</li>
                 </ul>
             </section>
 
@@ -492,7 +467,7 @@
 <ul>
                     <li><strong>"Ollama is offline.":</strong> Ensure Ollama is running (its icon in the Windows system
                         tray). StarkLLM reaches it at <code>127.0.0.1:11434</code>. Verify you pulled the required model
-                        (<code>ollama pull qwen3:8b</code>).
+                        (for example <code>ollama pull qwen3:4b</code>; section 6 shows which model fits your PC).
                     </li>
                     <li><strong>"StarkLLM could not start":</strong> The window names the missing part (Ollama, a busy port, a program file
                         Windows blocked, or an engine error) and has a Retry button. The engine log is <code>%APPDATA%\StarkLLM\engine-native.log</code>.
@@ -506,13 +481,13 @@
             <section id="limitations">
                 <h2>28. Limitations</h2>
                 <ul>
-                    <li>Initial setup needs Ollama (StarkLLM can install it for you) and a download of about 5 GB of AI models.</li>
+                    <li>Initial setup needs Ollama (StarkLLM can install it for you) and a download of about 3 to 10 GB of AI models.</li>
                     <li>Response speed and throughput depend on your local hardware.</li>
                     <li>Document retrieval quality depends on the formatting and clarity of the input text. Questions in another language than the document, very long files without punctuation (logs) and mixed old and new versions of a document are the usual causes of missed facts.</li>
-<li>The default 7B model can confuse similar values, miscalculate or miss a fact. Check the cited source for important decisions.</li>
-<li>The first start of the desktop app downloads about 5 GB of AI models, which takes a while on a slow connection. The first account is the administrator and can back up the whole database, including other accounts&rsquo; documents.</li>
+<li>Small local models can confuse similar values, miscalculate or miss a fact. Check the cited source for important decisions.</li>
+<li>The first start of the desktop app downloads about 3 to 10 GB of AI models, which takes a while on a slow connection. The first account is the administrator and can back up the whole database, including other accounts&rsquo; documents.</li>
 <li>See <a href="/help">Help &amp; Troubleshooting</a> for causes and fixes.</li>
-                    <li>StarkLLM is provided "as is" as an open-source Research Beta under Apache 2.0.</li>
+                    <li>StarkLLM is open source under Apache 2.0 and is provided "as is", without warranty.</li>
                 </ul>
             </section>
 
@@ -520,14 +495,12 @@
                 <h2>29. Frequently Asked Questions</h2>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Does my data
-                        leave my computer?</h4>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. Does my data leave my computer?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Not unless you turn on an optional online feature such as web search, a web task or a cloud model. Your documents, the index and the local models stay on your PC; Settings › Privacy &amp; network lists every connection. If you allow a phone away from home, it connects directly where the networks allow it, otherwise through the StarkLLM relay; it is encrypted from the phone to the PC either way, so the relay cannot read it.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">2. Is StarkLLM
-                        free and open source?</h4>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">2. Is StarkLLM free and open source?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Yes. StarkLLM is free and open source
                         under the Apache 2.0 license. The source code is available on <a
                             href="https://github.com/StarkChristian/StarkLLM" target="_blank"
@@ -535,8 +508,7 @@
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">3. Where can I
-                        inspect or contribute to the source code?</h4>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">3. Where can I inspect or contribute to the source code?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Visit <a
                             href="https://github.com/StarkChristian/StarkLLM" target="_blank"
                             rel="noopener">github.com/StarkChristian/StarkLLM</a> to review the source code and open issues.</p>
@@ -544,7 +516,7 @@
 
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">4. Does StarkLLM keep running after I close it?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Since v2.2, no: when you close or quit StarkLLM, its engine stops too. Ollama is a separate program with its own tray icon and keeps running until you quit it there. Your documents and questions stay on your PC; Ollama itself only goes online for model downloads and its own update check. If you chose the Docker Desktop engine (advanced, tray menu), the engine containers and Docker Desktop keep running after you quit, so that the next start is faster; to stop them, quit Docker Desktop from its tray icon or stop the two StarkLLM containers in Docker Desktop.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Since v2.2, no: when you close or quit StarkLLM, its engine stops too. Ollama is a separate program with its own tray icon and keeps running until you quit it there. Your documents and questions stay on your PC; Ollama itself only goes online for model downloads, its own update check and cloud models, if you choose one. If you chose the Docker Desktop engine (advanced, tray menu), the engine containers and Docker Desktop keep running after you quit, so that the next start is faster; to stop them, quit Docker Desktop from its tray icon or stop the two StarkLLM containers in Docker Desktop.</p>
                 </div>
             </section>
         </article>

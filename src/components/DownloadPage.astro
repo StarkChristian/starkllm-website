@@ -26,13 +26,12 @@ const has270 = maj > 2 || (maj === 2 && min >= 7);
 const np = newsPill(lang);
 const pill = np ?? (has260 ? { ...n, anchor: '' } : undefined);
 // Persian pages write the version in Persian digits (۲٫۷٫۲); every other language as it is.
-const vShown = lang === 'fa' ? RELEASE.version.replace(/[0-9]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[+d]).replace(/\./g, '٫') : RELEASE.version;
+const vShown = RELEASE.version;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 // Install from the terminal: the same commands in every language (scripts: public/install.ps1, public/install.sh).
 const TERM_WIN = 'irm https://starkllm.com/install.ps1 | iex';
 const TERM_WIN_SAFE = ['irm https://starkllm.com/install.ps1 -OutFile install.ps1', 'notepad install.ps1',
   '& ([scriptblock]::Create((Get-Content -Raw .\\install.ps1)))'].join('\n');
-const TERM_MAC = 'curl -fsSL https://starkllm.com/install.sh | sh';
 // The walkthrough pictures of the older page, mapped to the 2026 media names (the knowledge-base and tool steps have none).
 const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04-source-page', appearance: '14-themes' };
 ---
@@ -88,12 +87,11 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
         <h4>{c.terminal.safeH}</h4>
         <p class="small">{c.terminal.safeText}</p>
         <div class="cmd"><pre><code>{TERM_WIN_SAFE}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_WIN_SAFE} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>
+        <p class="small"><a href={GITHUB_URL + '/blob/main/docs/install-terminal.md'} target="_blank" rel="noopener">{c.terminal.docs}</a></p>
       </div>
       <div class="stack term-col" style="--flow:var(--space-s)">
         <h3>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></h3>
-        <div class="cmd"><pre><code>{TERM_MAC}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>
         <p class="small">{c.terminal.macText}</p>
-        <p class="small"><a href={GITHUB_URL + '/blob/main/docs/install-terminal.md'} target="_blank" rel="noopener">{c.terminal.docs}</a></p>
       </div>
     </div>
     <p class="sr-only" aria-live="polite" data-copy-status></p>
@@ -181,7 +179,8 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
   <div class="wrap">
     <div class="sec-head"><h2 id="walk-h">{c.walk.h2}</h2><p class="lede">{c.walk.lede}</p></div>
     <div class="grid-2" style="gap:var(--space-xl) var(--space-l)">
-      {c.walk.steps.filter((s) => s.kind in walkShot).map((s) => (
+      {/* the steps without a picture are left out, so the shown ones are numbered again (1, 2, 3) */}
+      {c.walk.steps.filter((s) => s.kind in walkShot).map((s, i) => ({ ...s, t: s.t.replace(/[0-9۰-۹]+/, (d) => (/[۰-۹]/.test(d) ? String(i + 1).replace(/[0-9]/g, (x) => '۰۱۲۳۴۵۶۷۸۹'[+x]) : String(i + 1))) })).map((s) => (
         <figure class="reveal">
           <AppShot name={walkShot[s.kind]} lang={lang} frame="window" sizes="(max-width: 860px) 100vw, (max-width: 1600px) 46vw, 800px" />
           <figcaption class="media-cap"><b>{s.t}.</b> {s.v}</figcaption>

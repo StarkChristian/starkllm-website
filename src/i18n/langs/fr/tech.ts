@@ -84,7 +84,7 @@ const pages = {
     sections: s(fr,
       'Ollama est un programme gratuit qui fait tourner des modèles de langage ouverts, comme Qwen, Llama ou Mistral, sur votre processeur ou votre carte graphique. StarkLLM l’utilise pour la discussion, la recherche et les images.',
       'Un modèle local n’a besoin ni de compte ni d’abonnement, continue de fonctionner sans internet une fois téléchargé, et vos documents ne vont jamais chez un fournisseur de modèles.',
-      'StarkLLM démarre Ollama s’il est installé, télécharge les modèles par défaut au premier démarrage (environ 5 Go) et vous laisse changer de modèle dans le Model Hub. Les modèles à réflexion, comme Qwen 3, fonctionnent aussi.',
+      'StarkLLM démarre Ollama s’il est installé, télécharge les modèles par défaut au premier démarrage (environ 3 à 10 Go) et vous laisse changer de modèle dans le Model Hub. Les modèles à réflexion, comme Qwen 3, fonctionnent aussi.',
       'Dans un train sans Wi-Fi, vous ajoutez un PDF et vous lui posez des questions. Tout tourne sur l’ordinateur portable.',
       'La qualité et la vitesse des réponses dépendent du modèle et de votre matériel. Un modèle 7B demande environ 8 Go de RAM ; les modèles plus grands répondent mieux mais exigent plus de mémoire, idéalement sur une carte graphique.'),
   },

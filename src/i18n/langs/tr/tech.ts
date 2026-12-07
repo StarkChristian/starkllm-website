@@ -83,7 +83,7 @@ const pages = {
     sections: s(en,
       'Ollama, Qwen, Llama veya Mistral gibi açık dil modellerini CPU’nuzda ya da ekran kartınızda çalıştıran ücretsiz bir programdır. StarkLLM onu sohbet, arama ve görüntüler için kullanır.',
       'Yerel bir model hesap ve abonelik gerektirmez, indirildikten sonra internetsiz de çalışmayı sürdürür ve belgeleriniz hiçbir model sağlayıcısına gitmez.',
-      'StarkLLM, kuruluysa Ollama’yı başlatır, varsayılan modelleri ilk başlatmada indirir (yaklaşık 5 GB) ve modeller arasında Model Merkezi’nde geçiş yapmanızı sağlar. Qwen 3 gibi düşünen modeller de çalışır.',
+      'StarkLLM, kuruluysa Ollama’yı başlatır, varsayılan modelleri ilk başlatmada indirir (yaklaşık 3-10 GB) ve modeller arasında Model Merkezi’nde geçiş yapmanızı sağlar. Qwen 3 gibi düşünen modeller de çalışır.',
       'Wi-Fi olmayan bir trende bir PDF eklersiniz ve onun hakkında sorular sorarsınız. Her şey dizüstü bilgisayarda çalışır.',
       'Yanıt kalitesi ve hız modele ve donanımınıza bağlıdır. 7B boyutundaki bir model yaklaşık 8 GB RAM gerektirir; daha büyük modeller daha iyi yanıt verir ama daha fazla bellek ister, ideal olarak bir ekran kartında.'),
   },

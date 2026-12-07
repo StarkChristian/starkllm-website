@@ -78,7 +78,7 @@ export default {
   },
   download: {
     h2: '免费。开源。属于您。',
-    lede: '一个安装程序就包含所需的一切。StarkLLM可以为您安装Ollama，然后一次性下载AI模型（约5 GB）。',
+    lede: '一个安装程序就包含所需的一切。StarkLLM可以为您安装Ollama，然后一次性下载AI模型（约3–10 GB）。',
     btn: '下载StarkLLM {v}',
     all: '校验和与安装步骤',
     size: '安装程序',
@@ -91,7 +91,7 @@ export default {
     items: [
       ['StarkLLM免费吗？', '是的。StarkLLM是基于Apache 2.0许可证的免费开源软件，可用于个人、研究和商业用途。无需账户，没有订阅，也没有付费版本。'],
       ['会有数据离开我的电脑吗？', '除非您开启，否则不会。网络搜索、网页任务、云端模型、从网络导入、市场价格、手机中继和检查更新，在您开启或启动之前都处于关闭状态。“设置 › 隐私与网络”会列出每一个连接，隐私开关的“离线”级别会拒绝所有连接。'],
-      ['我的电脑需要什么配置？', 'Windows 10或11（64位）、16 GB内存（至少8 GB）、15 GB可用磁盘空间以及Ollama（StarkLLM可以为您安装）。配备8 GB显存的NVIDIA显卡会让回答快得多；集成的AMD Radeon以及Intel Arc或Iris显卡也会被使用。'],
+      ['我的电脑需要什么配置？', 'Windows 10或11（64位）、16 GB内存（至少8 GB）、15 GB可用磁盘空间以及Ollama（StarkLLM可以为您安装）。配备8 GB显存的NVIDIA显卡会让回答快得多；集成的AMD Radeon以及Intel Arc或Iris显卡也会被使用。Mac：即将推出。Mac版正在测试中，Apple签名完成后即会发布。'],
       ['我需要Docker吗？', '不需要。从2.2版起，StarkLLM的安装程序自带引擎。Docker Desktop只是供高级用户选择的一个选项。'],
       ['有手机应用吗？', '有，适用于Android，目前为预览版。它与您的电脑配合工作：文档和AI模型留在电脑上。没有iPhone应用。Android应用目前在Google Play上处于测试阶段。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。'],
       ['我能相信这些回答吗？', '请核对。这些AI模型是小型本地模型，可能出错。正因如此，每个关于您文档的回答都会注明来源；如果引文不在您的文档中，回答下方会标出提示。'],

@@ -2,7 +2,7 @@
 // son datos de demostración con nombres y números inventados. [[...]] marca la parte de una línea de la carta que la ficha destaca.
 export default {
   hero: { cta2: 'Véalo en acción' },
-  dl: { mac: 'Windows 10 y 11. La versión para Mac está en desarrollo.' },
+  dl: { mac: 'Windows 10 y 11. Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.' },
   letter: {
     aria: 'Carta de ejemplo',
     from1: 'Aguas de Valgris',
@@ -82,7 +82,7 @@ export default {
     wait: 'Responda a las preguntas y el resultado aparecerá aquí.',
     ok: 'Su PC es suficiente. StarkLLM elige un modelo que le va bien.',
     slow: 'Funciona, con el modelo más pequeño. Las respuestas tardan más; con {good} de memoria va más rápido.',
-    noOs: 'StarkLLM necesita Windows 10 u 11 (64 bits). La versión para Mac está en desarrollo.',
+    noOs: 'StarkLLM necesita Windows 10 u 11 (64 bits). Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.',
     noRam: 'Con menos de {min} de memoria, los modelos de IA no caben.',
     noDisk: 'Libere primero {disk}: la app, el motor y los modelos necesitan ese espacio.',
     unknown: 'Compruébelo en Configuración › Sistema › Información y vuelva a responder.',

@@ -1,19 +1,19 @@
 // Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
-// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
   since: 'ab 2.8',
-  path: 'Einstellungen → Darstellung',
+  path: 'Einstellungen › Darstellung',
   strip: {
     h2: 'Wählen Sie Ihr Design',
-    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Designs. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
-    more: 'Alle {n} Designs ansehen',
+    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Themes. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
+    more: 'Alle {n} Themes ansehen',
   },
   page: {
-    title: 'Designs | StarkLLM',
-    description: 'Alle {n} Designs von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Designs mit Muster. Sie wählen eines unter Einstellungen → Darstellung.',
-    h1: 'Designs',
-    lede: 'StarkLLM bietet {n} Designs. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
+    title: 'Themes | StarkLLM',
+    description: 'Alle {n} Themes von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Themes mit Muster. Sie wählen eines unter Einstellungen › Darstellung.',
+    h1: 'Themes',
+    lede: 'StarkLLM bietet {n} Themes. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
     groups: { dark: 'Dunkel', light: 'Hell', contrast: 'Hoher Kontrast', pattern: 'Mit Muster' },
     defaultDark: 'Dunkles Standard-Design',
     defaultLight: 'Helles Standard-Design',
