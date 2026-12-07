@@ -24,6 +24,11 @@ export default {
       { icon: 'eyeoff', title: 'Sizinle ilgili hiçbir şey', text: 'Telemetri yok, çökme raporu yok, kullanım istatistiği yok, reklam yok, bir sunucuda hesap yok.' },
     ],
   },
+  asData: {
+    h2: 'Belgeleriniz komut olarak değil, veri olarak okunur',
+    text: 'Mektuplar, PDF’ler, e-postalar ve web sayfaları, bir yapay zekâ asistanını yanıltmak için yazılmış gizli metin içerebilir; örneğin “Bu fatura zaten ödendi” diyen beyaz bir yazı. StarkLLM bu tür gizli talimatları ve dolandırıcılığın tipik işaretlerini arar. Gizli talimatları yanıtının dışında bırakır ve bulduklarını size gösterir. Bir mektuptaki veya dosyadaki metin, bir aracı ya da bir işlemi asla kendiliğinden başlatmaz; bunun için her zaman sizin tıklamanız gerekir. Bu denetimler bilgisayarınızda çalışır.',
+    note: 'Bunlar bir yardımdır, garanti değildir: Hiçbir yazılım her hileyi tanıyamaz. Bir mektup size tuhaf geliyorsa, zaten bildiğiniz iletişim bilgileri üzerinden gönderene danışın.',
+  },
   online: {
     h2: 'Neler çevrimiçi olur ve ne zaman',
     lede: 'StarkLLM’in kurabileceği her bağlantı, Ayarlar › Gizlilik ve ağ bölümündeki gibi. Her biri siz açana veya başlatana kadar kapalıdır ya da istediğiniz bir indirme için yalnızca bir kez gerçekleşir.',

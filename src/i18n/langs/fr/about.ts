@@ -45,6 +45,7 @@ export default {
       { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
+      { when: 'En continu', title: 'Prêt pour de nouvelles ruses', text: 'Les escroqueries et les attaques contre les assistants IA évoluent sans cesse. Nous suivons les nouvelles méthodes et étendons pas à pas les vérifications de StarkLLM. Avant la sortie d’une nouvelle version, nous la testons sur une collection croissante d’exemples d’attaques. Prévu ensuite : vérifier si des fichiers contiennent du contenu actif, comme du code intégré, et comparer les QR codes de paiement avec le courrier imprimé. Les projets peuvent changer ; les notes de version décrivent ce qu’une version contient réellement.' },
       { when: 'En continu', title: 'Chaque page dans chaque langue', text: 'Ce site dans les dix langues de l’application, avec des captures d’écran et des vidéos de l’application dans chaque langue.' },
     ],
   },

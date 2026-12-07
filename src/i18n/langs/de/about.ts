@@ -44,6 +44,7 @@ export default {
       { when: 'Seit 2.7.0', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und PC versuchen zuerst eine direkte Verbindung, mit dem Relay als Rückfall. Das hängt von den Netzen ab und ist nicht immer möglich. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
+      { when: 'Laufend', title: 'Bereit für neue Tricks', text: 'Betrugsmaschen und Angriffe auf KI-Assistenten ändern sich ständig. Wir verfolgen neue Methoden und erweitern die Prüfungen von StarkLLM Schritt für Schritt. Vor jeder Veröffentlichung testen wir die neue Version mit einer wachsenden Sammlung von Beispielangriffen. Als Nächstes geplant: Dateien auf aktive Inhalte wie eingebetteten Code prüfen und Zahlungs-QR-Codes mit dem gedruckten Brief vergleichen. Pläne können sich ändern; was eine Version tatsächlich enthält, steht in den Versionshinweisen.' },
       { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots und Videos aus der App in jeder Sprache.' },
     ],
   },

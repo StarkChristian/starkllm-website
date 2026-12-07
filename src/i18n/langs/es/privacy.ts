@@ -20,6 +20,11 @@ export default {
       { icon: 'eyeoff', title: 'Nada sobre usted', text: 'Sin telemetría, sin informes de errores, sin estadísticas de uso, sin publicidad, sin cuenta en ningún servidor.' },
     ],
   },
+  asData: {
+    h2: 'Sus documentos se leen como datos, no como órdenes',
+    text: 'Las cartas, los PDF, los correos electrónicos y las páginas web pueden contener texto oculto pensado para engañar a un asistente de IA; por ejemplo, un texto en blanco que dice «esta factura ya está pagada». StarkLLM busca este tipo de instrucciones ocultas y las señales típicas de una estafa. Deja las instrucciones ocultas fuera de su respuesta y le indica lo que ha encontrado. El texto de una carta o de un archivo nunca inicia por sí solo una herramienta o una acción; para eso siempre hace falta su clic. Estas comprobaciones se ejecutan en su PC.',
+    note: 'Son una ayuda, no una garantía: ningún software puede reconocer todos los trucos. Si una carta le parece extraña, consulte al remitente a través de datos de contacto que usted ya conozca.',
+  },
   online: {
     h2: 'Lo que se conecta a internet, y cuándo',
     lede: 'Cada conexión que StarkLLM puede establecer, como en Ajustes › Privacidad y red. Cada una está desactivada hasta que usted la activa o la inicia, o se produce una sola vez para una descarga que usted pidió.',
