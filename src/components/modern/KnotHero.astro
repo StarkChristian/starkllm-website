@@ -1,0 +1,40 @@
+---
+// The hero of concepts C and D: headline on one side, the StarkLLM knot in 3D on the other (plain WebGL, loaded when
+// the page is idle; the logo picture stays as the static version for reduced motion, no WebGL or no JS).
+import Icon from '../Icon.astro';
+import { start, desk, fill } from '../../i18n/site';
+import { heroLede, modern } from '../../i18n/modern';
+import { localePath, type Lang } from '../../i18n/ui';
+import { newsPill } from '../../i18n/release280';
+import { V, SIZE_MB, PENDING } from '../../data/release';
+
+const { lang, next } = Astro.props as { lang: Lang; next: string };
+const c = start[lang];
+const d = desk[lang];
+const m = modern(lang);
+const pill = newsPill(lang);
+const L = (p: string) => localePath(lang, p);
+const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
+const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
+---
+<section class="c-hero" aria-labelledby="c-h1" data-hero>
+  <div class="c-sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
+  <div class="m-wrap c-hero-in">
+    <div class="c-copy">
+      {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
+      <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
+      <p class="m-lede">{heroLede(lang)}</p>
+      <div class="c-ctas">
+        <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
+        <a class="m-btn" href={next}>{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
+      </div>
+      <p class="c-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
+    </div>
+    <div class="c-knot" data-knot>
+      <div class="c-halo" aria-hidden="true"></div>
+      <div class="c-floor" aria-hidden="true"></div>
+      <img class="c-fallback" src="/assets/logo-f-dark.svg" width="440" height="440" alt={m.c.logo} fetchpriority="high" />
+      <canvas class="c-gl" aria-hidden="true"></canvas>
+    </div>
+  </div>
+</section>

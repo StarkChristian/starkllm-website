@@ -25,23 +25,13 @@ html.m-c { --m-bg: #06070d; }
 .c-knot { --px: 0; --py: 0; position: relative; aspect-ratio: 1; width: 100%; max-width: 620px; justify-self: center; }
 .c-halo { position: absolute; inset: 12%; border-radius: 50%; background: radial-gradient(closest-side, rgba(140, 20, 252, 0.55), rgba(140, 20, 252, 0.08) 70%, transparent); filter: blur(30px); }
 .c-fallback { position: absolute; inset: 16%; width: 68%; height: 68%; filter: drop-shadow(0 0 40px rgba(183, 140, 255, 0.55)) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6)); transition: opacity 0.9s; }
+.c-floor { position: absolute; inset-inline: 22%; bottom: 3%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(140, 20, 252, 0.45), rgba(20, 6, 48, 0.5) 55%, transparent); filter: blur(18px); }
+@media (prefers-reduced-motion: no-preference) { .c-floor { animation: c-breathe 11.4s ease-in-out infinite alternate; } }
+@keyframes c-breathe { to { transform: scaleX(1.08); opacity: 0.8; } }
 .c-gl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s; }
 .c-knot.gl-on .c-gl { opacity: 1; }
 .c-knot.gl-on .c-fallback { opacity: 0; }
-.c-floats { position: absolute; inset: 0; pointer-events: none; }
-.c-f { position: absolute; display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 0.9rem; border-radius: 14px; font-size: 0.82rem; white-space: nowrap; color: var(--m-fg);
-  background: linear-gradient(135deg, rgba(40, 30, 66, 0.82), rgba(16, 14, 28, 0.78)); border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 20px 40px -20px #000;
-  translate: calc(var(--px) * var(--z) * -18px) calc(var(--py) * var(--z) * -14px); transition: translate 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
-.c-f svg { color: var(--m-v2); }
-.c-f.f1 { top: 14%; inset-inline-start: -2%; }
-.c-f.f2 { top: 46%; inset-inline-end: -3%; }
-.c-f.f3 { bottom: 12%; inset-inline-start: 8%; }
-.c-f.f1 svg { color: var(--m-marker); }
-.c-f.f2 svg { color: var(--m-ok); }
 @media (prefers-reduced-motion: no-preference) {
-  .c-f { animation: c-bob 6s ease-in-out infinite alternate; }
-  .c-f.f2 { animation-delay: -2s; } .c-f.f3 { animation-delay: -4s; }
-  .c-fallback { animation: c-spin 40s linear infinite; }
   .c-copy > * { animation: c-in 1s var(--m-ease) both; }
   .c-copy > :nth-child(2) { animation-delay: 0.08s; } .c-copy > :nth-child(3) { animation-delay: 0.16s; } .c-copy > :nth-child(4) { animation-delay: 0.24s; } .c-copy > :nth-child(5) { animation-delay: 0.32s; }
 }
@@ -51,8 +41,6 @@ html.m-c { --m-bg: #06070d; }
 @media (max-width: 860px) {
   .c-hero-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .c-knot { order: -1; max-width: 340px; margin-block: -0.5rem -1rem; }
-  .c-f { font-size: 0.74rem; padding: 0.4rem 0.65rem; }
-  .c-f.f1 { inset-inline-start: -4%; } .c-f.f2 { inset-inline-end: -6%; }
 }
 
 /* ---- "your data never leaves": documents fly into the PC -------------------------------------------------- */

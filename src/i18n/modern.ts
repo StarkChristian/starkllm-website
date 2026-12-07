@@ -16,7 +16,7 @@ export type DemoLetter = {
 
 const en = {
   preview: 'Design preview',
-  concepts: ['A · Cinematic', 'B · Playground', 'C · Spatial'],
+  concepts: ['A · Cinematic', 'B · Playground', 'C · Spatial', 'D · Mixed'],
   replay: 'Play again',
   a: { local: 'On this PC', added: 'Letter added', reading: 'Reading page 1', ask: 'Ask about your documents', win: 'Demo: StarkLLM reads a sample letter and answers with its source' },
   b: {
@@ -63,7 +63,7 @@ type M = typeof en;
 
 const de: M = {
   preview: 'Design-Vorschau',
-  concepts: ['A · Kino', 'B · Spielwiese', 'C · Raum'],
+  concepts: ['A · Kino', 'B · Spielwiese', 'C · Raum', 'D · Mischung'],
   replay: 'Noch einmal abspielen',
   a: { local: 'Auf diesem PC', added: 'Brief hinzugefügt', reading: 'Liest Seite 1', ask: 'Fragen Sie Ihre Dokumente', win: 'Demo: StarkLLM liest einen Beispielbrief und antwortet mit der Quelle' },
   b: {
@@ -108,7 +108,7 @@ const de: M = {
 
 const fa: M = {
   preview: 'پیش‌نمایش طرح',
-  concepts: ['الف · سینمایی', 'ب · زمین بازی', 'ج · سه‌بعدی'],
+  concepts: ['الف · سینمایی', 'ب · زمین بازی', 'ج · سه‌بعدی', 'د · ترکیبی'],
   replay: 'پخش دوباره',
   a: { local: 'روی همین رایانه', added: 'نامه افزوده شد', reading: 'در حال خواندن صفحهٔ ۱', ask: 'از سندهایتان بپرسید', win: `نمایش: ${I('StarkLLM')} یک نامهٔ نمونه را می‌خواند و با ذکر منبع پاسخ می‌دهد` },
   b: {

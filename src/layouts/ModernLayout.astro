@@ -11,7 +11,7 @@ import { modern } from '../i18n/modern';
 import { langList, languages, langTag, dirOf, localePath, prefix, type Lang } from '../i18n/ui';
 
 
-interface Props { lang: Lang; concept: 'a' | 'b' | 'c'; title: string; description?: string; grain?: boolean }
+interface Props { lang: Lang; concept: 'a' | 'b' | 'c' | 'd'; title: string; description?: string; grain?: boolean }
 const { lang, concept, title, description, grain = true } = Astro.props;
 const cm = common[lang];
 const m = modern(lang);
@@ -21,7 +21,7 @@ const rtl = dirOf(lang) === 'rtl';
 const font = rtl ? vazirUrl : geistUrl;
 ---
 <!doctype html>
-<html lang={langTag(lang)} dir={dirOf(lang)} class={`m-${concept}`}>
+<html lang={langTag(lang)} dir={dirOf(lang)} class={concept === 'd' ? 'm-d m-b' : `m-${concept}`}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -84,7 +84,7 @@ const font = rtl ? vazirUrl : geistUrl;
 
     <nav class="m-switch" aria-label={m.preview}>
       <span>{m.preview}</span>
-      {(['a', 'b', 'c'] as const).map((c, i) => <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}>{m.concepts[i]}</a>)}
+      {(['a', 'b', 'c', 'd'] as const).map((c, i) => <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}>{m.concepts[i]}</a>)}
     </nav>
   </body>
 </html>

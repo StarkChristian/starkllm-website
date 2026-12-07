@@ -4,16 +4,18 @@ import ModernLayout from '../../layouts/ModernLayout.astro';
 import ConceptA from './ConceptA.astro';
 import ConceptB from './ConceptB.astro';
 import ConceptC from './ConceptC.astro';
+import ConceptD from './ConceptD.astro';
 import { start } from '../../i18n/site';
 import { modern } from '../../i18n/modern';
 import type { Lang } from '../../i18n/ui';
 
-const { lang, concept } = Astro.props as { lang: Lang; concept: 'a' | 'b' | 'c' };
+const { lang, concept } = Astro.props as { lang: Lang; concept: 'a' | 'b' | 'c' | 'd' };
 const meta = start[lang].meta;
-const name = modern(lang).concepts[{ a: 0, b: 1, c: 2 }[concept]];
+const name = modern(lang).concepts[{ a: 0, b: 1, c: 2, d: 3 }[concept]];
 ---
 <ModernLayout lang={lang} concept={concept} title={`${meta.title} · ${name}`} description={meta.description} grain={concept !== 'c'}>
   {concept === 'a' && <ConceptA lang={lang} />}
   {concept === 'b' && <ConceptB lang={lang} />}
   {concept === 'c' && <ConceptC lang={lang} />}
+  {concept === 'd' && <ConceptD lang={lang} />}
 </ModernLayout>

@@ -4,6 +4,7 @@
 // parallax and glass cards down the page. Static fallback: the logo picture (no WebGL, reduced motion, no JS).
 import '../../styles/modern-c.css';
 import Icon from '../Icon.astro';
+import KnotHero from './KnotHero.astro';
 import { start, common, desk, fill } from '../../i18n/site';
 import { heroLede, modern } from '../../i18n/modern';
 import { localePath, languages, type Lang } from '../../i18n/ui';
@@ -32,31 +33,7 @@ const docIcons = ['doc', 'list', 'shield', 'book'];
 const picks = ['02-inbox', '04-source-page', '05-scam-warning', '07-image-question', '09-web-task', '10-terminal'];
 const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.shot)).map(async (t) => ({ ...t, img: await shot(t.shot, lang, 640) })));
 ---
-<section class="c-hero" aria-labelledby="c-h1" data-hero>
-  <div class="c-sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
-  <div class="m-wrap c-hero-in">
-    <div class="c-copy">
-      {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
-      <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
-      <p class="m-lede">{heroLede(lang)}</p>
-      <div class="c-ctas">
-        <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
-        <a class="m-btn" href="#never">{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
-      </div>
-      <p class="c-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
-    </div>
-    <div class="c-knot" data-knot>
-      <div class="c-halo" aria-hidden="true"></div>
-      <img class="c-fallback" src="/assets/logo-f-dark.svg" width="440" height="440" alt={m.c.logo} fetchpriority="high" />
-      <canvas class="c-gl" aria-hidden="true"></canvas>
-      <div class="c-floats" aria-hidden="true">
-        <span class="c-f f1" style="--z:1.4"><Icon name="doc" size={15} />{F.due.k} · {F.due.v}</span>
-        <span class="c-f f2" style="--z:0.8"><Icon name="lock" size={15} />{m.c.pc}</span>
-        <span class="c-f f3" style="--z:1.1"><Icon name="check" size={15} />{F.amount.k} · {F.amount.v}</span>
-      </div>
-    </div>
-  </div>
-</section>
+<KnotHero lang={lang} next="#never" />
 
 <section class="c-never" id="never" aria-labelledby="c-never-h">
   <div class="c-stage">
@@ -162,43 +139,6 @@ const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.sho
 </section>
 
 <script>
-  const knot = document.querySelector<HTMLElement>('[data-knot]');
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // pointer depth for the floating chips (and the knot, once WebGL runs)
-  const ptr = { x: 0, y: 0 };
-  if (knot && !calm && matchMedia('(pointer: fine)').matches) {
-    addEventListener('pointermove', (e) => {
-      ptr.x = (e.clientX / innerWidth) * 2 - 1;
-      ptr.y = (e.clientY / innerHeight) * 2 - 1;
-      knot.style.setProperty('--px', ptr.x.toFixed(3));
-      knot.style.setProperty('--py', ptr.y.toFixed(3));
-    }, { passive: true });
-  }
-  // WebGL knot: only with motion allowed and a WebGL context; loaded when the page is idle
-  const canvas = knot?.querySelector<HTMLCanvasElement>('canvas');
-  const start = () => {
-    if (!canvas) return;
-    import('../../scripts/modern-c-gl').then(({ runKnot }) => {
-      if (runKnot(canvas, ptr)) knot!.classList.add('gl-on');
-    });
-  };
-  if (canvas && !calm) {
-    const go = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 1200 }) : setTimeout(start, 300));
-    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
-  }
-  // glass cards lean towards the pointer
-  const cards = document.querySelector<HTMLElement>('[data-tilt]');
-  if (cards && !calm && matchMedia('(pointer: fine)').matches) {
-    cards.addEventListener('pointermove', (e) => {
-      const t = (e.target as HTMLElement).closest<HTMLElement>('.c-card');
-      if (!t) return;
-      const r = t.getBoundingClientRect();
-      t.style.setProperty('--rx', `${(((e.clientY - r.top) / r.height) - 0.5) * -8}deg`);
-      t.style.setProperty('--ry', `${(((e.clientX - r.left) / r.width) - 0.5) * 10}deg`);
-    });
-    cards.addEventListener('pointerout', (e) => {
-      const t = (e.target as HTMLElement).closest<HTMLElement>('.c-card');
-      if (t && !t.contains(e.relatedTarget as Node)) { t.style.removeProperty('--rx'); t.style.removeProperty('--ry'); }
-    });
-  }
+  import { initC } from '../../scripts/modern-c';
+  initC();
 </script>
