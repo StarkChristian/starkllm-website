@@ -85,7 +85,7 @@ export default {
         { k: 'Un grand modèle vocal', v: 'Whisper large-v3-turbo écrit le texte, en arrière-plan, avec la progression.' },
         { k: 'Formats', v: 'MP3, M4A, WAV, OGG, FLAC, la piste son des vidéos MP4, MOV et MKV, et d’autres encore, jusqu’à 500 Mo.' },
       ],
-      limits: 'Le modèle vocal est téléchargé une seule fois, au premier enregistrement (environ 1,6 Go). Entièrement hors ligne, c’est le modèle de dictée, plus petit, qui est utilisé s’il se trouve sur le PC.',
+      limits: 'Le modèle vocal est téléchargé une seule fois, au premier enregistrement (environ 1,6 Go). Au niveau « Hors ligne », c’est le modèle de dictée, plus petit, qui est utilisé s’il se trouve sur le PC.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Recherche web',
@@ -95,7 +95,7 @@ export default {
         { k: 'Un moteur à la fois', v: 'Votre question part vers DuckDuckGo. Seulement s’il ne répond pas, StarkLLM interroge Startpage, puis Mojeek, et en dernier recours la recherche publique de Wikipedia.' },
         { k: 'Uniquement les chiffres des résultats', v: 'Les réponses tirées du web n’utilisent que les chiffres présents dans les résultats, et la conversation indique quand une question quitte votre PC.' },
       ],
-      limits: 'Le moteur de recherche reçoit votre question. La recherche web n’est jamais utilisée pour les questions posées depuis le téléphone, et elle est désactivée tant que StarkLLM est entièrement hors ligne.',
+      limits: 'Le moteur de recherche reçoit votre question. La recherche web n’est jamais utilisée pour les questions posées depuis le téléphone, et elle est désactivée au niveau « Hors ligne ».',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Tâches web', shot: '09-web-task', video: 'v2-web-task',

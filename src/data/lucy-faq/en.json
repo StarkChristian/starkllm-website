@@ -284,7 +284,7 @@
     "Verify the installer hash"
    ],
    "page": "/download",
-   "match": "To verify file integrity before you run it"
+   "match": "To make sure the file is complete and unchanged before you run it"
   },
   {
    "id": "requirements",
@@ -477,7 +477,7 @@
     "Can I change the colours of the app?"
    ],
    "page": "/tech-themes",
-   "match": "StarkLLM has thirteen themes"
+   "match": "Default dark theme: Doodle Night"
   },
   {
    "id": "tools",

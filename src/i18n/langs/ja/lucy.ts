@@ -76,7 +76,7 @@ export default {
       { sel: '#documents-h', text: 'ファイルから答えまで、一歩ずつ。' },
       { sel: '#inbox-h', text: '手紙の受信トレイ：差出人ごとに1つの案件。' },
       { sel: '#inbox .points', text: '手紙の期限が、スタートページに表示されます。' },
-      { sel: '#themes-h', text: 'アプリには13のテーマがあります。' },
+      { sel: '#themes-h', text: 'アプリには23のテーマがあります。' },
       { sel: '#cta-h', text: '試してみますか？ダウンロードはページの最後にあります。' },
     ],
     tech: [

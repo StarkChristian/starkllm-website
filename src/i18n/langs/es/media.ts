@@ -12,7 +12,7 @@ export default {
     '10-terminal': 'Terminal en una carpeta de proyecto: un cambio en un archivo se muestra antes de hacerlo, con botones para permitirlo o no',
     '11-compare-models': 'Comparar modelos: la misma pregunta respondida por dos modelos locales, uno al lado del otro',
     '12-settings-phone': 'Ajustes, Teléfono: un teléfono Android vinculado con el interruptor «También fuera de casa (a través del relé)»',
-    '13-privacy-network': 'Ajustes, Privacidad y red: la lista de todas las conexiones con hora, servidor y finalidad, y el interruptor «Totalmente sin conexión»',
+    '13-privacy-network': 'Ajustes, Privacidad y red: la lista de todas las conexiones con hora, servidor y finalidad, y el interruptor de privacidad',
     '14-themes': 'Ajustes, Apariencia: la galería de temas, uno claro y uno oscuro',
     '15-settings-models': 'Ajustes, Modelo y generación: el modelo de chat local, si cabe en este PC, y los ajustes de generación',
     'phone-01-chat': 'La app StarkLLM para Android: una respuesta del PC con sus fuentes (interfaz en alemán)',
@@ -22,6 +22,6 @@ export default {
     'v2-web-task': { title: 'Una tarea web', caption: 'StarkLLM abre un sitio en su propia ventana de navegador, lo recorre con clics y responde con el enlace.' },
     'v3-terminal': { title: 'Terminal: ayuda con código', caption: 'Un cambio se muestra primero, se ejecuta tras un sí, y «Deshacer los cambios de archivos» lo revierte.' },
     'v4-inbox': { title: 'La bandeja de entrada', caption: 'Las cartas se convierten en expedientes por remitente, con plazos, importes y la página de la que procede cada dato.' },
-    'v5-privacy': { title: 'Privacidad y red', caption: 'Cada conexión aparece en la lista, y un solo interruptor deja StarkLLM totalmente sin conexión.' },
+    'v5-privacy': { title: 'Privacidad y red', caption: 'Cada conexión aparece en la lista, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas.' },
   },
 };

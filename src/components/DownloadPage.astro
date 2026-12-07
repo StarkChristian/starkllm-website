@@ -43,7 +43,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
     <h1>{c.hero.h1}</h1>
     <p class="lede">{start[lang].hero.lede}</p>
     <p class="lede lede-2">{c.hero.lede}</p>
-    <p class="small muted">{`${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`}</p>
+    <p class="small muted">{PENDING ? fill(lt.download.news, { v: vShown }) : `${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`}</p>
   </header>
 </div>
 

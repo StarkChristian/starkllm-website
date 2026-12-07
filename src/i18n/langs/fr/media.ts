@@ -13,7 +13,7 @@ export default {
     '10-terminal': 'Terminal dans un dossier de projet : une modification de fichier affichée avant d’être faite, avec des boutons pour l’autoriser ou non',
     '11-compare-models': 'Comparer des modèles : la même question, avec les réponses de deux modèles locaux côte à côte',
     '12-settings-phone': 'Paramètres, Téléphone : un téléphone Android associé, avec l’interrupteur « Aussi hors de chez vous (via le relais) »',
-    '13-privacy-network': 'Paramètres, Confidentialité et réseau : la liste de toutes les connexions avec l’heure, l’hôte et le but, et l’interrupteur « Entièrement hors ligne »',
+    '13-privacy-network': 'Paramètres, Confidentialité et réseau : la liste de toutes les connexions avec l’heure, l’hôte et le but, et l’interrupteur de confidentialité',
     '14-themes': 'Paramètres, Apparence : la galerie des thèmes, un thème clair et un thème sombre',
     '15-settings-models': 'Paramètres, Modèle et génération : le modèle de conversation local, s’il convient à ce PC, et les réglages de génération',
     'phone-01-chat': 'L’application StarkLLM pour Android : une réponse du PC avec ses sources (interface en allemand)',
@@ -23,6 +23,6 @@ export default {
     'v2-web-task': { title: 'Une tâche web', caption: 'StarkLLM ouvre un site dans sa propre fenêtre de navigateur, le parcourt et répond avec le lien.' },
     'v3-terminal': { title: 'Terminal : de l’aide pour le code', caption: 'Une modification est d’abord affichée, s’exécute après un oui, et « Annuler les modifications des fichiers » la défait.' },
     'v4-inbox': { title: 'La boîte de réception', caption: 'Les courriers deviennent des dossiers par expéditeur, avec les échéances, les montants et la page d’où vient chacun.' },
-    'v5-privacy': { title: 'Confidentialité et réseau', caption: 'Chaque connexion est listée, et un seul interrupteur met StarkLLM entièrement hors ligne.' },
+    'v5-privacy': { title: 'Confidentialité et réseau', caption: 'Chaque connexion est listée, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes.' },
   },
 };

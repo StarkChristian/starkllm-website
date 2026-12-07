@@ -3,7 +3,7 @@ const L = (s: string) => `⁦${s}⁩`;
 export default {
   nav: {
     features: 'امکانات',
-    phone: 'تلفن',
+    phone: 'گوشی',
     privacy: 'حریم خصوصی',
     manual: 'راهنمای کاربر',
     help: 'رفع اشکال',
@@ -48,7 +48,7 @@ export default {
     speed: 'سرعت پخش',
     timeOf: '{t} از {d}',
     demo: 'داده‌های نمایشی با نام‌ها و اعداد ساختگی.',
-    zoom: 'نمایش کامل اسکرین‌شات',
+    zoom: 'نمایش اسکرین‌شات در اندازهٔ کامل',
     close: 'بستن',
   },
   cta: {

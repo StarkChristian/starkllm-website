@@ -1,6 +1,8 @@
 // Feature pages (/tech-*), EN and DE. One template renders them all (src/components/TechPage.astro).
 // Keep every claim true for the current release; German needs a native review before larger changes.
 import { byLang, type Lang } from './ui';
+import { hasThemes } from '../data/themesGate';
+import { themesText, themeFill, themeOverview } from './themes';
 
 export type Shot = 'chat' | 'kb' | 'settings' | 'appearance';
 export type Section = { h: string; p?: string; list?: string[] };
@@ -84,7 +86,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       title: 'Supported files and images | StarkLLM', eyebrow: 'Files',
       h1: 'Files, scans and images', lede: 'Documents, scans, images and recordings.',
       sections: s(en,
-        'StarkLLM reads documents: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF), up to 100 MB each. Recordings (MP3, M4A, WAV, OGG, FLAC, the sound of MP4, MOV and MKV videos and more, up to 500 MB) are written down on your PC with times. You add them with the paperclip or by dropping them on the window.',
+        'StarkLLM reads documents: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF), up to 100 MB each. Recordings (MP3, M4A, WAV, OGG, FLAC, the audio track of MP4, MOV and MKV videos and more, up to 500 MB) are written down on your PC with times. You add them with the paperclip or by dropping them on the window.',
         'Real documents are often scans or photos, not text you can select. A plain text extractor finds nothing in them.',
         { p: 'Each type has its own reader:', list: [
           'PDF pages with text are read directly; scanned pages go through local OCR (Tesseract), and if that finds too little, through a local image model.',
@@ -122,7 +124,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
           'Update check (asked once on the first start): asks GitHub for the newest version number, nothing else.',
         ] },
         { h: 'One-time downloads', p: 'The AI models (from Ollama), the image model (at the first image), the speech model Whisper base (at the first voice input, about 140 MB) and Whisper large-v3-turbo (at the first recording, about 1.6 GB) are downloaded once. No documents, questions or usage data are sent with them. The re-ranker of the search is part of the app and works offline.' },
-        { h: 'Not in the network list', p: 'Commands you allow in Terminal (for example npm install or git push) and MCP tool servers you add in Settings › Local Tools run as your own programs. They can use the internet themselves, and their connections are not in Settings › Privacy & network. While StarkLLM is fully offline, Terminal commands that use the internet are refused and tool servers do not start.' },
+        { h: 'Not in the network list', p: 'Commands you allow in Terminal (for example npm install or git push) and MCP tool servers you add in Settings › Local Tools run as your own programs. They can use the internet themselves, and their connections are not in Settings › Privacy & network. At the Offline level, Terminal commands that use the internet are refused and tool servers do not start.' },
         { h: en.example, p: 'After the first start you can switch off Wi-Fi. Adding documents, searching and answering keep working.' },
       ],
     },
@@ -148,7 +150,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Speaking is faster than typing for long questions, and listening helps when your hands or eyes are busy.',
         'StarkLLM uses Whisper for speech recognition and Piper voices for English and German, both running locally. Audio is not sent to any service. Recordings you add to a workspace (meetings, lectures, voice memos) are written down on this PC with times by Whisper large-v3-turbo; then you ask about them like about any document.',
         'While reading a paper document you click the microphone, ask your question and listen to the answer.',
-        'The speech recognition model (Whisper base, about 140 MB) is downloaded on the first voice input, and Whisper large-v3-turbo (about 1.6 GB) on the first recording. Fully offline, recordings use the smaller model if it is on the PC.'),
+        'The speech recognition model (Whisper base, about 140 MB) is downloaded on the first voice input, and Whisper large-v3-turbo (about 1.6 GB) on the first recording. At the Offline level, recordings use the smaller model if it is on the PC.'),
     },
     'tech-themes': {
       title: 'Themes | StarkLLM', eyebrow: 'Appearance',
@@ -215,7 +217,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       title: 'Unterstützte Dateien und Bilder | StarkLLM', eyebrow: 'Dateien',
       h1: 'Dateien, Scans und Bilder', lede: 'Dokumente, Scans, Bilder und Aufnahmen.',
       sections: s(de,
-        'StarkLLM liest Dokumente: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, Logs und Bilder (PNG, JPG, WEBP, TIFF), je bis 100 MB. Aufnahmen (MP3, M4A, WAV, OGG, FLAC, der Ton von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB) werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Sie fügen sie mit der Büroklammer hinzu oder ziehen sie auf das Fenster.',
+        'StarkLLM liest Dokumente: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, Logs und Bilder (PNG, JPG, WEBP, TIFF), je bis 100 MB. Aufnahmen (MP3, M4A, WAV, OGG, FLAC, die Tonspur von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB) werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Sie fügen sie mit der Büroklammer hinzu oder ziehen sie auf das Fenster.',
         'Echte Dokumente sind oft Scans oder Fotos, kein markierbarer Text. Eine reine Textextraktion findet darin nichts.',
         { p: 'Jeder Typ hat seinen eigenen Leser:', list: [
           'PDF-Seiten mit Text werden direkt gelesen; gescannte Seiten gehen durch lokale Texterkennung (Tesseract) und, wenn diese zu wenig findet, durch ein lokales Bildmodell.',
@@ -253,7 +255,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
           'Update-Prüfung (einmal beim ersten Start gefragt): fragt GitHub nach der neuesten Versionsnummer, sonst nichts.',
         ] },
         { h: 'Einmalige Downloads', p: 'Die KI-Modelle (von Ollama), das Bildmodell (beim ersten Bild), das Spracherkennungsmodell Whisper base (bei der ersten Spracheingabe, etwa 140 MB) und Whisper large-v3-turbo (bei der ersten Aufnahme, etwa 1,6 GB) werden einmal heruntergeladen. Dabei werden keine Dokumente, Fragen oder Nutzungsdaten gesendet. Der Re-Ranker der Suche ist Teil der App und funktioniert offline.' },
-        { h: 'Nicht in der Netzwerkliste', p: 'Befehle, die Sie im Terminal erlauben (zum Beispiel npm install oder git push), und MCP-Werkzeug-Server, die Sie unter Einstellungen › Lokale Werkzeuge hinzufügen, laufen als Ihre eigenen Programme. Sie können selbst ins Internet gehen, und ihre Verbindungen stehen nicht in Einstellungen › Datenschutz & Netzwerk. Solange StarkLLM vollständig offline ist, werden Terminal-Befehle abgelehnt, die das Internet nutzen, und Werkzeug-Server starten nicht.' },
+        { h: 'Nicht in der Netzwerkliste', p: 'Befehle, die Sie im Terminal erlauben (zum Beispiel npm install oder git push), und MCP-Werkzeug-Server, die Sie unter Einstellungen › Lokale Werkzeuge hinzufügen, laufen als Ihre eigenen Programme. Sie können selbst ins Internet gehen, und ihre Verbindungen stehen nicht in Einstellungen › Datenschutz & Netzwerk. In der Stufe „Offline“ werden Terminal-Befehle abgelehnt, die das Internet nutzen, und Werkzeug-Server starten nicht.' },
         { h: de.example, p: 'Nach dem ersten Start können Sie das WLAN ausschalten. Dokumente hinzufügen, suchen und antworten funktioniert weiter.' },
       ],
     },
@@ -279,7 +281,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Bei langen Fragen ist Sprechen schneller als Tippen, und Zuhören hilft, wenn Hände oder Augen beschäftigt sind.',
         'StarkLLM nutzt Whisper für die Spracherkennung und Piper-Stimmen für Englisch und Deutsch, beide lokal. Audio wird an keinen Dienst gesendet. Aufnahmen, die Sie einem Arbeitsbereich hinzufügen (Besprechungen, Vorlesungen, Sprachmemos), schreibt Whisper large-v3-turbo auf diesem PC mit Zeitangaben auf; danach fragen Sie dazu wie zu jedem anderen Dokument.',
         'Während Sie ein Papierdokument lesen, klicken Sie auf das Mikrofon, stellen Ihre Frage und hören die Antwort.',
-        'Das Spracherkennungsmodell (Whisper base, etwa 140 MB) wird bei der ersten Spracheingabe heruntergeladen, Whisper large-v3-turbo (etwa 1,6 GB) bei der ersten Aufnahme. Vollständig offline nutzen Aufnahmen das kleinere Modell, wenn es auf dem PC ist.'),
+        'Das Spracherkennungsmodell (Whisper base, etwa 140 MB) wird bei der ersten Spracheingabe heruntergeladen, Whisper large-v3-turbo (etwa 1,6 GB) bei der ersten Aufnahme. In der Stufe „Offline“ nutzen Aufnahmen das kleinere Modell, wenn es auf dem PC ist.'),
     },
     'tech-themes': {
       title: 'Farbthemen | StarkLLM', eyebrow: 'Darstellung',
@@ -297,4 +299,14 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
 // Other languages: src/i18n/langs/<lang>/tech.ts, default export { labels, pages } (same shape as techLabelsBase.en and techBase.en).
 const techMore = byLang(import.meta.glob('./langs/*/tech.ts', { eager: true, import: 'default' }), { labels: techLabelsBase.en, pages: techBase.en }, 'tech') as Record<string, { labels: L; pages: Record<TechSlug, Tech> }>;
 export const techLabels = { ...techLabelsBase, ...Object.fromEntries(Object.entries(techMore).map(([l, v]) => [l, v.labels])) } as Record<Lang, L>;
-export const tech: Record<Lang, Record<TechSlug, Tech>> = { ...techBase, ...Object.fromEntries(Object.entries(techMore).map(([l, v]) => [l, v.pages])) } as Record<Lang, Record<TechSlug, Tech>>;
+const techAll = { ...techBase, ...Object.fromEntries(Object.entries(techMore).map(([l, v]) => [l, v.pages])) } as Record<Lang, Record<TechSlug, Tech>>;
+// From 2.8 the themes page speaks of the 2.8 set (src/i18n/themes.ts: 23 themes, Doodle Night and Paper by default, no
+// Liquid Glass): lede and "what" come from the themes texts; the stored texts above describe 2.7.
+if (hasThemes) {
+  for (const [lang, pages] of Object.entries(techAll) as [Lang, Record<TechSlug, Tech>][]) {
+    const t = themesText[lang], lab = techLabels[lang], old = pages['tech-themes'];
+    pages['tech-themes'] = { ...old, lede: themeFill(t.strip.text, lang), sections: old.sections.map((x, i) =>
+      i === 0 ? { h: lab.what, p: themeOverview(lang) } : x) };
+  }
+}
+export const tech = techAll;

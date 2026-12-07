@@ -26,12 +26,12 @@ export default {
     items: [
       { tag: 'Posteingang', title: 'Briefe, gelesen und abgelegt', text: 'Rechnungen, Mahnungen, Bescheide und Verträge in zehn Sprachen: Absender, Beträge, Konten und Fristen, jeweils wörtlich auf einer Seite gefunden. Ein Vorgang je Absender, die nächste Frist zuerst.', shot: '02-inbox', size: 'w4' },
       { tag: 'Quellen', title: 'Quellen, die Sie öffnen können', text: 'Ein Klick auf eine Quelle unter der Antwort öffnet das Dokument an dieser Seite, mit markierter Textstelle.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Sicherheit', title: 'Warnung vor falschen Briefen', text: 'Ein rotes Feld, wenn ein Brief Zahlung per Gutschein, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Sicherheit', title: 'Warnung vor gefälschten Briefen', text: 'Ein rotes Feld, wenn ein Brief Zahlung per Gutschein, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Bücher', title: 'Ganze Bücher', text: 'Große Dokumente bekommen im Hintergrund Kapitelzusammenfassungen, damit auch „Wie endet es?“ eine Antwort bekommt, mit Seiten.', shot: '06-book-summary', size: 'w2' },
-      { tag: 'Bilder', title: 'Fotos, Scans und Screenshots', text: 'Text in Fotos und Scans wird auf Ihrem PC gelesen. Fügen Sie einen Screenshot ein, und ein Bildmodell auf Ihrem PC antwortet.', shot: '07-image-question', size: 'w2' },
+      { tag: 'Bilder', title: 'Fotos, Scans und Screenshots', text: 'Text in Fotos und Scans wird auf Ihrem PC gelesen. Fügen Sie einen Screenshot ein, und ein KI-Modell auf Ihrem PC, das Bilder versteht, antwortet.', shot: '07-image-question', size: 'w2' },
       { tag: 'Aufnahmen', title: 'Besprechungen als Dokument', text: 'Aufnahmen werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Danach stellen Sie Fragen dazu wie zu jedem Dokument.', shot: '08-recording', size: 'w3' },
-      { tag: 'Web-Aufgaben', title: 'Web-Aufgaben, bei denen Sie zusehen', text: 'StarkLLM arbeitet auf Websites in einem eigenen Browserfenster. Sie sehen jeden Schritt, und es ist so gebaut, dass es Anmeldungen und Zahlungen Ihnen überlässt.', shot: '09-web-task', size: 'w3' },
-      { tag: 'Terminal', title: 'Hilfe beim Code', text: 'In einem Projektordner Ihrer Wahl: jede Änderung zuerst gezeigt, jeder Befehl erst nach Ihrem Ja, und Rückgängig.', shot: '10-terminal', size: 'w3' },
+      { tag: 'Web-Aufgaben', title: 'Web-Aufgaben, bei denen Sie zusehen können', text: 'StarkLLM arbeitet auf Websites in einem eigenen Browserfenster. Sie sehen jeden Schritt, und es ist so gebaut, dass es Anmeldungen und Zahlungen Ihnen überlässt.', shot: '09-web-task', size: 'w3' },
+      { tag: 'Terminal', title: 'Hilfe beim Code', text: 'In einem Projektordner Ihrer Wahl: Jede Änderung wird zuerst gezeigt, jeder Befehl läuft erst nach Ihrem Ja, und Dateiänderungen lassen sich rückgängig machen.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelle', title: 'Zwei Modelle nebeneinander', text: 'Stellen Sie einem zweiten lokalen Modell dieselbe Frage und behalten Sie die bessere Antwort.', shot: '11-compare-models', size: 'w3' },
     ],
     more: 'Alle Funktionen und ihre Grenzen',
@@ -44,7 +44,7 @@ export default {
     h2: 'Ihre Daten bleiben hier.',
     lede: 'Alles unter „Auf Ihrem PC“ geschieht auf Ihrem PC. Was in der anderen Liste steht, geht nur online, wenn Sie es einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
     pcTitle: 'Auf Ihrem PC',
-    pcSub: 'immer, auch vollständig offline',
+    pcSub: 'auch in der Stufe „Offline“',
     pc: ['Dokumente, Scans und Fotos', 'Chats und der Suchindex', 'KI-Modelle (Ollama)', 'Posteingang, Fristen, Beträge', 'Aufnahmen und ihr Text'],
     netTitle: 'Online nur, wenn Sie es einschalten',
     netSub: 'aus, bis Sie es einschalten oder starten',
@@ -55,7 +55,7 @@ export default {
       { k: 'Handy-Relay', v: 'Ende-zu-Ende verschlüsselt, je Handy' },
       { k: 'Cloud-Modelle', v: 'nur ein Anbieter Ihrer Wahl' },
     ],
-    offline: '„Vollständig offline“: Ein Schalter lehnt alle ab.',
+    offline: 'Die Stufe „Offline“ des Privatsphäre-Schalters lehnt alle ab.',
     more: 'So funktioniert der Datenschutz in StarkLLM',
   },
   phone: {
@@ -69,15 +69,15 @@ export default {
   audience: {
     h2: 'Gemacht für Menschen mit Papierkram.',
     items: [
-      { title: 'Haushalte', text: 'Rechnungen, Mahnungen und Steuerbriefe der Familie an einem Ort, mit der nächsten Frist auf der Startseite.' },
+      { title: 'Haushalte', text: 'Rechnungen, Mahnungen und Steuerbescheide der Familie an einem Ort, mit der nächsten Frist auf der Startseite.' },
       { title: 'Selbstständige', text: 'Verträge, Rechnungen und Bescheide: Beträge und Termine mit der Seite, aus der sie stammen, ohne Upload.' },
       { title: 'Studium und Forschung', text: 'Ganze Bücher, Fachartikel und Vorlesungsaufnahmen, mit Antworten, die die Seite nennen.' },
-      { title: 'Kleine Büros', text: 'Mehrere Konten auf einem PC, Schutz im Ruhezustand und verschlüsselte Sicherungen. Nichts braucht eine Cloud.' },
+      { title: 'Kleine Büros', text: 'Mehrere Benutzerkonten auf einem PC, Verschlüsselung der gespeicherten Daten und verschlüsselte Sicherungen. Nichts braucht eine Cloud.' },
     ],
   },
   download: {
     h2: 'Kostenlos. Quelloffen. Ihres.',
-    lede: 'Ein Installer mit allem, was er braucht. StarkLLM kann Ollama für Sie installieren und lädt die KI-Modelle einmal herunter (etwa 5 GB).',
+    lede: 'Ein Installer für die App. Danach kann StarkLLM Ollama für Sie installieren und lädt die KI-Modelle einmal herunter (etwa 5 GB).',
     btn: 'StarkLLM {v} herunterladen',
     all: 'Prüfsummen und Installation',
     size: 'Installer',
@@ -88,7 +88,7 @@ export default {
   faq: {
     h2: 'Fragen und Antworten.',
     items: [
-      ['Ist StarkLLM kostenlos?', 'Ja. StarkLLM ist kostenlos und quelloffen unter der Apache-2.0-Lizenz, für private, wissenschaftliche und gewerbliche Nutzung. Es gibt kein Konto, kein Abo und keine Bezahlstufe.'],
+      ['Ist StarkLLM kostenlos?', 'Ja. StarkLLM ist kostenlos und quelloffen unter der Apache-2.0-Lizenz, für private, wissenschaftliche und gewerbliche Nutzung. Sie brauchen kein Online-Konto (StarkLLM nutzt lokale Konten auf Ihrem PC), kein Abo und keine Bezahlstufe.'],
       ['Verlässt etwas meinen PC?', 'Nicht, solange Sie es nicht einschalten. Websuche, Web-Aufgaben, Cloud-Modelle, Importe aus dem Web, Marktpreise, das Handy-Relay und die Update-Prüfung sind aus, bis Sie sie einschalten oder starten. Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf, und die Stufe „Offline“ des Privatsphäre-Schalters lehnt alle ab.'],
       ['Was braucht mein PC?', 'Windows 10 oder 11 (64 Bit), 16 GB RAM (mindestens 8 GB), 15 GB freien Speicher und Ollama, das StarkLLM für Sie installieren kann. Eine NVIDIA-Grafikkarte mit 8 GB Grafikspeicher macht Antworten deutlich schneller; integrierte Grafik von AMD Radeon und Intel Arc oder Iris wird ebenfalls genutzt.'],
       ['Brauche ich Docker?', 'Nein. Seit Version 2.2 bringt StarkLLM seine eigene Engine im Installer mit. Docker Desktop ist eine Option für Fortgeschrittene, mehr nicht.'],

@@ -5,7 +5,7 @@
 export default {
   meta: {
     title: 'Privacy: what stays on your PC | StarkLLM',
-    description: 'What never leaves your PC, every connection StarkLLM can make and when, protection at rest, signed builds, a software bill of materials, and how to check it all yourself.',
+    description: 'What never leaves your PC, every connection StarkLLM can make and when, encryption on your PC, signed program files, a software bill of materials, and how to check it all yourself.',
   },
   hero: {
     eyebrow: 'Privacy',
@@ -14,7 +14,7 @@ export default {
   },
   stays: {
     h2: 'What never leaves your PC',
-    lede: 'These stay on your own disk and your own processor or graphics card, whatever you switch on.',
+    lede: 'These stay on your own disk and your own processor or graphics card, unless you choose a cloud model or connect another program yourself.',
     items: [
       { icon: 'doc', title: 'Your documents', text: 'Letters, contracts, books, scans, photos and recordings, and the text read from them.' },
       { icon: 'chat', title: 'Your chats', text: 'Questions, answers and their sources, unless you choose a cloud model yourself.' },
@@ -31,25 +31,25 @@ export default {
   },
   online: {
     h2: 'What goes online, and when',
-    lede: 'Every connection StarkLLM can make, as in Settings › Privacy & network. Each one is off until you turn it on or start it, or happens once for a download you asked for.',
+    lede: 'Every connection StarkLLM can make, as in Settings › Privacy & network. Each one is off until you turn it on or start it; the only exception is a missing part the app needs (AI models, the engine), which is downloaded when needed.',
     cols: ['Connection', 'Goes to', 'When', 'In a new install'],
     rows: [
       { what: 'Update check', host: 'api.github.com', when: 'At the start, if you agreed at the first start', def: 'Off until you agree' },
       { what: 'Update download', host: 'github.com', when: 'Only after "Download and install"', def: 'Off' },
       { what: 'AI models', host: 'registry.ollama.ai (through Ollama)', when: 'First start, for models that are missing', def: 'When needed' },
-      { what: 'Engine download', host: 'ghcr.io or github.com; if that fails: Docker Hub, pypi.org, deb.debian.org (the engine is built on your PC)', when: 'At a start, only if the engine of this version is not on your PC yet', def: 'When needed' },
-      { what: 'Search reranker model', host: 'huggingface.co', when: 'Only after you download it in Settings › Document search', def: 'Off' },
+      { what: 'Engine download', host: 'github.com; for the Docker engine (advanced): ghcr.io, and if that fails Docker Hub, pypi.org, deb.debian.org', when: 'Only if the engine of this version is not on your PC: the installer contains it, so normally never', def: 'When needed' },
+      { what: 'Extra search model (better order of results in many languages)', host: 'huggingface.co', when: 'Only after you download it in Settings › Document search', def: 'Off' },
       { what: 'Ollama installer', host: 'ollama.com', when: 'Only after "Install Ollama for me"', def: 'Off' },
       { what: 'Web search', host: 'DuckDuckGo; if it does not answer: Startpage, Mojeek, Wikipedia', when: 'Per question, with the Web Search button on', def: 'Off' },
       { what: 'Web tasks', host: 'The sites of the task you typed', when: 'Only for a web task you start', def: 'Off' },
       { what: 'Imports from the web', host: 'The address you enter, YouTube, GitHub', when: 'Only after "+ Web URL", "+ YouTube Video" or "+ GitHub Repo"', def: 'Off' },
       { what: 'Cloud model providers', host: 'The provider you enter (for example OpenAI, DeepSeek, OpenRouter, Groq)', when: 'Every chat while such a provider is selected; the chat shows a badge', def: 'Off' },
-      { what: 'Ollama cloud models', host: 'ollama.com (through Ollama)', when: 'Only if you pick a model whose name ends in "cloud"', def: 'Off' },
+      { what: 'Ollama cloud models', host: 'ollama.com (through Ollama)', when: 'Only if you pick a model whose name ends in "cloud" (for example ":cloud" or "-cloud")', def: 'Off' },
       { what: 'Market prices', host: 'Yahoo Finance, CoinGecko', when: 'Only after you switch the widget on', def: 'Off' },
-      { what: 'Letters from e-mail', host: 'The IMAP server of the mail account you add, always with TLS', when: 'Every 15 minutes by default while StarkLLM runs, and on "Check now", once you added an account in Settings › Letters from e-mail', def: 'Off' },
+      { what: 'Letters from e-mail', host: 'The server of your mail provider (IMAP), always encrypted (TLS)', when: 'Every 15 minutes by default while StarkLLM runs, and on "Check now", once you added an account in Settings › Letters from e-mail', def: 'Off' },
       { what: 'Installing a connection', host: 'registry.npmjs.org, pypi.org, files.pythonhosted.org, github.com', when: 'Only after you press Install in Settings › Connections', def: 'Off' },
       { what: 'Home Assistant', host: 'The Home Assistant address on your home network that you entered', when: 'Only after you added the connection in Settings › Connections', def: 'Off' },
-      { what: 'Speech models', host: 'huggingface.co', when: 'First use of voice input or of a recording', def: 'Off until used' },
+      { what: 'Speech-recognition models', host: 'huggingface.co', when: 'First use of voice input or of a recording', def: 'Off until used' },
       { what: 'Text-recognition languages', host: 'github.com', when: 'Only after "Download" in Settings', def: 'Off' },
       { what: 'Phone at home', host: 'Incoming, from a paired phone on your home network', when: 'After you turned the phone link on and paired a phone', def: 'Off' },
       { what: 'Phone away from home', host: 'relay.starkllm.com (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home', def: 'Off' },
@@ -63,23 +63,23 @@ export default {
     text: 'Since 2.8.0, a switch in the top bar of every page of the app has three levels. Connected: the internet features you turned on are allowed, and every connection is listed in Settings › Privacy & network. Offline (the "Fully offline" mode of earlier versions): nothing goes to the internet; no web search, web tasks, updates, downloads, online AI providers, tool servers or phone link. Confidential: like Offline, and StarkLLM also runs no tasks in a project folder and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. On every level your documents, the inbox and the local models keep working. The first start asks once whether to stay connected or go offline.',
   },
   atRest: {
-    h2: 'Protection at rest',
+    h2: 'Encryption on your PC',
     lede: 'Optional, in Settings › Protection: for a lost laptop, another user on the same PC, or a backup in a cloud folder.',
     items: [
       { k: 'Encrypted on disk', v: 'Documents, chats, names and titles are encrypted on disk, and the search index can be locked too. The key is bound to your Windows account.' },
       { k: 'Start-up passphrase', v: 'An optional passphrase with a recovery key. The passphrase is never stored.' },
-      { k: 'Encrypted backup', v: 'One backup file you can keep anywhere, also in a cloud folder; without the passphrase it is noise. An automatic weekly backup keeps several copies.' },
+      { k: 'Encrypted backup', v: 'One backup file you can keep anywhere, also in a cloud folder; without the passphrase nobody can read it. An automatic weekly backup keeps several copies.' },
     ],
-    limits: 'It does not protect against malware that runs as you while StarkLLM is open. BitLocker is still recommended: it also covers the programs and the models.',
+    limits: 'It does not protect against malware that runs as you while StarkLLM is open. Windows drive encryption (BitLocker) is still recommended: it also covers the programs and the models.',
   },
   signed: {
-    h2: 'Signed builds',
+    h2: 'Signed program files',
     text: 'Since 2.1.2 the installer, StarkLLM.exe, the uninstaller and the program files of the engine are signed with a Certum certificate issued to "Open Source Developer Christian Stark". The built-in updater installs only updates signed with this name.',
     link: 'Code signing policy',
   },
   sbom: {
     h2: 'A bill of materials for every release',
-    text: 'Every release on GitHub comes with a software bill of materials (SBOM, CycloneDX) for the app and for the engine: the list of every library inside, with its version.',
+    text: 'Every release on GitHub comes with a software bill of materials (SBOM) for the app and for the engine: the list of every library inside, with its version.',
     link: 'Releases on GitHub',
   },
   check: {

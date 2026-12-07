@@ -14,7 +14,7 @@ export default {
     '10-terminal': '项目文件夹中的终端：文件修改在执行之前先显示出来，并有允许或拒绝的按钮',
     '11-compare-models': '比较模型：两个本地模型并排回答同一个问题',
     '12-settings-phone': '“Settings › Phone”（设置 › 手机）：一部已配对的Android手机，以及“Also away from home (through the relay)”（在外也可使用（通过中继））开关（英文界面）',
-    '13-privacy-network': '设置 › 隐私与网络：列出每个连接的时间、主机和用途，以及“完全离线”开关',
+    '13-privacy-network': '设置 › 隐私与网络：列出每个连接的时间、主机和用途，以及隐私开关',
     '14-themes': '“Settings › Appearance”（设置 › 外观）：主题库，一个浅色主题和一个深色主题（英文界面）',
     '15-settings-models': '设置 › 模型与生成：本地聊天模型、它是否适合这台电脑，以及生成设置',
     'phone-01-chat': 'StarkLLM Android应用：来自电脑的回答，附有来源标签（德文界面）',
@@ -24,6 +24,6 @@ export default {
     'v2-web-task': { title: '网页任务', caption: 'StarkLLM在自己的浏览器窗口中打开一个网站，逐步点击，然后附上链接作答。' },
     'v3-terminal': { title: '终端：编程帮助', caption: '修改先显示出来，您同意后才执行，“Undo the file changes”（撤销文件修改）可以将其还原。' },
     'v4-inbox': { title: '收件箱', caption: '信件按寄件人归为事项，附有截止日期、金额以及每项信息所在的页面。' },
-    'v5-privacy': { title: '隐私和网络', caption: '每个连接都会列出，一个开关即可让StarkLLM完全离线。' },
+    'v5-privacy': { title: '隐私和网络', caption: '每个连接都会列出，隐私开关的“离线”级别会拒绝所有连接。' },
   },
 };

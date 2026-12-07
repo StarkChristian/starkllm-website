@@ -77,7 +77,7 @@ export default {
       { sel: '#documents-h', text: 'Bir dosyadan bir yanıta, adım adım.' },
       { sel: '#inbox-h', text: 'Mektuplar için gelen kutusu: her gönderen için bir dosya.' },
       { sel: '#inbox .points', text: 'Mektuplarınızdaki son tarihler, ana sayfada.' },
-      { sel: '#themes-h', text: 'Uygulamada on üç tema var.' },
+      { sel: '#themes-h', text: 'Uygulamada 23 tema var.' },
       { sel: '#cta-h', text: 'Denemeye hazır mısınız? İndirme sayfanın sonunda.' },
     ],
     tech: [

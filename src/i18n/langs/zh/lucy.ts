@@ -76,7 +76,7 @@ export default {
       { sel: '#documents-h', text: '从文件到回答，一步一步。' },
       { sel: '#inbox-h', text: '信件收件箱：每个寄件人一个事项。' },
       { sel: '#inbox .points', text: '来自您信件的截止日期，显示在起始页上。' },
-      { sel: '#themes-h', text: '应用有十三种主题。' },
+      { sel: '#themes-h', text: '应用有23种主题。' },
       { sel: '#cta-h', text: '想试试吗？下载链接在页面末尾。' },
     ],
     tech: [

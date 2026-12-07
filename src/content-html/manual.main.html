@@ -94,7 +94,7 @@
                 <p><strong>What the relay can see:</strong> the phone checks this PC&rsquo;s own certificate, fixed at pairing, as at home, and the encryption runs from the phone to this PC. The relay therefore passes on encrypted bytes only: no question, answer, document, device token or account. It stores and logs no content. It sees which PC a connection is for, when, and how much data flows, and it keeps a random ID and a hash of a secret for each PC. Settings › Privacy &amp; network lists the connection to the relay and the phone connections that came through it.</p>
                 <p><strong>Limits:</strong></p>
                 <ul>
-                    <li>The PC must be on, with StarkLLM running and not <em>Fully offline</em>; <em>Fully offline</em> closes the connection to the relay.</li>
+                    <li>The PC must be on, with StarkLLM running and not at the <em>Offline</em> level; <em>Offline</em> closes the connection to the relay.</li>
                     <li>The same rules as at home: the phone&rsquo;s level, its account and its device token apply, and a question from the phone never uses web search or cloud models.</li>
                     <li>Since 2.7.0 a direct connection is tried first (<em>Try a direct connection first (faster; the relay stays the fallback)</em>, on by default); when it is not possible, all data passes through the relay (encrypted). <em>Open a port on the router for direct connections (UPnP / NAT-PMP)</em> is off until you turn it on.</li>
                     <li>For each PC the relay allows up to 16 phone connections at the same time and 200 MB per minute; a connection without any traffic is closed after 6 minutes.</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>New in 2.5.0</h2>
-                <p>StarkLLM 2.5.0 can also do tasks for you. It shows each step and is built to ask before important steps; this is no guarantee, so watch the task and use <em>Stop</em>. Every online feature is off until you use it, and <strong>Fully offline</strong> (Settings › Privacy &amp; network) refuses all of them.</p>
+                <p>StarkLLM 2.5.0 can also do tasks for you. It shows each step and is built to ask before important steps; this is no guarantee, so watch the task and use <em>Stop</em>. Every online feature is off until you use it, and the <strong>Offline</strong> level of the privacy switch refuses all of them.</p>
                 <ul>
                     <li><strong>Web tasks:</strong> switch on <em>Web task</em> in the chat and describe the task. StarkLLM opens its own browser window and works on websites; you see every step. It is built to ask before important steps; this is no guarantee, so watch the task and use <em>Stop</em>; it is built to leave sign-ins, payments and &ldquo;are you a robot&rdquo; checks to you.</li>
                     <li><strong>Terminal:</strong> choose a project folder with <em>Terminal</em>. StarkLLM reads and changes files there and runs PowerShell commands. Each change is shown first, each command that can change something runs only after your yes, and <em>Undo the file changes</em> puts the files back.</li>
@@ -114,7 +114,7 @@
                     <li><strong>Your own tool servers (MCP):</strong> in Settings › Local Tools you add MCP servers that run on this PC. Every tool is off until you turn it on. Each call waits for your yes in the chat, unless you allowed a reading tool without asking until StarkLLM is closed; tools that change, run, send or delete something ask every time.</li>
                     <li><strong>Your Android phone (preview):</strong> Settings › Phone pairs the StarkLLM app for Android by QR code. The phone asks about your documents, sends photos of letters and shows your deadlines, over your home network, and since 2.6.0 also away from home if you allow it (see <a href="#phone-away">Your phone away from home</a>). The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.</li>
                 </ul>
-                <p>Web tasks and Terminal work best with a local model of 14B or more (for example <code>qwen3:14b</code>); small 7B models stop safely but finish few tasks.</p>
+                <p>Web tasks and Terminal work best with a local model of 14B or more (for example <code>qwen3:14b</code>); smaller models usually stop without doing harm, but finish few tasks.</p>
             </section>
 
             <section id="what-it-is">
@@ -149,11 +149,11 @@
                         Dedicated GPUs provide significantly faster answer generation.</p>
                 </div>
                 <ul>
-                    <li><strong>Basic / Laptop Tier:</strong> Modern CPU, 8 GB RAM. Recommended for lightweight 3B
-                        models (e.g. <code>qwen2.5:3b</code>). Usable for document summaries, but slower on large
+                    <li><strong>Basic / Laptop Tier:</strong> Modern CPU, 8 GB RAM. Recommended for lightweight 4B
+                        models (e.g. <code>qwen3:4b</code>). Usable for document summaries, but slower on large
                         context.</li>
                     <li><strong>Standard Tier (Recommended):</strong> Intel i7 / Ryzen 7, 16–32 GB RAM, NVIDIA RTX 3060
-                        / 4060 (8GB+ VRAM). Offers fast, fluid inference for 7B models (e.g. <code>qwen2.5:7b</code>).
+                        / 4060 (8GB+ VRAM). Offers fast, fluid inference for 8B models (e.g. <code>qwen3:8b</code>).
                         14B models need more VRAM or will run slowly on this tier.</li>
                     <li><strong>Power User Tier:</strong> Intel i9 / Ryzen 9, 32–64 GB RAM, NVIDIA RTX 3090 / 4090
                         (16–24GB VRAM). Enables running larger 14B–32B models with extensive context windows.</li>
@@ -177,20 +177,7 @@
 
             <section id="models">
                 <h2>6. Recommended models</h2>
-                <div class="alert info">
-                    <h4>Recommended Model Configuration</h4>
-                    <p>StarkLLM ships with <strong><code>qwen2.5:7b</code></strong> as the default text model and
-                        <strong><code>nomic-embed-text</code></strong> for document vector embedding.
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>Recommended Default (qwen2.5:7b):</strong> High-accuracy reasoning model with strong
-                        document comprehension. Balanced reasoning for 8–16 GB RAM and dedicated 8GB+ VRAM.</li>
-                    <li><strong>Lighter Alternative (qwen2.5:3b):</strong> Fast, low-resource model for laptops with 8 GB RAM or CPU-only setups.</li>
-                    <li><strong>Power User Option (qwen2.5:14b or larger):</strong> Best with 16 GB+ VRAM or 32 GB+ system RAM. Slower on lesser hardware.</li>
-                    <li><strong>Default Embedding Model (nomic-embed-text):</strong> Fast, lightweight embedding
-                        model optimized for local RAG retrieval.</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -201,7 +188,7 @@
                     <li>Start StarkLLM. If Ollama is missing, choose &ldquo;Install Ollama for me&rdquo;, or install it yourself from <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>On its first start the app downloads the AI models (about 5 GB), shows the progress and then shows StarkLLM in its own window. Optional: pull the default models yourself in a terminal:
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -243,7 +230,7 @@
                         (like research papers or manuals), and practice asking questions. Observe how the citations
                         work.</li>
                     <li><strong>Day 2:</strong> Experiment with model switching. Download a different model via Ollama
-                        (e.g., try <code>qwen2.5:3b</code> vs <code>qwen2.5:7b</code> or <code>llama3.2</code>) and
+                        (e.g., try <code>qwen3:4b</code> vs <code>qwen3:8b</code> or <code>llama3.2</code>) and
                         compare how they answer the same document questions.</li>
                     <li><strong>Day 3:</strong> Upload a complex multi-page report. Notice how semantic chunking breaks
                         it down into logical blocks.</li>
@@ -378,7 +365,7 @@
 
             <section id="switching-models">
                 <h2>17. Switching models</h2>
-                <p>If you have downloaded multiple models via Ollama (e.g., <code>qwen2.5:7b</code>,
+                <p>If you have downloaded multiple models via Ollama (e.g., <code>qwen3:8b</code>,
                     <code>llama3.2</code>, or <code>mistral</code>), you can switch between them using the dropdown menu
                     in the StarkLLM chat interface. Changing models retains chat history while using the selected model
                     for new replies.
@@ -423,7 +410,7 @@
 
             <section id="other-apps">
                 <h2>20. Using StarkLLM from other programs</h2>
-                <p>Under <strong>Settings &rarr; Other apps</strong> you can let programs on this PC use StarkLLM: editors such as VS Code and Cursor, AI assistants that support MCP, or your own scripts. They can search your documents and ask questions about them. They cannot change or delete anything.</p>
+                <p>Under <strong>Settings &rsaquo; Other apps</strong> you can let programs on this PC use StarkLLM: editors such as VS Code and Cursor, AI assistants that support MCP, or your own scripts. They can search your documents and ask questions about them. They cannot change or delete anything.</p>
                 <ul>
                     <li><strong>Off by default.</strong> Only programs on this PC can connect, and each one needs a key that you create on that page.</li>
                     <li><strong>Two ways in:</strong> an MCP server and an OpenAI-compatible API (<code>/v1</code>). If you used the <code>/v1</code> API before, it now needs a key.</li>
@@ -433,18 +420,7 @@
 
             <section id="themes">
                 <h2>21. Customizing Themes &amp; Appearance</h2>
-                <p>StarkLLM includes thirteen color themes designed for comfort across day and night sessions. These are the eight classic ones:</p>
-                <ul>
-                    <li><strong>Cyberpunk Rose:</strong> High-energy pink, rose, and magenta neon highlights.</li>
-                    <li><strong>OLED Pitch Black:</strong> Absolute #000000 true black backgrounds optimized for OLED screens.</li>
-                    <li><strong>Liquid Glass:</strong> Translucent glassmorphism with frosted blur layers and glowing borders.</li>
-                    <li><strong>Matrix Emerald:</strong> Terminal-inspired cyberpunk emerald green.</li>
-                    <li><strong>Sunset Volcano:</strong> Warm volcanic amber and orange gradient accents.</li>
-                    <li><strong>Arctic Frost:</strong> Cool cyan and arctic blue minimal tones.</li>
-                    <li><strong>Midnight Indigo:</strong> Deep cosmic purple and violet (default).</li>
-                    <li><strong>Daylight Minimal:</strong> Clean, crisp light mode with high daylight contrast.</li>
-                </ul>
-                <p>Five pattern themes add a drawn background: Doodle Chat, Doodle Night, Flower Meadow, Matrix Code and Starry Night.</p>
+                {{THEMES}}
 
                 <h3>How to Change Themes</h3>
                 <p>You can switch themes in two ways:</p>
@@ -452,7 +428,7 @@
                     <li><strong>From the sidebar:</strong> Click the palette icon (&#127912;) at the bottom of the left sidebar. A popover opens immediately; click any theme to apply it instantly.</li>
                     <li><strong>Settings Gallery:</strong> Open Settings from the sidebar, navigate to <strong>Appearance</strong>, and browse all theme cards with live swatch dots, gradient bars, and descriptions.</li>
                 </ul>
-                <p>Your active theme is automatically remembered across browser tabs and system restarts via client-side storage.</p>
+                <p>StarkLLM remembers your theme.</p>
             </section>
 
             <section id="citations">
@@ -493,7 +469,7 @@
             <section id="languages">
                 <h2>25. Languages</h2>
                 <ul>
-                    <li><strong>Interface:</strong> English, German, Spanish, French, Italian and Turkish (since v2.1.2), Arabic, Persian, Chinese and Japanese (since v2.7.0; Arabic and Persian right to left, Persian with Solar Hijri dates). The language follows your system language (a German Windows shows the German interface) and can be changed in Settings &rarr; Language &amp; Locale.</li>
+                    <li><strong>Interface:</strong> English, German, Spanish, French, Italian and Turkish (since v2.1.2), Arabic, Persian, Chinese and Japanese (since v2.7.0; Arabic and Persian right to left, Persian with Solar Hijri dates). The language follows your system language (a German Windows shows the German interface) and can be changed in Settings &rsaquo; Language &amp; Locale.</li>
                     <li><strong>Answers:</strong> StarkLLM answers in the language of your question. Answer quality in each language depends on the model you choose; small models are strongest in English and German.</li>
                     <li><strong>Letters:</strong> the inbox understands letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese (kinds of letters, senders, amounts, deadlines). Photos and scans are read as English or German text; more text-recognition languages can be added in Settings &rsaquo; Reading photos and scans. Letters in other languages are filed and can be searched, but without deadlines and amounts.</li>
                     <li><strong>Voice output:</strong> local Piper voices for English and German are included.</li>
@@ -501,7 +477,7 @@
             </section>
 
             <section id="telemetry">
-                <h2>26. Hardware Telemetry &amp; VRAM Monitor</h2>
+                <h2>26. Hardware monitor</h2>
                 <p>Local AI requires clear visibility into system resources. The StarkLLM Dashboard provides real-time hardware telemetry:</p>
                 <ul>
                     <li><strong>VRAM &amp; GPU Utilization:</strong> Monitor allocated video memory to ensure your chosen model (3B, 7B, 14B) fits comfortably within your GPU VRAM without spilling into system RAM.</li>
@@ -516,7 +492,7 @@
 <ul>
                     <li><strong>"Ollama is offline.":</strong> Ensure Ollama is running (its icon in the Windows system
                         tray). StarkLLM reaches it at <code>127.0.0.1:11434</code>. Verify you pulled the required model
-                        (<code>ollama pull qwen2.5:7b</code>).
+                        (<code>ollama pull qwen3:8b</code>).
                     </li>
                     <li><strong>"StarkLLM could not start":</strong> The window names the missing part (Ollama, a busy port, a program file
                         Windows blocked, or an engine error) and has a Retry button. The engine log is <code>%APPDATA%\StarkLLM\engine-native.log</code>.

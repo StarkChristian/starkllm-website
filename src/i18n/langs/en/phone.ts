@@ -14,10 +14,10 @@ export default {
     h2: 'What the phone does',
     items: [
       { icon: 'chat', title: 'Ask about your documents', text: 'Workspaces and chats of your PC, answers that stream in with the documents they used as chips, and the warning for quotations that are not in your documents.' },
-      { icon: 'camera', title: 'Send letters', text: 'Take a photo of a letter or share a PDF from another app. Your PC reads it, also the text in photos. Photos are deleted on the phone after sending.' },
+      { icon: 'camera', title: 'Send letters', text: 'Take a photo of a letter or share a PDF from another app. Your PC reads it, including text in photos. Photos are deleted on the phone after sending.' },
       { icon: 'calendar', title: 'Deadlines', text: 'Overdue, today, this week, later. "Done" marks a deadline on the PC; a home-screen widget shows the next three.' },
       { icon: 'mic', title: 'Dictation', text: 'Hold the microphone button and speak. The speech model on your PC writes it down, not an online service.' },
-      { icon: 'pc', title: 'This PC', text: 'Connection, version, AI model, backup and protection at a glance. With the right level: back up now or go fully offline, confirmed with your fingerprint.' },
+      { icon: 'pc', title: 'This PC', text: 'Connection, version, AI model, backup and protection at a glance. With the highest permission (3/3): start a backup or switch StarkLLM to Offline, confirmed with your fingerprint.' },
       { icon: 'lock', title: 'App lock', text: 'Fingerprint when the app opens. While it is on, no screenshots and no preview in recent apps.' },
     ],
   },

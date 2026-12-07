@@ -71,7 +71,7 @@ export default {
       { t: '第2步：基于文档的聊天', v: '根据已索引的文档提问，并显示来源文件标记。', kind: 'chat', alt: 'StarkLLM基于文档的聊天（英文界面）' },
       { t: '第3步：可以核对的来源', v: '点击回答下方的来源，即可逐字阅读回答所依据的段落，并在相应页面打开文档。', kind: 'sources', alt: '回答所依据的段落，逐字显示，并附有指向该页面的链接（英文界面）' },
       { t: '第4步：安全的本地工具', v: '直接在聊天中查看、编辑并批准模型在应用内发起的工具调用。', kind: 'tool' },
-      { t: '第5步：十三种主题', v: '在OLED Pitch Black、Cyberpunk Rose、Liquid Glass等主题之间即时切换。', kind: 'appearance', alt: 'StarkLLM设置与主题库（英文界面）' },
+      { t: '第5步：23种主题', v: '在涂鸦之夜、纸张、高对比度深色等主题之间即时切换。', kind: 'appearance', alt: 'StarkLLM设置与主题库（英文界面）' },
     ],
   },
   faq: {

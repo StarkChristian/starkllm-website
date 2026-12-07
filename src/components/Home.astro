@@ -252,7 +252,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
           <p class="small muted">{d.dl.mac}</p>
           <ul class="facts">
             <li><span>{c.download.version}</span><span>{V}</span></li>
-            <li><span>{c.download.released}</span><span>{published}</span></li>
+            <li><span>{c.download.released}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{published}</span>}</li>
             <li><span>{c.download.size}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</span>}</li>
           </ul>
           <div class="sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <code>{RELEASE.setup.sha256}</code>}</div>

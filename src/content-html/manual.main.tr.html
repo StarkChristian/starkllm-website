@@ -94,7 +94,7 @@
                 <p><strong>Aktarıcının görebildikleri:</strong> telefon, evde olduğu gibi bu bilgisayarın eşleştirmede sabitlenen kendi sertifikasını doğrular ve şifreleme telefondan bu bilgisayara kadar uzanır. Bu yüzden aktarıcı yalnızca şifreli baytları iletir: soru, yanıt, belge, cihaz belirteci veya hesap yok. Hiçbir içeriği saklamaz ve kaydetmez. Bir bağlantının hangi bilgisayar için olduğunu, ne zaman ve ne kadar veri aktığını görür; her bilgisayar için rastgele bir kimlik ve bir sırrın özetini (hash) saklar. Ayarlar › Gizlilik ve ağ, aktarıcıyla bağlantıyı ve onun üzerinden gelen telefon bağlantılarını listeler.</p>
                 <p><strong>Sınırlar:</strong></p>
                 <ul>
-                    <li>Bilgisayar açık olmalı, StarkLLM çalışmalı ve <em>Tamamen çevrimdışı</em> olmamalıdır; <em>Tamamen çevrimdışı</em> aktarıcıyla bağlantıyı kapatır.</li>
+                    <li>Bilgisayar açık olmalı, StarkLLM çalışmalı ve <em>Çevrimdışı</em> düzeyinde olmamalıdır; <em>Çevrimdışı</em> düzeyi aktarıcıyla bağlantıyı kapatır.</li>
                     <li>Evdekiyle aynı kurallar geçerlidir: telefonun düzeyi, hesabı ve cihaz belirteci; telefondan gelen bir soru asla web aramasını veya bulut modellerini kullanmaz.</li>
                     <li>2.7.0’dan beri önce doğrudan bir bağlantı denenir (<em>Önce doğrudan bağlantıyı dene (daha hızlı; aktarıcı yedek olarak kalır)</em>, varsayılan olarak açık); bu mümkün değilse tüm veriler (şifreli olarak) aktarıcıdan geçer. <em>Doğrudan bağlantılar için yönlendiricide bir bağlantı noktası aç (UPnP / NAT-PMP)</em> siz açana kadar kapalıdır.</li>
                     <li>Aktarıcı her bilgisayar için aynı anda en fazla 16 telefon bağlantısına ve dakikada 200 MB’a izin verir; hiç trafik olmayan bir bağlantı 6 dakika sonra kapatılır.</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>2.5.0’daki yenilikler</h2>
-                <p>StarkLLM 2.5.0 sizin için görevler de yapabilir. Her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır; bu bir garanti değildir, bu yüzden görevi izleyin ve <em>Durdur</em>’u kullanın. Her çevrimiçi özellik siz kullanana kadar kapalıdır ve <strong>Tamamen çevrimdışı</strong> (Ayarlar › Gizlilik ve ağ) hepsini reddeder.</p>
+                <p>StarkLLM 2.5.0 sizin için görevler de yapabilir. Her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır; bu bir garanti değildir, bu yüzden görevi izleyin ve <em>Durdur</em>’u kullanın. Her çevrimiçi özellik siz kullanana kadar kapalıdır ve gizlilik anahtarının <strong>Çevrimdışı</strong> düzeyi (Ayarlar › Gizlilik ve ağ) hepsini reddeder.</p>
                 <ul>
                     <li><strong>Web görevleri:</strong> sohbette <em>Web görevi</em> anahtarını açın ve görevi anlatın. StarkLLM kendi tarayıcı penceresini açar ve web sitelerinde çalışır; her adımı görürsünüz. Önemli adımlardan önce sormak için tasarlanmıştır; bu bir garanti değildir, bu yüzden görevi izleyin ve <em>Durdur</em>’u kullanın; oturum açma, ödemeler ve “robot musunuz?” denetimlerini size bırakmak için tasarlanmıştır.</li>
                     <li><strong>Terminal:</strong> <em>Terminal</em> ile bir proje klasörü seçin. StarkLLM oradaki dosyaları okur ve değiştirir, PowerShell komutları çalıştırır. Her değişiklik önce gösterilir, bir şeyi değiştirebilecek her komut ancak onayınızdan sonra çalışır ve <em>Dosya değişikliklerini geri al</em> dosyaları eski hâline getirir.</li>
@@ -149,11 +149,11 @@
                         Ayrı GPU’lar yanıt üretimini önemli ölçüde hızlandırır.</p>
                 </div>
                 <ul>
-                    <li><strong>Temel / dizüstü kademesi:</strong> Modern bir CPU, 8 GB RAM. Hafif 3B
-                        modeller için önerilir (örneğin <code>qwen2.5:3b</code>). Belge özetleri için kullanılabilir, ancak büyük
+                    <li><strong>Temel / dizüstü kademesi:</strong> Modern bir CPU, 8 GB RAM. Hafif 4B
+                        modeller için önerilir (örneğin <code>qwen3:4b</code>). Belge özetleri için kullanılabilir, ancak büyük
                         bağlamda daha yavaştır.</li>
                     <li><strong>Standart kademe (önerilen):</strong> Intel i7 / Ryzen 7, 16–32 GB RAM, NVIDIA RTX 3060
-                        / 4060 (8 GB+ VRAM). 7B modeller için (örneğin <code>qwen2.5:7b</code>) hızlı ve akıcı çıkarım sunar.
+                        / 4060 (8 GB+ VRAM). 8B modeller için (örneğin <code>qwen3:8b</code>) hızlı ve akıcı çıkarım sunar.
                         14B modeller bu kademede daha fazla VRAM gerektirir veya yavaş çalışır.</li>
                     <li><strong>İleri düzey kademe:</strong> Intel i9 / Ryzen 9, 32–64 GB RAM, NVIDIA RTX 3090 / 4090
                         (16–24 GB VRAM). Geniş bağlam pencereleriyle daha büyük 14B–32B modelleri çalıştırmayı sağlar.</li>
@@ -176,19 +176,7 @@
 
             <section id="models">
                 <h2>6. Önerilen modeller</h2>
-                <div class="alert info">
-                    <h4>Önerilen model yapılandırması</h4>
-                    <p>StarkLLM, varsayılan metin modeli olarak <strong><code>qwen2.5:7b</code></strong> ve belge vektör gömmesi için
-                        <strong><code>nomic-embed-text</code></strong> ile gelir.
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>Önerilen varsayılan (qwen2.5:7b):</strong> Güçlü belge kavrayışına sahip, yüksek doğruluklu akıl yürütme modeli. 8–16 GB RAM ve ayrı 8 GB+ VRAM için dengeli akıl yürütme.</li>
-                    <li><strong>Daha hafif alternatif (qwen2.5:3b):</strong> 8 GB RAM’li dizüstü bilgisayarlar veya yalnızca CPU’lu kurulumlar için hızlı, düşük kaynaklı model.</li>
-                    <li><strong>İleri düzey seçenek (qwen2.5:14b veya daha büyük):</strong> 16 GB+ VRAM veya 32 GB+ sistem RAM’i ile en iyi sonucu verir. Daha zayıf donanımda daha yavaştır.</li>
-                    <li><strong>Varsayılan gömme modeli (nomic-embed-text):</strong> Yerel RAG erişimi için optimize edilmiş, hızlı ve hafif gömme
-                        modeli.</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -199,7 +187,7 @@
                     <li>StarkLLM’i başlatın. Ollama eksikse “Ollama’yı benim için kur” seçeneğini seçin ya da onu <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a> adresinden kendiniz kurun.</li>
                     <li>Uygulama ilk başlatmada yapay zekâ modellerini (yaklaşık 5 GB) indirir, ilerlemeyi gösterir ve ardından StarkLLM’i kendi penceresinde gösterir. İsteğe bağlı: Varsayılan modelleri bir terminalde kendiniz çekin:
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -241,7 +229,7 @@
                         yükleyin (araştırma makaleleri veya kılavuzlar gibi) ve soru sorma alıştırması yapın. Kaynak gösterimlerinin
                         nasıl çalıştığını gözlemleyin.</li>
                     <li><strong>2. gün:</strong> Model değiştirmeyi deneyin. Ollama ile farklı bir model indirin
-                        (örneğin <code>qwen2.5:3b</code> ile <code>qwen2.5:7b</code> veya <code>llama3.2</code> modellerini deneyin) ve
+                        (örneğin <code>qwen3:4b</code> ile <code>qwen3:8b</code> veya <code>llama3.2</code> modellerini deneyin) ve
                         aynı belge sorularını nasıl yanıtladıklarını karşılaştırın.</li>
                     <li><strong>3. gün:</strong> Karmaşık, çok sayfalı bir rapor yükleyin. Anlamsal parçalamanın bunu
                         mantıksal bloklara nasıl ayırdığına dikkat edin.</li>
@@ -376,7 +364,7 @@
 
             <section id="switching-models">
                 <h2>17. Model değiştirme</h2>
-                <p>Ollama ile birden fazla model indirdiyseniz (örneğin <code>qwen2.5:7b</code>,
+                <p>Ollama ile birden fazla model indirdiyseniz (örneğin <code>qwen3:8b</code>,
                     <code>llama3.2</code> veya <code>mistral</code>), StarkLLM sohbet arayüzündeki açılır menüyle bunlar
                     arasında geçiş yapabilirsiniz. Model değiştirmek sohbet geçmişini korur; yeni yanıtlar için seçilen model
                     kullanılır.
@@ -431,18 +419,7 @@
 
             <section id="themes">
                 <h2>21. Temaları ve görünümü özelleştirme</h2>
-                <p>StarkLLM, gündüz ve gece oturumlarında rahatlık için tasarlanmış on üç renk teması içerir. Bunlar sekiz klasik tema:</p>
-                <ul>
-                    <li><strong>Siberpunk Gül:</strong> Yüksek enerjili pembe, gül rengi ve macenta neon vurgular.</li>
-                    <li><strong>OLED Zifiri Siyah:</strong> OLED ekranlar için optimize edilmiş mutlak #000000 gerçek siyah arka planlar.</li>
-                    <li><strong>Sıvı Cam:</strong> Buzlu bulanıklık katmanları ve parlayan kenarlıklarla yarı saydam glassmorphism.</li>
-                    <li><strong>Matrix Zümrüt:</strong> Terminalden ilham alan siberpunk zümrüt yeşili.</li>
-                    <li><strong>Gün Batımı Volkanı:</strong> Sıcak volkanik kehribar ve turuncu gradyan vurgular.</li>
-                    <li><strong>Arktik Ayaz:</strong> Serin camgöbeği ve kutup mavisi minimal tonlar.</li>
-                    <li><strong>Gece Yarısı Çivit:</strong> Derin kozmik mor ve menekşe (varsayılan).</li>
-                    <li><strong>Minimal Gün Işığı:</strong> Yüksek gün ışığı kontrastına sahip temiz, net açık mod.</li>
-                </ul>
-                <p>Beş desenli tema, çizilmiş bir arka plan ekler: Karalama Sohbet, Karalama Gece, Çiçek Çayırı, Matrix Kodu ve Yıldızlı Gece.</p>
+                {{THEMES}}
 
                 <h3>Temalar nasıl değiştirilir?</h3>
                 <p>Temaları iki yolla değiştirebilirsiniz:</p>
@@ -514,7 +491,7 @@
 <ul>
                     <li><strong>“Ollama çevrimdışı.”:</strong> Ollama’nın çalıştığından emin olun (Windows sistem tepsisindeki simgesi).
                         StarkLLM ona <code>127.0.0.1:11434</code> adresinden ulaşır. Gerekli modeli
-                        çektiğinizi doğrulayın (<code>ollama pull qwen2.5:7b</code>).
+                        çektiğinizi doğrulayın (<code>ollama pull qwen3:8b</code>).
                     </li>
                     <li><strong>“StarkLLM başlatılamadı”:</strong> Pencere eksik parçayı adlandırır (Ollama, meşgul bir port, Windows’un engellediği bir
                         program dosyası ya da bir motor hatası) ve bir “Yeniden dene” düğmesi sunar. Motor günlüğü <code>%APPDATA%\StarkLLM\engine-native.log</code> dosyasıdır.

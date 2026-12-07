@@ -15,7 +15,7 @@ export default {
       { icon: 'camera', title: 'Enviar cartas', text: 'Haga una foto de una carta o comparta un PDF desde otra app. Su PC la lee, también el texto de las fotos. Las fotos se eliminan del teléfono después de enviarlas.' },
       { icon: 'calendar', title: 'Plazos', text: 'Vencidos, hoy, esta semana, más adelante. «Hecho» marca un plazo en el PC; un widget en la pantalla de inicio muestra los tres siguientes.' },
       { icon: 'mic', title: 'Dictado', text: 'Mantenga pulsado el botón del micrófono y hable. Lo transcribe el modelo de voz de su PC, no un servicio en línea.' },
-      { icon: 'pc', title: 'Este PC', text: 'Conexión, versión, modelo de IA, copia de seguridad y protección de un vistazo. Con el nivel adecuado: hacer una copia de seguridad ahora o dejar el PC totalmente sin conexión, siempre tras confirmar con su huella.' },
+      { icon: 'pc', title: 'Este PC', text: 'Conexión, versión, modelo de IA, copia de seguridad y protección de un vistazo. Con el nivel adecuado: hacer una copia de seguridad ahora o pasar al nivel «Sin conexión», siempre tras confirmar con su huella.' },
       { icon: 'lock', title: 'Bloqueo de la app', text: 'Huella al abrir la app. Mientras está activado, no se pueden hacer capturas de pantalla y la app no muestra vista previa en las aplicaciones recientes.' },
     ],
   },

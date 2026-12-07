@@ -76,7 +76,7 @@ export default {
       { sel: '#documents-h', text: 'De un archivo a una respuesta, paso a paso.' },
       { sel: '#inbox-h', text: 'La bandeja de entrada para cartas: un expediente por remitente.' },
       { sel: '#inbox .points', text: 'Los plazos de sus cartas, en la página de inicio.' },
-      { sel: '#themes-h', text: 'La aplicación tiene trece temas.' },
+      { sel: '#themes-h', text: 'La aplicación tiene 23 temas.' },
       { sel: '#cta-h', text: '¿Listo para probarla? La descarga está al final de la página.' },
     ],
     tech: [

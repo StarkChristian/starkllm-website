@@ -77,7 +77,7 @@ export default {
       { sel: '#documents-h', text: 'D’un fichier à une réponse, étape par étape.' },
       { sel: '#inbox-h', text: 'La boîte de réception des courriers : un dossier par expéditeur.' },
       { sel: '#inbox .points', text: 'Les échéances de vos courriers, sur la page d’accueil.' },
-      { sel: '#themes-h', text: 'L’application propose treize thèmes.' },
+      { sel: '#themes-h', text: 'L’application propose 23 thèmes.' },
       { sel: '#cta-h', text: 'Envie de l’essayer ? Le téléchargement se trouve à la fin de la page.' },
     ],
     tech: [

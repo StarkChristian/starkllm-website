@@ -103,7 +103,7 @@ const pages = {
         'Comprobación de actualizaciones (se pregunta una vez en el primer arranque): le pide a GitHub el número de la versión más reciente, nada más.',
       ] },
       { h: 'Descargas puntuales', p: 'Los modelos de IA (de Ollama), el modelo de imágenes (con la primera imagen), el modelo de voz Whisper base (con la primera entrada de voz, unos 140 MB) y Whisper large-v3-turbo (con la primera grabación, unos 1,6 GB) se descargan una sola vez. Con ellos no se envía ningún documento, pregunta ni dato de uso. El reordenador de la búsqueda forma parte de la aplicación y funciona sin conexión.' },
-      { h: 'Fuera de la lista de red', p: 'Los comandos que usted permite en el Terminal (por ejemplo npm install o git push) y los servidores de herramientas MCP que añade en Ajustes › Herramientas locales se ejecutan como sus propios programas. Pueden usar internet por sí mismos, y sus conexiones no aparecen en Ajustes › Privacidad y red. Mientras StarkLLM está totalmente sin conexión, se rechazan los comandos del Terminal que usan internet y los servidores de herramientas no se inician.' },
+      { h: 'Fuera de la lista de red', p: 'Los comandos que usted permite en el Terminal (por ejemplo npm install o git push) y los servidores de herramientas MCP que añade en Ajustes › Herramientas locales se ejecutan como sus propios programas. Pueden usar internet por sí mismos, y sus conexiones no aparecen en Ajustes › Privacidad y red. En el nivel «Sin conexión», se rechazan los comandos del Terminal que usan internet y los servidores de herramientas no se inician.' },
       { h: es.example, p: 'Después del primer arranque puede apagar el wifi. Añadir documentos, buscar y responder siguen funcionando.' },
     ],
   },
@@ -129,7 +129,7 @@ const pages = {
       'Hablar es más rápido que escribir cuando la pregunta es larga, y escuchar ayuda cuando tiene las manos o los ojos ocupados.',
       'StarkLLM usa Whisper para el reconocimiento de voz y voces de Piper para inglés y alemán, ambos ejecutándose en local. El audio no se envía a ningún servicio. Las grabaciones que añada a un espacio de trabajo (reuniones, clases, notas de voz) las transcribe Whisper large-v3-turbo en este PC con marcas de tiempo; después puede preguntar sobre ellas como sobre cualquier documento.',
       'Mientras lee un documento en papel, hace clic en el micrófono, formula su pregunta y escucha la respuesta.',
-      'El modelo de reconocimiento de voz (Whisper base, unos 140 MB) se descarga con la primera entrada de voz, y Whisper large-v3-turbo (unos 1,6 GB) con la primera grabación. Totalmente sin conexión, las grabaciones usan el modelo más pequeño si está en el PC.'),
+      'El modelo de reconocimiento de voz (Whisper base, unos 140 MB) se descarga con la primera entrada de voz, y Whisper large-v3-turbo (unos 1,6 GB) con la primera grabación. En el nivel «Sin conexión», las grabaciones usan el modelo más pequeño si está en el PC.'),
   },
   'tech-themes': {
     title: 'Temas | StarkLLM', eyebrow: 'Apariencia',

@@ -86,7 +86,7 @@ export default {
         { k: 'Un grande modello vocale', v: 'Whisper large-v3-turbo scrive il testo, in background, mostrando l’avanzamento.' },
         { k: 'Formati', v: 'MP3, M4A, WAV, OGG, FLAC, l’audio dei video MP4, MOV e MKV e altro, fino a 500 MB.' },
       ],
-      limits: 'Il modello vocale viene scaricato una sola volta, alla prima registrazione (circa 1,6 GB). Completamente offline si usa il modello di dettatura più piccolo, se è sul PC.',
+      limits: 'Il modello vocale viene scaricato una sola volta, alla prima registrazione (circa 1,6 GB). Al livello «Offline» si usa il modello di dettatura più piccolo, se è sul PC.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Ricerca web',
@@ -96,7 +96,7 @@ export default {
         { k: 'Un motore alla volta', v: 'La Sua domanda va a DuckDuckGo. Solo se non risponde, StarkLLM interroga Startpage, poi Mojeek e, come ultima risorsa, la ricerca pubblica di Wikipedia.' },
         { k: 'Solo i numeri dei risultati', v: 'Le risposte dal web usano solo i numeri presenti nei risultati, e la chat mostra quando una domanda lascia il Suo PC.' },
       ],
-      limits: 'Il motore di ricerca riceve la Sua domanda. La ricerca web non viene mai usata per le domande dal telefono ed è spenta finché StarkLLM è completamente offline.',
+      limits: 'Il motore di ricerca riceve la Sua domanda. La ricerca web non viene mai usata per le domande dal telefono ed è spenta al livello «Offline».',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Attività web', shot: '09-web-task', video: 'v2-web-task',

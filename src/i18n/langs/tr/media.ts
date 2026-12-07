@@ -15,7 +15,7 @@ export default {
     '10-terminal': 'Bir proje klasöründe Terminal: bir dosya değişikliği yapılmadan önce gösteriliyor, izin vermek veya vermemek için düğmelerle',
     '11-compare-models': 'Modelleri karşılaştır: aynı soruya iki yerel modelin yan yana verdiği yanıtlar',
     '12-settings-phone': 'Ayarlar, Telefon: “Evden uzaktayken de (aktarıcı üzerinden)” anahtarıyla eşleştirilmiş bir Android telefon',
-    '13-privacy-network': 'Ayarlar, Gizlilik ve ağ: zamanı, sunucusu ve amacıyla her bağlantının listesi ve “Tamamen çevrimdışı” anahtarı',
+    '13-privacy-network': 'Ayarlar, Gizlilik ve ağ: zamanı, sunucusu ve amacıyla her bağlantının listesi ve gizlilik anahtarı',
     '14-themes': 'Ayarlar, Görünüm: tema galerisi, bir açık ve bir koyu tema',
     '15-settings-models': 'Ayarlar, Model ve Üretim: yerel sohbet modeli, bu bilgisayara uyup uymadığı ve üretim ayarları',
     'phone-01-chat': 'Android için StarkLLM uygulaması: bilgisayardan gelen bir yanıt ve altında kaynaklar (arayüz Almanca)',
@@ -25,6 +25,6 @@ export default {
     'v2-web-task': { title: 'Bir web görevi', caption: 'StarkLLM bir siteyi kendi tarayıcı penceresinde açar, sayfalar arasında tıklayarak ilerler ve bağlantıyla birlikte yanıt verir.' },
     'v3-terminal': { title: 'Terminal: kod yardımı', caption: 'Bir değişiklik önce gösterilir, onayınızdan sonra çalışır ve “Dosya değişikliklerini geri al” onu geri getirir.' },
     'v4-inbox': { title: 'Gelen kutusu', caption: 'Mektuplar gönderen başına yazışmalara dönüşür: son tarihler, tutarlar ve her birinin geldiği sayfayla.' },
-    'v5-privacy': { title: 'Gizlilik ve ağ', caption: 'Her bağlantı listelenir ve tek bir anahtar StarkLLM’i tamamen çevrimdışı yapar.' },
+    'v5-privacy': { title: 'Gizlilik ve ağ', caption: 'Her bağlantı listelenir ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder.' },
   },
 };

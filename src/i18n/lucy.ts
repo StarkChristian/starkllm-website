@@ -41,7 +41,7 @@ const lucyBase = {
       news: 'Version {v} is out.',
       newsDate: 'Released {d}.',
       point:
-        'The big violet button downloads the installer. Since v2.1.2 it is signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. To check it yourself: right-click the file, Properties, Digital Signatures. If Windows still warns, check that name and compare the checksum above.',
+        'The download button above downloads the installer. Since v2.1.2 it is signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. To check it yourself: right-click the file, Properties, Digital Signatures. If Windows still warns, check that name and compare the checksum above.',
     },
     privacy: 'Your documents, your search index, your chats and your models stay on this PC. A few extra features can go online, but only when you switch them on, and the chat tells you when a question leaves your PC.',
     localModels: 'The language models run on your own PC with Ollama. After the first download, StarkLLM keeps working without internet.',
@@ -103,7 +103,7 @@ const lucyBase = {
         { sel: '#documents-h', text: 'From a file to an answer, step by step.' },
         { sel: '#inbox-h', text: 'The inbox for letters: one case per sender.' },
         { sel: '#inbox .points', text: 'Deadlines from your letters, on the start page.' },
-        { sel: '#themes-h', text: 'The app has thirteen themes.' },
+        { sel: '#themes-h', text: 'The app has 23 themes.' },
         { sel: '#cta-h', text: 'Ready to try it? The download is at the end of the page.' },
       ],
       tech: [
@@ -210,7 +210,7 @@ const lucyBase = {
         { sel: '#documents-h', text: 'Von der Datei zur Antwort, Schritt für Schritt.' },
         { sel: '#inbox-h', text: 'Der Posteingang für Briefe: ein Vorgang pro Absender.' },
         { sel: '#inbox .points', text: 'Fristen aus Ihren Briefen, auf der Startseite.' },
-        { sel: '#themes-h', text: 'Die App hat dreizehn Themes.' },
+        { sel: '#themes-h', text: 'Die App hat 23 Themes.' },
         { sel: '#cta-h', text: 'Lust, es auszuprobieren? Der Download steht am Ende der Seite.' },
       ],
       tech: [

@@ -85,7 +85,7 @@ export default {
         { k: '大型语音模型', v: 'Whisper large-v3-turbo在后台转写文字，并显示进度。' },
         { k: '格式', v: 'MP3、M4A、WAV、OGG、FLAC，以及MP4、MOV和MKV视频的音轨等，最大500 MB。' },
       ],
-      limits: '语音模型在第一次转写录音时下载一次（约1.6 GB）。完全离线时，如果电脑上有较小的听写模型，就会使用它。',
+      limits: '语音模型在第一次转写录音时下载一次（约1.6 GB）。在“离线”级别下，如果电脑上有较小的听写模型，就会使用它。',
     },
     {
       id: 'web-search', icon: 'search', tag: '网络搜索',
@@ -95,7 +95,7 @@ export default {
         { k: '一次一个搜索引擎', v: '您的问题会发送给DuckDuckGo。只有当它没有回应时，StarkLLM才会依次询问Startpage、Mojeek，最后使用Wikipedia的公开搜索。' },
         { k: '数字只取自搜索结果', v: '来自网络的回答只使用结果中的数字，并且聊天会显示问题何时离开了您的电脑。' },
       ],
-      limits: '搜索引擎会收到您的问题。来自手机的问题从不使用网络搜索；StarkLLM完全离线时，网络搜索也处于关闭状态。',
+      limits: '搜索引擎会收到您的问题。来自手机的问题从不使用网络搜索；在隐私开关的“离线”级别下，网络搜索也处于关闭状态。',
     },
     {
       id: 'web-tasks', icon: 'web', tag: '网页任务', shot: '09-web-task', video: 'v2-web-task',

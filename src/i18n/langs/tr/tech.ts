@@ -105,7 +105,7 @@ const pages = {
         'Güncelleme denetimi (ilk başlatmada bir kez sorulur): GitHub’dan yalnızca en yeni sürüm numarasını ister, başka bir şey istemez.',
       ] },
       { h: 'Bir kerelik indirmeler', p: 'Yapay zekâ modelleri (Ollama’dan), görüntü modeli (ilk görüntüde), Whisper base konuşma modeli (ilk sesli girişte, yaklaşık 140 MB) ve Whisper large-v3-turbo (ilk kayıtta, yaklaşık 1,6 GB) bir kez indirilir. Bunlarla birlikte belge, soru veya kullanım verisi gönderilmez. Aramanın yeniden sıralayıcısı uygulamanın parçasıdır ve çevrimdışı çalışır.' },
-      { h: 'Ağ listesinde olmayanlar', p: 'Terminal’de izin verdiğiniz komutlar (örneğin npm install veya git push) ve Ayarlar › Yerel Araçlar bölümünde eklediğiniz MCP araç sunucuları sizin kendi programlarınız olarak çalışır. Kendileri internete bağlanabilirler ve bağlantıları Ayarlar › Gizlilik ve ağ listesinde görünmez. StarkLLM tamamen çevrimdışıyken internet kullanan Terminal komutları reddedilir ve araç sunucuları başlamaz.' },
+      { h: 'Ağ listesinde olmayanlar', p: 'Terminal’de izin verdiğiniz komutlar (örneğin npm install veya git push) ve Ayarlar › Yerel Araçlar bölümünde eklediğiniz MCP araç sunucuları sizin kendi programlarınız olarak çalışır. Kendileri internete bağlanabilirler ve bağlantıları Ayarlar › Gizlilik ve ağ listesinde görünmez. “Çevrimdışı” düzeyinde internet kullanan Terminal komutları reddedilir ve araç sunucuları başlamaz.' },
       { h: en.example, p: 'İlk başlatmadan sonra Wi-Fi’yi kapatabilirsiniz. Belge ekleme, arama ve yanıtlama çalışmayı sürdürür.' },
     ],
   },
@@ -131,7 +131,7 @@ const pages = {
       'Uzun sorular için konuşmak yazmaktan hızlıdır; elleriniz veya gözleriniz meşgulken dinlemek yardımcı olur.',
       'StarkLLM, konuşma tanıma için Whisper’ı, İngilizce ve Almanca için Piper seslerini kullanır; ikisi de yerel çalışır. Ses hiçbir hizmete gönderilmez. Bir çalışma alanına eklediğiniz kayıtlar (toplantılar, dersler, sesli notlar) bu bilgisayarda Whisper large-v3-turbo ile zaman bilgileriyle yazıya dökülür; ardından onlar hakkında her belge gibi soru sorarsınız.',
       'Basılı bir belgeyi okurken mikrofona tıklarsınız, sorunuzu sorarsınız ve yanıtı dinlersiniz.',
-      'Konuşma tanıma modeli (Whisper base, yaklaşık 140 MB) ilk sesli girişte, Whisper large-v3-turbo (yaklaşık 1,6 GB) ise ilk kayıtta indirilir. Tamamen çevrimdışıyken kayıtlar, bilgisayarda varsa daha küçük modeli kullanır.'),
+      'Konuşma tanıma modeli (Whisper base, yaklaşık 140 MB) ilk sesli girişte, Whisper large-v3-turbo (yaklaşık 1,6 GB) ise ilk kayıtta indirilir. “Çevrimdışı” düzeyinde kayıtlar, bilgisayarda varsa daha küçük modeli kullanır.'),
   },
   'tech-themes': {
     title: 'Temalar | StarkLLM', eyebrow: 'Görünüm',

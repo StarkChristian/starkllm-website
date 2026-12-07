@@ -17,7 +17,7 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const ASPECT = 1050 / 1080, M = 16;
   const BLOCK = 'a,button,input,select,textarea,summary,label,[role=button],[role=link]';
   const narrow = () => innerWidth < 600;
-  const TUCK = 14;   // px of her left visible when she tucks into the page margin
+  const TUCK = 10;   // px of her visible when she tucks into the page margin (narrower than the page padding)
   // right-to-left pages (ar, fa): her corner is the bottom-left one, and she steps aside to the right
   const home = document.documentElement.dir === 'rtl' ? -1 : 1;
   let side = home, lift = 0, tuck = false, state = '', raf = 0, idle = 0, p = 1;

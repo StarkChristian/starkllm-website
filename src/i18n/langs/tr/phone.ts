@@ -17,7 +17,7 @@ export default {
       { icon: 'camera', title: 'Mektup gönderin', text: 'Bir mektubun fotoğrafını çekin veya başka bir uygulamadan bir PDF paylaşın. Bilgisayarınız onu okur, fotoğraflardaki metni de. Fotoğraflar gönderildikten sonra telefondan silinir.' },
       { icon: 'calendar', title: 'Son tarihler', text: 'Gecikmiş, bugün, bu hafta, daha sonra. “Bitti” bir son tarihi bilgisayarda tamamlandı olarak işaretler; ana ekran bileşeni yaklaşan üç tarihi gösterir.' },
       { icon: 'mic', title: 'Dikte', text: 'Mikrofon düğmesini basılı tutun ve konuşun. Yazıya dökme işini çevrimiçi bir hizmet değil, bilgisayarınızdaki konuşma modeli yapar.' },
-      { icon: 'pc', title: 'Bu bilgisayar', text: 'Bağlantı, sürüm, yapay zekâ modeli, yedek ve koruma bir bakışta. Uygun yetki düzeyiyle: şimdi yedekleyin veya tamamen çevrimdışına geçin; parmak izinizle onaylayarak.' },
+      { icon: 'pc', title: 'Bu bilgisayar', text: 'Bağlantı, sürüm, yapay zekâ modeli, yedek ve koruma bir bakışta. Uygun yetki düzeyiyle: şimdi yedekleyin veya “Çevrimdışı” düzeyine geçin; parmak izinizle onaylayarak.' },
       { icon: 'lock', title: 'Uygulama kilidi', text: 'Uygulama açılırken parmak izi. Kilit açıkken ekran görüntüsü alınamaz ve son uygulamalarda önizleme görünmez.' },
     ],
   },

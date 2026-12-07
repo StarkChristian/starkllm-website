@@ -91,10 +91,10 @@
                     <li>Schalten Sie unter <strong>Einstellungen › Telefon</strong> im Bereich <em>Telefone unterwegs</em> für dieses Handy <em>Auch unterwegs (direkt oder über das Relay)</em> ein. Standardmäßig ist das aus.</li>
                     <li>Unterwegs (mobile Daten oder ein anderes WLAN) versucht die App zuerst eine direkte verschlüsselte Verbindung zu diesem PC; das StarkLLM-Relay (<code>relay.starkllm.com</code>) ist die Rückfallebene. Eine direkte Verbindung hängt von den Netzen ab und ist nicht immer möglich. Das Handy zeigt <em>Verbunden · unterwegs · direkt</em> oder <em>Verbunden · unterwegs · über das Relay</em>. Zu Hause nutzt das Handy weiter direkt Ihr Heimnetz.</li>
                 </ol>
-                <p><strong>Was das Relay sehen kann:</strong> Das Handy prüft wie zu Hause das eigene Zertifikat dieses PCs, das beim Koppeln festgelegt wurde, und die Verschlüsselung reicht vom Handy bis zu diesem PC. Das Relay leitet daher nur verschlüsselte Daten weiter: keine Frage, keine Antwort, kein Dokument, kein Geräte-Token und kein Konto. Es speichert und protokolliert keine Inhalte. Es sieht, für welchen PC eine Verbindung ist, wann und wie viele Daten fließen, und bewahrt je PC eine zufällige Kennung und einen Hash eines Geheimnisses auf. Einstellungen › Datenschutz &amp; Netzwerk listet die Verbindung zum Relay und die Handy-Verbindungen, die darüber kamen.</p>
+                <p><strong>Was das Relay sehen kann:</strong> Das Handy prüft wie zu Hause das eigene Zertifikat dieses PCs, das beim Koppeln festgelegt wurde, und die Verschlüsselung reicht vom Handy bis zu diesem PC. Das Relay leitet daher nur verschlüsselte Daten weiter: keine Frage, keine Antwort, kein Dokument, kein Zugangsschlüssel des Handys und kein Konto. Es speichert und protokolliert keine Inhalte. Es sieht, für welchen PC eine Verbindung ist, wann und wie viele Daten fließen, und bewahrt je PC eine zufällige Kennung und einen Hash eines Geheimnisses auf. Einstellungen › Datenschutz &amp; Netzwerk listet die Verbindung zum Relay und die Handy-Verbindungen, die darüber kamen.</p>
                 <p><strong>Grenzen:</strong></p>
                 <ul>
-                    <li>Der PC muss an sein, StarkLLM muss laufen und darf nicht <em>Vollständig offline</em> sein; <em>Vollständig offline</em> schließt die Verbindung zum Relay.</li>
+                    <li>Der PC muss an sein, StarkLLM muss laufen und darf nicht in der Stufe <em>Offline</em> sein; <em>Offline</em> schließt die Verbindung zum Relay.</li>
                     <li>Es gelten dieselben Regeln wie zu Hause: die Stufe des Handys, sein Konto und sein Geräte-Token, und eine Frage vom Handy nutzt nie die Websuche oder Cloud-Modelle.</li>
                     <li>Seit 2.7.0 wird zuerst eine direkte Verbindung versucht (<em>Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)</em>, standardmäßig an); wenn sie nicht möglich ist, laufen alle Daten (verschlüsselt) über das Relay. <em>Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)</em> ist aus, bis Sie es einschalten.</li>
                     <li>Je PC erlaubt das Relay bis zu 16 Handy-Verbindungen gleichzeitig und 200 MB pro Minute; eine Verbindung ohne jeden Datenverkehr wird nach 6 Minuten geschlossen.</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>Neu in 2.5.0</h2>
-                <p>StarkLLM 2.5.0 kann auch Aufgaben für Sie erledigen. Es zeigt jeden Schritt und ist so gebaut, dass es vor wichtigen Schritten fragt; das ist keine Garantie, beobachten Sie also die Aufgabe und nutzen Sie <em>Stoppen</em>. Jede Online-Funktion ist aus, bis Sie sie nutzen, und <strong>Vollständig offline</strong> (Einstellungen › Datenschutz &amp; Netzwerk) lehnt sie alle ab.</p>
+                <p>StarkLLM 2.5.0 kann auch Aufgaben für Sie erledigen. Es zeigt jeden Schritt und ist so gebaut, dass es vor wichtigen Schritten fragt; das ist keine Garantie, beobachten Sie also die Aufgabe und nutzen Sie <em>Stoppen</em>. Jede Online-Funktion ist aus, bis Sie sie nutzen, und die Stufe <strong>Offline</strong> des Privatsphäre-Schalters lehnt sie alle ab.</p>
                 <ul>
                     <li><strong>Web-Aufgaben:</strong> Schalten Sie im Chat <em>Web-Aufgabe</em> ein und beschreiben Sie die Aufgabe. StarkLLM öffnet ein eigenes Browserfenster und arbeitet auf Websites; Sie sehen jeden Schritt. Es ist so gebaut, dass es vor wichtigen Schritten fragt; das ist keine Garantie, beobachten Sie also die Aufgabe und nutzen Sie <em>Stoppen</em>. Es ist so gebaut, dass es Anmeldungen, Zahlungen und &bdquo;Sind Sie ein Roboter?&ldquo;-Prüfungen Ihnen überlässt.</li>
                     <li><strong>Terminal:</strong> Wählen Sie mit <em>Terminal</em> einen Projektordner. StarkLLM liest und ändert dort Dateien und führt PowerShell-Befehle aus. Jede Änderung wird zuerst gezeigt, jeder Befehl, der etwas verändern kann, läuft erst nach Ihrem Ja, und <em>Dateiänderungen rückgängig machen</em> stellt die Dateien wieder her.</li>
@@ -114,7 +114,7 @@
                     <li><strong>Eigene Werkzeug-Server (MCP):</strong> Unter Einstellungen › Lokale Werkzeuge fügen Sie MCP-Server hinzu, die auf diesem PC laufen. Jedes Werkzeug ist aus, bis Sie es einschalten. Jeder Aufruf wartet im Chat auf Ihr Ja, außer Sie haben ein lesendes Werkzeug ohne Nachfrage erlaubt, bis StarkLLM geschlossen wird; Werkzeuge, die etwas ändern, ausführen, senden oder löschen, fragen jedes Mal.</li>
                     <li><strong>Ihr Android-Handy (Vorschau):</strong> Einstellungen › Telefon koppelt die StarkLLM-App für Android per QR-Code. Das Handy fragt zu Ihren Dokumenten, sendet Fotos von Briefen und zeigt Ihre Fristen, über Ihr Heimnetz und seit 2.6.0 auch unterwegs, wenn Sie es erlauben (siehe <a href="#phone-away">Ihr Handy unterwegs</a>). Die Android-App ist bei Google Play in einer Testphase. Wenn Sie sie über Google Play erhalten möchten, senden Sie Ihre E-Mail-Adresse an info@starkllm.com; Sie erhalten dann den Link zu Google Play.</li>
                 </ul>
-                <p>Web-Aufgaben und das Terminal funktionieren am besten mit einem lokalen Modell ab 14B (zum Beispiel <code>qwen3:14b</code>); kleine 7B-Modelle halten sicher an, schaffen aber nur wenige Aufgaben.</p>
+                <p>Web-Aufgaben und das Terminal funktionieren am besten mit einem lokalen Modell ab 14B (zum Beispiel <code>qwen3:14b</code>); kleinere Modelle brechen meist ohne Schaden ab, schaffen aber nur wenige Aufgaben.</p>
             </section>
 
             <section id="what-it-is">
@@ -149,11 +149,11 @@
                         Dedizierte GPUs erzeugen Antworten deutlich schneller.</p>
                 </div>
                 <ul>
-                    <li><strong>Einstiegsstufe / Laptop:</strong> Moderne CPU, 8 GB RAM. Empfohlen für schlanke 3B-Modelle
-                        (z. B. <code>qwen2.5:3b</code>). Für Dokumentzusammenfassungen brauchbar, bei großem
+                    <li><strong>Einstiegsstufe / Laptop:</strong> Moderne CPU, 8 GB RAM. Empfohlen für schlanke 4B-Modelle
+                        (z. B. <code>qwen3:4b</code>). Für Dokumentzusammenfassungen brauchbar, bei großem
                         Kontext aber langsamer.</li>
                     <li><strong>Standardstufe (empfohlen):</strong> Intel i7 / Ryzen 7, 16–32 GB RAM, NVIDIA RTX 3060
-                        / 4060 (8GB+ VRAM). Bietet schnelle, flüssige Inferenz für 7B-Modelle (z. B. <code>qwen2.5:7b</code>).
+                        / 4060 (8GB+ VRAM). Bietet schnelle, flüssige Inferenz für 8B-Modelle (z. B. <code>qwen3:8b</code>).
                         14B-Modelle brauchen mehr VRAM oder laufen auf dieser Stufe langsam.</li>
                     <li><strong>Power-User-Stufe:</strong> Intel i9 / Ryzen 9, 32–64 GB RAM, NVIDIA RTX 3090 / 4090
                         (16–24GB VRAM). Ermöglicht größere 14B–32B-Modelle mit umfangreichen Kontextfenstern.</li>
@@ -177,20 +177,7 @@
 
             <section id="models">
                 <h2>6. Empfohlene Modelle</h2>
-                <div class="alert info">
-                    <h4>Empfohlene Modellkonfiguration</h4>
-                    <p>StarkLLM wird mit <strong><code>qwen2.5:7b</code></strong> als Standard-Textmodell und
-                        <strong><code>nomic-embed-text</code></strong> für das Einbetten von Dokumenten in Vektoren ausgeliefert.
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>Empfohlener Standard (qwen2.5:7b):</strong> Hochpräzises Reasoning-Modell mit gutem
-                        Dokumentverständnis. Ausgewogenes Schlussfolgern für 8–16 GB RAM und dedizierte GPUs mit 8GB+ VRAM.</li>
-                    <li><strong>Leichtere Alternative (qwen2.5:3b):</strong> Schnelles, ressourcenschonendes Modell für Laptops mit 8 GB RAM oder reine CPU-Systeme.</li>
-                    <li><strong>Option für Power-User (qwen2.5:14b oder größer):</strong> Am besten mit 16 GB+ VRAM oder 32 GB+ Arbeitsspeicher. Auf schwächerer Hardware langsamer.</li>
-                    <li><strong>Standard-Embedding-Modell (nomic-embed-text):</strong> Schnelles, leichtes Embedding-
-                        Modell, optimiert für lokales RAG-Retrieval.</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -201,7 +188,7 @@
                     <li>Starten Sie StarkLLM. Fehlt Ollama, wählen Sie &bdquo;Ollama für mich installieren&ldquo;, oder installieren Sie es selbst von <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Beim ersten Start lädt die App die KI-Modelle herunter (etwa 5 GB), zeigt den Fortschritt und dann StarkLLM in einem eigenen Fenster. Optional können Sie die Standardmodelle selbst im Terminal laden:
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -244,7 +231,7 @@
                         (etwa Forschungsarbeiten oder Handbücher) und üben Sie das Fragenstellen. Beobachten Sie, wie die Quellenangaben
                         funktionieren.</li>
                     <li><strong>Tag 2:</strong> Probieren Sie den Modellwechsel aus. Laden Sie über Ollama ein anderes Modell herunter
-                        (z. B. <code>qwen2.5:3b</code> im Vergleich zu <code>qwen2.5:7b</code> oder <code>llama3.2</code>) und
+                        (z. B. <code>qwen3:4b</code> im Vergleich zu <code>qwen3:8b</code> oder <code>llama3.2</code>) und
                         vergleichen Sie, wie sie dieselben Dokumentfragen beantworten.</li>
                     <li><strong>Tag 3:</strong> Laden Sie einen komplexen, mehrseitigen Bericht hoch. Beobachten Sie, wie das semantische Chunking
                         ihn in logische Blöcke zerlegt.</li>
@@ -378,7 +365,7 @@
 
             <section id="switching-models">
                 <h2>17. Modelle wechseln</h2>
-                <p>Wenn Sie über Ollama mehrere Modelle heruntergeladen haben (z. B. <code>qwen2.5:7b</code>,
+                <p>Wenn Sie über Ollama mehrere Modelle heruntergeladen haben (z. B. <code>qwen3:8b</code>,
                     <code>llama3.2</code> oder <code>mistral</code>), können Sie über das Dropdown-Menü
                     in der StarkLLM-Chat-Oberfläche zwischen ihnen wechseln. Beim Modellwechsel bleibt der Chatverlauf erhalten,
                     und das gewählte Modell wird für neue Antworten verwendet.
@@ -423,7 +410,7 @@
 
             <section id="other-apps">
                 <h2>20. StarkLLM aus anderen Programmen nutzen</h2>
-                <p>Unter <strong>Einstellungen &rarr; Andere Programme</strong> können Sie Programme auf diesem PC StarkLLM nutzen lassen: Editoren wie VS Code und Cursor, KI-Assistenten, die MCP unterstützen, oder Ihre eigenen Skripte. Sie können Ihre Dokumente durchsuchen und Fragen dazu stellen. Sie können nichts ändern oder löschen.</p>
+                <p>Unter <strong>Einstellungen &rsaquo; Andere Programme</strong> können Sie Programme auf diesem PC StarkLLM nutzen lassen: Editoren wie VS Code und Cursor, KI-Assistenten, die MCP unterstützen, oder Ihre eigenen Skripte. Sie können Ihre Dokumente durchsuchen und Fragen dazu stellen. Sie können nichts ändern oder löschen.</p>
                 <ul>
                     <li><strong>Standardmäßig aus.</strong> Nur Programme auf diesem PC können sich verbinden, und jedes braucht einen Schlüssel, den Sie auf dieser Seite erstellen.</li>
                     <li><strong>Zwei Zugänge:</strong> ein MCP-Server und eine OpenAI-kompatible API (<code>/v1</code>). Wenn Sie die <code>/v1</code>-API schon früher genutzt haben, braucht sie jetzt einen Schlüssel.</li>
@@ -433,18 +420,7 @@
 
             <section id="themes">
                 <h2>21. Themes &amp; Darstellung anpassen</h2>
-                <p>StarkLLM enthält dreizehn Farb-Themes, die für Tag- und Nachtsitzungen komfortabel gestaltet sind. Das sind die acht klassischen:</p>
-                <ul>
-                    <li><strong>Cyberpunk-Rosé:</strong> Energiegeladene Neon-Akzente in Pink, Rosé und Magenta.</li>
-                    <li><strong>OLED-Tiefschwarz:</strong> Absolut echtes Schwarz (#000000) als Hintergrund, für OLED-Bildschirme optimiert.</li>
-                    <li><strong>Flüssigglas:</strong> Durchscheinender Glassmorphismus mit Milchglas-Unschärfeebenen und leuchtenden Rändern.</li>
-                    <li><strong>Matrix-Smaragd:</strong> Terminal-inspiriertes Cyberpunk-Smaragdgrün.</li>
-                    <li><strong>Vulkan im Abendrot:</strong> Warme vulkanische Akzente in Bernstein und Orange mit Farbverlauf.</li>
-                    <li><strong>Arktischer Frost:</strong> Kühle, minimalistische Töne in Cyan und Arktisblau.</li>
-                    <li><strong>Mitternachtsindigo:</strong> Tiefes kosmisches Violett und Lila (Standard).</li>
-                    <li><strong>Tageslicht minimal:</strong> Klarer, scharfer Hellmodus mit hohem Tageslichtkontrast.</li>
-                </ul>
-                <p>Fünf Muster-Themes fügen einen gezeichneten Hintergrund hinzu: Kritzel-Chat, Kritzel-Nacht, Blumenwiese, Matrix-Code und Sternennacht.</p>
+                {{THEMES}}
 
                 <h3>So ändern Sie das Theme</h3>
                 <p>Sie können Themes auf zwei Wegen wechseln:</p>
@@ -452,7 +428,7 @@
                     <li><strong>Schnellauswahl:</strong> Klicken Sie unten in der linken Seitenleiste auf das Paletten-Symbol (&#127912;). Ein Popover öffnet sich sofort; klicken Sie auf ein beliebiges Theme, um es sofort anzuwenden.</li>
                     <li><strong>Galerie in den Einstellungen:</strong> Öffnen Sie in der Seitenleiste die Einstellungen, wechseln Sie zu <strong>Darstellung</strong> und durchsuchen Sie alle Theme-Karten mit Live-Farbpunkten, Verlaufsbalken und Beschreibungen.</li>
                 </ul>
-                <p>Ihr aktives Theme wird über clientseitigen Speicher automatisch über Browser-Tabs und Systemneustarts hinweg gemerkt.</p>
+                <p>Ihr aktives Theme wird über clientseitigen Speicher automatisch gemerkt.</p>
             </section>
 
             <section id="citations">
@@ -493,7 +469,7 @@
             <section id="languages">
                 <h2>25. Sprachen</h2>
                 <ul>
-                    <li><strong>Oberfläche:</strong> Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch (seit v2.1.2), Arabisch, Persisch, Chinesisch und Japanisch (seit v2.7.0; Arabisch und Persisch von rechts nach links, Persisch mit Daten im Sonnenkalender). Die Sprache folgt Ihrer Systemsprache (ein deutsches Windows zeigt die deutsche Oberfläche) und lässt sich unter Einstellungen &rarr; Sprache ändern.</li>
+                    <li><strong>Oberfläche:</strong> Englisch, Deutsch, Spanisch, Französisch, Italienisch und Türkisch (seit v2.1.2), Arabisch, Persisch, Chinesisch und Japanisch (seit v2.7.0; Arabisch und Persisch von rechts nach links, Persisch mit Daten im Sonnenkalender). Die Sprache folgt Ihrer Systemsprache (ein deutsches Windows zeigt die deutsche Oberfläche) und lässt sich unter Einstellungen &rsaquo; Sprache ändern.</li>
                     <li><strong>Antworten:</strong> StarkLLM antwortet in der Sprache Ihrer Frage. Die Antwortqualität in jeder Sprache hängt vom gewählten Modell ab; kleine Modelle sind in Englisch und Deutsch am stärksten.</li>
                     <li><strong>Briefe:</strong> Der Posteingang versteht Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch (Briefarten, Absender, Beträge, Fristen). Fotos und Scans werden als englischer oder deutscher Text gelesen; weitere Sprachen für die Texterkennung lassen sich unter Einstellungen › Fotos und Scans lesen hinzufügen. Briefe in anderen Sprachen werden abgelegt und lassen sich durchsuchen, aber ohne Fristen und Beträge.</li>
                     <li><strong>Sprachausgabe:</strong> Lokale Piper-Stimmen für Englisch und Deutsch sind enthalten.</li>
@@ -501,7 +477,7 @@
             </section>
 
             <section id="telemetry">
-                <h2>26. Hardware-Telemetrie &amp; VRAM-Monitor</h2>
+                <h2>26. Hardware-Anzeige</h2>
                 <p>Lokale KI braucht klaren Einblick in die Systemressourcen. Das StarkLLM-Dashboard liefert Hardware-Telemetrie in Echtzeit:</p>
                 <ul>
                     <li><strong>VRAM &amp; GPU-Auslastung:</strong> Überwachen Sie den belegten Grafikspeicher, damit Ihr gewähltes Modell (3B, 7B, 14B) bequem in den VRAM Ihrer GPU passt, ohne in den Arbeitsspeicher auszuweichen.</li>
@@ -516,7 +492,7 @@
 <ul>
                     <li><strong>„Ollama ist nicht erreichbar.“:</strong> Stellen Sie sicher, dass Ollama läuft (sein Symbol im Windows-Infobereich).
                         StarkLLM erreicht es unter <code>127.0.0.1:11434</code>. Prüfen Sie, ob Sie das erforderliche Modell geladen haben
-                        (<code>ollama pull qwen2.5:7b</code>).
+                        (<code>ollama pull qwen3:8b</code>).
                     </li>
                     <li><strong>„StarkLLM konnte nicht gestartet werden“:</strong> Das Fenster nennt den fehlenden Teil (Ollama, ein belegter Port, eine von
                         Windows blockierte Programmdatei oder ein Engine-Fehler) und bietet „Erneut versuchen“ an. Das Engine-Protokoll ist <code>%APPDATA%\StarkLLM\engine-native.log</code>.
@@ -563,7 +539,7 @@
                         Quellcode einsehen oder dazu beitragen?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Besuchen Sie <a
                             href="https://github.com/StarkChristian/StarkLLM" target="_blank"
-                            rel="noopener">github.com/StarkChristian/StarkLLM</a>, um den Quellcode zu prüfen und Issues zu eröffnen.</p>
+                            rel="noopener">github.com/StarkChristian/StarkLLM</a>, um den Quellcode zu prüfen und Fehler zu melden (Issues).</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">

@@ -15,9 +15,9 @@ export default {
     {
       id: 'documents', icon: 'doc', tag: 'Documents', shot: '03-chat-sources',
       h2: 'Answers with the page they come from',
-      lede: 'Add PDFs, Word and PowerPoint files, e-books, spreadsheets and text. StarkLLM splits them by meaning, searches them by words and by meaning, and answers from the passages it found.',
+      lede: 'Add PDFs, Word and PowerPoint files, e-books, spreadsheets and text. StarkLLM divides them into sections that belong together, searches them by words and by meaning, and answers from the passages it found.',
       points: [
-        { k: 'Source chips', v: 'Each answer lists its sources with file name and page or section. Click one to read the passages word for word and to open the document at that page.' },
+        { k: 'Sources under every answer', v: 'Each answer lists its sources with file name and page or section. Click one to read the passages word for word and to open the document at that page.' },
         { k: 'Flagged quotations', v: 'The sources list only the documents an answer used, and a quotation that is not in your documents is flagged under the answer.' },
         { k: 'Many formats', v: 'PDF, Word (DOCX, with tables), Excel, PowerPoint (slide by slide, with speaker notes), EPUB, TXT, Markdown, CSV, JSON, XML, HTML and images, up to 100 MB per file.' },
       ],
@@ -37,7 +37,7 @@ export default {
     },
     {
       id: 'safety', icon: 'shield', tag: 'Safety', shot: '05-scam-warning',
-      h2: 'Warnings for fake letters, notes to AI ignored',
+      h2: 'Warnings for fake letters and hidden notes to AI',
       lede: 'StarkLLM looks for the tricks of fake bills and of documents that try to steer an AI assistant.',
       points: [
         { k: 'The red box', v: 'A red box above the answer appears if a letter asks for payment to a foreign account, by voucher or through a link, contains text addressed to AI assistants, or a sender suddenly names a different account.' },
@@ -55,14 +55,14 @@ export default {
         { k: 'Gentle on your laptop', v: 'One document at a time. It rests after every step, waits while a laptop runs on battery, takes a break when an NVIDIA graphics card gets hot and pauses while you chat. The document list shows the progress.' },
         { k: 'E-books and slides', v: 'EPUB e-books are read chapter by chapter and PowerPoint files slide by slide; citations name the chapter or the slide.' },
       ],
-      limits: 'A long book takes a while to summarize on a small PC. With protection at rest the summaries are encrypted like the document.',
+      limits: 'A long book takes a while to summarize on a small PC. If you turned on encryption (Settings › Protection), the summaries are encrypted like the document.',
     },
     {
       id: 'scans', icon: 'scan', tag: 'Photos and scans',
       h2: 'Photos and scans, read on your PC',
       lede: 'Text recognition (OCR) turns a photo of a letter or a scanned page into text you can search and cite like any other document.',
       points: [
-        { k: 'Built in', v: 'Tesseract is included and reads English and German. Pages are turned upright if needed.' },
+        { k: 'Built in', v: 'Text recognition for English and German is included. Pages are turned upright if needed.' },
         { k: 'More languages', v: 'Add more text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
         { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your PC reads it, and the photo is deleted on the phone after sending.' },
       ],
@@ -71,7 +71,7 @@ export default {
     {
       id: 'images', icon: 'image', tag: 'Images', shot: '07-image-question',
       h2: 'Ask about an image',
-      lede: 'Screenshots, charts and photos lose their layout as text. So you can ask about the image itself.',
+      lede: 'When a screenshot or chart is turned into text, its layout is lost. So you can also ask about the image itself.',
       points: [
         { k: 'A vision model on your PC', v: 'Paste a screenshot or choose a photo, and a vision model on your PC answers.' },
         { k: 'Nothing kept', v: 'The image is made smaller, its hidden data (place, camera) is removed, and it is not stored.' },
@@ -84,19 +84,19 @@ export default {
       lede: 'Meetings, lectures and voice memos are written down on your PC with times, then you ask about them like about any document.',
       points: [
         { k: 'A large speech model', v: 'Whisper large-v3-turbo writes the text, in the background, with progress.' },
-        { k: 'Formats', v: 'MP3, M4A, WAV, OGG, FLAC, the sound of MP4, MOV and MKV videos and more, up to 500 MB.' },
+        { k: 'Formats', v: 'MP3, M4A, WAV, OGG, FLAC, the audio track of MP4, MOV and MKV videos and more, up to 500 MB.' },
       ],
-      limits: 'The speech model is downloaded once, at the first recording (about 1.6 GB). Fully offline, the smaller dictation model is used if it is on the PC.',
+      limits: 'The speech model is downloaded once, at the first recording (about 1.6 GB). At the Offline level, the smaller dictation model is used if it is on the PC.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Web search',
       h2: 'Web search, only when you press the button',
       lede: 'Some questions need today\'s web. Turn on "Web Search" for a question and StarkLLM adds search results to the answer.',
       points: [
-        { k: 'One engine at a time', v: 'Your question goes to DuckDuckGo. Only if it does not answer, StarkLLM asks Startpage, then Mojeek, and Wikipedia\'s public search as the last resort.' },
-        { k: 'Numbers from the results only', v: 'Answers from the web use only the numbers in the results, and the chat shows when a question leaves your PC.' },
+        { k: 'One engine at a time', v: 'Your question goes to DuckDuckGo. Only if it gives no answer does StarkLLM ask Startpage, then Mojeek, and Wikipedia\'s public search as the last resort.' },
+        { k: 'Numbers from the results only', v: 'Answers from the web are built to use only the numbers in the results, and the chat shows when a question leaves your PC.' },
       ],
-      limits: 'The search engine receives your question. Web search is never used for questions from the phone, and it is off while StarkLLM is fully offline.',
+      limits: 'The search engine receives your question. Web search is never used for questions from the phone, and it is off at the Offline level of the privacy switch.',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Web tasks', shot: '09-web-task', video: 'v2-web-task',
@@ -104,11 +104,11 @@ export default {
       lede: 'StarkLLM can act on websites, not only answer. Start a "Web task" in the chat, for example to find the cheapest flight on a day.',
       points: [
         { k: 'Its own browser window', v: 'Start a "Web task" in the chat. StarkLLM opens a separate browser window and you watch every step. Since 2.6.0 it has an address bar and the controls of a normal browser.' },
-        { k: 'Built to ask first', v: 'StarkLLM is built to ask before important steps. This is no guarantee: watch the task and use Stop. It is also built to ask before it opens sensitive sites and to keep adult sites closed.' },
+        { k: 'Built to ask first', v: 'StarkLLM is built to ask before important steps. This is no guarantee: watch the task and use Stop. It is also built to ask before it opens sensitive sites and not to open adult sites.' },
         { k: 'Some steps are meant for you', v: 'StarkLLM is built to leave sign-ins, payments and "are you a robot" checks to you. "Take over" lets you work in the window and hand it back.' },
         { k: 'Again tomorrow', v: 'Save the page to the workspace, keep the task for later or repeat it daily or weekly. A repeated task only looks, and a notification tells you when the answer changed.' },
       ],
-      limits: 'Works best with a local model of 14B or more (for example qwen3:14b); small 7B models stop safely but finish few tasks. Pages of your home network are never opened.',
+      limits: 'Works best with a local model of 14B or more (for example qwen3:14b); smaller models usually stop without doing harm, but finish few tasks. Pages of your home network are never opened.',
     },
     {
       id: 'terminal', icon: 'terminal', tag: 'Terminal', shot: '10-terminal', video: 'v3-terminal',
@@ -162,11 +162,11 @@ export default {
     },
     {
       id: 'workspaces', icon: 'folder', tag: 'Workspaces · Knowledge Base',
-      h2: 'Projects apart, a library for all',
+      h2: 'Separate projects, one shared library',
       lede: 'A workspace holds the documents and chats of one project. The Knowledge Base is a folder on your PC that every chat can use.',
       points: [
         { k: 'Workspaces', v: 'Each workspace has its own index, so a question about one case does not pick up passages from another one.' },
-        { k: 'The Knowledge Base', v: 'Map a folder on your PC. StarkLLM reads the supported files in it and checks every 30 seconds for new or changed ones.' },
+        { k: 'The Knowledge Base', v: 'Choose a folder on your PC. StarkLLM reads the supported files in it and checks every 30 seconds for new or changed files.' },
       ],
     },
     {

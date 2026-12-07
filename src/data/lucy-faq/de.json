@@ -322,7 +322,7 @@
     "Hash des Installers prüfen"
    ],
    "page": "/de/download",
-   "match": "Integrität vor der Ausführung zu prüfen"
+   "match": "Um vor dem Start zu prüfen, ob die Datei vollständig und unverändert ist"
   },
   {
    "id": "requirements",
@@ -522,7 +522,7 @@
     "Welche Designs gibt es?"
    ],
    "page": "/de/tech-themes",
-   "match": "StarkLLM hat dreizehn Themen"
+   "match": "Dunkles Standard-Design: Kritzel-Nacht"
   },
   {
    "id": "tools",
@@ -661,7 +661,7 @@
     "Kann das Programm meine Dateien löschen?"
    ],
    "page": "/de/features",
-   "match": "Es benennt Ihre Dateien nie um, verschiebt oder löscht sie nicht"
+   "match": "benennt Ihre Dateien nie um, verschiebt und löscht sie nie"
   },
   {
    "id": "webtasks",

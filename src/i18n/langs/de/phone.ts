@@ -11,11 +11,11 @@ export default {
   does: {
     h2: 'Was das Handy kann',
     items: [
-      { icon: 'chat', title: 'Zu Ihren Dokumenten fragen', text: 'Arbeitsbereiche und Chats Ihres PCs, Antworten, die nach und nach erscheinen, mit den genutzten Dokumenten als Chips, und der Hinweis auf Zitate, die nicht in Ihren Dokumenten stehen.' },
-      { icon: 'camera', title: 'Briefe senden', text: 'Fotografieren Sie einen Brief oder teilen Sie ein PDF aus einer anderen App. Ihr PC liest es, auch den Text in Fotos. Fotos werden nach dem Senden auf dem Handy gelöscht.' },
+      { icon: 'chat', title: 'Fragen zu Ihren Dokumenten stellen', text: 'Arbeitsbereiche und Chats Ihres PCs, Antworten, die nach und nach erscheinen, mit den genutzten Dokumenten als Chips, und der Hinweis auf Zitate, die nicht in Ihren Dokumenten stehen.' },
+      { icon: 'camera', title: 'Briefe senden', text: 'Fotografieren Sie einen Brief oder teilen Sie ein PDF aus einer anderen App. Ihr PC liest ihn, auch Text in Fotos. Fotos werden nach dem Senden auf dem Handy gelöscht.' },
       { icon: 'calendar', title: 'Fristen', text: 'Überfällig, heute, diese Woche, später. „Erledigt“ markiert eine Frist auf dem PC; ein Widget auf dem Startbildschirm zeigt die nächsten drei.' },
-      { icon: 'mic', title: 'Diktieren', text: 'Halten Sie die Mikrofontaste und sprechen Sie. Das Sprachmodell auf Ihrem PC schreibt mit, kein Online-Dienst.' },
-      { icon: 'pc', title: 'Dieser PC', text: 'Verbindung, Version, KI-Modell, Sicherung und Schutz auf einen Blick. Mit der passenden Stufe: jetzt sichern oder vollständig offline gehen, bestätigt mit Ihrem Fingerabdruck.' },
+      { icon: 'mic', title: 'Diktieren', text: 'Halten Sie die Mikrofontaste und sprechen Sie. Die Spracherkennung auf Ihrem PC schreibt mit, kein Online-Dienst.' },
+      { icon: 'pc', title: 'Dieser PC', text: 'Verbindung, Version, KI-Modell, Sicherung und Schutz auf einen Blick. Mit der höchsten Berechtigung (3/3): Sicherung starten oder StarkLLM auf „Offline“ stellen, bestätigt mit Ihrem Fingerabdruck.' },
       { icon: 'lock', title: 'App-Sperre', text: 'Fingerabdruck beim Öffnen der App. Solange sie an ist, keine Screenshots und keine Vorschau in den zuletzt verwendeten Apps.' },
     ],
   },
@@ -31,7 +31,7 @@ export default {
   connects: { h2: 'So verbindet es sich', levelsH: 'Je Handy wählen Sie, was es darf' },
   relay: {
     h2: 'Was das Relay sieht und was nicht',
-    lede: 'Unterwegs treffen sich Handy und PC beim StarkLLM-Relay. Zuerst wird eine direkte Verbindung versucht, das Relay ist die Rückfallebene. Die Verschlüsselung reicht in jedem Fall vom Handy bis zu Ihrem PC, das Relay leitet also nur Daten weiter.',
+    lede: 'Unterwegs treffen sich Handy und PC beim StarkLLM-Relay. Zuerst wird eine direkte Verbindung versucht, das Relay ist die Rückfallebene. Die Verschlüsselung reicht in jedem Fall vom Handy bis zu Ihrem PC, das Relay leitet also nur verschlüsselte Daten weiter.',
     cols: ['Das Relay sieht', 'Das Relay sieht nie', 'Das Relay bewahrt auf'],
     sees: ['Für welchen PC eine Verbindung ist (eine zufällige Kennung)', 'Wann eine Verbindung entsteht', 'Wie viele Daten fließen'],
     never: ['Ihre Fragen und Antworten', 'Ihre Dokumente und Fotos', 'Das Geräte-Token oder Ihr Konto'],

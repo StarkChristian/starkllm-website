@@ -13,7 +13,7 @@ const c = features[lang];
 const cm = common[lang];
 // 2.8: the themes section speaks of the new set (and no longer of the palette icon); the old texts stay for 2.7
 const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' && hasThemes
-  ? { ...s, h2: tt.strip.h2, points: s.points.slice(1) } : s));
+  ? { ...s, h2: tt.strip.h2 } : s));
 ---
 <div class="wrap">
   <header class="page-hero">

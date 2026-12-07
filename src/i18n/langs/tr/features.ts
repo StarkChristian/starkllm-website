@@ -86,7 +86,7 @@ export default {
         { k: 'Büyük bir konuşma modeli', v: 'Metni Whisper large-v3-turbo yazar; arka planda ve ilerlemesi görünerek.' },
         { k: 'Biçimler', v: 'MP3, M4A, WAV, OGG, FLAC, MP4, MOV ve MKV videolarının sesi ve daha fazlası; 500 MB’a kadar.' },
       ],
-      limits: 'Konuşma modeli ilk kayıtta bir kez indirilir (yaklaşık 1,6 GB). Tamamen çevrimdışıyken, bilgisayarda varsa daha küçük dikte modeli kullanılır.',
+      limits: 'Konuşma modeli ilk kayıtta bir kez indirilir (yaklaşık 1,6 GB). “Çevrimdışı” düzeyinde, bilgisayarda varsa daha küçük dikte modeli kullanılır.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Web araması',
@@ -96,7 +96,7 @@ export default {
         { k: 'Her seferinde tek bir arama motoru', v: 'Sorunuz DuckDuckGo’ya gider. Yalnızca oradan yanıt gelmezse StarkLLM önce Startpage’e, sonra Mojeek’e ve son çare olarak Wikipedia’nın herkese açık aramasına sorar.' },
         { k: 'Sayılar yalnızca sonuçlardan', v: 'Web’den gelen yanıtlar yalnızca sonuçlardaki sayıları kullanır ve sohbet, bir sorunun bilgisayarınızdan çıktığını gösterir.' },
       ],
-      limits: 'Arama motoru sorunuzu alır. Telefondan gelen sorularda web araması asla kullanılmaz ve StarkLLM tamamen çevrimdışıyken kapalıdır.',
+      limits: 'Arama motoru sorunuzu alır. Telefondan gelen sorularda web araması asla kullanılmaz ve “Çevrimdışı” düzeyinde kapalıdır.',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Web görevleri', shot: '09-web-task', video: 'v2-web-task',

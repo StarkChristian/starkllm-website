@@ -76,7 +76,7 @@ export default {
       { sel: '#documents-h', text: 'Da un file a una risposta, passo dopo passo.' },
       { sel: '#inbox-h', text: 'L\'inbox per le lettere: una pratica per mittente.' },
       { sel: '#inbox .points', text: 'Le scadenze delle Sue lettere, nella pagina iniziale.' },
-      { sel: '#themes-h', text: 'L\'app ha tredici temi.' },
+      { sel: '#themes-h', text: 'L\'app ha 23 temi.' },
       { sel: '#cta-h', text: 'Vuole provarlo? Il download è in fondo alla pagina.' },
     ],
     tech: [

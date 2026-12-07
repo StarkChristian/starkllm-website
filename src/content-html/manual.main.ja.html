@@ -94,7 +94,7 @@
                 <p><strong>リレーから見えるもの：</strong>スマートフォンは自宅にいるときと同じように、ペアリング時に固定されたこのPC自身の証明書を確認し、暗号化はスマートフォンからこのPCまで行われます。そのため、リレーが中継するのは暗号化されたバイトだけで、質問、回答、ドキュメント、デバイストークン、アカウントは一切見えません。内容を保存することも記録することもありません。リレーに見えるのは、接続がどのPC宛てか、いつか、どれだけのデータが流れたかで、PCごとにランダムなIDと秘密情報のハッシュを保持します。「設定 › プライバシーとネットワーク」には、リレーへの接続と、リレー経由のスマートフォン接続が一覧表示されます。</p>
                 <p><strong>制限事項：</strong></p>
                 <ul>
-                    <li>PCの電源が入っていて、StarkLLMが起動しており、<em>Fully offline</em>（完全オフライン）になっていないことが必要です。<em>Fully offline</em>にするとリレーへの接続は閉じられます。</li>
+                    <li>PCの電源が入っていて、StarkLLMが起動しており、<em>オフライン</em>レベルになっていないことが必要です。<em>オフライン</em>レベルにするとリレーへの接続は閉じられます。</li>
                     <li>自宅と同じルールが適用されます。スマートフォンのレベル、アカウント、デバイストークンが適用され、スマートフォンからの質問ではウェブ検索やクラウドモデルが使われることはありません。</li>
                     <li>2.7.0以降は、まず直接接続が試されます（<em>まず直接接続を試す (より高速。リレーは予備として残ります)</em>、初期設定ではオン）。直接接続できない場合は、すべてのデータがリレーを（暗号化されたまま）通ります。<em>直接接続のためにルーターのポートを開く (UPnP / NAT-PMP)</em>は、オンにするまでオフです。</li>
                     <li>リレーはPCごとに、同時に最大16件のスマートフォン接続と毎分200 MBまでを許可します。通信がまったくない接続は6分後に閉じられます。</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>2.5.0の新機能</h2>
-                <p>StarkLLM 2.5.0では、作業を代わりに行うこともできます。各ステップを表示し、重要な手順の前に確認するよう設計されています。これは保証ではないため、作業を見守り、必要なら<em>停止</em>を使ってください。オンライン機能はすべて、使うまではオフのままで、<strong>完全オフライン</strong>（「設定 › プライバシーとネットワーク」）をオンにするとすべて拒否されます。</p>
+                <p>StarkLLM 2.5.0では、作業を代わりに行うこともできます。各ステップを表示し、重要な手順の前に確認するよう設計されています。これは保証ではないため、作業を見守り、必要なら<em>停止</em>を使ってください。オンライン機能はすべて、使うまではオフのままで、プライバシースイッチの<strong>オフライン</strong>レベル（「設定 › プライバシーとネットワーク」）にするとすべて拒否されます。</p>
                 <ul>
                     <li><strong>ウェブタスク：</strong>チャットで<em>Web task</em>（ウェブタスク）をオンにし、作業の内容を書きます。StarkLLMは専用のブラウザーウィンドウを開いてウェブサイト上で作業し、そのすべてのステップを見ることができます。重要な手順の前に確認するよう設計されています。これは保証ではないため、作業を見守り、必要なら<em>停止</em>を使ってください。サインイン、支払い、「ロボットではありません」の確認は、ご自身に任せるよう設計されています。</li>
                     <li><strong>ターミナル：</strong><em>Terminal</em>（ターミナル）でプロジェクトフォルダーを選びます。StarkLLMはそのフォルダー内のファイルを読み書きし、PowerShellのコマンドを実行します。変更はすべて事前に表示され、何かを変更する可能性のあるコマンドは、許可した後にだけ実行されます。<em>Undo the file changes</em>（ファイルの変更を元に戻す）でファイルを元の状態に戻せます。</li>
@@ -140,8 +140,8 @@
                     <p>StarkLLMはローカルのAIシステムです。推論の速度と能力はPCの性能によって決まります。専用GPUがあると、回答の生成が大幅に速くなります。</p>
                 </div>
                 <ul>
-                    <li><strong>ベーシック／ノートPC：</strong>最近のCPU、8 GBのRAM。軽量な3Bモデル（例：<code>qwen2.5:3b</code>）向けです。ドキュメントの要約には使えますが、長いコンテキストでは遅くなります。</li>
-                    <li><strong>スタンダード（推奨）：</strong>Intel i7／Ryzen 7、16～32 GBのRAM、NVIDIA RTX 3060／4060（VRAM 8 GB以上）。7Bモデル（例：<code>qwen2.5:7b</code>）で高速かつスムーズに推論できます。14BモデルにはさらにVRAMが必要で、この構成では動作が遅くなります。</li>
+                    <li><strong>ベーシック／ノートPC：</strong>最近のCPU、8 GBのRAM。軽量な4Bモデル（例：<code>qwen3:4b</code>）向けです。ドキュメントの要約には使えますが、長いコンテキストでは遅くなります。</li>
+                    <li><strong>スタンダード（推奨）：</strong>Intel i7／Ryzen 7、16～32 GBのRAM、NVIDIA RTX 3060／4060（VRAM 8 GB以上）。8Bモデル（例：<code>qwen3:8b</code>）で高速かつスムーズに推論できます。14BモデルにはさらにVRAMが必要で、この構成では動作が遅くなります。</li>
                     <li><strong>パワーユーザー：</strong>Intel i9／Ryzen 9、32～64 GBのRAM、NVIDIA RTX 3090／4090（VRAM 16～24 GB）。14B～32Bの大きなモデルを、広いコンテキストウィンドウで動かせます。</li>
                     <li><strong>ストレージ：</strong>高速なNVMeまたはSATAのSSDで、アプリ、エンジン、標準モデルのために15 GB以上の空き容量が必要です。大きなモデルを複数置く場合は30～50 GBを見込んでください。</li>
                 </ul>
@@ -159,17 +159,7 @@
 
             <section id="models">
                 <h2>6. おすすめのモデル</h2>
-                <div class="alert info">
-                    <h4>おすすめのモデル構成</h4>
-                    <p>StarkLLMには、標準のテキストモデルとして<strong><code>qwen2.5:7b</code></strong>、ドキュメントのベクトル埋め込み用に<strong><code>nomic-embed-text</code></strong>が付属しています。
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>おすすめの標準モデル（qwen2.5:7b）：</strong>ドキュメントの理解に優れた、高精度な推論モデルです。8～16 GBのRAMと8 GB以上の専用VRAMで、バランスのよい推論ができます。</li>
-                    <li><strong>軽量な代替モデル（qwen2.5:3b）：</strong>RAMが8 GBのノートPCやCPUのみの環境向けの、高速で省リソースなモデルです。</li>
-                    <li><strong>パワーユーザー向け（qwen2.5:14b以上）：</strong>16 GB以上のVRAMまたは32 GB以上のメインメモリが最適です。性能の低いハードウェアでは遅くなります。</li>
-                    <li><strong>標準の埋め込みモデル（nomic-embed-text）：</strong>ローカルのRAG検索に最適化された、高速で軽量な埋め込みモデルです。</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -180,7 +170,7 @@
                     <li>StarkLLMを起動します。Ollamaがない場合は「Ollama をインストールする」を選ぶか、<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>からご自身でインストールします。</li>
                     <li>初回起動時に、アプリはAIモデル（約5 GB）をダウンロードし、進行状況を表示してから、専用のウィンドウにStarkLLMを表示します。必要に応じて、標準モデルをご自身でターミナルから取得することもできます。
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -217,7 +207,7 @@
                 <p>StarkLLMを最大限に活用するために、最初の1週間は次の順序で進めることをおすすめします。</p>
                 <ol>
                     <li><strong>1日目：</strong>小さく始めます。ワークスペースを1つ作り、一般的なドキュメントを2～3件（論文やマニュアルなど）アップロードして、質問の練習をします。引用がどのように働くかを確認してください。</li>
-                    <li><strong>2日目：</strong>モデルの切り替えを試します。Ollamaで別のモデルをダウンロードし（たとえば<code>qwen2.5:3b</code>と<code>qwen2.5:7b</code>、または<code>llama3.2</code>）、同じドキュメントへの質問にどう答えるかを比べます。</li>
+                    <li><strong>2日目：</strong>モデルの切り替えを試します。Ollamaで別のモデルをダウンロードし（たとえば<code>qwen3:4b</code>と<code>qwen3:8b</code>、または<code>llama3.2</code>）、同じドキュメントへの質問にどう答えるかを比べます。</li>
                     <li><strong>3日目：</strong>複数ページの複雑なレポートをアップロードします。セマンティックチャンキングによって、論理的なまとまりに分割される様子を確認してください。</li>
                     <li><strong>4日目：</strong>整理します。プロジェクトごとに別々のワークスペースを作ります（例：「家計」「コードベース」「法務」）。</li>
                     <li><strong>5日目以降：</strong>グローバルなナレッジベースを設定します。いつも使うメモのフォルダーをStarkLLMに指定すれば、すべてのチャットからそのフォルダーに質問できます。</li>
@@ -331,7 +321,7 @@
 
             <section id="switching-models">
                 <h2>17. モデルの切り替え</h2>
-                <p>Ollamaで複数のモデル（たとえば<code>qwen2.5:7b</code>、<code>llama3.2</code>、<code>mistral</code>）をダウンロードしている場合は、StarkLLMのチャット画面のドロップダウンメニューで切り替えられます。モデルを変えてもチャット履歴はそのまま残り、新しい回答には選んだモデルが使われます。
+                <p>Ollamaで複数のモデル（たとえば<code>qwen3:8b</code>、<code>llama3.2</code>、<code>mistral</code>）をダウンロードしている場合は、StarkLLMのチャット画面のドロップダウンメニューで切り替えられます。モデルを変えてもチャット履歴はそのまま残り、新しい回答には選んだモデルが使われます。
                 </p>
                 <div class="showcase-frame" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-settings.webp?v=11" alt="StarkLLMの設定：モデル、コンテキストウィンドウ、生成オプション" class="showcase-img zoomable-img">
@@ -381,18 +371,7 @@
 
             <section id="themes">
                 <h2>21. テーマと外観のカスタマイズ</h2>
-                <p>StarkLLMには、昼でも夜でも快適に使えるよう設計された13種類のカラーテーマがあります。次の8つはクラシックなテーマです。</p>
-                <ul>
-                    <li><strong>Cyberpunk Rose：</strong>エネルギッシュなピンク、ローズ、マゼンタのネオンのアクセント。</li>
-                    <li><strong>OLED Pitch Black：</strong>OLED画面に最適化した、完全な黒（#000000）の背景。</li>
-                    <li><strong>Liquid Glass：</strong>すりガラスのようなぼかしと光る枠線を使った、半透明のグラスモーフィズム。</li>
-                    <li><strong>Matrix Emerald：</strong>ターミナル風のサイバーパンクなエメラルドグリーン。</li>
-                    <li><strong>Sunset Volcano：</strong>火山を思わせる温かみのあるアンバーとオレンジのグラデーション。</li>
-                    <li><strong>Arctic Frost：</strong>涼しげなシアンとアークティックブルーのミニマルな色調。</li>
-                    <li><strong>Midnight Indigo：</strong>深い宇宙のようなパープルとバイオレット（初期設定）。</li>
-                    <li><strong>Daylight Minimal：</strong>日中でもコントラストの高い、すっきりとしたライトモード。</li>
-                </ul>
-                <p>5つのパターンテーマでは、描かれた背景が加わります。Doodle Chat、Doodle Night、Flower Meadow、Matrix Code、Starry Nightです。</p>
+                {{THEMES}}
 
                 <h3>テーマの変え方</h3>
                 <p>テーマは2つの方法で切り替えられます。</p>
@@ -462,7 +441,7 @@
                 <h2>27. トラブルシューティング</h2>
 <p>インストールチェックリストと27の問題とその解決策を含む完全なガイドは、<a href="/ja/help">ヘルプとトラブルシューティング</a>のページにあります。よくあるものは次のとおりです。</p>
 <ul>
-                    <li><strong>「Ollama はオフラインです。」：</strong>Ollamaが起動していることを確認してください（Windowsのシステムトレイにアイコンがあります）。StarkLLMは<code>127.0.0.1:11434</code>でOllamaに接続します。必要なモデルを取得済みかどうかも確認してください（<code>ollama pull qwen2.5:7b</code>）。
+                    <li><strong>「Ollama はオフラインです。」：</strong>Ollamaが起動していることを確認してください（Windowsのシステムトレイにアイコンがあります）。StarkLLMは<code>127.0.0.1:11434</code>でOllamaに接続します。必要なモデルを取得済みかどうかも確認してください（<code>ollama pull qwen3:8b</code>）。
                     </li>
                     <li><strong>「StarkLLM を起動できませんでした」：</strong>ウィンドウに足りない部分（Ollama、使用中のポート、Windowsがブロックしたプログラムファイル、エンジンのエラー）が表示され、「再試行」ボタンがあります。エンジンのログは<code>%APPDATA%\StarkLLM\engine-native.log</code>です。Docker Desktopのエンジン（上級者向け）を選んだ場合は、Docker DesktopがWSL2とともに起動している必要があります。
                     </li>

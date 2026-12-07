@@ -71,7 +71,7 @@ export default {
       { t: 'Adım 2: Belgeye dayalı sohbet', v: 'Dizinlenmiş belgelere dayanan sorular sorun; kaynak dosya göstergeleriyle birlikte.', kind: 'chat', alt: 'StarkLLM belgeye dayalı sohbet (arayüz İngilizce)' },
       { t: 'Adım 3: Kontrol edebileceğiniz kaynaklar', v: 'Bir yanıtın altındaki kaynağa tıklayarak dayandığı pasajları kelimesi kelimesine okuyun ve belgeyi o sayfada açın.', kind: 'sources', alt: 'Bir yanıtın dayandığı pasajlar kelimesi kelimesine ve sayfaya bağlantıyla gösteriliyor (arayüz İngilizce)' },
       { t: 'Adım 4: Güvenli yerel araçlar', v: 'Süreç içi model aracı çağrılarını doğrudan sohbette inceleyin, düzenleyin ve onaylayın.', kind: 'tool' },
-      { t: 'Adım 5: On üç tema', v: 'OLED Pitch Black, Cyberpunk Rose, Liquid Glass ve daha fazlası arasında anında geçiş yapın.', kind: 'appearance', alt: 'StarkLLM ayarları ve tema galerisi (arayüz İngilizce)' },
+      { t: 'Adım 5: 23 tema', v: 'Karalama Gece, Kâğıt, Yüksek Karşıtlık Koyu ve daha fazlası arasında anında geçiş yapın.', kind: 'appearance', alt: 'StarkLLM ayarları ve tema galerisi (arayüz İngilizce)' },
     ],
   },
   faq: {

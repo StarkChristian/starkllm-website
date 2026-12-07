@@ -15,7 +15,7 @@ export default {
     p1: 'Over the past year your home used 142 cubic metres of water. Your payments on account have been deducted.',
     amount: 'This leaves a balance of [[€186.40]].',
     due: 'Please pay it [[by 15 December 2026]]. A reminder fee is added after that date.',
-    account: 'Account [[0012 558 90]] at Sample Bank, quoting your customer number.',
+    account: 'Please pay to account [[0012 558 90]] at Sample Bank, quoting your customer number.',
     object: 'If you object, your letter must reach us [[by 24 December 2026]].',
     bye: 'Yours sincerely',
     sign: 'Customer accounts',
@@ -74,7 +74,7 @@ export default {
   check: {
     h2: 'Is your PC enough?',
     lede: 'Three questions. Nothing is detected and nothing is sent: the answer comes from your choices.',
-    how: 'Windows shows both in Settings › System › About.',
+    how: 'Windows shows the version and the memory in Settings › System › About; free space is in Settings › System › Storage.',
     q: [
       { k: 'os', q: 'Which Windows does your PC run?', a: ['Windows 11', 'Windows 10', 'Another system', 'I don’t know'] },
       { k: 'ram', q: 'How much memory (RAM) does it have?', a: ['Less than {min}', '{min} or more, under {good}', '{good} or more', 'I don’t know'] },

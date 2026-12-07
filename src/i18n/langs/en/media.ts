@@ -15,7 +15,7 @@ export default {
     '10-terminal': 'Terminal in a project folder: a file change shown before it is made, with buttons to allow it or not',
     '11-compare-models': 'Compare models: the same question answered by two local models side by side',
     '12-settings-phone': 'Settings, Phone: a paired Android phone with the switch "Also away from home (through the relay)"',
-    '13-privacy-network': 'Settings, Privacy and network: the list of every connection with time, host and purpose, and the "Fully offline" switch',
+    '13-privacy-network': 'Settings, Privacy and network: the list of every connection with time, host and purpose, and the privacy switch with its levels',
     '14-themes': 'Settings, Appearance: the theme gallery, one light and one dark theme',
     '15-settings-models': 'Settings, Model and generation: the local chat model, whether it fits this PC, and the generation settings',
     'phone-01-chat': 'The StarkLLM app for Android: an answer from the PC with source chips (German interface)',
@@ -25,6 +25,6 @@ export default {
     'v2-web-task': { title: 'A web task', caption: 'StarkLLM opens a site in its own browser window, clicks through it and answers with the link.' },
     'v3-terminal': { title: 'Terminal: help with code', caption: 'A change is shown first, runs after a yes, and "Undo the file changes" puts it back.' },
     'v4-inbox': { title: 'The inbox', caption: 'Letters become cases per sender, with deadlines, amounts and the page each one comes from.' },
-    'v5-privacy': { title: 'Privacy and network', caption: 'Every connection is listed, and one switch takes StarkLLM fully offline.' },
+    'v5-privacy': { title: 'Privacy and network', caption: 'Every connection is listed, and one switch takes StarkLLM offline.' },
   },
 };

@@ -31,7 +31,7 @@ const en: Rel260 = {
     { icon: 'list', title: 'The whole network list', text: 'Settings › Privacy & network lists all rows the app keeps (up to 3000), not only the last 500.' },
     { icon: 'phone', title: 'Android app 0.3.0', text: 'More compact with large text and display zoom, source chips in the language of the app, and the top bar shows when the answers come through the relay.' },
   ],
-  note: 'Away from home works only while the PC is on and StarkLLM runs and is not fully offline. A phone is paired at home only, never through the relay.',
+  note: 'Away from home works only while the PC is on and StarkLLM runs and is not at the Offline level. A phone is paired at home only, never through the relay.',
   more: 'How the phone works away from home',
 };
 
@@ -48,7 +48,7 @@ const de: Rel260 = {
     { icon: 'list', title: 'Die ganze Netzwerkliste', text: 'Einstellungen › Datenschutz & Netzwerk zeigt alle Zeilen, die die App aufbewahrt (bis zu 3000), nicht nur die letzten 500.' },
     { icon: 'phone', title: 'Android-App 0.3.0', text: 'Kompakter bei großer Schrift und Anzeigezoom, Quellen-Chips in der Sprache der App („Seite 1“), und die obere Leiste zeigt, wenn die Antworten über das Relay kommen.' },
   ],
-  note: 'Unterwegs funktioniert es nur, solange der PC an ist und StarkLLM läuft und nicht vollständig offline ist. Gekoppelt wird ein Handy nur zu Hause, nie über das Relay.',
+  note: 'Der Zugriff von unterwegs funktioniert nur, solange der PC an ist, StarkLLM läuft und nicht in der Stufe „Offline“ ist. Gekoppelt wird ein Handy nur zu Hause, nie über das Relay.',
   more: 'So funktioniert das Handy unterwegs',
 };
 

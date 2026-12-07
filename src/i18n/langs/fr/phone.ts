@@ -16,7 +16,7 @@ export default {
       { icon: 'camera', title: 'Envoyer des courriers', text: 'Photographiez un courrier ou partagez un PDF depuis une autre application. Votre PC le lit, y compris le texte des photos. Les photos sont supprimées du téléphone après l’envoi.' },
       { icon: 'calendar', title: 'Échéances', text: 'En retard, aujourd’hui, cette semaine, plus tard. « Fait » marque une échéance sur le PC ; un widget sur l’écran d’accueil affiche les trois prochaines.' },
       { icon: 'mic', title: 'Dictée', text: 'Maintenez le bouton micro et parlez. C’est le modèle vocal de votre PC qui écrit le texte, pas un service en ligne.' },
-      { icon: 'pc', title: 'Ce PC', text: 'Connexion, version, modèle d’IA, sauvegarde et protection en un coup d’œil. Avec le bon niveau : sauvegarder maintenant ou passer entièrement hors ligne, confirmé par votre empreinte digitale.' },
+      { icon: 'pc', title: 'Ce PC', text: 'Connexion, version, modèle d’IA, sauvegarde et protection en un coup d’œil. Avec le bon niveau : sauvegarder maintenant ou passer au niveau « Hors ligne », confirmé par votre empreinte digitale.' },
       { icon: 'lock', title: 'Verrouillage de l’app', text: 'Empreinte digitale à l’ouverture de l’application. Tant qu’il est activé : pas de captures d’écran ni d’aperçu dans les applications récentes.' },
     ],
   },

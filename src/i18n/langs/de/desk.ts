@@ -14,7 +14,7 @@ export default {
     p1: 'Ihr Verbrauch lag im vergangenen Jahr bei 142 Kubikmetern. Ihre Abschläge sind bereits abgezogen.',
     amount: 'Es ergibt sich ein offener Betrag von [[186,40 €]].',
     due: 'Bitte überweisen Sie ihn [[bis zum 15. Dezember 2026]]. Danach fallen Mahnkosten an.',
-    account: 'Konto [[0012 558 90]] bei der Musterbank, mit Ihrer Kundennummer als Verwendungszweck.',
+    account: 'Bitte überweisen Sie auf das Konto [[0012 558 90]] bei der Musterbank, Verwendungszweck: Ihre Kundennummer.',
     object: 'Ein Widerspruch muss uns schriftlich [[bis zum 24. Dezember 2026]] erreichen.',
     bye: 'Mit freundlichen Grüßen',
     sign: 'Kundenabrechnung',
@@ -49,7 +49,7 @@ export default {
       { t: 'Hinzufügen', p: 'Legen Sie eine PDF, eine Word-Datei, einen Scan, ein Foto oder eine Aufnahme ab. Ein Scanner-Ordner oder ein E-Mail-Ordner kann Briefe auch selbst liefern.' },
       { t: 'Lesen', p: 'Der Text wird auf Ihrem PC gelesen. Feste Regeln suchen Absender, Beträge, Konten und Termine und merken sich zu jedem Wert die Seite.' },
       { t: 'Fragen', p: 'Fragen Sie in Ihren eigenen Worten. StarkLLM sucht nach Wörtern und nach Bedeutung, und ein Modell auf Ihrem PC schreibt die Antwort.' },
-      { t: 'Prüfen', p: 'Die Quellen stehen unter der Antwort. Ein Klick öffnet das Dokument an dieser Seite mit markierter Stelle.' },
+      { t: 'Prüfen', p: 'Die Quellen stehen unter der Antwort. Ein Klick öffnet das Dokument auf dieser Seite mit markierter Stelle.' },
     ],
   },
   web: {
@@ -72,8 +72,8 @@ export default {
   },
   check: {
     h2: 'Reicht Ihr PC?',
-    lede: 'Drei Fragen. Nichts wird erkannt und nichts gesendet: Das Ergebnis kommt aus Ihren Antworten.',
-    how: 'Windows zeigt beides unter Einstellungen › System › Info.',
+    lede: 'Drei Fragen. Nichts wird ausgelesen und nichts gesendet: Das Ergebnis kommt aus Ihren Antworten.',
+    how: 'Windows-Version und Arbeitsspeicher zeigt Windows unter Einstellungen › System › Info, den freien Speicher unter Einstellungen › System › Speicher.',
     q: [
       { k: 'os', q: 'Welches Windows läuft auf Ihrem PC?', a: ['Windows 11', 'Windows 10', 'Ein anderes System', 'Weiß ich nicht'] },
       { k: 'ram', q: 'Wie viel Arbeitsspeicher (RAM) hat er?', a: ['Weniger als {min}', '{min} oder mehr, unter {good}', '{good} oder mehr', 'Weiß ich nicht'] },

@@ -17,7 +17,7 @@ export default {
       { icon: 'camera', title: 'Inviare lettere', text: 'Fotografi una lettera o condivida un PDF da un’altra app. Il Suo PC la legge, anche il testo nelle foto. Dopo l’invio le foto vengono eliminate dal telefono.' },
       { icon: 'calendar', title: 'Scadenze', text: 'Scadute, oggi, questa settimana, più avanti. «Fatto» segna una scadenza sul PC; un widget nella schermata iniziale mostra le prossime tre.' },
       { icon: 'mic', title: 'Dettatura', text: 'Tenga premuto il pulsante del microfono e parli. A trascrivere è il modello vocale sul Suo PC, non un servizio online.' },
-      { icon: 'pc', title: 'Questo PC', text: 'Connessione, versione, modello di IA, backup e protezione a colpo d’occhio. Con il livello giusto: avviare subito un backup o passare completamente offline, confermando con l’impronta digitale.' },
+      { icon: 'pc', title: 'Questo PC', text: 'Connessione, versione, modello di IA, backup e protezione a colpo d’occhio. Con il livello giusto: avviare subito un backup o passare al livello «Offline», confermando con l’impronta digitale.' },
       { icon: 'lock', title: 'Blocco dell’app', text: 'Impronta digitale all’apertura dell’app. Finché è attivo, niente screenshot e nessuna anteprima tra le app recenti.' },
     ],
   },

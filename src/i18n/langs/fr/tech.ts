@@ -106,7 +106,7 @@ const pages = {
         'Vérification des mises à jour (demandée une fois au premier démarrage) : demande à GitHub le numéro de la version la plus récente, rien d’autre.',
       ] },
       { h: 'Téléchargements ponctuels', p: 'Les modèles d’IA (depuis Ollama), le modèle d’image (à la première image), le modèle de reconnaissance vocale Whisper base (à la première saisie vocale, environ 140 Mo) et Whisper large-v3-turbo (au premier enregistrement, environ 1,6 Go) sont téléchargés une seule fois. Aucun document, aucune question ni aucune donnée d’usage n’est envoyé avec eux. Le reclasseur de la recherche fait partie de l’application et fonctionne hors ligne.' },
-      { h: 'Hors de la liste du réseau', p: 'Les commandes que vous autorisez dans le Terminal (par exemple npm install ou git push) et les serveurs d’outils MCP que vous ajoutez dans Paramètres › Outils locaux s’exécutent comme vos propres programmes. Ils peuvent utiliser internet eux-mêmes, et leurs connexions ne figurent pas dans Paramètres › Confidentialité et réseau. Tant que StarkLLM est entièrement hors ligne, les commandes du Terminal qui utilisent internet sont refusées et les serveurs d’outils ne démarrent pas.' },
+      { h: 'Hors de la liste du réseau', p: 'Les commandes que vous autorisez dans le Terminal (par exemple npm install ou git push) et les serveurs d’outils MCP que vous ajoutez dans Paramètres › Outils locaux s’exécutent comme vos propres programmes. Ils peuvent utiliser internet eux-mêmes, et leurs connexions ne figurent pas dans Paramètres › Confidentialité et réseau. Au niveau « Hors ligne », les commandes du Terminal qui utilisent internet sont refusées et les serveurs d’outils ne démarrent pas.' },
       { h: fr.example, p: 'Après le premier démarrage, vous pouvez couper le Wi-Fi. L’ajout de documents, la recherche et les réponses continuent de fonctionner.' },
     ],
   },
@@ -132,7 +132,7 @@ const pages = {
       'Parler va plus vite que taper pour de longues questions, et écouter aide quand vos mains ou vos yeux sont occupés.',
       'StarkLLM utilise Whisper pour la reconnaissance vocale et des voix Piper pour l’anglais et l’allemand, les deux fonctionnant en local. Aucun son n’est envoyé à un service. Les enregistrements que vous ajoutez à un espace de travail (réunions, cours, mémos vocaux) sont transcrits sur ce PC avec les horodatages par Whisper large-v3-turbo ; vous les interrogez ensuite comme n’importe quel document.',
       'En lisant un document papier, vous cliquez sur le microphone, posez votre question et écoutez la réponse.',
-      'Le modèle de reconnaissance vocale (Whisper base, environ 140 Mo) est téléchargé à la première saisie vocale, et Whisper large-v3-turbo (environ 1,6 Go) au premier enregistrement. Entièrement hors ligne, les enregistrements utilisent le modèle plus petit s’il est sur le PC.'),
+      'Le modèle de reconnaissance vocale (Whisper base, environ 140 Mo) est téléchargé à la première saisie vocale, et Whisper large-v3-turbo (environ 1,6 Go) au premier enregistrement. Au niveau « Hors ligne », les enregistrements utilisent le modèle plus petit s’il est sur le PC.'),
   },
   'tech-themes': {
     title: 'Thèmes | StarkLLM', eyebrow: 'Apparence',

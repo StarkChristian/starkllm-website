@@ -94,7 +94,7 @@
                 <p><strong>Ce que le relais peut voir :</strong> comme à la maison, le téléphone vérifie le certificat propre à ce PC, fixé lors de l’association, et le chiffrement va du téléphone jusqu’à ce PC. Le relais ne transmet donc que des octets chiffrés : ni question, ni réponse, ni document, ni jeton d’appareil, ni compte. Il n’enregistre ni ne journalise aucun contenu. Il voit à quel PC une connexion est destinée, quand et combien de données passent, et il conserve pour chaque PC un identifiant aléatoire et l’empreinte (hash) d’un secret. Paramètres › Confidentialité et réseau liste la connexion au relais et les connexions du téléphone passées par lui.</p>
                 <p><strong>Limites :</strong></p>
                 <ul>
-                    <li>Le PC doit être allumé, StarkLLM doit tourner et ne pas être <em>Entièrement hors ligne</em> ; <em>Entièrement hors ligne</em> ferme la connexion au relais.</li>
+                    <li>Le PC doit être allumé, StarkLLM doit tourner et ne pas être au niveau <em>Hors ligne</em> ; <em>Hors ligne</em> ferme la connexion au relais.</li>
                     <li>Les mêmes règles qu’à la maison : le niveau du téléphone, son compte et son jeton d’appareil s’appliquent, et une question posée depuis le téléphone n’utilise jamais la recherche web ni les modèles cloud.</li>
                     <li>Depuis la 2.7.0, une connexion directe est d’abord essayée (<em>Essayer d’abord une connexion directe (plus rapide ; le relais reste la solution de repli)</em>, activé par défaut) ; quand elle n’est pas possible, toutes les données passent (chiffrées) par le relais. <em>Ouvrir un port sur le routeur pour les connexions directes (UPnP / NAT-PMP)</em> reste désactivé jusqu’à ce que vous l’activiez.</li>
                     <li>Pour chaque PC, le relais accepte jusqu’à 16 connexions de téléphone simultanées et 200 Mo par minute ; une connexion sans aucun trafic est fermée après 6 minutes.</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>Nouveautés de la 2.5.0</h2>
-                <p>StarkLLM 2.5.0 peut aussi faire des tâches pour vous. Il montre chaque étape et est conçu pour demander avant les étapes importantes ; ce n’est pas une garantie, donc surveillez la tâche et utilisez <em>Arrêter</em>. Chaque fonction en ligne reste désactivée tant que vous ne l’utilisez pas, et <strong>Entièrement hors ligne</strong> (Paramètres › Confidentialité et réseau) les refuse toutes.</p>
+                <p>StarkLLM 2.5.0 peut aussi faire des tâches pour vous. Il montre chaque étape et est conçu pour demander avant les étapes importantes ; ce n’est pas une garantie, donc surveillez la tâche et utilisez <em>Arrêter</em>. Chaque fonction en ligne reste désactivée tant que vous ne l’utilisez pas, et le niveau <strong>Hors ligne</strong> de l’interrupteur de confidentialité (Paramètres › Confidentialité et réseau) les refuse toutes.</p>
                 <ul>
                     <li><strong>Tâches web :</strong> activez <em>Tâche web</em> dans la discussion et décrivez la tâche. StarkLLM ouvre sa propre fenêtre de navigateur et travaille sur des sites web ; vous voyez chaque étape. Il est conçu pour demander avant les étapes importantes ; ce n’est pas une garantie, donc surveillez la tâche et utilisez <em>Arrêter</em>. Il est conçu pour vous laisser les connexions, les paiements et les vérifications « êtes-vous un robot ? ».</li>
                     <li><strong>Terminal :</strong> choisissez un dossier de projet avec <em>Terminal</em>. StarkLLM y lit et modifie des fichiers et exécute des commandes PowerShell. Chaque modification est d’abord affichée, chaque commande qui peut modifier quelque chose ne s’exécute qu’après votre oui, et <em>Annuler les modifications des fichiers</em> remet les fichiers en place.</li>
@@ -147,11 +147,11 @@
                         Les GPU dédiés génèrent les réponses nettement plus vite.</p>
                 </div>
                 <ul>
-                    <li><strong>Niveau de base / portable :</strong> processeur récent, 8 Go de RAM. Recommandé pour les modèles légers 3B
-                        (par exemple <code>qwen2.5:3b</code>). Utilisable pour des résumés de documents, mais plus lent avec un grand
+                    <li><strong>Niveau de base / portable :</strong> processeur récent, 8 Go de RAM. Recommandé pour les modèles légers 4B
+                        (par exemple <code>qwen3:4b</code>). Utilisable pour des résumés de documents, mais plus lent avec un grand
                         contexte.</li>
                     <li><strong>Niveau standard (recommandé) :</strong> Intel i7 / Ryzen 7, 16 à 32 Go de RAM, NVIDIA RTX 3060
-                        / 4060 (8 Go ou plus de VRAM). Offre une inférence rapide et fluide pour les modèles 7B (par exemple <code>qwen2.5:7b</code>).
+                        / 4060 (8 Go ou plus de VRAM). Offre une inférence rapide et fluide pour les modèles 8B (par exemple <code>qwen3:8b</code>).
                         Les modèles 14B demandent plus de VRAM ou seront lents à ce niveau.</li>
                     <li><strong>Niveau utilisateur avancé :</strong> Intel i9 / Ryzen 9, 32 à 64 Go de RAM, NVIDIA RTX 3090 / 4090
                         (16 à 24 Go de VRAM). Permet d’exécuter des modèles plus grands, de 14B à 32B, avec de vastes fenêtres de contexte.</li>
@@ -175,20 +175,7 @@
 
             <section id="models">
                 <h2>6. Modèles recommandés</h2>
-                <div class="alert info">
-                    <h4>Configuration de modèles recommandée</h4>
-                    <p>StarkLLM est livré avec <strong><code>qwen2.5:7b</code></strong> comme modèle de texte par défaut et
-                        <strong><code>nomic-embed-text</code></strong> pour la vectorisation (embedding) des documents.
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>Choix par défaut recommandé (qwen2.5:7b) :</strong> un modèle de raisonnement très précis, qui comprend bien
-                        les documents. Un raisonnement équilibré pour 8 à 16 Go de RAM et 8 Go ou plus de VRAM dédiée.</li>
-                    <li><strong>Alternative plus légère (qwen2.5:3b) :</strong> un modèle rapide et peu gourmand, pour les portables avec 8 Go de RAM ou les configurations sans GPU.</li>
-                    <li><strong>Option pour utilisateur avancé (qwen2.5:14b ou plus grand) :</strong> idéal avec 16 Go ou plus de VRAM ou 32 Go ou plus de RAM système. Plus lent sur un matériel moins puissant.</li>
-                    <li><strong>Modèle d’embedding par défaut (nomic-embed-text) :</strong> un modèle d’embedding rapide et léger,
-                        optimisé pour la recherche RAG locale.</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -199,7 +186,7 @@
                     <li>Lancez StarkLLM. Si Ollama manque, choisissez « Installer Ollama pour moi », ou installez-le vous-même depuis <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Au premier démarrage, l’application télécharge les modèles d’IA (environ 5 Go), affiche la progression, puis affiche StarkLLM dans sa propre fenêtre. Facultatif : récupérez vous-même les modèles par défaut dans un terminal :
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -241,7 +228,7 @@
                         (comme des articles de recherche ou des manuels) et exercez-vous à poser des questions. Observez comment les citations
                         fonctionnent.</li>
                     <li><strong>Jour 2 :</strong> essayez de changer de modèle. Téléchargez un autre modèle via Ollama
-                        (par exemple, essayez <code>qwen2.5:3b</code> face à <code>qwen2.5:7b</code> ou <code>llama3.2</code>) et
+                        (par exemple, essayez <code>qwen3:4b</code> face à <code>qwen3:8b</code> ou <code>llama3.2</code>) et
                         comparez leurs réponses aux mêmes questions sur vos documents.</li>
                     <li><strong>Jour 3 :</strong> ajoutez un rapport complexe de plusieurs pages. Remarquez comment le découpage sémantique
                         le répartit en blocs logiques.</li>
@@ -375,7 +362,7 @@
 
             <section id="switching-models">
                 <h2>17. Changer de modèle</h2>
-                <p>Si vous avez téléchargé plusieurs modèles via Ollama (par exemple <code>qwen2.5:7b</code>,
+                <p>Si vous avez téléchargé plusieurs modèles via Ollama (par exemple <code>qwen3:8b</code>,
                     <code>llama3.2</code> ou <code>mistral</code>), vous pouvez passer de l’un à l’autre grâce au menu déroulant
                     de l’interface de discussion de StarkLLM. Changer de modèle conserve l’historique de la discussion et utilise le modèle sélectionné
                     pour les nouvelles réponses.
@@ -430,18 +417,7 @@
 
             <section id="themes">
                 <h2>21. Personnaliser les thèmes et l’apparence</h2>
-                <p>StarkLLM inclut treize thèmes de couleurs conçus pour le confort en séance de jour comme de nuit. Voici les huit thèmes classiques :</p>
-                <ul>
-                    <li><strong>Cyberpunk Rose :</strong> des touches néon énergiques de rose, de rosé et de magenta.</li>
-                    <li><strong>OLED Pitch Black :</strong> des fonds d’un noir absolu #000000, optimisés pour les écrans OLED.</li>
-                    <li><strong>Liquid Glass :</strong> un effet de verre translucide, avec des couches de flou dépoli et des bordures lumineuses.</li>
-                    <li><strong>Matrix Emerald :</strong> un vert émeraude cyberpunk inspiré des terminaux.</li>
-                    <li><strong>Sunset Volcano :</strong> des accents dégradés chauds d’ambre volcanique et d’orange.</li>
-                    <li><strong>Arctic Frost :</strong> des tons minimalistes de cyan frais et de bleu arctique.</li>
-                    <li><strong>Midnight Indigo :</strong> un violet cosmique profond et du violet (par défaut).</li>
-                    <li><strong>Daylight Minimal :</strong> un mode clair net et épuré, au fort contraste de plein jour.</li>
-                </ul>
-                <p>Cinq thèmes à motifs ajoutent un arrière-plan dessiné : Doodle Chat, Doodle Night, Flower Meadow, Matrix Code et Starry Night.</p>
+                {{THEMES}}
 
                 <h3>Comment changer de thème</h3>
                 <p>Vous pouvez changer de thème de deux façons :</p>
@@ -513,7 +489,7 @@
 <ul>
                     <li><strong>« Ollama est hors ligne. » :</strong> vérifiez qu’Ollama fonctionne (son icône dans la zone de notification de
                         Windows). StarkLLM le joint à l’adresse <code>127.0.0.1:11434</code>. Vérifiez que vous avez récupéré le modèle nécessaire
-                        (<code>ollama pull qwen2.5:7b</code>).
+                        (<code>ollama pull qwen3:8b</code>).
                     </li>
                     <li><strong>« StarkLLM n’a pas pu démarrer » :</strong> la fenêtre nomme l’élément manquant (Ollama, un port occupé, un fichier de programme
                         bloqué par Windows, ou une erreur du moteur) et propose un bouton « Réessayer ». Le journal du moteur est <code>%APPDATA%\StarkLLM\engine-native.log</code>.

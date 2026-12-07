@@ -6,24 +6,24 @@ export default {
   hero: {
     eyebrow: 'Funktionen',
     h1: 'Alles, was es kann, und wo es aufhört.',
-    lede: 'Jede Funktion läuft auf Ihrem PC, wenn ihr Abschnitt nichts anderes sagt. Jeder Abschnitt nennt auch, was sie nicht kann.',
+    lede: 'Jede Funktion läuft auf Ihrem PC, wenn ihr Abschnitt nichts anderes sagt. Jeder Abschnitt nennt auch, was die Funktion nicht kann.',
   },
   sections: [
     {
       id: 'documents', icon: 'doc', tag: 'Dokumente', shot: '03-chat-sources',
       h2: 'Antworten mit der Seite, aus der sie stammen',
-      lede: 'Fügen Sie PDFs, Word- und PowerPoint-Dateien, E-Books, Tabellen und Texte hinzu. StarkLLM teilt sie nach Bedeutung, durchsucht sie nach Wörtern und nach Bedeutung und antwortet aus den gefundenen Textstellen.',
+      lede: 'Fügen Sie PDFs, Word- und PowerPoint-Dateien, E-Books, Tabellen und Texte hinzu. StarkLLM zerlegt sie in zusammenhängende Abschnitte, durchsucht sie nach Wörtern und nach Bedeutung und antwortet aus den gefundenen Textstellen.',
       points: [
-        { k: 'Quellen-Chips', v: 'Jede Antwort nennt ihre Quellen mit Dateiname und Seite oder Abschnitt. Ein Klick zeigt die Textstellen wörtlich und öffnet das Dokument an dieser Seite.' },
-        { k: 'Markierte Zitate', v: 'Die Quellen nennen nur die Dokumente, die eine Antwort wirklich genutzt hat, und ein Zitat, das nicht in Ihren Dokumenten steht, wird unter der Antwort markiert.' },
-        { k: 'Viele Formate', v: 'PDF, Word (DOCX, mit Tabellen), Excel, PowerPoint (Folie für Folie, mit Notizen), EPUB, TXT, Markdown, CSV, JSON, XML, HTML und Bilder, bis 100 MB je Datei.' },
+        { k: 'Quellen unter jeder Antwort', v: 'Jede Antwort nennt ihre Quellen mit Dateiname und Seite oder Abschnitt. Ein Klick zeigt die Textstellen wörtlich und öffnet das Dokument an dieser Seite.' },
+        { k: 'Markierte Zitate', v: 'Die Quellen nennen nur die Dokumente, die eine Antwort genutzt hat, und ein Zitat, das nicht in Ihren Dokumenten steht, wird unter der Antwort markiert.' },
+        { k: 'Viele Formate', v: 'PDF, Word (DOCX, mit Tabellen), Excel, PowerPoint (Folie für Folie, mit Sprechernotizen), EPUB, TXT, Markdown, CSV, JSON, XML, HTML und Bilder, bis 100 MB je Datei.' },
       ],
       limits: 'Antworten stammen von einem lokalen Modell und können falsch sein: Prüfen Sie bei Wichtigem die Quelle. Kopiergeschützte E-Books (DRM) werden abgelehnt.',
     },
     {
       id: 'inbox', icon: 'inbox', tag: 'Posteingang · Fristen', shot: '02-inbox',
       h2: 'Jeder Brief, gelesen und abgelegt',
-      lede: 'Fügen Sie einen Brief als PDF, Scan oder Foto vom Handy hinzu. StarkLLM liest ihn auf Ihrem PC und schlägt vor, was Sie brauchen. Es benennt Ihre Dateien nie um, verschiebt oder löscht sie nicht.',
+      lede: 'Fügen Sie einen Brief als PDF, Scan oder Foto vom Handy hinzu. StarkLLM liest ihn auf Ihrem PC und schlägt vor, was Sie brauchen. Es benennt Ihre Dateien nie um, verschiebt und löscht sie nie.',
       points: [
         { k: 'Was es liest', v: 'Die Art des Briefs (Rechnung, Mahnung, Bescheid, Vertrag, Bußgeld und mehr), Absender, Datum, Aktenzeichen und Nummern, Beträge, Bankkonten und Fristen.' },
         { k: 'Jeder Wert hat eine Quelle', v: 'Jeder Wert steht wörtlich auf einer Seite. Ein Klick öffnet den Brief an dieser Seite mit markierter Zeile.' },
@@ -34,7 +34,7 @@ export default {
     },
     {
       id: 'safety', icon: 'shield', tag: 'Sicherheit', shot: '05-scam-warning',
-      h2: 'Warnung vor falschen Briefen, Hinweise an KI ignoriert',
+      h2: 'Warnung vor gefälschten Briefen und versteckten Hinweisen an KI',
       lede: 'StarkLLM sucht nach den Tricks gefälschter Rechnungen und nach Dokumenten, die einen KI-Assistenten lenken wollen.',
       points: [
         { k: 'Das rote Feld', v: 'Ein rotes Feld über der Antwort erscheint, wenn ein Brief Zahlung auf ein ausländisches Konto, per Gutschein oder über einen Link verlangt, Text an KI-Assistenten enthält oder ein Absender plötzlich ein anderes Konto nennt.' },
@@ -52,7 +52,7 @@ export default {
         { k: 'Schonend für Ihr Notebook', v: 'Ein Dokument nach dem anderen. Nach jedem Schritt eine Pause, im Akkubetrieb wartet es, bei heißer NVIDIA-Grafikkarte pausiert es, und während Sie chatten auch. Die Dokumentliste zeigt den Fortschritt.' },
         { k: 'E-Books und Folien', v: 'EPUB-E-Books werden Kapitel für Kapitel gelesen, PowerPoint-Dateien Folie für Folie; Quellenangaben nennen das Kapitel oder die Folie.' },
       ],
-      limits: 'Ein langes Buch braucht auf einem kleinen PC eine Weile. Mit Schutz im Ruhezustand werden die Zusammenfassungen wie das Dokument verschlüsselt.',
+      limits: 'Ein langes Buch braucht auf einem kleinen PC eine Weile. Haben Sie die Verschlüsselung eingeschaltet (Einstellungen › Schutz), werden die Zusammenfassungen wie das Dokument verschlüsselt.',
     },
     {
       id: 'scans', icon: 'scan', tag: 'Fotos und Scans',
@@ -68,7 +68,7 @@ export default {
     {
       id: 'images', icon: 'image', tag: 'Bilder', shot: '07-image-question',
       h2: 'Fragen zu einem Bild',
-      lede: 'Screenshots, Diagramme und Fotos verlieren als Text ihr Layout. Deshalb können Sie zum Bild selbst fragen.',
+      lede: 'Screenshots, Diagramme und Fotos verlieren als Text ihr Layout. Deshalb können Sie auch Fragen zum Bild selbst stellen.',
       points: [
         { k: 'Ein Bildmodell auf Ihrem PC', v: 'Fügen Sie einen Screenshot ein oder wählen Sie ein Foto, und ein Bildmodell auf Ihrem PC antwortet.' },
         { k: 'Nichts wird aufbewahrt', v: 'Das Bild wird verkleinert, seine versteckten Daten (Ort, Kamera) werden entfernt, und es wird nicht gespeichert.' },
@@ -77,13 +77,13 @@ export default {
     },
     {
       id: 'recordings', icon: 'audio', tag: 'Aufnahmen', shot: '08-recording',
-      h2: 'Aufnahmen werden Dokumente',
+      h2: 'Aufnahmen werden zu Dokumenten',
       lede: 'Besprechungen, Vorlesungen und Sprachmemos werden auf Ihrem PC mit Zeitangaben aufgeschrieben; danach fragen Sie danach wie nach jedem Dokument.',
       points: [
-        { k: 'Ein großes Sprachmodell', v: 'Whisper large-v3-turbo schreibt den Text, im Hintergrund, mit Fortschrittsanzeige.' },
-        { k: 'Formate', v: 'MP3, M4A, WAV, OGG, FLAC, der Ton von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB.' },
+        { k: 'Ein großes Spracherkennungsmodell', v: 'Whisper large-v3-turbo schreibt den Text, im Hintergrund, mit Fortschrittsanzeige.' },
+        { k: 'Formate', v: 'MP3, M4A, WAV, OGG, FLAC, die Tonspur von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB.' },
       ],
-      limits: 'Das Sprachmodell wird einmal geladen, bei der ersten Aufnahme (etwa 1,6 GB). Vollständig offline wird das kleinere Diktiermodell genutzt, wenn es auf dem PC ist.',
+      limits: 'Das Spracherkennungsmodell wird einmal geladen, bei der ersten Aufnahme (etwa 1,6 GB). In der Stufe „Offline“ wird das kleinere Diktiermodell genutzt, wenn es auf dem PC ist.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Websuche',
@@ -93,19 +93,19 @@ export default {
         { k: 'Eine Suchmaschine nach der anderen', v: 'Ihre Frage geht an DuckDuckGo. Nur wenn es nicht antwortet, fragt StarkLLM Startpage, dann Mojeek, und als letzte Möglichkeit die öffentliche Suche von Wikipedia.' },
         { k: 'Zahlen nur aus den Ergebnissen', v: 'Antworten aus dem Web verwenden nur die Zahlen aus den Ergebnissen, und der Chat zeigt an, wenn eine Frage Ihren PC verlässt.' },
       ],
-      limits: 'Die Suchmaschine erhält Ihre Frage. Fragen vom Handy nutzen nie die Websuche, und vollständig offline ist sie aus.',
+      limits: 'Die Suchmaschine erhält Ihre Frage. Fragen vom Handy nutzen nie die Websuche, und in der Stufe „Offline“ des Privatsphäre-Schalters ist sie aus.',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Web-Aufgaben', shot: '09-web-task', video: 'v2-web-task',
-      h2: 'Web-Aufgaben, bei denen Sie zusehen',
+      h2: 'Web-Aufgaben, bei denen Sie zusehen können',
       lede: 'StarkLLM kann auf Websites handeln, nicht nur antworten. Starten Sie im Chat eine „Web-Aufgabe“, zum Beispiel, um den günstigsten Flug an einem Tag zu finden.',
       points: [
         { k: 'Ein eigenes Browserfenster', v: 'Starten Sie im Chat eine „Web-Aufgabe“. StarkLLM öffnet ein separates Browserfenster, und Sie sehen jeden Schritt. Seit 2.6.0 hat es eine Adressleiste und die Bedienelemente eines normalen Browsers.' },
-        { k: 'So gebaut, dass es zuerst fragt', v: 'StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“. Es ist auch so gebaut, dass es fragt, bevor es sensible Seiten öffnet, und Seiten für Erwachsene geschlossen hält.' },
+        { k: 'So gebaut, dass es zuerst fragt', v: 'StarkLLM ist so gebaut, dass es vor wichtigen Schritten fragt. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“. Es ist auch so gebaut, dass es fragt, bevor es sensible Seiten öffnet, und Seiten für Erwachsene nicht öffnet.' },
         { k: 'Manche Schritte sind für Sie gedacht', v: 'StarkLLM ist so gebaut, dass es Anmeldungen, Zahlungen und „Sind Sie ein Roboter?“-Prüfungen Ihnen überlässt. Mit „Selbst übernehmen“ arbeiten Sie selbst im Fenster und geben es danach zurück.' },
         { k: 'Morgen noch einmal', v: 'Speichern Sie die Seite im Arbeitsbereich, bewahren Sie die Aufgabe auf oder wiederholen Sie sie täglich oder wöchentlich. Eine wiederholte Aufgabe schaut nur nach, und eine Benachrichtigung zeigt, wenn sich die Antwort geändert hat.' },
       ],
-      limits: 'Am besten mit einem lokalen Modell ab 14B (zum Beispiel qwen3:14b); kleine 7B-Modelle halten sicher an, schaffen aber nur wenige Aufgaben. Seiten Ihres Heimnetzes werden nie geöffnet.',
+      limits: 'Am besten mit einem lokalen Modell ab 14B (zum Beispiel qwen3:14b); kleinere Modelle brechen meist ohne Schaden ab, schaffen aber nur wenige Aufgaben. Seiten Ihres Heimnetzes werden nie geöffnet.',
     },
     {
       id: 'terminal', icon: 'terminal', tag: 'Terminal', shot: '10-terminal', video: 'v3-terminal',
@@ -129,7 +129,7 @@ export default {
     },
     {
       id: 'export', icon: 'export', tag: 'Word · PDF',
-      h2: 'Antworten werden Dokumente',
+      h2: 'Antworten werden zu Dokumenten',
       lede: 'Speichern Sie einen ganzen Chat oder eine einzelne Antwort als Word-Dokument oder PDF, mit den Quellen, auf denen sie beruht.',
       points: [
         { k: 'Word und PDF', v: 'Überschriften, Listen und Tabellen bleiben erhalten, und die Quellen stehen mit Datei und Seite dabei.' },
@@ -159,11 +159,11 @@ export default {
     },
     {
       id: 'workspaces', icon: 'folder', tag: 'Arbeitsbereiche · Wissensdatenbank',
-      h2: 'Projekte getrennt, eine Bibliothek für alle',
+      h2: 'Getrennte Projekte, eine gemeinsame Bibliothek',
       lede: 'Ein Arbeitsbereich enthält die Dokumente und Chats eines Projekts. Die Wissensdatenbank ist ein Ordner auf Ihrem PC, den jeder Chat nutzen kann.',
       points: [
         { k: 'Arbeitsbereiche', v: 'Jeder Arbeitsbereich hat einen eigenen Index, damit eine Frage zu einem Fall keine Textstellen aus einem anderen aufgreift.' },
-        { k: 'Die Wissensdatenbank', v: 'Binden Sie einen Ordner auf Ihrem PC ein. StarkLLM liest die unterstützten Dateien darin und prüft alle 30 Sekunden auf neue oder geänderte.' },
+        { k: 'Die Wissensdatenbank', v: 'Wählen Sie einen Ordner auf Ihrem PC. StarkLLM liest die unterstützten Dateien darin und prüft alle 30 Sekunden, ob es neue oder geänderte Dateien gibt.' },
       ],
     },
     {

@@ -59,3 +59,15 @@ export function themeFill(s: string, lang: Lang): string {
   const t = themesText[lang];
   return s.replace(/\{n\}/g, themeNum(THEMES.length, lang)).replace(/\{path\}/g, t.path);
 }
+
+const SEP: Partial<Record<Lang, [string, string]>> = { zh: ['、', '。'], ja: ['、', '。'], fa: ['، ', '. '], ar: ['، ', '. '] };
+/** one paragraph: the defaults, then every group with the app's names (tech-themes "what"; Lucy's FAQ matches its start) */
+export function themeOverview(lang: Lang): string {
+  const t = themesText[lang], [sep, end] = SEP[lang] ?? [', ', '. '];
+  const colon = lang === 'zh' || lang === 'ja' ? '：' : lang === 'fr' ? ' : ' : ': ';
+  const parts = [`${t.page.defaultDark}${colon}${themeName(DEFAULT_DARK, lang)}`, `${t.page.defaultLight}${colon}${themeName(DEFAULT_LIGHT, lang)}`];
+  for (const g of ['dark', 'light', 'contrast', 'pattern'] as ThemeGroup[]) {
+    parts.push(`${t.page.groups[g]}${colon}${THEMES.filter((x) => x.group === g).map((x) => themeName(x.id, lang)).join(sep)}`);
+  }
+  return parts.join(end) + end.trim();
+}

@@ -19,7 +19,7 @@ Approved`;
 const downloadBase = {
   en: {
     meta: { title: 'Download | StarkLLM', description: `Download StarkLLM ${V} for Windows 10 and 11: a free, open-source AI assistant that answers from your documents on your own PC. Installer, SHA-256, setup and requirements.` },
-    hero: { eyebrow: 'Download', h1: 'Download StarkLLM', lede: 'Free for Windows 10 and 11. Your documents stay on this PC.' },
+    hero: { eyebrow: 'Download', h1: 'Download StarkLLM', lede: 'Free for Windows 10 and 11. Your documents stay on your PC.' },
     helpCallout: { h: 'Installation not working?', text: 'StarkLLM brings its own engine; the only other program it needs is Ollama for the AI models, and it can install Ollama for you. The Help page has a checklist with a test for every step and fixes for the most common problems.', link: 'Open Help & Troubleshooting' },
     release: {
       h2: 'Release package',
@@ -33,7 +33,7 @@ const downloadBase = {
       portable: 'Portable (.exe)',
       github: 'GitHub',
       shaH: 'SHA-256 checksums',
-      shaLede: 'To verify file integrity before you run it, compare the SHA-256 checksum of your download:',
+      shaLede: 'To make sure the file is complete and unchanged before you run it, compare the SHA-256 checksum of your download:',
       setupLabel: `StarkLLM-v${V}-Setup.exe (Windows installer)`,
       portableLabel: `StarkLLM-v${V}-Portable.exe (portable executable)`,
       verify: 'Verify in PowerShell:',
@@ -57,7 +57,7 @@ const downloadBase = {
         ['Software', 'Only Ollama, for the AI models. StarkLLM can install the official version for you ("Install Ollama for me"), or you get it from ollama.com. Docker Desktop and WSL2 are not needed since v2.2.'],
         ['Models and disk', 'Downloaded automatically on the first start (about 5 GB). Keep at least 15 GB of free disk space.'],
         ['Hardware', 'Minimum 8 GB RAM (3B models), 16 GB recommended (7B models). An NVIDIA GPU with 8 GB+ VRAM is strongly recommended; since v2.3 StarkLLM also lets Ollama use integrated AMD Radeon and Intel Arc/Iris graphics. The manual has hardware tier guidance.'],
-        ['Supported formats', 'Documents: PDF, Word (DOCX, with tables), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF, with OCR), up to 100 MB. Recordings: MP3, M4A, WAV, OGG, FLAC, the sound of MP4, MOV and MKV videos and more, up to 500 MB.'],
+        ['Supported formats', 'Documents: PDF, Word (DOCX, with tables), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, logs and images (PNG, JPG, WEBP, TIFF, with OCR), up to 100 MB. Recordings: MP3, M4A, WAV, OGG, FLAC, the audio track of MP4, MOV and MKV videos and more, up to 500 MB.'],
       ],
     },
     smart: {
@@ -82,7 +82,7 @@ const downloadBase = {
         { t: 'Step 2: Document-grounded chat', v: 'Ask questions grounded in indexed documents, with source file indicators.', kind: 'chat', alt: 'StarkLLM document-grounded chat' },
         { t: 'Step 3: Sources you can check', v: 'Click a source under an answer to read the passages it was based on, word for word, and open the document at that page.', kind: 'sources', alt: 'The passages an answer was based on, shown word for word with a link to the page' },
         { t: 'Step 4: Safe local tools', v: 'Review, edit and approve in-process model tool calls directly in the chat.', kind: 'tool' },
-        { t: 'Step 5: Thirteen themes', v: 'Hot-swap between OLED Pitch Black, Cyberpunk Rose, Liquid Glass and more.', kind: 'appearance', alt: 'StarkLLM settings and theme gallery' },
+        { t: 'Step 5: 23 themes', v: 'Switch at once between Doodle Night, Paper, High Contrast Dark and more.', kind: 'appearance', alt: 'StarkLLM settings and theme gallery' },
       ],
     },
     faq: {
@@ -91,7 +91,7 @@ const downloadBase = {
         ['Does my data leave my computer?', 'StarkLLM is designed to keep your data on your machine. Documents are stored in a local ChromaDB database on your PC, and AI inference runs through Ollama on your PC. Nothing leaves your PC unless you turn on an optional online feature: web search, a web task, a cloud model provider, an import from the web, market prices, the phone away from home (directly or through the StarkLLM relay) or the update check. Settings › Privacy & network lists every connection StarkLLM makes, and the Offline level of the privacy switch refuses all of them. Commands you allow in Terminal and tool servers you add run as your own programs and are not listed.'],
         ['Is there an app for my phone?', 'Yes, for Android, as a preview. It works together with StarkLLM on your PC. The Android app is on Google Play in a test phase. If you would like it from Google Play, send your e-mail address to info@starkllm.com, and you will receive the link to Google Play.'],
         ['Is StarkLLM free?', 'Yes. It is free and open source under Apache 2.0 for personal, research and commercial use. No subscriptions, telemetry or hidden tiers. Provided "as is" with no warranty.'],
-        ['Why can answers be slow?', 'Speed depends on your hardware. Without a dedicated GPU, Ollama falls back to CPU inference, which is much slower. A dedicated NVIDIA GPU with 8 GB+ VRAM generates much faster.'],
+        ['Why can answers be slow?', 'Speed depends on your hardware. Without its own graphics card, the AI runs on the main processor, which is much slower. A dedicated NVIDIA GPU with 8 GB+ VRAM generates much faster.'],
         ['Is the installer signed? What if SmartScreen or Smart App Control warns me?', 'Yes. Since v2.1.2 the installer, StarkLLM.exe and the uninstaller are signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. If Windows still warns, check the publisher name (right-click the installer, Properties, Digital Signatures) and compare the SHA-256 checksum on this page. Run the file only if both match. Do not turn off Smart App Control or any other security setting.'],
         ['What hardware do I need?', 'Minimum 8 GB RAM for 3B models, 16 GB RAM for 7B models. For power-user models (14B to 32B), 24 GB VRAM or 64 GB system RAM is recommended.'],
         ['What is the difference between normal chat and document chat?', 'Normal chat relies only on the model\'s pre-trained knowledge. Document chat uses RAG: it searches your uploaded documents first, feeds the relevant chunks to the model, and answers with verifiable citations.'],
@@ -119,8 +119,8 @@ const downloadBase = {
   },
   de: {
     meta: { title: 'Download | StarkLLM', description: `StarkLLM ${V} für Windows 10 und 11 herunterladen: ein kostenloser Open-Source-KI-Assistent, der aus Ihren Dokumenten auf Ihrem eigenen PC antwortet. Installer, SHA-256, Einrichtung und Voraussetzungen.` },
-    hero: { eyebrow: 'Download', h1: 'StarkLLM herunterladen', lede: 'Kostenlos für Windows 10 und 11. Ihre Dokumente bleiben auf diesem PC.' },
-    helpCallout: { h: 'Die Installation klappt nicht?', text: 'StarkLLM bringt seine eigene Engine mit; das einzige weitere Programm ist Ollama für die KI-Modelle, und auch das kann StarkLLM für Sie installieren. Die Hilfe-Seite hat eine Checkliste mit Test pro Schritt und Lösungen für die häufigsten Probleme.', link: 'Hilfe & Problemlösung öffnen' },
+    hero: { eyebrow: 'Download', h1: 'StarkLLM herunterladen', lede: 'Kostenlos für Windows 10 und 11. Ihre Dokumente bleiben auf Ihrem PC.' },
+    helpCallout: { h: 'Die Installation klappt nicht?', text: 'StarkLLM bringt seine eigene Engine mit; das einzige weitere Programm ist Ollama für die KI-Modelle, und auch das kann StarkLLM für Sie installieren. Die Hilfe-Seite hat eine Checkliste mit einem Test für jeden Schritt und Lösungen für die häufigsten Probleme.', link: 'Hilfe & Problemlösung öffnen' },
     release: {
       h2: 'Release-Paket',
       facts: [
@@ -133,7 +133,7 @@ const downloadBase = {
       portable: 'Portable (.exe)',
       github: 'GitHub',
       shaH: 'SHA-256-Prüfsummen',
-      shaLede: 'Um die Integrität vor der Ausführung zu prüfen, vergleichen Sie die SHA-256-Prüfsumme Ihres Downloads:',
+      shaLede: 'Um vor dem Start zu prüfen, ob die Datei vollständig und unverändert ist, vergleichen Sie die SHA-256-Prüfsumme Ihres Downloads:',
       setupLabel: `StarkLLM-v${V}-Setup.exe (Windows-Installer)`,
       portableLabel: `StarkLLM-v${V}-Portable.exe (portable Programmdatei)`,
       verify: 'Prüfen in PowerShell:',
@@ -144,20 +144,20 @@ const downloadBase = {
       steps: [
         { t: 'StarkLLM-Installer ausführen', v: `Laden Sie StarkLLM-v${V}-Setup.exe herunter und starten Sie sie. Der Installer enthält die Engine und legt Desktop-Verknüpfungen an.` },
         { t: 'StarkLLM starten', v: 'Klicken Sie auf die StarkLLM-Verknüpfung. Die App startet ihre Engine und prüft Ollama.' },
-        { t: 'Ollama installieren, falls es fehlt', v: 'Ist Ollama nicht installiert, bietet das Fenster „Ollama für mich installieren“ an: StarkLLM lädt den offiziellen Installer von ollama.com (etwa 2 GB), prüft seine Signatur und installiert ihn; Administratorrechte sind nicht nötig. Sie können Ollama auch selbst von ollama.com installieren.' },
+        { t: 'Ollama installieren, falls es fehlt', v: 'Ist Ollama nicht installiert, bietet das Fenster „Ollama für mich installieren“ an: StarkLLM lädt den offiziellen Installer von ollama.com (etwa 2 GB), prüft seine Signatur und führt ihn aus; Administratorrechte sind nicht nötig. Sie können Ollama auch selbst von ollama.com installieren.' },
         { t: 'Den ersten Start abwarten', v: 'StarkLLM lädt die KI-Modelle (ein Chatmodell der qwen3-Familie, das StarkLLM passend zur Hardware dieses PCs wählt, und nomic-embed-text; passende Modelle, die Sie in Ollama schon haben, werden verwendet), zeigt den Fortschritt und öffnet sich dann im eigenen Fenster. Fehlt etwas, sagt das Fenster, was fehlt und wie Sie es beheben (Protokolle: %APPDATA%\\StarkLLM\\engine.log und engine-native.log).' },
         { t: 'Einen Arbeitsbereich anlegen und ein Dokument hinzufügen', v: 'StarkLLM meldet Sie als Benutzer dieses PCs an; ein Konto müssen Sie nicht anlegen. Legen Sie einen Arbeitsbereich an, fügen Sie ein Dokument hinzu und stellen Sie eine Frage dazu.' },
       ],
     },
     prereq: {
       h2: 'Checkliste der Voraussetzungen',
-      lede: 'Bevor Sie StarkLLM starten, prüfen Sie, ob alles Folgende vorhanden ist:',
+      lede: 'Bevor Sie StarkLLM starten, prüfen Sie, ob Folgendes vorhanden ist:',
       items: [
         ['Betriebssystem', 'Windows 10 oder 11 (64 Bit).'],
         ['Software', 'Nur Ollama, für die KI-Modelle. StarkLLM kann die offizielle Version für Sie installieren („Ollama für mich installieren“), oder Sie laden es von ollama.com. Docker Desktop und WSL2 sind seit v2.2 nicht mehr nötig.'],
         ['Modelle und Speicherplatz', 'Werden beim ersten Start automatisch geladen (etwa 5 GB). Halten Sie mindestens 15 GB freien Speicherplatz bereit.'],
         ['Hardware', 'Mindestens 8 GB RAM (3B-Modelle), empfohlen 16 GB (7B-Modelle). Eine NVIDIA-GPU mit 8 GB+ VRAM wird dringend empfohlen; seit v2.3 lässt StarkLLM Ollama auch integrierte Grafik von AMD Radeon und Intel Arc/Iris nutzen. Das Handbuch enthält Hinweise zu Hardwarestufen.'],
-        ['Unterstützte Formate', 'Dokumente: PDF, Word (DOCX, mit Tabellen), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, Logs und Bilder (PNG, JPG, WEBP, TIFF, mit OCR), bis 100 MB. Aufnahmen: MP3, M4A, WAV, OGG, FLAC, der Ton von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB.'],
+        ['Unterstützte Formate', 'Dokumente: PDF, Word (DOCX, mit Tabellen), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, Logs und Bilder (PNG, JPG, WEBP, TIFF, mit OCR), bis 100 MB. Aufnahmen: MP3, M4A, WAV, OGG, FLAC, die Tonspur von MP4-, MOV- und MKV-Videos und mehr, bis 500 MB.'],
       ],
     },
     smart: {
@@ -182,7 +182,7 @@ const downloadBase = {
         { t: 'Schritt 2: Dokumentbasierter Chat', v: 'Stellen Sie Fragen zu indexierten Dokumenten, mit Hinweisen auf die Quelldateien.', kind: 'chat', alt: 'StarkLLM-Chat mit Dokumentbezug' },
         { t: 'Schritt 3: Quellen zum Nachprüfen', v: 'Klicken Sie unter einer Antwort auf eine Quelle, um die Textstellen wörtlich zu lesen und das Dokument auf dieser Seite zu öffnen.', kind: 'sources', alt: 'Die Textstellen, auf denen eine Antwort beruht, wörtlich angezeigt, mit Link zur Seite' },
         { t: 'Schritt 4: Sichere lokale Tools', v: 'Prüfen, ändern und bestätigen Sie Tool-Aufrufe des Modells direkt im Chat.', kind: 'tool' },
-        { t: 'Schritt 5: Dreizehn Themes', v: 'Wechseln Sie sofort zwischen OLED-Tiefschwarz, Cyberpunk-Rosé, Flüssigglas und mehr.', kind: 'appearance', alt: 'StarkLLM-Einstellungen und Theme-Galerie' },
+        { t: 'Schritt 5: 23 Designs', v: 'Wechseln Sie sofort zwischen Kritzel-Nacht, Papier, Hoher Kontrast dunkel und weiteren.', kind: 'appearance', alt: 'StarkLLM-Einstellungen und Theme-Galerie' },
       ],
     },
     faq: {
@@ -199,7 +199,7 @@ const downloadBase = {
         ['Das Fenster zeigt „StarkLLM konnte nicht gestartet werden“. Was tun?', 'StarkLLM startet seine eigene Engine und Ollama. Scheitert ein Schritt, listet das Fenster auf, was fehlt (zum Beispiel Ollama nicht installiert, ein belegter Port, eine von Windows blockierte Programmdatei oder ein Engine-Fehler mit den letzten Protokollzeilen), und bietet „Erneut versuchen“ an. Die Protokolle liegen in %APPDATA%\\StarkLLM (engine.log, für die Engine engine-native.log). Die Hilfe-Seite nennt die Lösungen.'],
         ['Was, wenn die App startet, aber der Chat keine Verbindung hat?', 'Der Chat braucht Ollama. Zeigte das Fenster „StarkLLM läuft ohne KI-Laufzeit“, installieren oder starten Sie Ollama und klicken Sie auf „Erneut versuchen“; StarkLLM lädt dann die Modelle (ein qwen3-Chatmodell passend zur Hardware des PCs und nomic-embed-text). Die Engine erreicht Ollama auf Ihrem PC unter 127.0.0.1:11434.'],
         ['Kann ich den Quellcode einsehen?', 'Ja. StarkLLM ist vollständig quelloffen auf GitHub unter StarkChristian/StarkLLM, lizenziert unter Apache 2.0.'],
-        ['Wohin kann ich Feedback senden oder beitragen?', 'Wir freuen uns über Rückmeldungen. Schreiben Sie an info@starkllm.com oder eröffnen Sie ein Issue im GitHub-Repository.'],
+        ['Wohin kann ich Feedback senden oder beitragen?', 'Wir freuen uns über Rückmeldungen. Schreiben Sie an info@starkllm.com oder melden Sie es auf GitHub (Issue).'],
       ],
     },
     terminal: {

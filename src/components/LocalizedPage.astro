@@ -6,6 +6,9 @@ import FeaturesPage from './FeaturesPage.astro';
 import PhonePage from './PhonePage.astro';
 import PrivacyPage from './PrivacyPage.astro';
 import ThemesPage from './ThemesPage.astro';
+import { themesText, themeFill, themeOverview } from '../i18n/themes';
+import { hasThemes } from '../data/themesGate';
+import { manualModelsHtml } from '../i18n/manualModels';
 import ChangelogPage from './ChangelogPage.astro';
 import AboutPage from './AboutPage.astro';
 import DownloadPage from './DownloadPage.astro';
@@ -15,7 +18,7 @@ import LegacyBody from './LegacyBody.astro';
 import { pageMeta } from '../i18n/meta';
 import { pages } from '../i18n/pages';
 import { help } from '../i18n/help';
-import { absoluteUrl, defaultLang, type Lang } from '../i18n/ui';
+import { absoluteUrl, defaultLang, localePath, type Lang } from '../i18n/ui';
 import { metaOf } from '../lib/pagemeta';
 import { RELEASE, V, PENDING } from '../data/release';
 
@@ -35,7 +38,7 @@ const app = {
   operatingSystem: 'Windows 10, Windows 11',
   applicationCategory: 'ProductivityApplication',
   softwareVersion: V,
-  datePublished: RELEASE.published,
+  ...(PENDING ? {} : { datePublished: RELEASE.published }),
   ...(PENDING ? {} : { fileSize: `${Math.round(RELEASE.setup.size / 1_000_000)} MB` }),
   downloadUrl: RELEASE.setup.url,
   url: absoluteUrl(lang, '/'),
@@ -57,6 +60,13 @@ const faqPage = () => ({
   }))),
 });
 const jsonLd = def.kind === 'home' || def.kind === 'download' ? app : def.kind === 'help' ? faqPage() : undefined;
+// manual §21: the themes of 2.8 from src/i18n/themes.ts (the manual HTML holds {{THEMES}} in place of a list)
+const escH = (x: string) => x.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const tth = themesText[lang];
+const manualThemes = `<p>${escH(themeFill(tth.strip.text, lang))}</p>
+                <p>${escH(themeOverview(lang))}</p>`
+  + (hasThemes ? `
+                <p><a href="${localePath(lang, '/themes')}">${escH(themeFill(tth.strip.more, lang))}</a></p>` : '');
 ---
 <SiteLayout title={title} description={description} lang={lang} path={path} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
   {def.kind === 'home' && <Home lang={lang} />}
@@ -70,7 +80,7 @@ const jsonLd = def.kind === 'home' || def.kind === 'download' ? app : def.kind =
   {def.kind === 'help' && <HelpPage lang={lang} />}
   {def.kind === 'tech' && <TechPage lang={lang} slug={def.slug!} />}
   {def.kind === 'manual' && <header class="wrap-wide page-hero manual-hero"><h1>{pageMeta[lang].manual.title.replace(/\s*\|\s*StarkLLM$/, '')}</h1></header>}
-  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V)} /></div>}
+  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V).replace('{{THEMES}}', manualThemes).replace('{{MODELS}}', manualModelsHtml(lang))} /></div>}
   {def.kind === 'contact' && <div class="wrap prose"><LegacyBody html={file('contact')} /></div>}
   {def.kind === 'legal' && (
     <div class="wrap">

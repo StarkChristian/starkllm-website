@@ -94,7 +94,7 @@
                 <p><strong>中继能看到什么：</strong>与在家时一样，手机会核对这台电脑自己的证书（在配对时确定），加密从手机一直延续到这台电脑。因此，中继只转发加密后的字节：看不到任何问题、回答、文档、设备令牌或账户。它不存储、也不记录任何内容。它能看到某个连接是发往哪台电脑的、在什么时间、传输了多少数据，并为每台电脑保存一个随机ID和一个密钥的哈希值。“设置 › 隐私与网络”会列出与中继的连接以及经由中继建立的手机连接。</p>
                 <p><strong>限制：</strong></p>
                 <ul>
-                    <li>电脑必须开机，StarkLLM必须正在运行，并且没有处于<em>Fully offline</em>（完全离线）状态；<em>Fully offline</em>会关闭与中继的连接。</li>
+                    <li>电脑必须开机，StarkLLM必须正在运行，并且不处于<em>离线</em>级别；<em>离线</em>级别会关闭与中继的连接。</li>
                     <li>规则与在家时相同：手机的权限级别、它的账户和设备令牌都同样适用，来自手机的问题永远不会使用网络搜索或云端模型。</li>
                     <li>自2.7.0起会先尝试直接连接（<em>先尝试直接连接（更快；中继仍作为备用）</em>，默认开启）；无法直接连接时，所有数据都经由中继传输（已加密）。<em>在路由器上为直接连接打开端口（UPnP / NAT-PMP）</em>在您开启之前一直关闭。</li>
                     <li>对每台电脑，中继最多同时允许16个手机连接，每分钟最多200 MB；没有任何数据往来的连接会在6分钟后关闭。</li>
@@ -103,7 +103,7 @@
 
             <section id="new-250">
                 <h2>2.5.0新功能</h2>
-                <p>StarkLLM 2.5.0还能替您完成任务。它会显示每一个步骤，并被设计为在重要步骤之前先询问您；这并不是保证，因此请留意任务进展，必要时使用<em>停止</em>。每项联网功能在您使用之前都是关闭的，而<strong>完全离线</strong>（位于“设置 › 隐私与网络”）会拒绝所有联网功能。</p>
+                <p>StarkLLM 2.5.0还能替您完成任务。它会显示每一个步骤，并被设计为在重要步骤之前先询问您；这并不是保证，因此请留意任务进展，必要时使用<em>停止</em>。每项联网功能在您使用之前都是关闭的，而隐私开关的<strong>离线</strong>级别（位于“设置 › 隐私与网络”）会拒绝所有联网功能。</p>
                 <ul>
                     <li><strong>网页任务：</strong>在聊天中开启<em>Web task</em>（网页任务）并描述任务。StarkLLM会打开自己的浏览器窗口在网站上操作；每一步您都能看到。它被设计为在重要步骤之前先询问您；这并不是保证，因此请留意任务进展，必要时使用<em>停止</em>；它被设计为把登录、付款和“您是机器人吗”验证留给您自己完成。</li>
                     <li><strong>终端：</strong>通过<em>Terminal</em>（终端）选择一个项目文件夹。StarkLLM会读取并修改其中的文件，并运行PowerShell命令。每项修改都会先展示给您，每条可能改变内容的命令都要在您同意后才运行，<em>Undo the file changes</em>（撤销文件修改）可将文件恢复原样。</li>
@@ -139,8 +139,8 @@
                     <p>StarkLLM是本地AI系统。推理速度和能力取决于您电脑的配置。独立显卡能显著加快回答的生成速度。</p>
                 </div>
                 <ul>
-                    <li><strong>基础/笔记本级别：</strong>新款CPU，8 GB内存。推荐使用轻量级3B模型（例如<code>qwen2.5:3b</code>）。可用于文档摘要，但处理长上下文时较慢。</li>
-                    <li><strong>标准级别（推荐）：</strong>Intel i7 / Ryzen 7，16–32 GB内存，NVIDIA RTX 3060 / 4060（8GB以上显存）。7B模型（例如<code>qwen2.5:7b</code>）推理快速流畅。14B模型需要更多显存，否则在这一级别上运行较慢。</li>
+                    <li><strong>基础/笔记本级别：</strong>新款CPU，8 GB内存。推荐使用轻量级4B模型（例如<code>qwen3:4b</code>）。可用于文档摘要，但处理长上下文时较慢。</li>
+                    <li><strong>标准级别（推荐）：</strong>Intel i7 / Ryzen 7，16–32 GB内存，NVIDIA RTX 3060 / 4060（8GB以上显存）。8B模型（例如<code>qwen3:8b</code>）推理快速流畅。14B模型需要更多显存，否则在这一级别上运行较慢。</li>
                     <li><strong>高级用户级别：</strong>Intel i9 / Ryzen 9，32–64 GB内存，NVIDIA RTX 3090 / 4090（16–24GB显存）。可以运行更大的14B–32B模型，并使用很大的上下文窗口。</li>
                     <li><strong>存储：</strong>快速的NVMe或SATA固态硬盘，至少有15 GB可用空间，用于应用、其引擎和默认模型；如果想保留多个较大的模型，请预留30–50 GB。</li>
                 </ul>
@@ -158,17 +158,7 @@
 
             <section id="models">
                 <h2>6. 推荐模型</h2>
-                <div class="alert info">
-                    <h4>推荐的模型配置</h4>
-                    <p>StarkLLM默认使用<strong><code>qwen2.5:7b</code></strong>作为文本模型，并使用<strong><code>nomic-embed-text</code></strong>生成文档的向量嵌入。
-                    </p>
-                </div>
-                <ul>
-                    <li><strong>推荐默认（qwen2.5:7b）：</strong>高准确度的推理模型，文档理解能力强。适合8–16 GB内存和8GB以上独立显存的均衡推理。</li>
-                    <li><strong>更轻量的选择（qwen2.5:3b）：</strong>快速、占用资源少的模型，适合8 GB内存的笔记本或仅有CPU的设备。</li>
-                    <li><strong>高级用户选项（qwen2.5:14b或更大）：</strong>在16 GB以上显存或32 GB以上系统内存时效果最好。在配置较低的硬件上较慢。</li>
-                    <li><strong>默认嵌入模型（nomic-embed-text）：</strong>快速、轻量的嵌入模型，针对本地RAG检索进行了优化。</li>
-                </ul>
+                {{MODELS}}
             </section>
 
             <section id="installation">
@@ -179,7 +169,7 @@
                     <li>启动StarkLLM。如果缺少Ollama，请选择 “为我安装 Ollama”，或者从<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>自行安装。</li>
                     <li>首次启动时，应用会下载AI模型（约5 GB），显示下载进度，然后在自己的窗口中显示StarkLLM。可选：在终端中自行拉取默认模型：
                         <div class="code-block">
-                            ollama pull qwen2.5:7b<br>
+                            ollama pull qwen3:8b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
@@ -217,7 +207,7 @@
                 <p>为了充分发挥StarkLLM的作用，我们建议您在第一周按以下顺序进行：</p>
                 <ol>
                     <li><strong>第1天：</strong>从小处开始。创建一个工作区，上传2–3份普通文档（如研究论文或说明书），练习提问。观察引用是如何工作的。</li>
-                    <li><strong>第2天：</strong>尝试切换模型。通过Ollama下载另一个模型（例如比较<code>qwen2.5:3b</code>与<code>qwen2.5:7b</code>或<code>llama3.2</code>），比较它们对同样的文档问题如何作答。</li>
+                    <li><strong>第2天：</strong>尝试切换模型。通过Ollama下载另一个模型（例如比较<code>qwen3:4b</code>与<code>qwen3:8b</code>或<code>llama3.2</code>），比较它们对同样的文档问题如何作答。</li>
                     <li><strong>第3天：</strong>上传一份复杂的多页报告。留意语义分块如何把它拆分成有逻辑的段落。</li>
                     <li><strong>第4天：</strong>整理。为不同的项目创建各自的工作区（例如“财务”“代码库”“法务”）。</li>
                     <li><strong>第5天及以后：</strong>设置全局知识库。让StarkLLM指向您长期使用的笔记文件夹，这样您就可以在所有聊天中查询它。</li>
@@ -331,7 +321,7 @@
 
             <section id="switching-models">
                 <h2>17. 切换模型</h2>
-                <p>如果您通过Ollama下载了多个模型（例如<code>qwen2.5:7b</code>、<code>llama3.2</code>或<code>mistral</code>），可以在StarkLLM聊天界面的下拉菜单中切换。更换模型后，聊天记录会保留，新的回答由所选模型生成。
+                <p>如果您通过Ollama下载了多个模型（例如<code>qwen3:8b</code>、<code>llama3.2</code>或<code>mistral</code>），可以在StarkLLM聊天界面的下拉菜单中切换。更换模型后，聊天记录会保留，新的回答由所选模型生成。
                 </p>
                 <div class="showcase-frame" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-settings.webp?v=11" alt="StarkLLM设置：模型、上下文窗口和生成选项（英文界面）" class="showcase-img zoomable-img">
@@ -381,18 +371,7 @@
 
             <section id="themes">
                 <h2>21. 自定义主题与外观</h2>
-                <p>StarkLLM包含十三种配色主题，让您在白天和夜间使用都感到舒适。以下是八种经典主题：</p>
-                <ul>
-                    <li><strong>Cyberpunk Rose：</strong>充满活力的粉色、玫瑰色和洋红色霓虹高光。</li>
-                    <li><strong>OLED Pitch Black：</strong>纯黑 #000000背景，针对OLED屏幕优化。</li>
-                    <li><strong>Liquid Glass：</strong>半透明玻璃拟态效果，带磨砂模糊层和发光边框。</li>
-                    <li><strong>Matrix Emerald：</strong>受终端启发的赛博朋克翡翠绿。</li>
-                    <li><strong>Sunset Volcano：</strong>温暖的火山琥珀色和橙色渐变点缀。</li>
-                    <li><strong>Arctic Frost：</strong>清冷的青色和极地蓝简约色调。</li>
-                    <li><strong>Midnight Indigo：</strong>深邃的宇宙紫与紫罗兰色（默认）。</li>
-                    <li><strong>Daylight Minimal：</strong>干净清爽的浅色模式，在日光下对比度高。</li>
-                </ul>
-                <p>五种图案主题带有手绘背景：Doodle Chat、Doodle Night、Flower Meadow、Matrix Code和Starry Night。</p>
+                {{THEMES}}
 
                 <h3>如何更换主题</h3>
                 <p>您可以通过两种方式切换主题：</p>
@@ -462,7 +441,7 @@
                 <h2>27. 故障排除</h2>
 <p>完整指南（包括安装检查清单以及27个问题和解决办法）在<a href="/zh/help">帮助与故障排除</a>页面上。最常见的几个问题：</p>
 <ul>
-                    <li><strong>“Ollama 处于离线状态。”：</strong>请确认Ollama正在运行（Windows系统托盘中有它的图标）。StarkLLM通过<code>127.0.0.1:11434</code>连接它。请确认您已拉取所需的模型（<code>ollama pull qwen2.5:7b</code>）。
+                    <li><strong>“Ollama 处于离线状态。”：</strong>请确认Ollama正在运行（Windows系统托盘中有它的图标）。StarkLLM通过<code>127.0.0.1:11434</code>连接它。请确认您已拉取所需的模型（<code>ollama pull qwen3:8b</code>）。
                     </li>
                     <li><strong>“StarkLLM 无法启动”：</strong>窗口会指出缺少的部分（Ollama、端口被占用、被Windows阻止的程序文件或引擎错误），并提供“重试”按钮。引擎日志是<code>%APPDATA%\StarkLLM\engine-native.log</code>。
                         如果您选择了Docker Desktop引擎（高级），Docker Desktop必须在WSL2下运行。
