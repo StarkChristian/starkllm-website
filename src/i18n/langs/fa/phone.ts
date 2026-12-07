@@ -51,6 +51,6 @@ export default {
       `${L('Android 10')} یا جدیدتر. این برنامه از هیچ ابزار تحلیل آماری، از هیچ سرویس گزارش خطا و از سرویس‌های Google Play (Google Play services) استفاده نمی‌کند.`,
     ],
   },
-  play: { h2: 'دریافت برنامهٔ Android', text: `برنامهٔ Android در Google Play در مرحلهٔ آزمایشی است؛ اگر آن را می‌خواهید، نشانی ایمیل خود را به ${L('info@starkllm.com')} بفرستید تا پیوندش را برایتان بفرستیم.` },
+  play: { h2: 'دریافت برنامهٔ Android', text: `برنامهٔ اندروید در Google Play در مرحلهٔ آزمایشی است. نشانی ایمیل خود را به ${L('info@starkllm.com')} بفرستید تا پیوند را دریافت کنید.` },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

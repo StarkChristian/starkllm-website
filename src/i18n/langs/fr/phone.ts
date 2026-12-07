@@ -48,6 +48,6 @@ export default {
       'Android 10 ou plus récent. L’application n’a ni outil d’analyse, ni service de rapport de plantage, ni services Google Play.',
     ],
   },
-  play: { h2: 'Obtenir l’application Android', text: 'L’application Android est sur Google Play en phase de test. Si vous souhaitez l’obtenir sur Google Play, envoyez votre adresse e-mail à info@starkllm.com : vous recevrez le lien vers Google Play.' },
+  play: { h2: 'Obtenir l’application Android', text: 'L’application Android est sur Google Play en phase de test. Envoyez votre adresse e-mail à info@starkllm.com pour recevoir le lien.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

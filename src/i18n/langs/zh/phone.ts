@@ -48,6 +48,6 @@ export default {
       '需要Android 10或更高版本。该应用没有分析工具，没有崩溃报告服务，也不使用Google Play服务。',
     ],
   },
-  play: { h2: '获取Android应用', text: 'Android应用目前在Google Play上处于测试阶段。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。' },
+  play: { h2: '获取Android应用', text: 'Android应用目前在Google Play上处于测试阶段。请将您的电子邮件地址发送至info@starkllm.com，以获取链接。' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

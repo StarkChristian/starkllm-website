@@ -378,7 +378,7 @@
     "Is the app on Google Play?"
    ],
    "page": "/phone",
-   "match": "send your e-mail address to info@starkllm.com"
+   "match": "The Android app is on Google Play in a test phase"
   },
   {
    "id": "scam",

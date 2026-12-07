@@ -47,6 +47,6 @@ export default {
       'Android 10 o posterior. La app no tiene analítica, ni servicio de informes de errores, ni servicios de Google Play.',
     ],
   },
-  play: { h2: 'Cómo obtener la app para Android', text: 'La app para Android está en Google Play en fase de prueba. Si desea obtenerla en Google Play, mande su dirección de correo electrónico a info@starkllm.com y recibirá el enlace a Google Play.' },
+  play: { h2: 'Cómo obtener la app para Android', text: 'La app para Android está en Google Play en fase de prueba. Envíe su dirección de correo electrónico a info@starkllm.com para recibir el enlace.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

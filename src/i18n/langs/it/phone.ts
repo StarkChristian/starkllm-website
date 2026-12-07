@@ -49,6 +49,6 @@ export default {
       'Android 10 o successivo. L’app non ha strumenti di analisi, né un servizio di segnalazione degli arresti anomali, né i servizi Google Play.',
     ],
   },
-  play: { h2: 'Come ottenere l’app Android', text: 'L’app Android è su Google Play in fase di test. Se desidera riceverla da Google Play, invii il Suo indirizzo e-mail a info@starkllm.com e riceverà il link a Google Play.' },
+  play: { h2: 'Come ottenere l’app Android', text: 'L’app Android è su Google Play in fase di test. Invii il Suo indirizzo e-mail a info@starkllm.com per ricevere il link.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

@@ -64,12 +64,12 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   // phones: also the text itself. Each line's own boxes count (a Range over the text), not the whole block, so a short
   // right-to-left line leaves the left corner free while a line that runs under her does not.
   const MEDIA = 'img,picture,video,svg:not(.lucy),pre,table';
-  // phones: the line boxes of every visible text in the band where she can stand (bottom of the screen), read once per
+  // phones: the line boxes of every visible text on screen, read once per
   // settle. Nested inline text (strong, a, bdi inside a paragraph) counts too, not only the text right under a sampled point.
   let lines: DOMRect[] = [];
   function readLines() {
     lines = [];
-    const top = innerHeight - M - size() * ASPECT - 240 - 8;
+    const top = 0;   // whole screen: near the footer she stands higher than her usual lifts
     const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     for (let n = tw.nextNode(); n; n = tw.nextNode()) {
       const el = n.parentElement;

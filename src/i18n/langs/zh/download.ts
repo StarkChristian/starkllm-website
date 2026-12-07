@@ -78,7 +78,7 @@ export default {
     h2: '常见问题',
     items: [
       ['我的数据会离开我的电脑吗？', 'StarkLLM的设计目标是让您的数据留在您的电脑上。文档保存在您电脑上的本地ChromaDB数据库中，AI推理通过您电脑上的Ollama运行。除非您开启某项可选的联网功能，否则任何数据都不会离开您的电脑：网络搜索、网页任务、云端模型提供商、从网络导入、市场价格、离家时使用手机（直接连接或通过StarkLLM中继）或检查更新。“设置 › 隐私与网络”列出StarkLLM建立的每一个连接，而隐私开关的“离线”级别会拒绝所有这些连接。您在终端中允许的命令以及您添加的工具服务器，作为您自己的程序运行，不会列在其中。'],
-      ['有手机应用吗？', '有，适用于Android，目前为预览版。它与您电脑上的StarkLLM配合使用。Android应用正在Google Play上进行测试。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。'],
+      ['有手机应用吗？', '有，适用于Android，目前为预览版。它与您电脑上的StarkLLM配合使用。Android应用目前在Google Play上处于测试阶段。请将您的电子邮件地址发送至info@starkllm.com，以获取链接。'],
       ['StarkLLM免费吗？', '是的。它免费且开源，采用Apache 2.0许可证，可用于个人、研究和商业用途。没有订阅、没有遥测，也没有隐藏的付费等级。按“原样”提供，不附带任何保证。'],
       ['为什么回答可能很慢？', '速度取决于您的硬件。没有独立显卡时，Ollama会改用CPU推理，速度会慢很多。配备8 GB或以上显存的NVIDIA独立显卡生成速度要快得多。'],
       ['安装程序有签名吗？如果SmartScreen或Smart App Control发出警告怎么办？', '有。自v2.1.2起，安装程序、StarkLLM.exe和卸载程序均由 “Open Source Developer Christian Stark” 签名，因此Windows可以验证发布者。如果Windows仍然发出警告，请检查发布者名称（右键点击安装程序，“Properties”，“Digital Signatures”），并比对本页面上的SHA-256校验和。只有两者都一致时才运行该文件。请勿关闭Smart App Control或任何其他安全设置。'],

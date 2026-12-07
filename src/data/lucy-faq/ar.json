@@ -390,7 +390,7 @@
   {
    "id": "getapp",
    "page": "/ar/phone",
-   "match": "info@starkllm.com، وستتلقى رابط Google Play",
+   "match": "تطبيق Android متاح على Google Play في مرحلة اختبار",
    "q": [
     "كيف أحصل على تطبيق Android؟",
     "من أين أنزل تطبيق Android؟",
