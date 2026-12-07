@@ -362,6 +362,12 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .prose .manual-content { min-width: 0; }
 .prose .manual-content section { padding-bottom: var(--space-l); border-bottom: 1px solid var(--line); margin-bottom: var(--space-l); scroll-margin-top: 5rem; }
 @media (max-width: 900px) { .prose .manual-container { grid-template-columns: 1fr; } .prose .manual-nav { position: static; max-height: 18rem; } }
+.manual-hero { padding-block: var(--space-xl) var(--space-s); }
+.manual-hero h1 { font-size: var(--step-4); max-width: none; }
+/* the manual's two-column boxes (inline grid styles in src/content-html/manual.main*.html) stack on phones */
+@media (max-width: 700px) { .prose [style*="grid-template-columns"] { grid-template-columns: minmax(0, 1fr) !important; } }
+.prose .manual-content :is(pre, table) { max-width: 100%; overflow-x: auto; }
+.prose .manual-content :is(p, li, td, code) { overflow-wrap: anywhere; }
 
 /* ---- changelog --------------------------------------------------------------------------------------------------- */
 .log { display: grid; gap: 0; }

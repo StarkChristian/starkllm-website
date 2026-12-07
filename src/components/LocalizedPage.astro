@@ -67,6 +67,7 @@ const jsonLd = def.kind === 'home' || def.kind === 'download' ? app : def.kind =
   {def.kind === 'download' && <DownloadPage lang={lang} />}
   {def.kind === 'help' && <HelpPage lang={lang} />}
   {def.kind === 'tech' && <TechPage lang={lang} slug={def.slug!} />}
+  {def.kind === 'manual' && <header class="wrap-wide page-hero manual-hero"><h1>{pageMeta[lang].manual.title.replace(/\s*\|\s*StarkLLM$/, '')}</h1></header>}
   {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V)} /></div>}
   {def.kind === 'contact' && <div class="wrap prose"><LegacyBody html={file('contact')} /></div>}
   {def.kind === 'legal' && (

@@ -16,9 +16,13 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const data = readData();
   const ASPECT = 1050 / 1080, M = 16;
   const BLOCK = 'a,button,input,select,textarea,summary,label,[role=button],[role=link]';
+  // phones: she must not cover text either (in RTL her corner is where the lines end)
+  const TEXT = BLOCK + ',p,li,h1,h2,h3,h4,dt,dd,td,th,figcaption,blockquote,pre,img,picture,svg:not(.lucy)';
+  const narrow = () => innerWidth < 600;
+  const TUCK = 14;   // px of her left visible when she tucks into the page margin
   // right-to-left pages (ar, fa): her corner is the bottom-left one, and she steps aside to the right
   const home = document.documentElement.dir === 'rtl' ? -1 : 1;
-  let side = home, lift = 0, state = '', raf = 0, idle = 0, p = 1;
+  let side = home, lift = 0, tuck = false, state = '', raf = 0, idle = 0, p = 1;
   let chat: typeof import('./lucy-chat') | null = null, open = false;
 
   const size = () => (innerWidth < 600 ? 56 : 72);
@@ -26,11 +30,13 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const setState = (s: string) => { if (s !== state) { state = s; svg.setAttribute('data-state', s); } };
 
   // where she stands when docked: corner, above the footer when it is on screen
-  function docked(w: number, s = side, l = lift) {
+  // tucked (phones, when every free spot would cover text): only a slice of her shows in the page margin
+  function docked(w: number, s = side, l = lift, t = tuck) {
     const h = w * ASPECT;
     let y = innerHeight - M - h - l;
     if (footer) { const f = footer.getBoundingClientRect().top; if (f < innerHeight) y = Math.min(y, f - 12 - h); }
-    return { x: s > 0 ? innerWidth - M - w : M, y: Math.max(8, y), w };
+    const x = t ? (s > 0 ? innerWidth - TUCK : TUCK - w) : (s > 0 ? innerWidth - M - w : M);
+    return { x, y: Math.max(8, y), w };
   }
 
   function frame() {
@@ -58,19 +64,22 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
 
   // after scrolling stops: if links, buttons or fields are under her, stand somewhere free (right edge higher up, then left)
   function free(s: number, l: number) {
-    const w = size(), h = w * ASPECT, d = docked(w, s, l);
+    const w = size(), h = w * ASPECT, d = docked(w, s, l, false), sel = narrow() ? TEXT : BLOCK;
     for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) {
       const x = Math.min(innerWidth - 1, Math.max(0, d.x + fx * w)), y = Math.min(innerHeight - 1, Math.max(0, d.y + fy * h));
-      for (const el of document.elementsFromPoint(x, y)) if (!el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host') && el.closest(BLOCK)) return false;
+      for (const el of document.elementsFromPoint(x, y)) if (!el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host') && el.closest(sel)) return false;
     }
     return true;
   }
   function settle() {
     if (open || p < 1 || document.hidden) return;
     const options: [number, number][] = [[home, 0], [home, 80], [home, 160], [-home, 0], [-home, 80]];
-    const pick = options.find(([s, l]) => free(s, l)) || options[0];
-    if (pick[0] === side && pick[1] === lift) return;
-    side = pick[0]; lift = pick[1];
+    const pick = options.find(([s, l]) => free(s, l));
+    const t = !pick && narrow();
+    const [s, l] = pick || options[0];
+    if (s === side && l === lift && t === tuck) return;
+    side = s; lift = l; tuck = t;
+    dock.classList.toggle('lucy-tucked', t);
     if (!reduce) { dock.classList.add('lucy-shift'); setTimeout(() => dock.classList.remove('lucy-shift'), 450); }
     schedule();
   }

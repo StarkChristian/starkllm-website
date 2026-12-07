@@ -50,8 +50,13 @@ for url, p in pages.items():
     if alts:
         langs = [k for k in alts if k != "x-default"]
         if SITE + url not in alts.values(): errors.append(f"{url}: hreflang set does not include the page itself")
-        if "x-default" not in alts or alts["x-default"] != alts.get(a.default_lang, alts.get(langs[0])): errors.append(f"{url}: x-default must equal the {a.default_lang} URL (or the first language if the page does not exist in it)")
+        # x-default: the en URL, else the first language; a page without an en version may name the en site's page for the same purpose (XDEFAULT in src/i18n/ui.ts, e.g. /legal -> /impressum)
+        xd = alts.get("x-default")
+        outside = xd is not None and xd not in [alts[k] for k in langs]
+        if xd is None or (not outside and xd != alts.get(a.default_lang, alts.get(langs[0]))) or (outside and a.default_lang in alts): errors.append(f"{url}: x-default must equal the {a.default_lang} URL (or the first language if the page does not exist in it)")
+        if outside and pages.get(xd.replace(SITE, "") or "/") is None: errors.append(f"{url}: x-default {xd} does not exist")
         for l, href in alts.items():
+            if outside and l == "x-default": continue
             q = pages.get(href.replace(SITE, "") or "/")
             if q is None: errors.append(f"{url}: hreflang {l} -> {href} does not exist")
             elif q["alts"] != alts: errors.append(f"{url}: hreflang set differs from the one on {href}")

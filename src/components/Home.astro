@@ -26,6 +26,9 @@ const rtl = dirOf(lang) === 'rtl';
 const L = (p: string) => localePath(lang, p);
 const pill = newsPill(lang);
 const r280 = has280 ? (rel280[lang] ?? rel280.en) : undefined;
+// Persian pages write their numbers in Persian digits and the size in words (download page too); other languages as before
+const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
+const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 const esc = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const marked = (s: string) => esc(s).replace(/\[\[(.+?)\]\]/g, '<mark>$1</mark>');
@@ -51,7 +54,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
         <a class="btn primary" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
         <a class="link-arrow" href="#how">{d.hero.cta2}<Icon name="arrow" size={17} /></a>
       </div>
-      <p class="hero-meta">{fill(c.hero.meta, { v: V, mb: SIZE_MB })}</p>
+      <p class="hero-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
     </div>
 
     <div class="desk" id="letter" data-letter>
@@ -109,7 +112,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
       <div class="pair"><p>{d.paper.p2}</p><p class="state">{d.paper.p3}</p></div>
       <div class="promises" aria-label={c.promises.h2}>
         {c.promises.items.map((p, i) => (
-          <article class="promise"><span class="num">{i + 1} · {p.k}</span><h3>{p.title}</h3><p>{p.text}</p></article>
+          <article class="promise"><span class="num">{num(i + 1)} · {p.k}</span><h3>{p.title}</h3><p>{p.text}</p></article>
         ))}
       </div>
     </div>
@@ -246,7 +249,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
           <ul class="facts">
             <li><span>{c.download.version}</span><span>{V}</span></li>
             <li><span>{c.download.released}</span><span>{published}</span></li>
-            <li><span>{c.download.size}</span><span><bdi dir="ltr">{SIZE_MB} MB</bdi></span></li>
+            <li><span>{c.download.size}</span><span>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</span></li>
           </ul>
           <div class="sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code>{RELEASE.setup.sha256}</code></div>
           <div class="bars" aria-hidden="true"></div>

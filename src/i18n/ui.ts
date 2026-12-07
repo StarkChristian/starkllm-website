@@ -145,9 +145,13 @@ export function localePath(lang: Lang, path: string): string {
 
 export const absoluteUrl = (lang: Lang, path: string) => SITE + localePath(lang, path);
 
+// pages without an English version: x-default is the English site's page for the same purpose (/legal: the imprint)
+const XDEFAULT: Record<string, string> = { '/legal': '/impressum' };
+
 /** hreflang alternates of a page: every language it exists in, plus x-default (the default language). Empty for single-language pages. */
 export function alternatesFor(path: string): { hreflang: string; href: string }[] {
   const langs = langsFor(path);
   if (langs.length < 2) return [];
-  return [...langs.map((l) => ({ hreflang: langTag(l), href: absoluteUrl(l, path) })), { hreflang: 'x-default', href: absoluteUrl(langs.includes(defaultLang) ? defaultLang : langs[0], path) }];
+  const x = XDEFAULT[key(path)] ? SITE + XDEFAULT[key(path)] : absoluteUrl(langs.includes(defaultLang) ? defaultLang : langs[0], path);
+  return [...langs.map((l) => ({ hreflang: langTag(l), href: absoluteUrl(l, path) })), { hreflang: 'x-default', href: x }];
 }
