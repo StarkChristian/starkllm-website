@@ -122,7 +122,7 @@ const translated = ['/', '/features', '/phone', '/privacy', '/changelog', '/down
   '/tech-local-models', '/tech-privacy', '/tech-local-tools', '/tech-voice', '/tech-themes'];
 /** Pages that exist in each language. A new language may start with fewer pages: missing ones fall back to the default language. */
 // The legal texts are not translated into the new languages: they get a short notice page (/legal) that links to the English courtesy translation and the German originals.
-export const localizedPaths: Record<Lang, string[]> = { en: translated, de: translated, es: [...translated, '/legal'], fr: [...translated, '/legal'], it: [...translated, '/legal'], tr: [...translated, '/legal'], ar: [...translated, '/legal'], fa: [...translated, '/legal', '/story'], zh: [...translated, '/legal'], ja: [...translated, '/legal'] };
+export const localizedPaths: Record<Lang, string[]> = { en: translated, de: translated, es: [...translated, '/legal'], fr: [...translated, '/legal'], it: [...translated, '/legal'], tr: [...translated, '/legal'], ar: [...translated, '/legal'], fa: [...translated, '/legal'], zh: [...translated, '/legal'], ja: [...translated, '/legal'] };
 
 /** Pages that exist once, in one language (German legal texts, the English manual). They get no hreflang tags and no language switcher. */
 export const singlePages = ['/impressum', '/datenschutz', '/privacy-policy', '/code-signing'];

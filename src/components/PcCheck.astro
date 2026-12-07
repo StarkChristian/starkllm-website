@@ -1,0 +1,50 @@
+---
+// "Is your PC enough?": three questions, answered by the visitor. The page detects nothing (no user agent, no memory
+// probe, in any browser) and sends nothing; the result comes from the choices and the numbers in
+// src/data/requirements.json, the same data as the requirements box (taken from the app's model tiers).
+import req from '../data/requirements.json';
+import { desk } from '../i18n/site';
+import { requirements } from '../i18n/requirements';
+import type { Lang } from '../i18n/ui';
+const { lang } = Astro.props as { lang: Lang };
+const t = desk[lang].check;
+const r = requirements[lang];
+const gb = (n: number) => `${n.toLocaleString(r.locale)} ${r.unit}`;
+const v = { min: gb(req.ram_gb.min), good: gb(req.ram_gb.good), disk: gb(req.disk_free_gb) };
+const f = (s: string) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k as keyof typeof v] : m));
+// value of each answer: os 11/10/other/unknown, ram low/min/good/unknown, disk yes/no/unknown
+const values: Record<string, string[]> = { os: ['ok', 'ok', 'no', 'unknown'], ram: ['no', 'slow', 'ok', 'unknown'], disk: ['ok', 'no', 'unknown'] };
+const results = { wait: t.wait, ok: f(t.ok), slow: f(t.slow), noOs: t.noOs, noRam: f(t.noRam), noDisk: f(t.noDisk), unknown: t.unknown };
+---
+<form class="pccheck" aria-labelledby="pcc-h" data-pccheck data-results={JSON.stringify(results)}>
+  <h3 id="pcc-h">{t.h2}</h3>
+  <p class="small">{t.lede}</p>
+  {t.q.map((q) => (
+    <fieldset>
+      <legend>{f(q.q)}</legend>
+      <div class="opts">{q.a.map((a, i) => <label><input type="radio" name={`pcc-${q.k}`} value={values[q.k][i]} /><span>{f(a)}</span></label>)}</div>
+    </fieldset>
+  ))}
+  <p class="small muted">{t.how}</p>
+  <output class="pcc-out" data-state="wait" aria-live="polite">{t.wait}</output>
+</form>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-pccheck]').forEach((form) => {
+    const res = JSON.parse(form.dataset.results!) as Record<string, string>;
+    const out = form.querySelector('output')!;
+    form.addEventListener('change', () => {
+      const val = (k: string) => (form.querySelector<HTMLInputElement>(`input[name="pcc-${k}"]:checked`)?.value ?? '');
+      const os = val('os'), ram = val('ram'), disk = val('disk');
+      let s = 'wait';
+      if (os === 'no') s = 'noOs';
+      else if (ram === 'no') s = 'noRam';
+      else if (disk === 'no') s = 'noDisk';
+      else if ([os, ram, disk].includes('unknown')) s = 'unknown';
+      else if (os && ram && disk) s = ram === 'slow' ? 'slow' : 'ok';
+      out.dataset.state = s;
+      out.textContent = res[s];
+    });
+    form.addEventListener('submit', (e) => e.preventDefault());
+  });
+</script>

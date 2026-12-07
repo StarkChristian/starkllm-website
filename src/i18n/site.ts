@@ -9,6 +9,7 @@ import enPhone from './langs/en/phone';
 import enPrivacy from './langs/en/privacy';
 import enAbout from './langs/en/about';
 import enChangelog from './langs/en/changelog';
+import enDesk from './langs/en/desk';
 
 // Built on first use, not while the modules load: the release data loads with a top-level await.
 const lazy = <T extends object>(make: () => T): T => { let v: T | undefined; return new Proxy({} as T, { get: (_, k) => (v ??= make())[k as keyof T], has: (_, k) => k in (v ??= make()), ownKeys: () => Reflect.ownKeys((v ??= make())), getOwnPropertyDescriptor: (_, k) => Reflect.getOwnPropertyDescriptor((v ??= make()), k) }); };
@@ -20,6 +21,8 @@ export const phone = lazy(() => byLang(import.meta.glob('./langs/*/phone.ts', { 
 export const privacy = lazy(() => byLang(import.meta.glob('./langs/*/privacy.ts', { eager: true, import: 'default' }), enPrivacy, 'privacy')) as Record<Lang, typeof enPrivacy>;
 export const about = lazy(() => byLang(import.meta.glob('./langs/*/about.ts', { eager: true, import: 'default' }), enAbout, 'about')) as Record<Lang, typeof enAbout>;
 export const changelog = lazy(() => byLang(import.meta.glob('./langs/*/changelog.ts', { eager: true, import: 'default' }), enChangelog, 'changelog')) as Record<Lang, typeof enChangelog>;
+
+export const desk = lazy(() => byLang(import.meta.glob('./langs/*/desk.ts', { eager: true, import: 'default' }), enDesk, 'desk')) as Record<Lang, typeof enDesk>;
 
 export type FeatureSection = (typeof enFeatures.sections)[number] & { shot?: string; video?: string; limits?: string };
 

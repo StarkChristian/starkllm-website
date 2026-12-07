@@ -48,7 +48,7 @@ export default {
       { when: 'Next', title: 'The Android app on Google Play', text: 'From the closed test to a public release.' },
       { when: 'Later', title: 'Its own sandbox for code', text: '"Run" on Python code blocks works again without Docker, inside a sandbox of StarkLLM\'s own.' },
       { when: 'Ongoing', title: 'Ready for new tricks', text: 'Scams and attacks on AI assistants keep changing. We follow new methods and extend StarkLLM\'s checks step by step. Before each version is released, we test it against a growing collection of sample attacks. Planned next: checking files for active content such as embedded code, and comparing payment QR codes with the printed letter. Plans can change; the release notes describe what a version actually contains.' },
-      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all ten languages of the app, with screenshots and videos from the app in each language.' },
+      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all ten languages of the app, with screenshots of the app in each language.' },
     ],
   },
   related: {

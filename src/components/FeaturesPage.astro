@@ -2,7 +2,6 @@
 // Features (2026; replaces /product): one section per feature with a picture or loop, what it does, and its limits.
 import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
-import AppVideo from './AppVideo.astro';
 import CtaBand from './CtaBand.astro';
 import { features, common, type FeatureSection } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
@@ -34,8 +33,8 @@ const sections = c.sections as FeatureSection[];
           {s.limits && <p class="limits"><b>{cm.limits}</b>{s.limits}</p>}
         </div>
         <div class="feature-media reveal">
-          {s.video ? <AppVideo name={s.video} lang={lang} frame="window" />
-            : s.shot ? <AppShot name={s.shot} lang={lang} frame="window" />
+          {/* No video before 2.8 (owner, Dec 2026): a still of the app in the page's language. */}
+          {s.shot ? <AppShot name={s.shot} lang={lang} frame="window" />
             : <div class="icon-panel" aria-hidden="true"><Icon name={s.icon} size={120} /></div>}
         </div>
       </div>

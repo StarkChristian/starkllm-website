@@ -1,5 +1,5 @@
 export default {
-  title: 'StarkLLMのロボット、Lucy',
+  title: 'Lucy by StarkLLM',
   hide: 'Lucyを隠す',
   ask: '質問する',
   show: 'Lucyを表示',
@@ -34,7 +34,7 @@ export default {
   },
   chat: {
     open: 'Lucyに質問',
-    title: 'Lucyに質問',
+    title: 'Lucy by StarkLLM',
     close: '閉じる',
     note: 'Lucyは自動のアシスタントで、人間ではありません。答えはこのウェブサイトのページからの引用です。質問はブラウザーの中にとどまり、どこにも送信されません。法律や金融に関する助言ではありません。',
     placeholder: 'StarkLLMについて質問',
@@ -60,7 +60,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLMは、手紙やドキュメントのための無料のアシスタントです。あなた自身のWindows PCで動きます。' },
       { sel: '#how', text: 'これが質問の流れです。あなたのファイルが段落に分けられ、意味と言葉で検索され、PC上のモデルが出典のページ付きで答えます。' },
-      { sel: '.shot', text: '動いているアプリです。手紙についての質問に、金額、期日、その出典のページ付きで答えています。' },
+      { sel: '#letter', text: '動いているアプリです。手紙についての質問に、金額、期日、その出典のページ付きで答えています。' },
       { sel: '#features-h', text: '主な機能です。手紙の受信トレイ、期限、スキャンと写真、偽の手紙への警告、ワークスペースなど。' },
       { sel: '#priv-h', text: 'プライバシー：アプリにテレメトリーはありません。オンライン機能は、あなたがオンにするまでオフです。' },
       { sel: '#download', text: 'そしてここからダウンロードできます。無料でオープンソースです。' },

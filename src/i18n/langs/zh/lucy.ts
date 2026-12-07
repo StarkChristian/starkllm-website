@@ -1,5 +1,5 @@
 export default {
-  title: 'Lucy，StarkLLM的机器人',
+  title: 'Lucy by StarkLLM',
   hide: '隐藏Lucy',
   ask: '问我吧',
   show: '显示Lucy',
@@ -34,7 +34,7 @@ export default {
   },
   chat: {
     open: '问Lucy',
-    title: '问Lucy',
+    title: 'Lucy by StarkLLM',
     close: '关闭',
     note: 'Lucy是一个自动助手，不是真人。她的回答引用自本网站的页面。您的问题留在您的浏览器中，不会被发送到任何地方。这不是法律或财务建议。',
     placeholder: '询问有关StarkLLM的问题',
@@ -60,7 +60,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLM是一款处理信件和文档的免费助手，在您自己的Windows电脑上运行。' },
       { sel: '#how', text: '这是一个问题的处理路径：您的文件被分成段落，按含义和字词进行检索，由您电脑上的模型作答，并附上来源页面。' },
-      { sel: '.shot', text: '应用的实际效果：关于一封信件的问题，回答给出了金额、到期日以及出处页面。' },
+      { sel: '#letter', text: '应用的实际效果：关于一封信件的问题，回答给出了金额、到期日以及出处页面。' },
       { sel: '#features-h', text: '这里是主要功能：信件收件箱、截止日期、扫描件和照片、虚假信件警告、工作区等等。' },
       { sel: '#priv-h', text: '隐私：应用中没有遥测。联网功能在您开启之前都处于关闭状态。' },
       { sel: '#download', text: '在这里可以下载。它免费且开源。' },

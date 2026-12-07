@@ -5,30 +5,38 @@ import CtaBand from './CtaBand.astro';
 import { changelog } from '../i18n/site';
 import { releases, beforeHtml } from '../data/changelog';
 import { V } from '../data/release';
+import { md } from '../data/changelog';
+import { rel280, has280 } from '../i18n/release280';
 import { dirOf, type Lang } from '../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
 const c = changelog[lang];
 const notesLang = lang === 'en' ? undefined : 'en';
 // On right-to-left pages the English notes keep their own direction.
 const notesDir = dirOf(lang) === 'rtl' ? 'ltr' : undefined;
+// 2.8.0: its notes exist in every language (release280.ts); shown only once GitHub offers 2.8.0 or newer.
+const r280 = has280 ? (rel280[lang] ?? rel280.en)! : undefined;
+const list = [
+  ...(r280 && !releases.some((r) => r.version === '2.8.0') ? [{ id: 'v2-8-0', version: '2.8.0', title: r280.title, html: md(r280.notes), own: true }] : []),
+  ...releases.map((r) => ({ ...r, own: false })),
+];
 ---
 <div class="wrap">
   <header class="page-hero">
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{c.hero.lede}</p>
-    {c.notesLang && <p class="small muted">{c.notesLang}</p>}
-    <nav class="toc" aria-label={c.versions}>{releases.map((r) => <a href={`#${r.id}`}>{r.version}</a>)}</nav>
+    {(r280?.notesLang || c.notesLang) && <p class="small muted">{r280?.notesLang || c.notesLang}</p>}
+    <nav class="toc" aria-label={c.versions}>{list.map((r) => <a href={`#${r.id}`}>{r.version}</a>)}</nav>
   </header>
 
   <div class="log">
-    {releases.map((r) => (
+    {list.map((r) => (
       <article class="log-entry" id={r.id} aria-labelledby={`${r.id}-h`}>
         <div class="log-ver">
           <a href={`#${r.id}`}>{r.version}</a>
           {r.version === V && <span class="badge">{c.latest}</span>}
         </div>
-        <div class="log-body" lang={notesLang} dir={notesDir}>
+        <div class="log-body" lang={r.own ? undefined : notesLang} dir={r.own ? undefined : notesDir}>
           <h2 id={`${r.id}-h`}>{r.title}</h2>
           <Fragment set:html={r.html} />
         </div>

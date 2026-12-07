@@ -1,5 +1,5 @@
 export default {
-  title: 'Lucy, la robot de StarkLLM',
+  title: 'Lucy by StarkLLM',
   hide: 'Ocultar a Lucy',
   ask: 'Pregúntame',
   show: 'Mostrar a Lucy',
@@ -34,7 +34,7 @@ export default {
   },
   chat: {
     open: 'Preguntar a Lucy',
-    title: 'Preguntar a Lucy',
+    title: 'Lucy by StarkLLM',
     close: 'Cerrar',
     note: 'Lucy es una asistente automática, no una persona. Sus respuestas son citas de las páginas de este sitio web. Sus preguntas se quedan en su navegador y no se envían a ninguna parte. Esto no es asesoramiento jurídico ni financiero.',
     placeholder: 'Pregunta sobre StarkLLM',
@@ -60,7 +60,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLM es un asistente gratuito para sus cartas y documentos. Se ejecuta en su propio PC con Windows.' },
       { sel: '#how', text: 'Este es el camino de una pregunta: sus archivos, divididos en pasajes, buscados por significado y por palabras, y respondidos por un modelo de su PC, con la página de origen.' },
-      { sel: '.shot', text: 'La aplicación en acción: una pregunta sobre una carta, respondida con el importe, la fecha de vencimiento y la página de la que sale.' },
+      { sel: '#letter', text: 'La aplicación en acción: una pregunta sobre una carta, respondida con el importe, la fecha de vencimiento y la página de la que sale.' },
       { sel: '#features-h', text: 'Aquí están las funciones principales: la bandeja de entrada para cartas, los plazos, los escaneos y las fotos, los avisos de cartas falsas, los espacios de trabajo y más.' },
       { sel: '#priv-h', text: 'Privacidad: sin telemetría en la aplicación. Las funciones en línea están desactivadas hasta que usted las active.' },
       { sel: '#download', text: 'Y aquí puede descargarla. Es gratuita y de código abierto.' },

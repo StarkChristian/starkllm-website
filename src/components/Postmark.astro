@@ -1,0 +1,8 @@
+---
+// A postmark in the margin column of a home section (letter desk): the step of the sample letter's life. Decorative.
+const { label, date, year } = Astro.props as { label: string; date: string; year: string };
+---
+<div class="mg" aria-hidden="true">
+  <div class="pm"><span>{label}</span><b>{date}</b><i>{year}</i></div>
+  <svg class="waves" viewBox="0 0 104 44"><path d="M2 8q6.5-6 13 0t13 0t13 0t13 0t13 0t13 0t13 0t13 0M2 22q6.5-6 13 0t13 0t13 0t13 0t13 0t13 0t13 0t13 0M2 36q6.5-6 13 0t13 0t13 0t13 0t13 0t13 0t13 0t13 0"/></svg>
+</div>

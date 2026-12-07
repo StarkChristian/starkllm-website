@@ -48,7 +48,7 @@ export default {
       { when: 'Prossimo passo', title: 'L’app Android su Google Play', text: 'Dal test chiuso a una versione pubblica.' },
       { when: 'Più avanti', title: 'Una sandbox propria per il codice', text: '«Esegui» sui blocchi di codice Python funzionerà di nuovo senza Docker, dentro una sandbox di StarkLLM.' },
       { when: 'In corso', title: 'Pronti per nuovi trucchi', text: 'Le truffe e gli attacchi agli assistenti IA cambiano di continuo. Seguiamo i nuovi metodi ed estendiamo passo dopo passo i controlli di StarkLLM. Prima di pubblicare una nuova versione, la collaudiamo con una raccolta crescente di attacchi di esempio. Previsto come prossimo passo: controllare se i file contengono contenuti attivi, come codice incorporato, e confrontare i codici QR di pagamento con la lettera stampata. I piani possono cambiare; le note di rilascio descrivono che cosa contiene davvero una versione.' },
-      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le dieci lingue dell’app, con screenshot e video dell’app in ciascuna lingua.' },
+      { when: 'In corso', title: 'Ogni pagina in ogni lingua', text: 'Questo sito in tutte le dieci lingue dell’app, con screenshot dell’app in ciascuna lingua.' },
     ],
   },
   related: {

@@ -1,6 +1,6 @@
 // Lucy'nin Türkçe metinleri (yapay zekâ destekli taslak, ana dili Türkçe olan biri tarafından gözden geçirilmeli).
 export default {
-  title: 'Lucy, StarkLLM robotu',
+  title: 'Lucy by StarkLLM',
   hide: 'Lucy’yi gizle',
   ask: 'Bana sorun',
   show: 'Lucy’yi göster',
@@ -35,7 +35,7 @@ export default {
   },
   chat: {
     open: 'Lucy’ye sorun',
-    title: 'Lucy’ye sorun',
+    title: 'Lucy by StarkLLM',
     close: 'Kapat',
     note: 'Lucy bir kişi değil, otomatik bir asistandır. Yanıtları bu web sitesinin sayfalarından alıntılardır. Sorularınız tarayıcınızda kalır ve hiçbir yere gönderilmez. Bu, hukuki veya mali tavsiye değildir.',
     placeholder: 'StarkLLM hakkında sorun',
@@ -61,7 +61,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLM, mektuplarınız ve belgeleriniz için ücretsiz bir asistandır. Kendi Windows bilgisayarınızda çalışır.' },
       { sel: '#how', text: 'Bir sorunun yolu şöyle: dosyalarınız parçalara bölünür, anlama ve sözcüklere göre aranır, bilgisayarınızdaki bir model tarafından kaynak sayfayla birlikte yanıtlanır.' },
-      { sel: '.shot', text: 'Uygulama iş başında: bir mektupla ilgili soru; tutarla, son ödeme tarihiyle ve geldiği sayfayla yanıtlanıyor.' },
+      { sel: '#letter', text: 'Uygulama iş başında: bir mektupla ilgili soru; tutarla, son ödeme tarihiyle ve geldiği sayfayla yanıtlanıyor.' },
       { sel: '#features-h', text: 'İşte ana özellikler: mektuplar için gelen kutusu, son tarihler, taramalar ve fotoğraflar, sahte mektup uyarıları, çalışma alanları ve daha fazlası.' },
       { sel: '#priv-h', text: 'Gizlilik: uygulamada telemetri yok. Çevrimiçi özellikler siz açana kadar kapalıdır.' },
       { sel: '#download', text: 'Ve burada indirebilirsiniz. Ücretsiz ve açık kaynaklıdır.' },

@@ -5,7 +5,9 @@ import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
 import PhoneFrame from './PhoneFrame.astro';
 import CtaBand from './CtaBand.astro';
-import { phone } from '../i18n/site';
+import { phone, start, desk } from '../i18n/site';
+import { phoneDrawing } from '../lib/drawings';
+import { dirOf } from '../i18n/ui';
 import { rel250 } from '../i18n/release250';
 import type { Lang } from '../i18n/ui';
 import { hasShot } from '../lib/media';
@@ -16,6 +18,10 @@ const ph = (rel250[lang] ?? rel250.en)!.product.phone;
 const phoneShot = hasShot(c.shots.phone, lang);
 // The picture of the PC's phone settings ('12-settings-phone', file name 12-phone): without it the pairing steps use the full width.
 const pcShot = hasShot(c.shots.pc, lang) || hasShot('12-phone', lang);
+// Line drawings in the manual style (design 4): phone, connection line, computer; captions from the home page.
+const rtl = dirOf(lang) === 'rtl';
+const sh = start[lang].phone, dp = desk[lang].phone;
+const t = { phone: dp.phone, pc: dp.pc, relay: dp.relay };
 const icons = ['key', 'home', 'relay', 'eyeoff', 'offline', 'lock'];
 ---
 <div class="wrap">
@@ -52,6 +58,10 @@ const icons = ['key', 'home', 'relay', 'eyeoff', 'offline', 'lock'];
 <section class="section alt" aria-labelledby="connects-h">
   <div class="wrap">
     <div class="sec-head"><h2 id="connects-h">{c.connects.h2}</h2></div>
+    <div class="phfigs" style="margin-bottom:var(--space-2xl)">
+      <figure><div class="fig" set:html={phoneDrawing('home', rtl, { ...t, label: dp.drawHome })} /><figcaption><h3>{sh.home.title}</h3><p>{sh.home.text}</p></figcaption></figure>
+      <figure><div class="fig" set:html={phoneDrawing('away', rtl, { ...t, label: dp.drawAway })} /><figcaption><h3>{sh.away.title}</h3><p>{sh.away.text}</p></figcaption></figure>
+    </div>
     <dl class="kv grid-2" style="gap:var(--space-m) var(--space-xl)">
       {ph.items.map((it, i) => (<div><dt class="kv-ico"><Icon name={icons[i] ?? 'check'} size={20} />{it.k}</dt><dd>{it.v}</dd></div>))}
     </dl>

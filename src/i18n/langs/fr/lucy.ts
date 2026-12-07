@@ -1,6 +1,6 @@
 // Tout ce que dit Lucy, en français (traduction assistée par IA, à relire par un locuteur natif).
 export default {
-  title: 'Lucy, le robot de StarkLLM',
+  title: 'Lucy by StarkLLM',
   hide: 'Masquer Lucy',
   ask: 'Demandez-moi',
   show: 'Afficher Lucy',
@@ -35,7 +35,7 @@ export default {
   },
   chat: {
     open: 'Demander à Lucy',
-    title: 'Demander à Lucy',
+    title: 'Lucy by StarkLLM',
     close: 'Fermer',
     note: 'Lucy est une assistante automatique, pas une personne. Ses réponses sont des citations des pages de ce site. Vos questions restent dans votre navigateur et ne sont envoyées nulle part. Ceci ne constitue pas un conseil juridique ou financier.',
     placeholder: 'Posez une question sur StarkLLM',
@@ -61,7 +61,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLM est un assistant gratuit pour vos courriers et vos documents. Il tourne sur votre propre PC Windows.' },
       { sel: '#how', text: 'Voici le parcours d’une question : vos fichiers, découpés en passages, recherchés par le sens et par les mots, avec une réponse donnée par un modèle sur votre PC, accompagnée de la page source.' },
-      { sel: '.shot', text: 'L’application en action : une question sur un courrier, avec une réponse qui donne le montant, la date d’échéance et la page d’où elle vient.' },
+      { sel: '#letter', text: 'L’application en action : une question sur un courrier, avec une réponse qui donne le montant, la date d’échéance et la page d’où elle vient.' },
       { sel: '#features-h', text: 'Voici les principales fonctionnalités : la boîte de réception des courriers, les échéances, les scans et les photos, les alertes contre les faux courriers, les espaces de travail et plus encore.' },
       { sel: '#priv-h', text: 'Confidentialité : aucune télémétrie dans l’application. Les fonctions en ligne sont désactivées tant que vous ne les activez pas.' },
       { sel: '#download', text: 'Et c’est ici que vous pouvez le télécharger. Il est gratuit et open source.' },

@@ -10,7 +10,6 @@ import AboutPage from './AboutPage.astro';
 import DownloadPage from './DownloadPage.astro';
 import HelpPage from './HelpPage.astro';
 import TechPage from './TechPage.astro';
-import StoryPage from './StoryPage.astro';
 import LegacyBody from './LegacyBody.astro';
 import { pageMeta } from '../i18n/meta';
 import { pages } from '../i18n/pages';
@@ -70,7 +69,6 @@ const jsonLd = def.kind === 'home' || def.kind === 'download' ? app : def.kind =
   {def.kind === 'tech' && <TechPage lang={lang} slug={def.slug!} />}
   {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={file('manual').replaceAll('{{V}}', V)} /></div>}
   {def.kind === 'contact' && <div class="wrap prose"><LegacyBody html={file('contact')} /></div>}
-  {def.kind === 'story' && <StoryPage lang={lang} />}
   {def.kind === 'legal' && (
     <div class="wrap">
       <header class="page-hero"><h1>{pageMeta[lang].legal!.h1}</h1><p class="lede">{pageMeta[lang].legal!.lede}</p></header>

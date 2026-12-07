@@ -5,14 +5,14 @@ import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
 import Faq from './Faq.astro';
 import TrustBar from './TrustBar.astro';
-import LucySay from './LucySay.astro';
+import PcCheck from './PcCheck.astro';
 import RequirementsBox from './RequirementsBox.astro';
 import { download, GITHUB_URL } from '../i18n/download';
 import { localePath, languages, type Lang } from '../i18n/ui';
 import { lucy, fill } from '../i18n/lucy';
 import { RELEASE } from '../data/release';
 import { rel260 } from '../i18n/release260';
-import { rel270 } from '../i18n/release270';
+import { newsPill } from '../i18n/release280';
 import { start } from '../i18n/site';
 
 const { lang } = Astro.props as { lang: Lang };
@@ -23,7 +23,8 @@ const [maj, min] = RELEASE.version.split('.').map(Number);
 const has260 = maj > 2 || (maj === 2 && min >= 6);
 const has270 = maj > 2 || (maj === 2 && min >= 7);
 // The pill of the newest release that is offered: 2.7.0 once the release on GitHub is 2.7.0 or newer.
-const pill = has270 ? (rel270[lang] ?? rel270.en) : has260 ? n : undefined;
+const np = newsPill(lang);
+const pill = np ?? (has260 ? { ...n, anchor: '' } : undefined);
 // Persian pages write the version in Persian digits (۲٫۷٫۲); every other language as it is.
 const vShown = lang === 'fa' ? RELEASE.version.replace(/[0-9]/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[+d]).replace(/\./g, '٫') : RELEASE.version;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
@@ -37,12 +38,12 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
 ---
 <div class="wrap">
   <header class="page-hero">
-    {pill && <a class="news-pill" href={localePath(lang, '/changelog') + (has270 ? '#v2-7-0' : '')}><b>{pill.tag}</b>{pill.pill}<Icon name="arrow" size={15} /></a>}
+    {pill && <a class="news-pill" href={localePath(lang, '/changelog') + pill.anchor}><b>{pill.tag}</b>{pill.pill}<Icon name="arrow" size={15} /></a>}
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{start[lang].hero.lede}</p>
     <p class="lede lede-2">{c.hero.lede}</p>
-    <LucySay class="lucy-news" lang={lang} state="celebrate" size={84} uid="lucy-news" text={`${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`} />
+    <p class="small muted">{`${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`}</p>
   </header>
 </div>
 
@@ -70,7 +71,8 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
         </div>
       </div>
     </div>
-    <div class="lucy-wrap"><LucySay class="lucy-point" lang={lang} state="point" side="right" size={96} uid="lucy-dl" keep text={lt.download.point} /></div>
+    <p class="dl-note">{lt.download.point}</p>
+    <PcCheck lang={lang} />
   </div>
 </section>
 

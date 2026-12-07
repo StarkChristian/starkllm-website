@@ -6,7 +6,6 @@ import { pageMeta } from '../i18n/meta';
 import { start, features, phone, privacy, changelog, about } from '../i18n/site';
 import { download } from '../i18n/download';
 import { help } from '../i18n/help';
-import { story } from '../i18n/story';
 import { tech } from '../i18n/tech';
 
 const heads = import.meta.glob('../content-html/*.head*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -29,7 +28,6 @@ export function metaOf(lang: Lang, path: string): PageMeta {
     case 'about': return about[lang].meta;
     case 'manual':
     case 'contact': { const m = pageMeta[lang][def.kind]; return { title: m.title, description: m.description ?? descIn(headOf(def.kind, lang)) }; }
-    case 'story': return story[lang]!.meta;
     case 'legal': { const L = pageMeta[lang].legal!; return { title: L.title, description: L.description }; }
   }
   const single: Record<string, string> = { '/impressum': 'Impressum', '/datenschutz': 'Datenschutzerklärung', '/privacy-policy': 'Privacy policy', '/code-signing': 'Code signing policy' };

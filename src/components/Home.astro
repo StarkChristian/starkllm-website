@@ -1,181 +1,302 @@
 ---
-// Home page (2026): hero with the letter-to-answer loop, three promises, bento of nine features, short clips,
-// the privacy diagram, the phone, who it is for, the download and six questions. Text: src/i18n/langs/<lang>/start.ts.
+// Home page, "letter desk" (owner's combined design, Dec 2026). Nine sections:
+// 1 a real letter with its reading slip (design 1), 2 the paper and the promises, 3 how it works in four steps with
+// line drawings (design 4, "the manual"), 4 what it does, with the web task as a control-panel frame (design 3),
+// 5 privacy (the drawer), 6 the phone in line drawings (design 4), 7 who it is for, 8 download with "Is your PC enough?",
+// 9 questions. No video and no film (owner, Dec 2026); Lucy only as the small helper in the corner (LucyGuide).
+// Text: start.ts (2026 home) and desk.ts (letter, slip, drawings, web panel, check); 2.8.0 texts in release280.ts.
 import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
-import AppVideo from './AppVideo.astro';
-import PhoneFrame from './PhoneFrame.astro';
-import fs from 'node:fs';
-import path from 'node:path';
-import PrivacyDiagram from './PrivacyDiagram.astro';
 import TrustBar from './TrustBar.astro';
 import RequirementsBox from './RequirementsBox.astro';
+import PcCheck from './PcCheck.astro';
 import Faq from './Faq.astro';
-import { start, media, common, fill } from '../i18n/site';
-import { localePath, languages, type Lang } from '../i18n/ui';
-import { hasShot } from '../lib/media';
-import { story } from '../i18n/story';
-import { lucy } from '../i18n/lucy';
+import Postmark from './Postmark.astro';
+import { start, common, desk, fill } from '../i18n/site';
+import { localePath, languages, dirOf, type Lang } from '../i18n/ui';
+import { newsPill, rel280, has280 } from '../i18n/release280';
+import { stepDrawing, phoneDrawing } from '../lib/drawings';
 import { RELEASE, V, SIZE_MB } from '../data/release';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = start[lang];
-const m = media[lang];
+const d = desk[lang];
 const cm = common[lang];
+const rtl = dirOf(lang) === 'rtl';
 const L = (p: string) => localePath(lang, p);
-const [maj, min] = V.split('.').map(Number);
-const has270 = maj > 2 || (maj === 2 && min >= 7); // the news pill (start.ts hero.news, 2.7.0) only once the release offered is 2.7.0 or newer
-// The tour shows clips only: a clip that does not exist (in this language or in English) is left out, and without any
-// clip the section and the "Watch it work" button are left out too (the clips are being recorded again with the current app).
-const clipDir = path.join(process.cwd(), 'public', 'media', 'video');
-const hasClip = (name: string) => [lang, 'en'].some((l) => ['webm', 'mp4'].some((e) => fs.existsSync(path.join(clipDir, `${l}-${name}.${e}`))));
-const tour = (['v4-inbox', 'v2-web-task', 'v3-terminal', 'v5-privacy'] as const).filter(hasClip);
-const vids = m.videos as Record<string, { title: string; caption: string }>;
+const pill = newsPill(lang);
+const r280 = has280 ? (rel280[lang] ?? rel280.en) : undefined;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
+const esc = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const marked = (s: string) => esc(s).replace(/\[\[(.+?)\]\]/g, '<mark>$1</mark>');
+const plain = (s: string) => s.replace(/\[\[|\]\]/g, '');
+const F = d.slip.fields;
+type Key = keyof typeof F;
+// Which letter lines a slip field comes from (the "what to do" field reads two of them).
+const src: Record<Key, string[]> = { sender: [d.letter.from1], amount: [d.letter.amount], due: [d.letter.due], account: [d.letter.account], object: [d.letter.object], todo: [d.letter.due, d.letter.object] };
+const quote = (k: Key) => src[k].map((s) => (k === 'sender' ? `<mark>${esc(s)}</mark>` : marked(s))).join('<br>');
+const first: Key = 'due';
+const lines: [Key, string][] = [['amount', d.letter.amount], ['due', d.letter.due], ['account', d.letter.account], ['object', d.letter.object]];
+const web = c.bento.items.find((t) => t.shot === '09-web-task')!;
+const tiles = c.bento.items.filter((t) => t !== web);
+const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
 ---
-<section class="hero">
-  <div class="wrap-wide hero-grid">
-    <div class="hero-copy">
-      {has270 && <a class="news-pill" href={L('/changelog') + '#v2-7-0'}><b>{c.hero.news}</b>{c.hero.newsText}<Icon name="arrow" size={15} /></a>}
-      <h1>{c.hero.h1[0]} <em>{c.hero.h1[1]}</em></h1>
+<section class="hero dhero" id="desk" aria-labelledby="hero-h">
+  <div class="wrap-wide dhero-grid">
+    <div class="htx">
+      {pill && <a class="news" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span><Icon name="arrow" size={15} /></a>}
+      <h1 id="hero-h"><span>{c.hero.h1[0]}</span> <span class="b">{c.hero.h1[1]}</span></h1>
       <p class="lede">{c.hero.lede}</p>
-      <div class="btn-row">
+      <div class="btn-row acts">
         <a class="btn primary" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
-        {tour.length > 0 && <a class="btn" href="#tour"><Icon name="play" size={16} />{c.hero.cta2}</a>}
+        <a class="link-arrow" href="#how">{d.hero.cta2}<Icon name="arrow" size={17} /></a>
       </div>
       <p class="hero-meta">{fill(c.hero.meta, { v: V, mb: SIZE_MB })}</p>
-      <div class="lucy-say lucy-hero">
-        <div class="lucy-fig lucy-slot" data-lucy-slot aria-hidden="true"></div>
-        <div class="lucy-bubble" role="status">
-          <p>{lucy[lang].hero.line}</p>
-          <div class="lucy-btns">
-            <button type="button" class="lucy-btn primary" data-lucy-open>{lucy[lang].ask}</button>
-            <button type="button" class="lucy-btn lucy-tour-btn" data-lucy-tour>{lucy[lang].tour}</button>
+    </div>
+
+    <div class="desk" id="letter" data-letter>
+      <div class="sheetwrap">
+        <div class="backenv" aria-hidden="true"></div>
+        <article class="sheet" aria-label={d.letter.aria}>
+          <i class="fold" aria-hidden="true"></i><i class="fold" aria-hidden="true"></i><i class="hole" aria-hidden="true"></i>
+          <div class="lhead">
+            <button type="button" class="ln" data-f="sender" aria-pressed="false"><span class="who"><mark>{d.letter.from1}</mark></span><span>{d.letter.from2}</span></button>
+            <svg class="crest" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M22 9c-5 7-9 12-9 17a9 9 0 0 0 18 0c0-5-4-10-9-17z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17 27a5 5 0 0 0 5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div class="laddr">
+            <div>{d.letter.to.map((t) => <div>{t}</div>)}</div>
+            <dl class="lref">{d.letter.refs.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
+          </div>
+          <p class="lsub">{d.letter.subj}</p>
+          <p class="t">{d.letter.hi}</p>
+          <p class="t">{d.letter.p1}</p>
+          {lines.map(([k, s]) => <button type="button" class="ln" data-f={k} aria-pressed={k === first || (first === 'todo' && (k === 'due' || k === 'object')) ? 'true' : 'false'}><span set:html={marked(s)} /></button>)}
+          <div class="lbye"><div><div>{d.letter.bye}</div><div>{d.letter.sign}</div></div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M4 30c10-22 18-22 16 0s10-20 18-2 10-14 18 0 12-12 20-2 10-6 16-4 14 2 24 0"/></svg></div>
+        </article>
+      </div>
+      <div class="slip" aria-label={d.slip.h}>
+        <p class="slip-h">{d.slip.h}</p>
+        <div class="now" aria-live="polite">
+          <p class="k" data-now="k">{F[first].k}</p>
+          <p class="v" data-now="v">{F[first].v}</p>
+          <p class="s" data-now="s">{F[first].s}</p>
+          <p class="q" data-now="q" set:html={quote(first)} />
+          <p class="pg">{d.slip.page}</p>
+        </div>
+        <div class="fields">
+          {(Object.keys(F) as Key[]).map((k) => (
+            <button type="button" data-f={k} aria-pressed={k === first ? 'true' : 'false'} data-k={F[k].k} data-v={F[k].v} data-s={F[k].s} data-q={quote(k)}>
+              <span class="fk">{F[k].k}</span><span class="fv"><span>{F[k].v}</span></span>
+            </button>
+          ))}
+        </div>
+        <p class="slipnote">{d.slip.tap} {d.slip.demo}</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap-wide facts-row"><TrustBar lang={lang} /></div>
+</section>
+
+<section class="sec mgn" id="paper" aria-labelledby="paper-h">
+  <div class="wrap">
+    <Postmark label={d.stamps.received[0]} date={d.stamps.received[1]} year={d.stamps.year} />
+    <div class="body">
+      <h2 id="paper-h">{d.paper.h2}</h2>
+      <p class="lead">{d.paper.p1}</p>
+      <ul class="envs" aria-hidden="true">
+        {d.paper.envelopes.map((e) => <li class="env"><span class="fr"></span><svg class="wl" viewBox="0 0 60 30"><path d="M2 6q7-6 14 0t14 0t14 0t14 0M2 15q7-6 14 0t14 0t14 0t14 0M2 24q7-6 14 0t14 0t14 0t14 0"/></svg><div class="win"><span>{e}</span></div></li>)}
+      </ul>
+      <div class="pair"><p>{d.paper.p2}</p><p class="state">{d.paper.p3}</p></div>
+      <div class="promises" aria-label={c.promises.h2}>
+        {c.promises.items.map((p, i) => (
+          <article class="promise"><span class="num">{i + 1} · {p.k}</span><h3>{p.title}</h3><p>{p.text}</p></article>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec mgn" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <Postmark label={d.stamps.read[0]} date={d.stamps.read[1]} year={d.stamps.year} />
+    <div class="body">
+      <h2 id="how-h">{d.how.h2}</h2>
+      <p class="lead">{d.how.lede}</p>
+      <ol class="dsteps">
+        {d.how.steps.map((s, i) => (
+          <li class="dstep"><span class="n" aria-hidden="true">{(i + 1).toLocaleString(languages[lang].locale.replace('_', '-'))}</span><h3>{s.t}</h3><div class="fig" set:html={stepDrawing((i + 1) as 1 | 2 | 3 | 4, rtl)} /><p>{s.p}</p></li>
+        ))}
+      </ol>
+      <dl class="reply">
+        <div><dt>{d.reply.q}</dt><dd>{d.reply.demoq}</dd></div>
+        <div class="ans"><dt>{d.reply.a}</dt><dd>{d.reply.demoa}</dd></div>
+        <div><dt>{d.reply.src}</dt><dd><mark>{d.reply.demosrc}</mark></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec mgn" id="features" aria-labelledby="features-h">
+  <div class="wrap">
+    <Postmark label={d.stamps.looked[0]} date={d.stamps.looked[1]} year={d.stamps.year} />
+    <div class="body">
+      <h2 id="features-h">{c.bento.h2}</h2>
+      <p class="lead">{c.bento.lede}</p>
+
+      <article class="webpanel" aria-labelledby="web-h">
+        <div class="wp-copy">
+          <span class="tag">{web.tag}</span>
+          <h3 id="web-h">{web.title}</h3>
+          <p>{web.text}</p>
+          <p class="note">{d.web.limits}</p>
+        </div>
+        <div class="wp-frame" data-webtask>
+          <div class="wp-bar"><i></i><i></i><i></i><span>{webName}</span></div>
+          <div class="wp-in">
+            <dl class="wp-task"><dt>{d.web.task}</dt><dd>{d.web.q}</dd></dl>
+            <ol class="wp-steps">{d.web.steps.map((s) => <li>{s}</li>)}</ol>
+            <div class="wp-holds"><p>{d.web.holdsH}</p><ul>{d.web.holds.map((h) => <li>{h}</li>)}</ul></div>
+          </div>
+          <div class="wp-stop">
+            <button type="button" class="stopkey" data-stop data-label-stop={d.web.stop} data-label-go={d.web.go} data-run={d.web.run} data-stopped={d.web.stopped}>{d.web.stop}</button>
+            <span class="wp-state" role="status">{d.web.run}</span>
           </div>
         </div>
+        <p class="demo">{d.slip.demo}</p>
+      </article>
+
+      <div class="cards">
+        {tiles.map((t) => (
+          <article class="dcard">
+            <div class="dcard-copy"><span class="tag">{t.tag}</span><h3>{t.title}</h3><p>{t.text}</p></div>
+            <div class="dcard-media"><AppShot name={t.shot} lang={lang} sizes="(max-width: 700px) 100vw, (max-width: 1400px) 45vw, 640px" ratio="16 / 9" /></div>
+          </article>
+        ))}
       </div>
-    </div>
-    <figure class="hero-media shot">
-      {/* No video before 2.8 (owner, 6 Dec 2026): a still of the app, a letter and the answer with its source. */}
-      <AppShot name="03-chat-sources" lang={lang} frame="window" loading="eager" />
-      <figcaption class="media-cap">{vids['v1-letter-answer'].title}</figcaption>
-    </figure>
-  </div>
-</section>
-
-<div class="wrap-wide"><TrustBar lang={lang} /></div>
-
-{story[lang] && (
-  <section class="section tight" aria-labelledby="story-h">
-    <div class="wrap"><div class="callout plain"><h2 id="story-h">{story[lang]!.teaser.h2}</h2><p>{story[lang]!.teaser.text}</p><p><a class="link-arrow" href={L('/story')}>{story[lang]!.teaser.link}<Icon name="arrow" size={17} /></a></p></div></div>
-  </section>
-)}
-
-<section class="section" id="how" aria-labelledby="how-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="how-h">{c.promises.h2}</h2></div>
-    <div class="grid-3">
-      {c.promises.items.map((p, i) => (
-        <article class="promise reveal"><span class="num">0{i + 1} · {p.k}</span><h3>{p.title}</h3><p>{p.text}</p></article>
-      ))}
+      <p class="more"><a class="link-arrow" href={L('/features')}>{c.bento.more}<Icon name="arrow" size={17} /></a></p>
     </div>
   </div>
 </section>
 
-<section class="section alt" aria-labelledby="features-h">
+<section class="sec mgn drawer" id="privacy" aria-labelledby="priv-h">
   <div class="wrap">
-    <div class="sec-head"><h2 id="features-h">{c.bento.h2}</h2><p class="lede">{c.bento.lede}</p></div>
-    <div class="bento">
-      {c.bento.items.map((t) => (
-        <article class:list={['tile reveal', t.size]}>
-          <div class="tile-copy"><span class="tag">{t.tag}</span><h3>{t.title}</h3><p>{t.text}</p></div>
-          <div class="tile-media"><AppShot name={t.shot} lang={lang} sizes={t.size === 'w4' ? '(max-width: 1023px) 100vw, (max-width: 1600px) 62vw, 1100px' : '(max-width: 640px) 100vw, (max-width: 1023px) 50vw, (max-width: 1600px) 46vw, 820px'} ratio="16 / 9" /></div>
-        </article>
-      ))}
-    </div>
-    <p style="margin-top:var(--space-l)"><a class="link-arrow" href={L('/features')}>{c.bento.more}<Icon name="arrow" size={17} /></a></p>
-  </div>
-</section>
-
-{tour.length > 0 && (
-<section class="section" id="tour" aria-labelledby="tour-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="tour-h">{c.tour.h2}</h2><p class="lede">{c.tour.lede}</p></div>
-    <div class="grid-2">
-      {tour.map((name) => (
-        <figure class="reveal">
-          <AppVideo name={name} lang={lang} />
-          <figcaption class="media-cap"><b>{vids[name].title}.</b> {vids[name].caption}</figcaption>
-        </figure>
-      ))}
+    <Postmark label={d.stamps.away[0]} date={d.stamps.away[1]} year={d.stamps.year} />
+    <div class="body">
+      <p class="eb">{cm.nav.privacy}</p>
+      <h2 id="priv-h">{c.privacy.h2}</h2>
+      <p class="lead">{c.privacy.lede}</p>
+      <div class="trays">
+        <div><h3>{c.privacy.pcTitle}</h3><p class="muted small">{c.privacy.pcSub}</p><ul>{c.privacy.pc.map((x) => <li>{x}</li>)}</ul></div>
+        <div class="net"><h3>{c.privacy.netTitle}</h3><p class="muted small">{c.privacy.netSub}</p><ul>{c.privacy.net.map((x) => <li><b>{x.k}</b> <span>{x.v}</span></li>)}</ul></div>
+      </div>
+      {r280 ? (
+        <div class="levels">
+          <h3>{d.privacy.switchH}</h3>
+          <ol class="lvl" aria-label={d.privacy.switchH}>{r280.levels.map((l, i) => <li class:list={[i === 0 && 'on']}><i aria-hidden="true"></i><span>{l}</span></li>)}</ol>
+          <p class="muted">{d.privacy.switchNote}</p>
+        </div>
+      ) : (
+        <p class="offline-line">{c.privacy.offline}</p>
+      )}
+      <p class="more"><a class="link-arrow" href={L('/privacy')}>{c.privacy.more}<Icon name="arrow" size={17} /></a></p>
     </div>
   </div>
 </section>
-)}
 
-<section class="section alt" aria-labelledby="priv-h">
+<section class="sec mgn" id="phone" aria-labelledby="phone-h">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">{cm.nav.privacy}</span><h2 id="priv-h">{c.privacy.h2}</h2><p class="lede">{c.privacy.lede}</p></div>
-    <PrivacyDiagram lang={lang} />
-    <p style="margin-top:var(--space-l)"><a class="link-arrow" href={L('/privacy')}>{c.privacy.more}<Icon name="arrow" size={17} /></a></p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="phone-h">
-  <div class="wrap split">
-    <div class="stack" style="--flow:var(--space-m)">
-      <span class="eyebrow">{c.phone.badge}</span>
+    <Postmark label={d.stamps.way[0]} date={d.stamps.way[1]} year={d.stamps.year} />
+    <div class="body">
+      <p class="eb">{c.phone.badge}</p>
       <h2 id="phone-h">{c.phone.h2}</h2>
-      <p class="lede">{c.phone.lede}</p>
-      <div class="grid-2" style="gap:var(--space-s)">
-        <div class="card"><span class="ico-tile"><Icon name="home" /></span><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></div>
-        <div class="card"><span class="ico-tile"><Icon name="relay" /></span><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></div>
+      <p class="lead">{c.phone.lede}</p>
+      <div class="phfigs">
+        <figure><div class="fig" set:html={phoneDrawing('home', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawHome })} /><figcaption><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></figcaption></figure>
+        <figure><div class="fig" set:html={phoneDrawing('away', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawAway })} /><figcaption><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></figcaption></figure>
       </div>
-      <p><a class="link-arrow" href={L('/phone')}>{c.phone.more}<Icon name="arrow" size={17} /></a></p>
-    </div>
-    {/* Until the Android app has a screenshot, the PC side of the phone link (Settings › Phone) stands in, in a window frame. */}
-    <div class="reveal">{hasShot('phone-01-chat', lang) ? <PhoneFrame name="phone-01-chat" lang={lang} /> : <AppShot name="12-settings-phone" lang={lang} frame="window" />}</div>
-  </div>
-</section>
-
-<section class="section alt" aria-labelledby="who-h">
-  <div class="wrap">
-    <div class="sec-head"><h2 id="who-h">{c.audience.h2}</h2></div>
-    <div class="grid-auto">
-      {c.audience.items.map((a) => (<div class="card audience reveal"><h3>{a.title}</h3><p>{a.text}</p></div>))}
+      <p class="more"><a class="link-arrow" href={L('/phone')}>{c.phone.more}<Icon name="arrow" size={17} /></a></p>
     </div>
   </div>
 </section>
 
-<section class="section" id="download" aria-labelledby="dl-h">
+<section class="sec mgn" id="who" aria-labelledby="who-h">
   <div class="wrap">
-    <div class="dl-band">
-      <div class="dl-band-in">
+    <Postmark label={d.stamps.filed[0]} date={d.stamps.filed[1]} year={d.stamps.year} />
+    <div class="body">
+      <h2 id="who-h">{c.audience.h2}</h2>
+      <ul class="ledger">{c.audience.items.map((a) => <li><h3>{a.title}</h3><p>{a.text}</p></li>)}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="download" aria-labelledby="dl-h">
+  <div class="wrap">
+    <div class="label">
+      <div class="top">
+        <h2 id="dl-h">{c.download.h2}</h2>
+        <p class="lead">{c.download.lede}</p>
+      </div>
+      <div class="bot">
         <div class="stack" style="--flow:var(--space-s)">
-          <h2 id="dl-h" style="font-size:var(--step-4)">{c.download.h2}</h2>
-          <p>{c.download.lede}</p>
-          <div class="btn-row" style="margin-top:var(--space-m)">
+          <div class="btn-row">
             <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
             <a class="btn" href={L('/download')}>{c.download.all}</a>
           </div>
-          <RequirementsBox lang={lang} id="home-req-h" />
-        </div>
-        <div class="stack" style="--flow:var(--space-s)">
+          <p class="small muted">{d.dl.mac}</p>
           <ul class="facts">
             <li><span>{c.download.version}</span><span>{V}</span></li>
             <li><span>{c.download.released}</span><span>{published}</span></li>
-            <li><span>{c.download.size}</span><span>{SIZE_MB} MB</span></li>
+            <li><span>{c.download.size}</span><span><bdi dir="ltr">{SIZE_MB} MB</bdi></span></li>
           </ul>
-          <div class="sha"><span>{c.download.sha} · {RELEASE.setup.name}</span><code>{RELEASE.setup.sha256}</code></div>
+          <div class="sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code>{RELEASE.setup.sha256}</code></div>
+          <div class="bars" aria-hidden="true"></div>
+        </div>
+        <div class="stack" style="--flow:var(--space-s)">
+          <RequirementsBox lang={lang} id="home-req-h" />
+          <PcCheck lang={lang} />
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="faq-h">
-  <div class="wrap-narrow">
-    <div class="sec-head"><h2 id="faq-h">{c.faq.h2}</h2></div>
+<section class="sec" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">{c.faq.h2}</h2>
     <Faq items={c.faq.items} />
   </div>
 </section>
+
+<script>
+  // The letter: a tap on a line (or on a field of the slip) marks the line and shows the value on the slip.
+  const desk = document.querySelector<HTMLElement>('[data-letter]');
+  if (desk) {
+    const pick = (k: string) => {
+      const on = k === 'todo' ? ['due', 'object'] : [k];
+      desk.querySelectorAll<HTMLElement>('.sheet .ln').forEach((b) => b.setAttribute('aria-pressed', String(on.includes(b.dataset.f!))));
+      let f: HTMLElement | null = null;
+      desk.querySelectorAll<HTMLElement>('.fields button').forEach((b) => { const m = b.dataset.f === k; b.setAttribute('aria-pressed', String(m)); if (m) f = b; });
+      if (!f) return;
+      const b = f as HTMLElement;
+      for (const n of ['k', 'v', 's'] as const) desk.querySelector<HTMLElement>(`[data-now="${n}"]`)!.textContent = b.dataset[n] ?? '';
+      desk.querySelector<HTMLElement>('[data-now="q"]')!.innerHTML = b.dataset.q ?? '';
+    };
+    desk.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-f]');
+      if (!b) return;
+      desk.classList.add('touched');
+      pick(b.dataset.f!);
+    });
+  }
+  // The web task frame: Stop halts the demo task, Continue starts it again (nothing is sent; it is a picture of the app).
+  document.querySelectorAll<HTMLButtonElement>('[data-stop]').forEach((btn) => {
+    const frame = btn.closest<HTMLElement>('[data-webtask]')!;
+    const state = frame.querySelector<HTMLElement>('.wp-state')!;
+    btn.addEventListener('click', () => {
+      const stopped = !frame.classList.contains('stopped');
+      frame.classList.toggle('stopped', stopped);
+      btn.textContent = (stopped ? btn.dataset.labelGo : btn.dataset.labelStop) ?? '';
+      state.textContent = (stopped ? btn.dataset.stopped : btn.dataset.run) ?? '';
+    });
+  });
+</script>

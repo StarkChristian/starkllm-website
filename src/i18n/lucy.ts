@@ -26,7 +26,7 @@ export type Step = { sel: string; text: string };
 
 const lucyBase = {
   en: {
-    title: 'Lucy, the StarkLLM robot',
+    title: 'Lucy by StarkLLM',
     hide: 'Hide Lucy',
     ask: 'Ask me',
     show: 'Show Lucy',
@@ -61,7 +61,7 @@ const lucyBase = {
     },
     chat: {
       open: 'Ask Lucy',
-      title: 'Ask Lucy',
+      title: 'Lucy by StarkLLM',
       close: 'Close',
       note: 'Lucy is an automated assistant, not a person. Her answers are quotes from the pages of this website. Your questions stay in your browser and are not sent anywhere. This is not legal or financial advice.',
       placeholder: 'Ask about StarkLLM',
@@ -87,7 +87,7 @@ const lucyBase = {
       home: [
         { sel: '.hero h1', text: 'StarkLLM is a free assistant for your letters and documents. It runs on your own Windows PC.' },
         { sel: '#how', text: 'This is the path of a question: your files, split into passages, searched by meaning and by words, answered by a model on your PC, with the source page.' },
-        { sel: '.shot', text: 'The app in action: a question about a letter, answered with the amount, the due date and the page it comes from.' },
+        { sel: '#letter', text: 'The app in action: a question about a letter, answered with the amount, the due date and the page it comes from.' },
         { sel: '#features-h', text: 'Here are the main features: the inbox for letters, deadlines, scans and photos, warnings for fake letters, workspaces and more.' },
         { sel: '#priv-h', text: 'Privacy: no telemetry in the app. Online features are off until you switch them on.' },
         { sel: '#download', text: 'And here you can download it. It is free and open source.' },
@@ -133,7 +133,7 @@ const lucyBase = {
     } as Record<LucyProfile, Step[]>,
   },
   de: {
-    title: 'Lucy, der StarkLLM-Roboter',
+    title: 'Lucy by StarkLLM',
     hide: 'Lucy ausblenden',
     ask: 'Fragen Sie mich',
     show: 'Lucy einblenden',
@@ -168,7 +168,7 @@ const lucyBase = {
     },
     chat: {
       open: 'Lucy fragen',
-      title: 'Lucy fragen',
+      title: 'Lucy by StarkLLM',
       close: 'Schließen',
       note: 'Lucy ist eine automatische Assistentin, keine Person. Ihre Antworten sind Zitate von den Seiten dieser Website. Ihre Fragen bleiben in Ihrem Browser und werden nirgendwohin gesendet. Das ist keine Rechts- oder Finanzberatung.',
       placeholder: 'Fragen zu StarkLLM',
@@ -194,7 +194,7 @@ const lucyBase = {
       home: [
         { sel: '.hero h1', text: 'StarkLLM ist ein kostenloser Assistent für Ihre Briefe und Dokumente. Er läuft auf Ihrem eigenen Windows-PC.' },
         { sel: '#how', text: 'So läuft eine Frage ab: Ihre Dateien, in Abschnitte geteilt, nach Bedeutung und nach Wörtern durchsucht, beantwortet von einem Modell auf Ihrem PC, mit der Quellseite.' },
-        { sel: '.shot', text: 'Die App in Aktion: eine Frage zu einem Brief, beantwortet mit Betrag, Fälligkeit und der Seite, aus der die Antwort stammt.' },
+        { sel: '#letter', text: 'Die App in Aktion: eine Frage zu einem Brief, beantwortet mit Betrag, Fälligkeit und der Seite, aus der die Antwort stammt.' },
         { sel: '#features-h', text: 'Hier die wichtigsten Funktionen: der Posteingang für Briefe, Fristen, Scans und Fotos, Warnungen vor gefälschten Briefen, Arbeitsbereiche und mehr.' },
         { sel: '#priv-h', text: 'Datenschutz: keine Telemetrie in der App. Online-Funktionen sind aus, bis Sie sie einschalten.' },
         { sel: '#download', text: 'Und hier können Sie es herunterladen. Es ist kostenlos und Open Source.' },

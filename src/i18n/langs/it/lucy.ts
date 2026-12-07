@@ -1,5 +1,5 @@
 export default {
-  title: 'Lucy, il robot di StarkLLM',
+  title: 'Lucy by StarkLLM',
   hide: 'Nascondi Lucy',
   ask: 'Mi chieda',
   show: 'Mostra Lucy',
@@ -34,7 +34,7 @@ export default {
   },
   chat: {
     open: 'Chieda a Lucy',
-    title: 'Chieda a Lucy',
+    title: 'Lucy by StarkLLM',
     close: 'Chiudi',
     note: 'Lucy è un\'assistente automatica, non una persona. Le sue risposte sono citazioni delle pagine di questo sito. Le Sue domande restano nel Suo browser e non vengono inviate da nessuna parte. Questa non è una consulenza legale né finanziaria.',
     placeholder: 'Chieda qualcosa su StarkLLM',
@@ -60,7 +60,7 @@ export default {
     home: [
       { sel: '.hero h1', text: 'StarkLLM è un assistente gratuito per le Sue lettere e i Suoi documenti. Gira sul Suo PC Windows.' },
       { sel: '#how', text: 'Questo è il percorso di una domanda: i Suoi file, divisi in passaggi, cercati per significato e per parole, con la risposta data da un modello sul Suo PC, insieme alla pagina di origine.' },
-      { sel: '.shot', text: 'L\'app in azione: una domanda su una lettera, con risposta che indica l\'importo, la scadenza e la pagina da cui viene.' },
+      { sel: '#letter', text: 'L\'app in azione: una domanda su una lettera, con risposta che indica l\'importo, la scadenza e la pagina da cui viene.' },
       { sel: '#features-h', text: 'Ecco le funzioni principali: l\'inbox per le lettere, le scadenze, scansioni e foto, gli avvisi per le lettere false, le aree di lavoro e altro.' },
       { sel: '#priv-h', text: 'Privacy: nessuna telemetria nell\'app. Le funzioni online restano disattivate finché Lei non le attiva.' },
       { sel: '#download', text: 'E qui può scaricarlo. È gratuito e open source.' },

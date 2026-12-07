@@ -18,7 +18,6 @@ export default {
     'phone-01-chat': 'Android版StarkLLMアプリ：PCからの回答と出典チップ',
   },
   videos: {
-    'v0-coming-soon': { title: '新しい動画をまもなく公開します', caption: '' },
     'v1-letter-answer': { title: '1通の手紙、1つの質問、出典付きの回答', caption: '手紙を追加します。回答は金額と日付を示し、出典をクリックするとそのページが開きます。' },
     'v2-web-task': { title: 'ウェブタスク', caption: 'StarkLLMが専用のブラウザーウィンドウでサイトを開き、ページを順にクリックして進み、リンク付きで答えます。' },
     'v3-terminal': { title: 'ターミナル：コードのサポート', caption: '変更はまず表示され、「はい」の後に実行され、「Undo the file changes」（ファイルの変更を元に戻す）で元に戻せます。' },

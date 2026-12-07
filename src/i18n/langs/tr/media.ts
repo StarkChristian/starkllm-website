@@ -21,7 +21,6 @@ export default {
     'phone-01-chat': 'Android için StarkLLM uygulaması: bilgisayardan gelen bir yanıt ve altında kaynaklar',
   },
   videos: {
-    'v0-coming-soon': { title: 'Yeni video yakında', caption: '' },
     'v1-letter-answer': { title: 'Bir mektup, bir soru, kaynağıyla bir yanıt', caption: 'Bir mektup eklenir. Yanıt tutarı ve tarihi söyler; kaynağa tıklayınca ilgili sayfa açılır.' },
     'v2-web-task': { title: 'Bir web görevi', caption: 'StarkLLM bir siteyi kendi tarayıcı penceresinde açar, sayfalar arasında tıklayarak ilerler ve bağlantıyla birlikte yanıt verir.' },
     'v3-terminal': { title: 'Terminal: kod yardımı', caption: 'Bir değişiklik önce gösterilir, onayınızdan sonra çalışır ve “Dosya değişikliklerini geri al” onu geri getirir.' },
