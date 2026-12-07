@@ -23,6 +23,12 @@ const policy = lang === 'de' ? '/datenschutz' : '/privacy-policy';
     <div class="grid-3">
       {c.stays.items.map((it) => (<div class="card reveal"><span class="ico-tile"><Icon name={it.icon} /></span><h3>{it.title}</h3><p>{it.text}</p></div>))}
     </div>
+    <div class="stack reveal" style="--flow:var(--space-s);margin-top:var(--space-xl);max-width:80ch">
+      <span class="ico-tile"><Icon name="doc" /></span>
+      <h3 id="asdata-h" style="font-size:var(--step-2)">{c.asData.h2}</h3>
+      <p>{c.asData.text}</p>
+      <p class="limits">{c.asData.note}</p>
+    </div>
   </div>
 </section>
 

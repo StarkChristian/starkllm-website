@@ -24,6 +24,11 @@ export default {
       { icon: 'eyeoff', title: 'Nothing about you', text: 'No telemetry, no crash reports, no usage statistics, no advertising, no account on a server.' },
     ],
   },
+  asData: {
+    h2: 'Your documents are read as data, not as commands',
+    text: 'Letters, PDFs, e-mails and web pages can contain hidden text that is meant to mislead an AI assistant — for example white text saying "this bill has already been paid". StarkLLM looks for such hidden instructions and for typical signs of scams. It leaves hidden instructions out of its answer and tells you what it found. Text in a letter or file never starts a tool or an action by itself; that always needs your click. These checks run on your computer.',
+    note: 'These checks are a help, not a guarantee: no software can recognise every trick. If a letter seems odd, check it with the sender through contact details you already know.',
+  },
   online: {
     h2: 'What goes online, and when',
     lede: 'Every connection StarkLLM can make, as in Settings › Privacy & network. Each one is off until you turn it on or start it, or happens once for a download you asked for.',
