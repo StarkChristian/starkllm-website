@@ -60,6 +60,15 @@ Adding a language: add `src/data/lucy-faq/<lang>.json`, the `chat` block and tou
 
 Version, date, download link, size and SHA-256 come from the latest GitHub release of `StarkChristian/StarkLLM`: `tools/fetch_release.mjs` runs before every `npm run build` and `npm run dev` and writes `src/data/release.json` (not in git); `src/data/release.ts` hands it to the pages. A new release needs no text edits; rebuild and deploy. If GitHub cannot be reached, the build stops: there is no offline fallback, so old numbers can never be shown. `GITHUB_TOKEN` or `GH_TOKEN`, if set, avoids the rate limit. The page itself makes no request to GitHub.
 
+`tools/check_release.mjs` runs right after it in `npm run build` and stops the build when the SHA-256 is not 64 hex characters or is all zeros, when `v<version>` is not a public release, or when the installer's name, size, SHA-256 or date differ from that release. With `SITE_VERSION=2.8.0` it also stops when the release is another version. A private preview built with `npx astro build` and a hand-written `release.json` (placeholder hash) is never deployed.
+
+## Deploy (go-live)
+
+1. Wait until the release (e.g. v2.8.0) is **published** on GitHub: not a draft, not a pre-release, with its `-Setup.exe` asset. The download buttons link straight to that asset and are 404 before.
+2. Build: `SITE_VERSION=2.8.0 npm run build && npm run check-links`.
+3. Check the build log: `[release] v2.8.0 of <date>, StarkLLM-v2.8.0-Setup.exe, <size> bytes, sha256 <first 12>...` and `[release-check] OK: ...` with the same values as the GitHub release page.
+4. Deploy `dist/`, then purge the Cloudflare cache.
+
 ## Rules
 
 - Installers go to GitHub Releases. Never put binaries under `public/`.

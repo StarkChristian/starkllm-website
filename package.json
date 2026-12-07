@@ -5,7 +5,7 @@
   "version": "3.0.0",
   "scripts": {
     "dev": "node tools/fetch_release.mjs && node tools/make_crops.mjs && astro dev",
-    "build": "node tools/fetch_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs",
+    "build": "node tools/fetch_release.mjs && node tools/check_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs",
     "preview": "astro preview",
     "check-links": "python3 -I tools/check_links.py --root dist",
     "test-lucy": "node tools/test-lucy.mjs --verbose",
