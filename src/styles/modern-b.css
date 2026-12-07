@@ -214,7 +214,7 @@ html.m-b[data-scheme='light'] .b-warn b, html.m-b[data-scheme='light'] .b-warn s
   .b-mini-body { min-height: 0; }
   .b-th-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; }
   .b-sw { height: 40px; }
-  .b-swn { font-size: 0.68rem; }
+  .b-swn { font-size: 0.74rem; }
 }
 @media (max-width: 400px) { .b-th-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 

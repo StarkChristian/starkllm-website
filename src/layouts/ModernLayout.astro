@@ -82,9 +82,13 @@ const font = rtl ? vazirUrl : geistUrl;
       </div>
     </footer>
 
-    <nav class="m-switch" aria-label={m.preview}>
-      <span>{m.preview}</span>
-      {(['a', 'b', 'c', 'd'] as const).map((c, i) => <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}>{m.concepts[i]}</a>)}
-    </nav>
+    <details class="m-switch" open>
+      <summary aria-label={m.preview}><b>{m.concepts[['a', 'b', 'c', 'd'].indexOf(concept)].split(' · ')[0]}</b><i aria-hidden="true"></i></summary>
+      <nav aria-label={m.preview}>
+        <span class="m-sw-t">{m.preview}</span>
+        {(['a', 'b', 'c', 'd'] as const).map((c, i) => { const [k, n] = m.concepts[i].split(' · '); return <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}><b>{k}</b><span class="m-sw-n"> · {n}</span></a>; })}
+      </nav>
+    </details>
+    <script is:inline>if(matchMedia('(max-width: 760px)').matches)document.currentScript.previousElementSibling.open=false</script>
   </body>
 </html>

@@ -123,7 +123,7 @@ const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.sho
       <p class="m-sub">{d.dl.mac}</p>
       <dl class="m-facts">
         <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
-        <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
+        <div><dt>{c.download.released}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : published}</dd></div>
         <div><dt>{c.download.size}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
       </dl>
       <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="m-pend">{pendText}</span> : <code dir="ltr">{RELEASE.setup.sha256}</code>}</p>

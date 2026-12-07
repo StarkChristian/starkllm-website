@@ -222,7 +222,7 @@ const faq = c.faq.items.slice(0, 5);
         <a class="m-btn" href={L('/download')}>{c.download.all}</a>
         <dl class="d-facts">
           <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
-          <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
+          <div><dt>{c.download.released}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : published}</dd></div>
           <div><dt>{c.download.size}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
           <div><dt>{c.download.sha}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : <code dir="ltr">{RELEASE.setup.sha256.slice(0, 16)}…</code>}</dd></div>
         </dl>
