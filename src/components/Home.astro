@@ -6,7 +6,7 @@
 // 9 questions. No video and no film (owner, Dec 2026); Lucy only as the small helper in the corner (LucyGuide).
 // Text: start.ts (2026 home) and desk.ts (letter, slip, drawings, web panel, check); 2.8.0 texts in release280.ts.
 import Icon from './Icon.astro';
-import AppShot from './AppShot.astro';
+import ShotCard from './ShotCard.astro';
 import TrustBar from './TrustBar.astro';
 import RequirementsBox from './RequirementsBox.astro';
 import PcCheck from './PcCheck.astro';
@@ -169,7 +169,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
         {tiles.map((t) => (
           <article class="dcard">
             <div class="dcard-copy"><span class="tag">{t.tag}</span><h3>{t.title}</h3><p>{t.text}</p></div>
-            <div class="dcard-media"><AppShot name={t.shot} lang={lang} sizes="(max-width: 700px) 100vw, (max-width: 1400px) 45vw, 640px" ratio="16 / 9" /></div>
+            <div class="dcard-media"><ShotCard name={t.shot} lang={lang} /></div>
           </article>
         ))}
       </div>

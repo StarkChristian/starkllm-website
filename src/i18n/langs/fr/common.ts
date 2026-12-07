@@ -48,6 +48,8 @@ export default {
     speed: 'Vitesse de lecture',
     timeOf: '{t} sur {d}',
     demo: 'Données de démonstration, avec des noms et des chiffres inventés.',
+    zoom: 'Voir la capture d’écran entière',
+    close: 'Fermer',
   },
   cta: {
     h2: 'Essayez-le avec vos propres documents.',

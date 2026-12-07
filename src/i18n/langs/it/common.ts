@@ -48,6 +48,8 @@ export default {
     speed: 'Velocità di riproduzione',
     timeOf: '{t} di {d}',
     demo: 'Dati dimostrativi con nomi e cifre inventati.',
+    zoom: 'Mostra lo screenshot completo',
+    close: 'Chiudi',
   },
   cta: {
     h2: 'Lo provi con i Suoi documenti.',

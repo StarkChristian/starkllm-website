@@ -8,6 +8,7 @@ import '../styles/desk.css';
 import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import LucyGuide from '../components/LucyGuide.astro';
+import Lightbox from '../components/Lightbox.astro';
 import { lucyProfile, lucyLangFor } from '../i18n/lucy';
 import { alternatesFor, absoluteUrl, languages, langTag, ui, SITE, dirOf, defaultLang, type Lang } from '../i18n/ui';
 import { ogPathFor } from '../lib/pagemeta';
@@ -102,6 +103,7 @@ const speculation = JSON.stringify({
     <main id="main"><slot /></main>
     <LucyGuide lang={lucyLangFor(path, lang)} profile={lucyKind} />
     <SiteFooter lang={lang} />
+    <Lightbox lang={lang} />
     <script is:inline>
       // Theme toggle: flips between light and dark and remembers the choice on this device only (localStorage, try/catch).
       document.addEventListener('click', function (e) {

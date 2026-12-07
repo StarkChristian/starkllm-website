@@ -48,6 +48,8 @@ export default {
     speed: 'Oynatma hızı',
     timeOf: '{t} / {d}',
     demo: 'Uydurma adlar ve sayılarla örnek veriler.',
+    zoom: 'Ekran görüntüsünün tamamını göster',
+    close: 'Kapat',
   },
   cta: {
     h2: 'Kendi belgelerinizle deneyin.',

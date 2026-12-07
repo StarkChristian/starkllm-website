@@ -46,6 +46,8 @@ export default {
     speed: 'Wiedergabegeschwindigkeit',
     timeOf: '{t} von {d}',
     demo: 'Demo-Daten mit erfundenen Namen und Zahlen.',
+    zoom: 'Ganzen Screenshot zeigen',
+    close: 'Schließen',
   },
   cta: {
     h2: 'Probieren Sie es mit Ihren eigenen Dokumenten.',

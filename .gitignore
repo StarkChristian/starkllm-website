@@ -8,3 +8,6 @@ downloads/
 
 # written by tools/fetch_release.mjs before every build (latest GitHub release); never committed, so it cannot go stale
 src/data/release.json
+
+# written by tools/make_crops.mjs from the screenshots and src/data/shot-crops.json before every build
+src/assets/crops/

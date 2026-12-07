@@ -48,6 +48,8 @@ export default {
     speed: 'Playback speed',
     timeOf: '{t} of {d}',
     demo: 'Demo data with invented names and numbers.',
+    zoom: 'Show the full screenshot',
+    close: 'Close',
   },
   cta: {
     h2: 'Try it with your own documents.',

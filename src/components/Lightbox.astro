@@ -1,0 +1,47 @@
+---
+// The whole app screenshot, opened from a picture link with data-lightbox (AppShot, ShotCard). A native modal dialog:
+// Esc and the close button close it, a click beside the picture too, and the focus goes back to the link. No external
+// script; without script the link simply opens the picture.
+import { common } from '../i18n/site';
+import type { Lang } from '../i18n/ui';
+import Icon from './Icon.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = common[lang].media;
+---
+<dialog class="lightbox" aria-label={t.zoom}>
+  <div class="lb-in">
+    <button type="button" class="lb-close icon-btn" data-lb-close aria-label={t.close} title={t.close}><Icon name="close" size={20} /></button>
+    <img class="lb-img" alt="" decoding="async" />
+  </div>
+</dialog>
+<script>
+  const dlg = document.querySelector<HTMLDialogElement>('dialog.lightbox');
+  const img = dlg?.querySelector<HTMLImageElement>('.lb-img');
+  let opener: HTMLElement | null = null;
+  if (dlg && img && typeof dlg.showModal === 'function') {
+    document.addEventListener('click', (e) => {
+      const a = (e.target as Element).closest?.<HTMLAnchorElement>('a[data-lightbox]');
+      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      opener = a;
+      img.src = a.href;
+      img.alt = a.dataset.alt || '';
+      img.width = Number(a.dataset.w) || 0;
+      img.height = Number(a.dataset.h) || 0;
+      dlg.showModal();
+      dlg.querySelector<HTMLButtonElement>('[data-lb-close]')?.focus();
+    });
+    dlg.addEventListener('click', (e) => {
+      const el = e.target as Element;
+      // the button, or the dark space around the picture
+      if (el.closest('[data-lb-close]') || el === dlg || el.classList.contains('lb-in')) dlg.close();
+    });
+    dlg.addEventListener('close', () => {
+      img.removeAttribute('src');
+      opener?.focus();
+      opener = null;
+    });
+  }
+</script>

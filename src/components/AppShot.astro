@@ -3,10 +3,11 @@
 // Looks for src/assets/media/<lang>/<lang>-<name>.png, then the English one; renders AVIF and WebP in 640/960/1280/1920
 // with explicit sizes. Without either file it shows a clean placeholder that carries the alt text, so pages can be
 // built before the pictures exist (names: docs/redesign-2026.md §5 and "Media" in README.md).
-import { Picture } from 'astro:assets';
-import type { ImageMetadata } from 'astro';
+import { Picture, getImage } from 'astro:assets';
 import { media, common } from '../i18n/site';
 import type { Lang } from '../i18n/ui';
+import { shotFile } from '../lib/shots';
+import Icon from './Icon.astro';
 
 interface Props {
   name: string;
@@ -18,35 +19,33 @@ interface Props {
   ratio?: string;
   /** "window": inside an app-window frame; "phone": the placeholder of a phone screen. */
   frame?: 'none' | 'window' | 'phone';
+  /** A click opens the whole picture in the lightbox (Lightbox.astro); on by default, not for phone screens. */
+  zoom?: boolean;
   class?: string;
 }
 const { name, lang, sizes = '(max-width: 960px) 100vw, (max-width: 1600px) 52vw, 900px', loading = 'lazy', ratio = '16 / 10', frame = 'none', class: cls } = Astro.props;
-const files = import.meta.glob<{ default: ImageMetadata }>('../assets/media/*/*.png', { eager: true });
-// the names the test laptop used for the same pictures (MSI §46)
-const ALIAS: Record<string, string> = {
-  '04-source-page': '04-source-open', '05-scam-warning': '05-ai-note', '07-image-question': '06-image',
-  '08-recording': '07-recording', '11-compare-models': '11-compare', '12-settings-phone': '12-phone',
-};
-const find = (l: string) => files[`../assets/media/${l}/${l}-${name}.png`]?.default
-  ?? (ALIAS[name] ? files[`../assets/media/${l}/${l}-${ALIAS[name]}.png`]?.default : undefined);
-const src = find(lang) ?? find('en');
+const src = shotFile(name, lang)?.img;
 const showPending = !import.meta.env.PROD || process.env.SHOW_PENDING === '1';
 const text = Astro.props.alt ?? (media[lang].shots as Record<string, string>)[name] ?? (media.en.shots as Record<string, string>)[name] ?? '';
 const widths = src ? [640, 960, 1280, 1920].filter((w) => w <= src.width) : [];
 if (src && !widths.length) widths.push(src.width);
 const pending = common[lang].media.shotPending;
+const zoom = Boolean(src) && (Astro.props.zoom ?? frame !== 'phone');
+// the whole picture, as it was taken (WebP, its own size): the lightbox and, without script, the link itself
+const full = zoom && src ? await getImage({ src, format: 'webp', width: src.width }) : null;
+const zoomLabel = common[lang].media.zoom;
 ---
 {!src && !showPending ? null : frame === 'window' ? (
   <div class:list={['window', cls]}>
     <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>StarkLLM</span></div>
     <div class="shot-frame">
-      {src ? <Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} />
+      {src ? (full ? <a class="zoom" href={full.src} data-lightbox data-w={src.width} data-h={src.height} data-alt={text}><Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} /><span class="zoom-tag"><Icon name="zoom" size={16} /><span class="sr-only">{zoomLabel}</span></span></a> : <Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} />)
            : <div class="ph" role="img" aria-label={text} style={`--ph-ratio:${ratio}`}><div class="ph-side" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="ph-main" aria-hidden="true"><i></i><i></i><i></i><i></i><p class="ph-label"><span>{pending}</span><span>{text}</span><code>{lang}-{name}.png</code></p></div></div>}
     </div>
   </div>
 ) : (
   <div class:list={['shot-frame', cls]}>
-    {src ? <Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} />
+    {src ? (full ? <a class="zoom" href={full.src} data-lightbox data-w={src.width} data-h={src.height} data-alt={text}><Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} /><span class="zoom-tag"><Icon name="zoom" size={16} /><span class="sr-only">{zoomLabel}</span></span></a> : <Picture src={src} alt={text} formats={['avif', 'webp']} fallbackFormat="webp" widths={widths} sizes={sizes} loading={loading} />)
          : <div class:list={['ph', frame === 'phone' && 'phone-ph']} role="img" aria-label={text} style={`--ph-ratio:${ratio}`}><div class="ph-side" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="ph-main" aria-hidden="true"><i></i><i></i><i></i><i></i><p class="ph-label"><span>{pending}</span><span>{text}</span><code>{lang}-{name}.png</code></p></div></div>}
   </div>
 )}

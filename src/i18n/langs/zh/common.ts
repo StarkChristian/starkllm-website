@@ -47,6 +47,8 @@ export default {
     speed: '播放速度',
     timeOf: '{t} / {d}',
     demo: '演示数据，名称和数字均为虚构。截图为英文界面。',
+    zoom: '查看完整截图',
+    close: '关闭',
   },
   cta: {
     h2: '用您自己的文档试一试。',

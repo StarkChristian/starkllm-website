@@ -46,6 +46,8 @@ export default {
     speed: 'Velocidad de reproducción',
     timeOf: '{t} de {d}',
     demo: 'Datos de demostración con nombres y cifras inventados.',
+    zoom: 'Ver la captura completa',
+    close: 'Cerrar',
   },
   cta: {
     h2: 'Pruébelo con sus propios documentos.',

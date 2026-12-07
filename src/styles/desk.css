@@ -268,11 +268,13 @@ svg.dr { display: block; width: 100%; height: auto; overflow: visible; }
 }
 .webpanel .demo { grid-column: 1 / -1; font-size: var(--step--1); color: var(--fg-3); }
 .cards { margin-top: 1.5rem; display: grid; gap: 1.2rem; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 720px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* two cards in a row only where each picture is still wide enough to read (owner, 7 Dec: the shots were too small) */
+@media (min-width: 1200px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .dcard { display: flex; flex-direction: column; gap: 1rem; padding: 1.3rem 1.3rem 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-desk); overflow: hidden; box-shadow: 0 10px 26px -16px rgb(var(--shadow-rgb) / 0.3); }
 .dcard h3 { font-size: var(--step-1); font-weight: 750; margin-top: 0.2rem; }
 .dcard p { color: var(--fg-2); font-size: var(--step--1); margin-top: 0.4rem; }
-.dcard-media { margin-top: auto; }
+.dcard-media { margin: auto -1.3rem 0; }
+.dcard-media .crop { max-width: 600px; }
 .dcard-media .shot-frame { border-radius: var(--r-desk) var(--r-desk) 0 0; border-bottom: 0; box-shadow: none; }
 
 /* section 5: privacy, the drawer */
