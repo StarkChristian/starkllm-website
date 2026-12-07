@@ -6,7 +6,7 @@ export function initC() {
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Where the knot should turn to, -1..1 on both axes (eased by springs in the WebGL loop, so it never jumps):
   // - mouse or pen anywhere on the page: towards the pointer, measured from the knot's centre; back to the idle sway
-  //   when the pointer leaves the window or rests for 2.5 s;
+  //   to the rest pose when the pointer leaves the window or rests for 2 s;
   // - touch: a drag that starts on the knot turns it (touch-action: pan-y keeps vertical page scroll), springs back on release;
   // - phones without a permission prompt (Android Chrome): a little device tilt. iOS asks for permission, so not there.
   const ptr = { x: 0, y: 0 };
@@ -19,7 +19,7 @@ export function initC() {
       const r = knot.getBoundingClientRect();
       ptr.x = clamp((e.clientX - (r.left + r.width / 2)) / (innerWidth * 0.45));
       ptr.y = clamp((e.clientY - (r.top + r.height / 2)) / (innerHeight * 0.45));
-      clearTimeout(rest); rest = window.setTimeout(home, 2500);
+      clearTimeout(rest); rest = window.setTimeout(home, 2000);
     }, { passive: true });
     document.documentElement.addEventListener('pointerleave', (e) => { if (e.pointerType !== 'touch') home(); });
     knot.addEventListener('pointerdown', (e) => {
@@ -41,6 +41,8 @@ export function initC() {
         tilt0 ??= { b: e.beta, g: e.gamma };
         ptr.x = clamp((e.gamma - tilt0.g) / 35) * 0.6;
         ptr.y = clamp((e.beta - tilt0.b) / 35) * 0.6;
+        // the reference follows slowly, so a phone held still brings the knot back to its rest pose
+        tilt0.b += (e.beta - tilt0.b) * 0.02; tilt0.g += (e.gamma - tilt0.g) * 0.02;
       });
     }
   }

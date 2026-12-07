@@ -96,6 +96,9 @@ const spring = (k: number) => {
 
 /** opts.onFirst: called in the same frame as the first picture (fade the canvas in then). opts.still: draw frame 0
  *  only and keep it as canvas.dataset.png (used once to render public/assets/knot-3d-*.webp, the first paint). */
+/** pitch of the rest pose (frame 0); the pre-rendered public/assets/knot-3d-*.webp show exactly this pose */
+const PITCH0 = 0.07 + Math.sin(1.3) * 0.08;
+
 export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }, opts: { onFirst?: () => void; still?: boolean } = {}): boolean {
   const gl = canvas.getContext('webgl', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'default', preserveDrawingBuffer: !!opts.still });
   if (!gl) return false;
@@ -135,10 +138,11 @@ export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }
     // the first frame is frame 0 exactly (time 0), the same picture as the pre-rendered image under the canvas
     const dt = first ? 0 : Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; time += dt;
     const px = sx(ptr.x, dt), py = sy(ptr.y, dt);
-    // idle sway plus the turn towards the pointer: up to about 30 degrees of yaw and 17 degrees of pitch
-    const yaw = Math.sin(time * 0.16) * 0.22 + px * 0.52;
-    const pitch = 0.07 + Math.sin(time * 0.12 + 1.3) * 0.08 + py * 0.3;
-    const breathe = 1 + Math.sin(time * 0.55) * 0.012;
+    // the rest pose is the pose of frame 0 (the same as the pre-rendered picture and the flat mark); the pointer or a
+    // drag turns it by up to about 30 degrees of yaw and 17 of pitch, and the springs bring it back without overshoot
+    const yaw = px * 0.52;
+    const pitch = PITCH0 + py * 0.3;
+    const breathe = 1;
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix4fv(uMv, false, modelView(yaw, pitch, breathe, 12.9));
     gl.uniform1f(uT, time);

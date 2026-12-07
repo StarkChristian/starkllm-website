@@ -63,3 +63,16 @@ html.m-b {
   --glass: color-mix(in srgb, var(--t-card) 70%, transparent); --glass-2: var(--t-card);
 }
 html.m-b .site-foot a { color: var(--fg-2); }
+
+/* live home only (ConceptD full): promises, phone, who it is for, requirements and "Is your PC enough?" */
+.d-prom { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.d-prom .d-tile, .d-who-grid .d-tile { gap: 0.55rem; }
+.d-phone .phfigs { margin-top: 0; }
+.d-phone .phfigs figure { padding: 1.5rem; }
+.d-phone .phfigs figcaption { border-top: 1px solid var(--m-line); }
+.d-who-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.d-check { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1.5rem; align-items: start; color: var(--m-fg); }
+.d-check .req-box { margin: 0; max-inline-size: none; }
+.d-check .pccheck { margin: 0; max-width: none; }
+@media (max-width: 1080px) { .d-prom { grid-template-columns: repeat(2, minmax(0, 1fr)); } .d-who-grid { grid-template-columns: minmax(0, 1fr); } .d-check { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) { .d-prom { grid-template-columns: minmax(0, 1fr); } }

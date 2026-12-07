@@ -11,12 +11,18 @@ import Icon from '../Icon.astro';
 import KnotHero from './KnotHero.astro';
 import { start, common, desk, fill } from '../../i18n/site';
 import { modern, moreQ, THEMES, themeNames } from '../../i18n/modern';
-import { localePath, languages, type Lang } from '../../i18n/ui';
+import { localePath, languages, dirOf, type Lang } from '../../i18n/ui';
+import { phoneDrawing } from '../../lib/drawings';
+import RequirementsBox from '../RequirementsBox.astro';
+import PcCheck from '../PcCheck.astro';
 import { rel280 } from '../../i18n/release280';
 import { marked } from '../../lib/modern';
 import { RELEASE, V, SIZE_MB, PENDING, PENDING_TEXT } from '../../data/release';
 
-const { lang } = Astro.props as { lang: Lang };
+// full: the live home (HomeD) also carries the parts of the 2026 home that the design preview left out: the promises,
+// the phone, who it is for, the requirements and "Is your PC enough?" (same texts as site/desk-2026-12).
+const { lang, full = false } = Astro.props as { lang: Lang; full?: boolean };
+const rtl = dirOf(lang) === 'rtl';
 const c = start[lang];
 const d = desk[lang];
 const cm = common[lang];
@@ -89,7 +95,7 @@ const faq = c.faq.items.slice(0, 5);
             <div class="a-qa" data-line={x.line}>
               <p class="a-q">{x.q}</p>
               <div class="a-ans">
-                <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
+                <img class="a-lucy" src="/assets/lucy/lucy-face-64.png" width="26" height="26" alt="" />
                 <div>
                   <p data-type>{x.a}</p>
                   <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
@@ -108,6 +114,17 @@ const faq = c.faq.items.slice(0, 5);
     </div>
   </div>
 </section>
+
+{full && (
+  <section class="m-sec d-prom-sec" id="paper" aria-labelledby="d-prom-h">
+    <div class="m-wrap">
+      <div class="m-head"><h2 id="d-prom-h" class="m-h2">{d.paper.h2}</h2><p class="m-lede">{d.paper.p1}</p></div>
+      <div class="d-prom" aria-label={c.promises.h2}>
+        {c.promises.items.map((p, i) => <article class="d-tile"><p class="m-eb">{num(i + 1)} · {p.k}</p><h3>{p.title}</h3><p>{p.text}</p></article>)}
+      </div>
+    </div>
+  </section>
+)}
 
 <section class="b-sec b-try" id="try" aria-labelledby="b-try-h">
   <div class="m-wrap">
@@ -206,6 +223,28 @@ const faq = c.faq.items.slice(0, 5);
   </div>
 </section>
 
+{full && (
+  <section class="b-sec d-phone" id="phone" aria-labelledby="d-phone-h">
+    <div class="m-wrap">
+      <div class="b-head"><p class="m-eb">{c.phone.badge}</p><h2 id="d-phone-h" class="m-h2">{c.phone.h2}</h2><p class="m-lede">{c.phone.lede}</p></div>
+      <div class="phfigs">
+        <figure class="d-tile"><div class="fig" set:html={phoneDrawing('home', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawHome })} /><figcaption><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></figcaption></figure>
+        <figure class="d-tile"><div class="fig" set:html={phoneDrawing('away', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawAway })} /><figcaption><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></figcaption></figure>
+      </div>
+      <a class="m-more" href={L('/phone')}>{c.phone.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+    </div>
+  </section>
+)}
+
+{full && (
+  <section class="b-sec d-who" id="who" aria-labelledby="d-who-h">
+    <div class="m-wrap">
+      <div class="b-head"><h2 id="d-who-h" class="m-h2">{c.audience.h2}</h2></div>
+      <ul class="d-who-grid">{c.audience.items.map((a) => <li class="d-tile"><h3>{a.title}</h3><p>{a.text}</p></li>)}</ul>
+    </div>
+  </section>
+)}
+
 <section class="b-sec d-more" id="features" aria-labelledby="d-more-h">
   <div class="m-wrap">
     <div class="b-head"><h2 id="d-more-h" class="m-h2">{m.b.more}</h2><p class="m-lede">{c.bento.lede}</p></div>
@@ -234,6 +273,12 @@ const faq = c.faq.items.slice(0, 5);
         </dl>
         <p class="d-sub">{d.dl.mac}</p>
       </article>
+      {full && (
+        <div class="d-tile d-check">
+          <RequirementsBox lang={lang} id="home-req-h" />
+          <PcCheck lang={lang} />
+        </div>
+      )}
       <article class="d-tile d-faq" aria-labelledby="d-faq-h">
         <h3 id="d-faq-h">{c.faq.h2}</h3>
         <div class="m-qa">{faq.map(([q, a]) => <details><summary>{q}<i aria-hidden="true"></i></summary><p>{a}</p></details>)}</div>

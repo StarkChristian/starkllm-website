@@ -272,3 +272,5 @@
 @media (prefers-reduced-motion: no-preference) {
   html.js .a-win:not(.play) :is(.a-q, .a-ans, .a-src, .a-fields li, .a-toast) { visibility: hidden; }
 }
+
+.a-ans img.a-lucy { border-radius: 50%; background: linear-gradient(180deg, #2a1650, #120a24); box-shadow: 0 0 0 1px rgba(183, 119, 255, 0.45), 0 4px 14px -4px rgba(140, 20, 252, 0.7); }

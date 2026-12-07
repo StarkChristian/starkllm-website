@@ -169,3 +169,29 @@ h1, h2, :root:is(:lang(fa), :lang(ar)) :is(h1, h2) { font-weight: 680; }
 .pccheck { border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--glass); }
 .pccheck label { border-radius: 999px; border-width: 1px; }
 .pcc-out { border-radius: 12px; }
+
+/* ---- Lucy in design D: same behaviour and words, D's glass, radius, violets and motion ------------------------------ */
+html .lucy-dock-btn { filter: drop-shadow(0 10px 22px var(--glow)); transition: transform 0.25s var(--ease-out), filter 0.25s; }
+html .lucy-dock-btn:hover { transform: translateY(-2px); filter: drop-shadow(0 12px 28px var(--glow)); }
+html .lucy-dock-x, html .lucy-chip { background: var(--surface); border-color: var(--line-strong); }
+html .lucy-panel {
+  background: var(--surface); border: 1px solid var(--line-strong); border-radius: 22px;
+  box-shadow: 0 30px 80px -30px var(--glow), 0 20px 50px -20px rgba(0, 0, 0, 0.55);
+}
+html .lucy-panel-head { font-weight: 680; letter-spacing: -0.01em; }
+html .lucy-msg { background: var(--glass-2); border-color: var(--line); border-radius: 16px 16px 16px 6px; }
+html [dir='rtl'] .lucy-msg, html[dir='rtl'] .lucy-msg { border-radius: 16px 16px 6px 16px; }
+html .lucy-msg-u { background: linear-gradient(180deg, #8c14fc, #6f10d0); border-color: transparent; color: #fff; border-radius: 16px 16px 6px 16px; }
+html[dir='rtl'] .lucy-msg-u { border-radius: 16px 16px 16px 6px; }
+html .lucy-msg-u :is(p, a) { color: #fff; }
+html .lucy-form input { background: var(--glass); border-color: var(--line-strong); }
+html .lucy-form input:focus-visible { border-color: var(--accent); }
+html .lucy-btn.primary { background: linear-gradient(180deg, #9b30ff, #7411e0); border-color: transparent; color: #fff; box-shadow: 0 8px 24px -12px rgba(140, 20, 252, 0.9); }
+html :is(.lucy-bubble, .lucy-pop) { background: var(--surface); border-color: var(--accent-line); border-radius: 18px; }
+html :is(.lucy-bubble, .lucy-pop)::after { border-color: var(--accent-line) !important; background: var(--surface) !important; }
+html .lucy-bubble b, html .lucy-pop .lucy-count { color: var(--accent); }
+html :is(.lucy-panel, .lucy-dock, .lucy-chip) :focus-visible, html .lucy-chip:focus-visible { outline-color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) {
+  html .lucy-panel:not([hidden]) { animation: lucy-d-in 0.28s var(--ease-out); }
+  @keyframes lucy-d-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+}

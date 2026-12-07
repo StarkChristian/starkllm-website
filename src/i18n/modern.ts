@@ -24,7 +24,7 @@ const en = {
     lede: 'Three sample letters with invented names. Pick one and watch what StarkLLM finds. Everything runs in this page: no AI, nothing is sent.',
     pick: 'Sample letters', found: 'Found in the letter', deadline: 'Deadline', safe: 'No warning signs found in this letter.', warnH: 'Warning',
     ask: 'Ask', answer: 'Answer', src: 'Source', tab1: 'Water bill',
-    switchLede: 'Flip the switch and watch the lines to the outside.',
+    switchLede: 'Press the switch and watch the connections cut off.',
     states: [
       'Connected: online features work, each one only when you switch it on or start it.',
       'Offline: every line to the outside is cut. Your documents and the AI keep working.',
@@ -71,7 +71,7 @@ const de: M = {
     lede: 'Drei Beispielbriefe mit erfundenen Namen. Wählen Sie einen und sehen Sie, was StarkLLM findet. Alles läuft in dieser Seite: keine KI, nichts wird gesendet.',
     pick: 'Beispielbriefe', found: 'Im Brief gefunden', deadline: 'Frist', safe: 'Keine Warnzeichen in diesem Brief.', warnH: 'Warnung',
     ask: 'Frage', answer: 'Antwort', src: 'Quelle', tab1: 'Wasserrechnung',
-    switchLede: 'Legen Sie den Schalter um und beobachten Sie die Leitungen nach außen.',
+    switchLede: 'Drücken Sie den Schalter und sehen Sie, wie die Verbindungen getrennt werden.',
     states: [
       'Verbunden: Online-Funktionen arbeiten, jede erst, wenn Sie sie einschalten oder starten.',
       'Offline: Jede Leitung nach außen ist gekappt. Ihre Dokumente und die KI arbeiten weiter.',
@@ -116,7 +116,7 @@ const fa: M = {
     lede: `سه نامهٔ نمونه با نام‌های ساختگی. یکی را برگزینید و ببینید ${I('StarkLLM')} چه می‌یابد. همه‌چیز در همین صفحه اجرا می‌شود: نه هوش مصنوعی در کار است و نه چیزی فرستاده می‌شود.`,
     pick: 'نامه‌های نمونه', found: 'آنچه در نامه یافت شد', deadline: 'مهلت', safe: 'در این نامه نشانهٔ هشداری یافت نشد.', warnH: 'هشدار',
     ask: 'پرسش', answer: 'پاسخ', src: 'منبع', tab1: 'قبض آب',
-    switchLede: 'کلید را بزنید و خطوط رو به بیرون را تماشا کنید.',
+    switchLede: 'کلید را بزنید و قطع اتصالات را ببینید.',
     states: [
       'متصل: امکانات آنلاین کار می‌کنند، هر کدام فقط وقتی که خودتان روشنش کنید یا آغازش کنید.',
       'آفلاین: همهٔ خطوط رو به بیرون قطع است. اسناد و هوش مصنوعی شما همچنان کار می‌کنند.',
@@ -169,7 +169,23 @@ const LEDE: Record<Lang, string> = {
 export const heroLede = (lang: Lang): string => LEDE[lang] ?? LEDE.en;
 
 const all: Partial<Record<Lang, M>> = { en, de, fa };
-export const modern = (lang: Lang): M => all[lang] ?? en;
+// The line under the privacy switch in every language (owner, 7 Dec 2026: "press the switch and see the connections cut").
+const SWITCH_LEDE: Record<Lang, string> = {
+  en: 'Press the switch and watch the connections cut off.',
+  de: 'Drücken Sie den Schalter und sehen Sie, wie die Verbindungen getrennt werden.',
+  fr: 'Appuyez sur l’interrupteur et regardez les connexions se couper.',
+  es: 'Pulse el interruptor y vea cómo se cortan las conexiones.',
+  it: 'Premi l’interruttore e guarda le connessioni interrompersi.',
+  tr: 'Düğmeye basın ve bağlantıların kesildiğini görün.',
+  ja: 'スイッチを押して、接続が切れる様子をご覧ください。',
+  zh: '按下开关，看看连接如何被切断。',
+  ar: 'اضغط على المفتاح وشاهد الاتصالات وهي تنقطع.',
+  fa: 'کلید را بزنید و قطع اتصالات را ببینید.',
+};
+export const modern = (lang: Lang): M => {
+  const m = all[lang] ?? en;
+  return { ...m, b: { ...m.b, switchLede: SWITCH_LEDE[lang] ?? m.b.switchLede } };
+};
 
 // The 23 themes of the app (frontend/src/utils/themes.js, index.css, themes-extra.css of 2.8.1), in the order of the
 // list in Settings: [id, light?, bg, card, text, muted, accent, accent-bright, border, on-accent]
