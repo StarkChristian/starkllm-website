@@ -33,7 +33,7 @@ export default {
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
-    { icon: 'shield', k: 'موقَّع', v: `باسم «${L('Open Source Developer Christian Stark')}»` },
+    { icon: 'shield', k: 'موقَّع', v: `باسم ${L('«Open Source Developer Christian Stark»')}` },
     { icon: 'check', k: L('Apache 2.0'), v: 'مجاني ومفتوح المصدر' },
     { icon: 'eyeoff', k: 'بلا قياس عن بُعد', v: 'بلا أدوات تحليل، وبلا حساب' },
     { icon: 'list', k: 'SBOM', v: 'مع كل إصدار' },
