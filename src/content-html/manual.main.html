@@ -1,6 +1,7 @@
 <main class="container manual-container">
         <aside class="manual-nav">
             <ul>
+                <li><a href="#new-280">New in 2.8.0</a></li>
                 <li><a href="#new-270">New in 2.7.0</a></li>
                 <li><a href="#new-260">New in 2.6.0</a></li>
                 <li><a href="#new-250">New in 2.5.0</a></li>
@@ -37,6 +38,24 @@
         </aside>
 
         <article class="manual-content">
+            <section id="new-280">
+                <h2>New in 2.8.0</h2>
+                <p>StarkLLM 2.8.0 has a three-level privacy switch, answers more carefully about letters, and the browser window of its web tasks now has a name: Lucy by StarkLLM. Everything new in 2.7.0, 2.6.0 and 2.5.0 (below) is still part of the app.</p>
+                <ul>
+                    <li><strong>One switch for your privacy:</strong> A switch in the top bar of every page has three levels: <em>Connected</em>, <em>Offline</em> (the <em>Fully offline</em> mode you know) and <em>Confidential</em>. Confidential is offline too, and in addition starts no web task and no task in a project folder, and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. Switching away from Connected also ends downloads that are still running, and Settings lists what was stopped. Buttons that need the internet show a short note instead of starting, the Studio podcast uses the voices on this PC, and tool servers that were running start again when you return to Connected. The question at first start now appears in all ten app languages.</li>
+                    <li><strong>Safer answers about letters:</strong> When a letter asks for payment by gift cards, vouchers or crypto, StarkLLM puts a clear warning in front of the answer. More often than before, it says plainly when no suitable document was found, instead of guessing. Hidden instructions in documents are still left out and reported. These warnings help you, but they cannot catch every scam.</li>
+                    <li><strong>Prepared for what comes next:</strong> We follow new scam methods and attacks on AI assistants, and test every version against a growing set of sample attacks before release (see <a href="/about#road-h">What comes next</a> on the About page).</li>
+                    <li><strong>Lucy by StarkLLM:</strong> The browser window of web tasks now has a name. Web tasks work better with smaller AI models: they see a shorter view of the page and need fewer steps, and you are told before a task starts when the chosen model is not suited to it. A cookie banner asks you once and your answer is remembered; a terms box is ticked by you, and a newsletter box stays unticked. In Settings &rsaquo; Privacy &amp; network you can allow a tool that runs on this PC (for example n8n) by its exact address.</li>
+                    <li><strong>Ask about a selected text:</strong> Select text in an answer or a document and choose <em>Ask about this</em>: a small panel beside the chat answers your question about it. The chat itself goes on undisturbed.</li>
+                    <li><strong>Persian and Arabic:</strong> In the message box and the search fields each line is written in its own direction, so a Persian or Arabic line and an English line can stand together. Mixed right-to-left and left-to-right text in answers keeps its order, and Word and PDF exports run right to left where the text does. Questions with a reference number find their letter in Persian and Arabic too.</li>
+                    <li><strong>Your choice of calendar:</strong> Settings &rsaquo; Language &amp; Locale &rsaquo; Calendar: automatic (by language, as before), Gregorian, Solar Hijri or Islamic. Deadlines, the inbox, chats and exports follow your choice.</li>
+                    <li><strong>Easier to see:</strong> On dark themes the StarkLLM mark is now gold, with a short gleam every few seconds (none when your system asks for reduced motion). Text on the light themes has stronger contrast, and with large text or in a narrow window the message box and Send stay inside the window. The app icon is now gold too, and clearer at small sizes in the title bar, taskbar, Start menu and next to the clock.</li>
+                    <li><strong>Chat and search:</strong> After Stop you can ask the next question at once. The text written so far is kept when the app closes, and an answer goes on while you open another chat. When the chosen AI model is no longer installed, StarkLLM uses the best installed one and tells you. An exact code or reference number in your question counts first, and a question that names several files gets passages from each of them.</li>
+                    <li><strong>Many smaller fixes and safety improvements:</strong> a damaged search index is found at start and built again; a copy of your data is made before each update, and the update waits if that copy cannot be written; only the administrator installs and deletes AI models; files that cannot be opened get a clear reason; dates and amounts in letters are read more exactly; reply letters are available in all ten languages; the home page and inbox stay fast with many letters.</li>
+                </ul>
+                <p>Documents, chats and the search index stay as they are. <strong>From 2.0.7 or later:</strong> Settings &rsaquo; About StarkLLM &rsaquo; <em>Check for updates</em> &rsaquo; <em>Download and install</em>.</p>
+            </section>
+
             <section id="new-270">
                 <h2>New in 2.7.0</h2>
                 <p>StarkLLM 2.7.0 speaks Arabic, Persian, Chinese and Japanese, reads letters in these languages, has a new look and can be installed from the terminal. Everything new in 2.6.0 and 2.5.0 (below) is still part of the app.</p>
@@ -46,7 +65,7 @@
                     <li><strong>Solar Hijri dates:</strong> the Persian interface shows Solar Hijri dates; the Gregorian date of each deadline is shown too, next to it in the inbox and the deadline list, elsewhere as a tooltip. Arabic stays Gregorian. The Android app shows Solar Hijri dates in Persian too.</li>
                     <li><strong>Scam warnings when you ask about them:</strong> when you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.</li>
                     <li><strong>New logo and colours:</strong> a violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.</li>
-                    <li><strong>Install from the terminal:</strong> on Windows, <code>install.ps1</code> downloads the installer and checks its SHA-256; <code>SHA256SUMS</code> is attached to the release. A script for macOS is prepared (the Mac version is not out yet). The commands are on the <a href="/download">download page</a>.</li>
+                    <li><strong>Install from the terminal:</strong> on Windows, <code>install.ps1</code> downloads the installer and checks its SHA-256; <code>SHA256SUMS</code> is attached to the release. A script for macOS is prepared (the Mac version is being built). The commands are on the <a href="/download">download page</a>.</li>
                     <li><strong>Chat:</strong> a rounder input box with one &ldquo;+&rdquo; for files, images and templates, a clear choice for a new chat, and comparing two answers can be turned off. Tool results are answered in the language of your question, and internal markers are removed from answers.</li>
                     <li><strong>Tools and connections:</strong> tools are offered for questions about your files. A tool call appears as a card in the chat and runs only after you press <em>Confirm and run</em>, unless you allowed that reading tool for this session. Removing a tool server asks first. Web tasks stop cleanly, and their window closes with the main window.</li>
                     <li><strong>Reply letters and the tax package</strong> follow the right year and list what was left out.</li>

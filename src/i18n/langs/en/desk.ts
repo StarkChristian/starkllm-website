@@ -3,7 +3,7 @@
 // [[...]] marks the part of a letter line that the reading slip picks out (rendered as <mark>).
 export default {
   hero: { cta2: 'See how it works' },
-  dl: { mac: 'Windows 10 and 11. Mac: coming soon.' },
+  dl: { mac: 'Windows 10 and 11. The Mac version is being built.' },
   letter: {
     aria: 'Sample letter',
     from1: 'Greyvale Water',
@@ -37,7 +37,7 @@ export default {
   reply: { q: 'Question', a: 'Answer', src: 'Source', demoq: 'When do I have to pay?', demoa: 'By 15 December 2026. The balance is €186.40.', demosrc: 'Letter from Greyvale Water, page 1' },
   stamps: { year: '2026', received: ['Received', '27 Nov'], read: ['Read', '27 Nov'], looked: ['Looked up', '2 Dec'], away: ['Put away', '27 Nov'], way: ['On the way', '6 Dec'], filed: ['Filed', '16 Dec'] },
   paper: {
-    h2: 'Lots of paper, and too private to upload anywhere.',
+    h2: 'You have lots of paper, and most of it is too private to upload anywhere.',
     p1: 'A bill, a tax notice, a doctor’s letter, forty pages of contract. Somewhere in them are dates you must not miss.',
     p2: 'AI could read all of it, but most services want your papers on their servers first.',
     p3: 'StarkLLM turns this around: the model comes to your PC, and your papers stay where they are.',
@@ -83,7 +83,7 @@ export default {
     wait: 'Answer the questions and the result appears here.',
     ok: 'Your PC is enough. StarkLLM picks a model that fits it.',
     slow: 'It runs, with the smallest model. Answers take longer; {good} of memory makes it faster.',
-    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). A Mac version is coming soon.',
+    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). The Mac version is being built.',
     noRam: 'With less than {min} of memory the AI models do not fit.',
     noDisk: 'Free {disk} first: the app, the engine and the models need it.',
     unknown: 'Check it in Settings › System › About, then answer again.',

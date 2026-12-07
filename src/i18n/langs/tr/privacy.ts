@@ -59,8 +59,8 @@ export default {
     note: 'Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır: listede yer almazlar ve neye bağlandıkları onlara kalmıştır. Ollama’nın ve Windows’un, StarkLLM’in denetlemediği kendi güncelleme denetimleri vardır.',
   },
   offline: {
-    h2: 'Tek anahtar: tamamen çevrimdışı',
-    text: 'Ayarlar › Gizlilik ve ağ bölümündeki “Tamamen çevrimdışı” her çevrimiçi özelliği reddeder, telefonunuzla ve aktarıcıyla bağlantıyı kapatır ve hiçbir şey indirmez, bir güncellemeyi bile. Belgeleriniz, gelen kutusu ve yerel modeller çalışmaya devam eder. İlk başlatmada bir kez, çevrimiçi mi kalmak yoksa tamamen çevrimdışına mı geçmek istediğiniz sorulur.',
+    h2: 'Tek anahtar, üç düzey: Bağlı, Çevrimdışı, Gizli',
+    text: '2.8.0’dan itibaren uygulamanın her sayfasının üst çubuğundaki bir anahtarın üç düzeyi var. Bağlı: açtığınız internet özelliklerine izin verilir ve her bağlantı Ayarlar › Gizlilik ve ağ bölümünde listelenir. Çevrimdışı (önceki sürümlerdeki “Tamamen çevrimdışı” modu): internete hiçbir şey gitmez; web araması, web görevleri, güncellemeler, indirmeler, çevrimiçi yapay zekâ sağlayıcıları, araç sunucuları ve telefon bağlantısı kullanılmaz. Gizli: Çevrimdışı gibidir; ayrıca StarkLLM proje klasöründe görev çalıştırmaz ve panoya hiçbir şey kopyalamaz. Daha gizli bir düzey hemen geçerli olur; daha az gizli bir düzey önce sorar. Her düzeyde belgeleriniz, gelen kutusu ve yerel modeller çalışmaya devam eder. İlk başlatmada bir kez, bağlı mı kalmak yoksa çevrimdışına mı geçmek istediğiniz sorulur.',
   },
   atRest: {
     h2: 'Diskte koruma',
@@ -84,9 +84,9 @@ export default {
   },
   check: {
     h2: 'Kendiniz kontrol edin',
-    lede: 'StarkLLM’in kendi ekranlarına güvenmek zorunda değilsiniz. “Tamamen çevrimdışı”yı açın, uygulamayı kullanın ve bakın.',
+    lede: 'StarkLLM’in kendi ekranlarına güvenmek zorunda değilsiniz. Gizlilik anahtarını “Çevrimdışı” düzeyine getirin, uygulamayı kullanın ve bakın.',
     steps: [
-      { t: 'Kaynak İzleyicisi', v: 'Win + R, “resmon”, Ağ sekmesi. Tamamen çevrimdışı açıkken StarkLLM.exe, python.exe ve ollama.exe yalnızca 127.0.0.1 ile konuşmalıdır.' },
+      { t: 'Kaynak İzleyicisi', v: 'Win + R, “resmon”, Ağ sekmesi. Anahtar “Çevrimdışı” düzeyindeyken StarkLLM.exe, python.exe ve ollama.exe yalnızca 127.0.0.1 ile konuşmalıdır.' },
       { t: 'PowerShell', v: 'Bu bilgisayara gitmeyen her açık bağlantıyı, onu kuran programla birlikte listeleyin:' },
       { t: 'Wireshark', v: 'En güçlü denetim: ağ bağdaştırıcınızda kayıt alın ve yerel trafiği filtreleyin. Ardından web aramasını açın ve DuckDuckGo’nun belirdiğini görün; böylece denetimin işe yaradığını bilirsiniz.' },
     ],

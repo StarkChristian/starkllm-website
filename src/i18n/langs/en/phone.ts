@@ -43,7 +43,7 @@ export default {
     h2: 'Good to know',
     items: [
       'The app is a preview. There is no iPhone app.',
-      'Away from home works only while the PC is on, StarkLLM is running and it is not fully offline.',
+      'Away from home works only while the PC is on, StarkLLM is running and the privacy switch is on Connected.',
       'Away from home, a direct encrypted connection is tried first, and the relay is the fallback. A direct connection depends on the networks and is not always possible.',
       'A question from the phone is answered on your PC without web search and without cloud models, also away from home.',
       'Android 10 or newer. The app has no analytics, no crash reporting service and no Google Play services.',

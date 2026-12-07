@@ -15,7 +15,7 @@ export default {
     '13-privacy-network': '設定のプライバシーとネットワーク：時刻、ホスト、目的付きのすべての接続の一覧と、「完全オフライン」のスイッチ',
     '14-themes': '設定のAppearance（外観）：テーマギャラリー。ライトテーマとダークテーマが1つずつ表示されています',
     '15-settings-models': '設定のモデルと生成：ローカルのチャットモデル、このPCに合うかどうか、生成の設定',
-    'phone-01-chat': 'Android版StarkLLMアプリ：PCからの回答と出典チップ',
+    'phone-01-chat': 'Android版StarkLLMアプリ：PCからの回答と出典チップ（ドイツ語のインターフェース）',
   },
   videos: {
     'v1-letter-answer': { title: '1通の手紙、1つの質問、出典付きの回答', caption: '手紙を追加します。回答は金額と日付を示し、出典をクリックするとそのページが開きます。' },

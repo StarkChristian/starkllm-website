@@ -55,8 +55,8 @@ export default {
     note: 'Befehle, die Sie im Terminal erlauben, und Werkzeug-Server, die Sie hinzufügen, laufen als Ihre eigenen Programme: Sie stehen nicht in der Liste, und womit sie sich verbinden, entscheiden sie selbst. Ollama und Windows haben eigene Update-Prüfungen, die StarkLLM nicht steuert.',
   },
   offline: {
-    h2: 'Ein Schalter: vollständig offline',
-    text: '„Vollständig offline“ unter Einstellungen › Datenschutz & Netzwerk lehnt jede Online-Funktion ab, trennt die Verbindung zu Ihrem Handy und zum Relay und lädt nie etwas herunter, auch kein Update. Ihre Dokumente, der Posteingang und die lokalen Modelle arbeiten weiter. Der erste Start fragt einmal, ob StarkLLM online bleiben oder vollständig offline gehen soll.',
+    h2: 'Ein Schalter, drei Stufen: Verbunden, Offline, Vertraulich',
+    text: 'Seit 2.8.0 hat ein Schalter in der oberen Leiste jeder Seite der App drei Stufen. Verbunden: Die Internetfunktionen, die Sie eingeschaltet haben, sind erlaubt, und jede Verbindung steht unter Einstellungen › Datenschutz & Netzwerk. Offline (der Modus „Vollständig offline“ früherer Versionen): Nichts geht ins Internet; keine Websuche, keine Web-Aufgaben, keine Updates und Downloads, keine Online-KI-Anbieter, keine Werkzeug-Server und keine Verbindung zum Handy. Vertraulich: wie Offline, und StarkLLM führt außerdem keine Aufgaben in einem Projektordner aus und kopiert nichts in die Zwischenablage. Eine privatere Stufe gilt sofort; eine weniger private fragt zuerst. Auf jeder Stufe arbeiten Ihre Dokumente, der Posteingang und die lokalen Modelle weiter. Der erste Start fragt einmal, ob StarkLLM verbunden bleiben oder offline gehen soll.',
   },
   atRest: {
     h2: 'Schutz im Ruhezustand',
@@ -80,9 +80,9 @@ export default {
   },
   check: {
     h2: 'Prüfen Sie es selbst',
-    lede: 'Sie müssen den Anzeigen von StarkLLM nicht vertrauen. Schalten Sie „Vollständig offline“ ein, nutzen Sie die App und sehen Sie nach.',
+    lede: 'Sie müssen den Anzeigen von StarkLLM nicht vertrauen. Stellen Sie den Privatsphäre-Schalter auf „Offline“, nutzen Sie die App und sehen Sie nach.',
     steps: [
-      { t: 'Ressourcenmonitor', v: 'Win + R, „resmon“, Reiter Netzwerk. Mit vollständig offline sollten StarkLLM.exe, python.exe und ollama.exe nur mit 127.0.0.1 sprechen.' },
+      { t: 'Ressourcenmonitor', v: 'Win + R, „resmon“, Reiter Netzwerk. Steht der Schalter auf „Offline“, sollten StarkLLM.exe, python.exe und ollama.exe nur mit 127.0.0.1 sprechen.' },
       { t: 'PowerShell', v: 'Listet jede offene Verbindung, die nicht zu diesem PC geht, mit dem Programm, das sie hergestellt hat:' },
       { t: 'Wireshark', v: 'Die stärkste Prüfung: Mitschnitt am Netzwerkadapter, lokaler Verkehr ausgefiltert. Schalten Sie danach die Websuche ein und sehen Sie DuckDuckGo erscheinen, dann wissen Sie, dass die Prüfung greift.' },
     ],

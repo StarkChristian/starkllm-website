@@ -29,7 +29,7 @@ export default {
       { tag: 'Sicherheit', title: 'Warnung vor falschen Briefen', text: 'Ein rotes Feld, wenn ein Brief Zahlung per Gutschein, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Bücher', title: 'Ganze Bücher', text: 'Große Dokumente bekommen im Hintergrund Kapitelzusammenfassungen, damit auch „Wie endet es?“ eine Antwort bekommt, mit Seiten.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Bilder', title: 'Fotos, Scans und Screenshots', text: 'Text in Fotos und Scans wird auf Ihrem PC gelesen. Fügen Sie einen Screenshot ein, und ein Bildmodell auf Ihrem PC antwortet.', shot: '07-image-question', size: 'w2' },
-      { tag: 'Aufnahmen', title: 'Besprechungen als Dokument', text: 'Aufnahmen werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Danach fragen Sie danach wie nach jedem Dokument.', shot: '08-recording', size: 'w3' },
+      { tag: 'Aufnahmen', title: 'Besprechungen als Dokument', text: 'Aufnahmen werden auf Ihrem PC mit Zeitangaben aufgeschrieben. Danach stellen Sie Fragen dazu wie zu jedem Dokument.', shot: '08-recording', size: 'w3' },
       { tag: 'Web-Aufgaben', title: 'Web-Aufgaben, bei denen Sie zusehen', text: 'StarkLLM arbeitet auf Websites in einem eigenen Browserfenster. Sie sehen jeden Schritt, und es ist so gebaut, dass es Anmeldungen und Zahlungen Ihnen überlässt.', shot: '09-web-task', size: 'w3' },
       { tag: 'Terminal', title: 'Hilfe beim Code', text: 'In einem Projektordner Ihrer Wahl: jede Änderung zuerst gezeigt, jeder Befehl erst nach Ihrem Ja, und Rückgängig.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelle', title: 'Zwei Modelle nebeneinander', text: 'Stellen Sie einem zweiten lokalen Modell dieselbe Frage und behalten Sie die bessere Antwort.', shot: '11-compare-models', size: 'w3' },
@@ -42,7 +42,7 @@ export default {
   },
   privacy: {
     h2: 'Ihre Daten bleiben hier.',
-    lede: 'Alles links geschieht auf Ihrem PC. Die rechte Seite geht nur online, wenn Sie sie einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
+    lede: 'Alles unter „Auf Ihrem PC“ geschieht auf Ihrem PC. Was in der anderen Liste steht, geht nur online, wenn Sie es einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
     pcTitle: 'Auf Ihrem PC',
     pcSub: 'immer, auch vollständig offline',
     pc: ['Dokumente, Scans und Fotos', 'Chats und der Suchindex', 'KI-Modelle (Ollama)', 'Posteingang, Fristen, Beträge', 'Aufnahmen und ihr Text'],
@@ -89,7 +89,7 @@ export default {
     h2: 'Fragen und Antworten.',
     items: [
       ['Ist StarkLLM kostenlos?', 'Ja. StarkLLM ist kostenlos und quelloffen unter der Apache-2.0-Lizenz, für private, wissenschaftliche und gewerbliche Nutzung. Es gibt kein Konto, kein Abo und keine Bezahlstufe.'],
-      ['Verlässt etwas meinen PC?', 'Nicht, solange Sie es nicht einschalten. Websuche, Web-Aufgaben, Cloud-Modelle, Importe aus dem Web, Marktpreise, das Handy-Relay und die Update-Prüfung sind aus, bis Sie sie einschalten oder starten. Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf, und „Vollständig offline“ lehnt alle ab.'],
+      ['Verlässt etwas meinen PC?', 'Nicht, solange Sie es nicht einschalten. Websuche, Web-Aufgaben, Cloud-Modelle, Importe aus dem Web, Marktpreise, das Handy-Relay und die Update-Prüfung sind aus, bis Sie sie einschalten oder starten. Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf, und die Stufe „Offline“ des Privatsphäre-Schalters lehnt alle ab.'],
       ['Was braucht mein PC?', 'Windows 10 oder 11 (64 Bit), 16 GB RAM (mindestens 8 GB), 15 GB freien Speicher und Ollama, das StarkLLM für Sie installieren kann. Eine NVIDIA-Grafikkarte mit 8 GB Grafikspeicher macht Antworten deutlich schneller; integrierte Grafik von AMD Radeon und Intel Arc oder Iris wird ebenfalls genutzt.'],
       ['Brauche ich Docker?', 'Nein. Seit Version 2.2 bringt StarkLLM seine eigene Engine im Installer mit. Docker Desktop ist eine Option für Fortgeschrittene, mehr nicht.'],
       ['Gibt es eine Handy-App?', 'Ja, für Android, als Vorschau. Sie arbeitet mit Ihrem PC zusammen: Die Dokumente und das KI-Modell bleiben auf dem PC. Eine iPhone-App gibt es nicht. Die Android-App ist bei Google Play in einer Testphase. Wenn Sie sie über Google Play erhalten möchten, senden Sie Ihre E-Mail-Adresse an info@starkllm.com; Sie erhalten dann den Link zu Google Play.'],

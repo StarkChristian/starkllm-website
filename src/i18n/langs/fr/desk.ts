@@ -2,7 +2,7 @@
 // sont des données de démonstration avec des noms et des numéros inventés. [[...]] marque la partie d’une ligne que la fiche met en évidence.
 export default {
   hero: { cta2: 'Voir comment ça marche' },
-  dl: { mac: 'Windows 10 et 11. Mac : bientôt.' },
+  dl: { mac: 'Windows 10 et 11. La version Mac est en cours de développement.' },
   letter: {
     aria: 'Courrier d’exemple',
     from1: 'Eaux de Valgris',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Question', a: 'Réponse', src: 'Source', demoq: 'Jusqu’à quand dois-je payer ?', demoa: 'Avant le 15 décembre 2026. Le solde est de 186,40 €.', demosrc: 'Courrier des Eaux de Valgris, page 1' },
   stamps: { year: '2026', received: ['Reçu', '27 nov.'], read: ['Lu', '27 nov.'], looked: ['Recherché', '2 déc.'], away: ['Rangé', '27 nov.'], way: ['En route', '6 déc.'], filed: ['Classé', '16 déc.'] },
   paper: {
-    h2: 'Beaucoup de papier, et trop privé pour le téléverser où que ce soit.',
+    h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit.',
     p1: 'Une facture, un avis d’imposition, un courrier du médecin, quarante pages de contrat. Quelque part, il y a des dates à ne pas manquer.',
     p2: 'Une IA pourrait tout lire, mais la plupart des services veulent d’abord vos papiers sur leurs serveurs.',
     p3: 'StarkLLM inverse la logique : le modèle vient sur votre PC, et vos papiers restent où ils sont.',
@@ -82,7 +82,7 @@ export default {
     wait: 'Répondez aux questions et le résultat s’affichera ici.',
     ok: 'Votre PC suffit. StarkLLM choisit un modèle qui lui convient.',
     slow: 'Ça fonctionne, avec le plus petit modèle. Les réponses sont plus lentes ; avec {good} de mémoire, ce sera plus rapide.',
-    noOs: 'StarkLLM a besoin de Windows 10 ou 11 (64 bits). Une version Mac arrive bientôt.',
+    noOs: 'StarkLLM a besoin de Windows 10 ou 11 (64 bits). La version Mac est en cours de développement.',
     noRam: 'Avec moins de {min} de mémoire, les modèles d’IA ne tiennent pas.',
     noDisk: 'Libérez d’abord {disk} : l’application, le moteur et les modèles ont besoin de cette place.',
     unknown: 'Vérifiez dans Paramètres › Système › Informations système, puis répondez de nouveau.',

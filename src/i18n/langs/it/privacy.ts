@@ -59,8 +59,8 @@ export default {
     note: 'I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi: non sono elencati, e a che cosa si collegano dipende da loro. Ollama e Windows hanno i propri controlli degli aggiornamenti, che StarkLLM non controlla.',
   },
   offline: {
-    h2: 'Un solo interruttore: completamente offline',
-    text: '«Completamente offline» in Impostazioni › Privacy e rete rifiuta ogni funzione online, chiude il collegamento con il Suo telefono e con il relay e non scarica mai nulla, nemmeno un aggiornamento. I Suoi documenti, la posta in arrivo e i modelli locali continuano a funzionare. Al primo avvio StarkLLM chiede una volta se restare online o passare completamente offline.',
+    h2: 'Un interruttore, tre livelli: Connesso, Offline, Riservato',
+    text: 'Dalla 2.8.0 un interruttore nella barra in alto di ogni pagina dell’app ha tre livelli. Connesso: sono consentite le funzioni Internet che ha attivato, e ogni connessione è elencata in Impostazioni › Privacy e rete. Offline (la modalità «Completamente offline» delle versioni precedenti): niente va su Internet; niente ricerca web, attività web, aggiornamenti, download, fornitori di IA online, server di strumenti né collegamento con il telefono. Riservato: come Offline, e inoltre StarkLLM non esegue attività in una cartella di progetto e non copia nulla negli appunti. Un livello più privato vale subito; uno meno privato chiede prima. A ogni livello i Suoi documenti, la posta in arrivo e i modelli locali continuano a funzionare. Al primo avvio StarkLLM chiede una volta se restare connesso o passare offline.',
   },
   atRest: {
     h2: 'Protezione dei dati salvati',
@@ -84,9 +84,9 @@ export default {
   },
   check: {
     h2: 'Lo verifichi di persona',
-    lede: 'Non deve fidarsi delle schermate di StarkLLM. Attivi «Completamente offline», usi l’app e osservi.',
+    lede: 'Non deve fidarsi delle schermate di StarkLLM. Porti l’interruttore della privacy su «Offline», usi l’app e osservi.',
     steps: [
-      { t: 'Monitoraggio risorse', v: 'Win + R, «resmon», scheda Rete. Con «Completamente offline» attivo, StarkLLM.exe, python.exe e ollama.exe dovrebbero comunicare solo con 127.0.0.1.' },
+      { t: 'Monitoraggio risorse', v: 'Win + R, «resmon», scheda Rete. Con l’interruttore su «Offline», StarkLLM.exe, python.exe e ollama.exe dovrebbero comunicare solo con 127.0.0.1.' },
       { t: 'PowerShell', v: 'Elenca ogni connessione aperta che non va verso questo PC, con il programma che l’ha aperta:' },
       { t: 'Wireshark', v: 'Il controllo più rigoroso: registri il traffico sulla Sua scheda di rete e filtri via quello locale. Poi attivi la ricerca web e veda comparire DuckDuckGo: così sa che il controllo funziona.' },
     ],

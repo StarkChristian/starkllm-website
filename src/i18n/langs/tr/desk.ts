@@ -2,7 +2,7 @@
 // uydurma ad ve numaralar içeren demo verileridir. [[...]] mektup satırının, okuma fişinin öne çıkardığı kısmını işaretler.
 export default {
   hero: { cta2: 'Nasıl çalıştığını izleyin' },
-  dl: { mac: 'Windows 10 ve 11. Mac: yakında.' },
+  dl: { mac: 'Windows 10 ve 11. Mac sürümü geliştiriliyor.' },
   letter: {
     aria: 'Örnek mektup',
     from1: 'Gri Vadi Su İdaresi',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Soru', a: 'Yanıt', src: 'Kaynak', demoq: 'Ne zamana kadar ödemem gerekiyor?', demoa: '15 Aralık 2026’ya kadar. Bakiye 186,40 €.', demosrc: 'Gri Vadi Su İdaresi’nden mektup, sayfa 1' },
   stamps: { year: '2026', received: ['Alındı', '27 Kas.'], read: ['Okundu', '27 Kas.'], looked: ['Arandı', '2 Ara.'], away: ['Kaldırıldı', '27 Kas.'], way: ['Yolda', '6 Ara.'], filed: ['Dosyalandı', '16 Ara.'] },
   paper: {
-    h2: 'Bir sürü kâğıt ve herhangi bir yere yüklemek için fazla özel.',
+    h2: 'Bir sürü kâğıdınız var ve çoğu, herhangi bir yere yüklenemeyecek kadar özel.',
     p1: 'Bir fatura, bir vergi bildirimi, bir doktor mektubu, kırk sayfalık bir sözleşme. İçlerinde bir yerde kaçırmamanız gereken tarihler var.',
     p2: 'Yapay zekâ hepsini okuyabilir, ama çoğu hizmet önce belgelerinizin kendi sunucularında olmasını ister.',
     p3: 'StarkLLM bunu tersine çevirir: model bilgisayarınıza gelir, belgeleriniz olduğu yerde kalır.',
@@ -82,7 +82,7 @@ export default {
     wait: 'Soruları yanıtlayın, sonuç burada görünsün.',
     ok: 'Bilgisayarınız yeterli. StarkLLM ona uygun bir model seçer.',
     slow: 'Çalışır, en küçük modelle. Yanıtlar daha uzun sürer; {good} bellek onu hızlandırır.',
-    noOs: 'StarkLLM için Windows 10 veya 11 (64 bit) gerekir. Mac sürümü yakında geliyor.',
+    noOs: 'StarkLLM için Windows 10 veya 11 (64 bit) gerekir. Mac sürümü geliştiriliyor.',
     noRam: '{min} altında bellekle yapay zekâ modelleri sığmaz.',
     noDisk: 'Önce {disk} boşaltın: uygulama, motor ve modeller bu yere ihtiyaç duyar.',
     unknown: 'Ayarlar › Sistem › Hakkında bölümünden bakın, sonra yeniden yanıtlayın.',

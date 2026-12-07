@@ -2,7 +2,7 @@
 // son datos de demostración con nombres y números inventados. [[...]] marca la parte de una línea de la carta que la ficha destaca.
 export default {
   hero: { cta2: 'Véalo en acción' },
-  dl: { mac: 'Windows 10 y 11. Mac: próximamente.' },
+  dl: { mac: 'Windows 10 y 11. La versión para Mac está en desarrollo.' },
   letter: {
     aria: 'Carta de ejemplo',
     from1: 'Aguas de Valgris',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Pregunta', a: 'Respuesta', src: 'Fuente', demoq: '¿Hasta cuándo tengo que pagar?', demoa: 'Hasta el 15 de diciembre de 2026. El saldo es de 186,40 €.', demosrc: 'Carta de Aguas de Valgris, página 1' },
   stamps: { year: '2026', received: ['Recibida', '27 nov.'], read: ['Leída', '27 nov.'], looked: ['Buscada', '2 dic.'], away: ['Guardada', '27 nov.'], way: ['En camino', '6 dic.'], filed: ['Archivada', '16 dic.'] },
   paper: {
-    h2: 'Mucho papel, y demasiado privado para subirlo a ningún sitio.',
+    h2: 'Tiene muchos papeles, y la mayoría son demasiado privados para subirlos a ningún sitio.',
     p1: 'Una factura, una notificación de Hacienda, una carta del médico, cuarenta páginas de contrato. En alguna parte hay fechas que no puede dejar pasar.',
     p2: 'Una IA podría leerlo todo, pero la mayoría de los servicios quieren primero sus papeles en sus servidores.',
     p3: 'StarkLLM lo da la vuelta: el modelo viene a su PC y sus papeles se quedan donde están.',
@@ -82,7 +82,7 @@ export default {
     wait: 'Responda a las preguntas y el resultado aparecerá aquí.',
     ok: 'Su PC es suficiente. StarkLLM elige un modelo que le va bien.',
     slow: 'Funciona, con el modelo más pequeño. Las respuestas tardan más; con {good} de memoria va más rápido.',
-    noOs: 'StarkLLM necesita Windows 10 u 11 (64 bits). La versión para Mac llegará próximamente.',
+    noOs: 'StarkLLM necesita Windows 10 u 11 (64 bits). La versión para Mac está en desarrollo.',
     noRam: 'Con menos de {min} de memoria, los modelos de IA no caben.',
     noDisk: 'Libere primero {disk}: la app, el motor y los modelos necesitan ese espacio.',
     unknown: 'Compruébelo en Configuración › Sistema › Información y vuelva a responder.',

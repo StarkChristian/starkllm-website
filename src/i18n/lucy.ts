@@ -38,10 +38,10 @@ const lucyBase = {
     stripText: 'Lucy is the StarkLLM guide.',
     hero: { line: "Hi, I'm Lucy! Your documents stay on your PC. Ask me anything about StarkLLM, or shall I show you around?" },
     download: {
-      news: 'Version {v} is out!',
+      news: 'Version {v} is out.',
       newsDate: 'Released {d}.',
       point:
-        'The big violet button downloads the installer. Since v2.1.2 it is signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. To check it yourself: right-click the file, Properties, Digital Signatures. If Windows still warns, check that name and compare the checksum below.',
+        'The big violet button downloads the installer. Since v2.1.2 it is signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. To check it yourself: right-click the file, Properties, Digital Signatures. If Windows still warns, check that name and compare the checksum above.',
     },
     privacy: 'Your documents, your search index, your chats and your models stay on this PC. A few extra features can go online, but only when you switch them on, and the chat tells you when a question leaves your PC.',
     localModels: 'The language models run on your own PC with Ollama. After the first download, StarkLLM keeps working without internet.',
@@ -145,10 +145,10 @@ const lucyBase = {
     stripText: 'Lucy ist die Begleiterin von StarkLLM.',
     hero: { line: 'Hallo, ich bin Lucy! Ihre Dokumente bleiben auf Ihrem PC. Fragen Sie mich etwas zu StarkLLM, oder soll ich Ihnen die Seite zeigen?' },
     download: {
-      news: 'Version {v} ist da!',
+      news: 'Version {v} ist erschienen.',
       newsDate: 'Veröffentlicht am {d}.',
       point:
-        'Mit dem großen violetten Knopf laden Sie den Installer herunter. Seit v2.1.2 ist er von „Open Source Developer Christian Stark“ signiert, damit Windows den Herausgeber überprüfen kann. Selbst prüfen: Rechtsklick auf die Datei, „Eigenschaften“, „Digitale Signaturen“. Warnt Windows trotzdem, prüfen Sie diesen Namen und vergleichen Sie die Prüfsumme weiter unten.',
+        'Mit dem großen violetten Knopf laden Sie den Installer herunter. Seit v2.1.2 ist er von „Open Source Developer Christian Stark“ signiert, damit Windows den Herausgeber überprüfen kann. Selbst prüfen: Rechtsklick auf die Datei, „Eigenschaften“, „Digitale Signaturen“. Warnt Windows trotzdem, prüfen Sie diesen Namen und vergleichen Sie die Prüfsumme weiter oben.',
     },
     privacy: 'Ihre Dokumente, Ihr Suchindex, Ihre Chats und Ihre Modelle bleiben auf diesem PC. Einige zusätzliche Funktionen können ins Internet gehen, aber nur, wenn Sie sie einschalten, und der Chat sagt Ihnen, wenn eine Frage Ihren PC verlässt.',
     localModels: 'Die Sprachmodelle laufen mit Ollama auf Ihrem eigenen PC. Nach dem ersten Download arbeitet StarkLLM auch ohne Internet weiter.',

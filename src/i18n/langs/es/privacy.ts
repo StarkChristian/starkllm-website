@@ -55,8 +55,8 @@ export default {
     note: 'Los comandos que usted permite en el Terminal y los servidores de herramientas que añade se ejecutan como sus propios programas: no aparecen en la lista, y a qué se conectan depende de ellos. Ollama y Windows tienen sus propias comprobaciones de actualizaciones, que StarkLLM no controla.',
   },
   offline: {
-    h2: 'Un solo interruptor: totalmente sin conexión',
-    text: '«Totalmente sin conexión», en Ajustes › Privacidad y red, rechaza todas las funciones en línea, cierra la conexión con su teléfono y con el relé y no descarga nada, ni siquiera una actualización. Sus documentos, la bandeja de entrada y los modelos locales siguen funcionando. El primer arranque pregunta una vez si desea seguir en línea o quedarse totalmente sin conexión.',
+    h2: 'Un interruptor, tres niveles: Conectado, Sin conexión, Confidencial',
+    text: 'Desde la 2.8.0, un interruptor en la barra superior de cada página de la aplicación tiene tres niveles. Conectado: se permiten las funciones de internet que usted activó, y cada conexión aparece en Ajustes › Privacidad y red. Sin conexión (el modo «Totalmente sin conexión» de versiones anteriores): nada sale a internet; sin búsqueda web, tareas web, actualizaciones, descargas, proveedores de IA en línea, servidores de herramientas ni enlace con el teléfono. Confidencial: como Sin conexión y, además, StarkLLM no ejecuta tareas en una carpeta de proyecto ni copia nada al portapapeles. Un nivel más privado se aplica de inmediato; uno menos privado pregunta primero. En cualquier nivel, sus documentos, la bandeja de entrada y los modelos locales siguen funcionando. El primer arranque pregunta una vez si desea seguir conectado o quedarse sin conexión.',
   },
   atRest: {
     h2: 'Protección de los datos guardados',
@@ -80,9 +80,9 @@ export default {
   },
   check: {
     h2: 'Compruébelo usted mismo',
-    lede: 'No tiene que fiarse de las pantallas de StarkLLM. Active «Totalmente sin conexión», use la aplicación y observe.',
+    lede: 'No tiene que fiarse de las pantallas de StarkLLM. Ponga el interruptor de privacidad en «Sin conexión», use la aplicación y observe.',
     steps: [
-      { t: 'Monitor de recursos', v: 'Win + R, «resmon», pestaña Red. Con «Totalmente sin conexión» activado, StarkLLM.exe, python.exe y ollama.exe solo deberían comunicarse con 127.0.0.1.' },
+      { t: 'Monitor de recursos', v: 'Win + R, «resmon», pestaña Red. Con el interruptor en «Sin conexión», StarkLLM.exe, python.exe y ollama.exe solo deberían comunicarse con 127.0.0.1.' },
       { t: 'PowerShell', v: 'Enumere todas las conexiones abiertas que no van a este PC, con el programa que las estableció:' },
       { t: 'Wireshark', v: 'La comprobación más rigurosa: capture en su adaptador de red y filtre el tráfico local. Después active la búsqueda web y vea aparecer DuckDuckGo; así sabe que la comprobación funciona.' },
     ],

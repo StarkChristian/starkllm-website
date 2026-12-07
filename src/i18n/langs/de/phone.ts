@@ -41,7 +41,7 @@ export default {
     h2: 'Gut zu wissen',
     items: [
       'Die App ist eine Vorschau. Eine iPhone-App gibt es nicht.',
-      'Unterwegs funktioniert es nur, solange der PC an ist, StarkLLM läuft und nicht vollständig offline ist.',
+      'Unterwegs funktioniert es nur, solange der PC an ist, StarkLLM läuft und der Privatsphäre-Schalter auf „Verbunden“ steht.',
       'Unterwegs wird zuerst eine direkte verschlüsselte Verbindung versucht, das Relay ist die Rückfallebene. Eine direkte Verbindung hängt von den Netzen ab und ist nicht immer möglich.',
       'Eine Frage vom Handy wird auf Ihrem PC ohne Websuche und ohne Cloud-Modelle beantwortet, auch unterwegs.',
       'Android 10 oder neuer. Die App hat keine Analyse, keinen Absturzbericht-Dienst und keine Google-Play-Dienste.',

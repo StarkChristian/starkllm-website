@@ -42,7 +42,7 @@ export default {
   },
   privacy: {
     h2: 'Sus datos se quedan aquí.',
-    lede: 'Todo lo de la izquierda ocurre en su PC. Lo de la derecha solo se conecta a internet cuando usted lo activa, y Ajustes › Privacidad y red enumera cada conexión.',
+    lede: 'Todo lo que figura en «En su PC» ocurre en su PC. Lo de la otra lista solo se conecta a internet cuando usted lo activa, y Ajustes › Privacidad y red enumera cada conexión.',
     pcTitle: 'En su PC',
     pcSub: 'siempre, también totalmente sin conexión',
     pc: ['Documentos, escaneos y fotos', 'Los chats y el índice de búsqueda', 'Modelos de IA (Ollama)', 'Bandeja de entrada, plazos e importes', 'Grabaciones y su texto'],
@@ -89,7 +89,7 @@ export default {
     h2: 'Preguntas y respuestas.',
     items: [
       ['¿StarkLLM es gratuito?', 'Sí. StarkLLM es gratuito y de código abierto, con licencia Apache 2.0, para uso personal, de investigación y comercial. No hay cuenta, ni suscripción, ni versión de pago.'],
-      ['¿Sale algo de mi PC?', 'No, salvo que usted lo active. La búsqueda web, las tareas web, los modelos en la nube, las importaciones desde la web, las cotizaciones de mercado, el relé del teléfono y la comprobación de actualizaciones están desactivados hasta que usted los activa o los inicia. Ajustes › Privacidad y red enumera cada conexión, y «Totalmente sin conexión» las rechaza todas.'],
+      ['¿Sale algo de mi PC?', 'No, salvo que usted lo active. La búsqueda web, las tareas web, los modelos en la nube, las importaciones desde la web, las cotizaciones de mercado, el relé del teléfono y la comprobación de actualizaciones están desactivados hasta que usted los activa o los inicia. Ajustes › Privacidad y red enumera cada conexión, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas.'],
       ['¿Qué necesita mi PC?', 'Windows 10 u 11 (64 bits), 16 GB de RAM (8 GB como mínimo), 15 GB de espacio libre en disco y Ollama, que StarkLLM puede instalar por usted. Una tarjeta gráfica NVIDIA con 8 GB de memoria de vídeo hace que las respuestas sean mucho más rápidas; también se aprovechan los gráficos integrados AMD Radeon e Intel Arc o Iris.'],
       ['¿Necesito Docker?', 'No. Desde la versión 2.2, StarkLLM trae su propio motor dentro del instalador. Docker Desktop es una opción para usuarios avanzados, nada más.'],
       ['¿Hay una app para el teléfono?', 'Sí, para Android, como vista previa. Trabaja junto con su PC: los documentos y el modelo de IA se quedan en el PC. No hay app para iPhone. La app para Android está en Google Play en fase de prueba. Si desea obtenerla en Google Play, mande su dirección de correo electrónico a info@starkllm.com y recibirá el enlace a Google Play.'],

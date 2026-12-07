@@ -21,7 +21,7 @@ export default {
     portable: 'Portable (.exe)',
     github: 'GitHub',
     shaH: 'Sommes de contrôle SHA-256',
-    shaLede: 'Pour vérifier l’intégrité du fichier avant de l’exécuter, comparez le hachage SHA-256 de votre téléchargement :',
+    shaLede: 'Pour vérifier l’intégrité du fichier avant de l’exécuter, comparez la somme de contrôle SHA-256 de votre téléchargement :',
     setupLabel: `StarkLLM-v${V}-Setup.exe (installeur Windows)`,
     portableLabel: `StarkLLM-v${V}-Portable.exe (exécutable portable)`,
     verify: 'Vérifier dans PowerShell :',
@@ -76,7 +76,7 @@ export default {
   faq: {
     h2: 'Questions fréquentes',
     items: [
-      ['Mes données quittent-elles mon ordinateur ?', 'StarkLLM est conçu pour garder vos données sur votre machine. Les documents sont stockés dans une base de données ChromaDB locale sur votre PC, et l’inférence de l’IA passe par Ollama sur votre PC. Rien ne quitte votre PC, sauf si vous activez une fonction en ligne facultative : la recherche web, une tâche web, un fournisseur de modèles dans le cloud, un import depuis le web, les cours du marché, le téléphone hors de chez vous (directement ou via le relais StarkLLM) ou la vérification des mises à jour. Paramètres › Confidentialité et réseau liste chaque connexion établie par StarkLLM, et « Entièrement hors ligne » les refuse toutes. Les commandes que vous autorisez dans le Terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes et ne figurent pas dans la liste.'],
+      ['Mes données quittent-elles mon ordinateur ?', 'StarkLLM est conçu pour garder vos données sur votre machine. Les documents sont stockés dans une base de données ChromaDB locale sur votre PC, et l’inférence de l’IA passe par Ollama sur votre PC. Rien ne quitte votre PC, sauf si vous activez une fonction en ligne facultative : la recherche web, une tâche web, un fournisseur de modèles dans le cloud, un import depuis le web, les cours du marché, le téléphone hors de chez vous (directement ou via le relais StarkLLM) ou la vérification des mises à jour. Paramètres › Confidentialité et réseau liste chaque connexion établie par StarkLLM, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes. Les commandes que vous autorisez dans le Terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes et ne figurent pas dans la liste.'],
       ['Existe-t-il une application pour mon téléphone ?', 'Oui, pour Android, en aperçu. Elle fonctionne avec StarkLLM sur votre PC. L’application Android est sur Google Play en phase de test. Si vous souhaitez l’obtenir sur Google Play, envoyez votre adresse e-mail à info@starkllm.com : vous recevrez le lien vers Google Play.'],
       ['StarkLLM est-il gratuit ?', 'Oui. Il est gratuit et open source sous licence Apache 2.0, pour un usage personnel, de recherche et commercial. Pas d’abonnement, pas de télémétrie, pas d’offre cachée. Fourni « en l’état », sans garantie.'],
       ['Pourquoi les réponses peuvent-elles être lentes ?', 'La vitesse dépend de votre matériel. Sans GPU dédié, Ollama se rabat sur le processeur, ce qui est beaucoup plus lent. Un GPU NVIDIA dédié avec 8 Go ou plus de VRAM génère le texte bien plus vite.'],
@@ -97,8 +97,8 @@ export default {
     safeH: 'Plus sûr : télécharger, lire, puis exécuter',
     safeText: `Téléchargez le script, lisez-le, puis exécutez-le. -NoRun se contente de télécharger et de vérifier le programme d’installation ; -Version ${V} choisit une version précise.`,
     macH: 'macOS',
-    soon: 'Bientôt disponible',
-    macText: 'La version Mac est en cours de développement. Cette commande l’installera alors de la même manière, après avoir vérifié la signature et la notarisation d’Apple. D’ici là, elle indique seulement que la version Mac arrive.',
+    soon: 'En développement',
+    macText: 'La version Mac est en cours de développement. Cette commande l’installera alors de la même manière, après avoir vérifié la signature et la notarisation d’Apple. D’ici là, elle indique seulement que la version Mac est en cours de développement.',
     copy: 'Copier',
     copied: 'Copié',
     docs: 'Ce que vérifie le script, étape par étape (GitHub)',

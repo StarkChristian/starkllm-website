@@ -18,7 +18,7 @@ export default {
     '13-privacy-network': 'Settings, Privacy and network: the list of every connection with time, host and purpose, and the "Fully offline" switch',
     '14-themes': 'Settings, Appearance: the theme gallery, one light and one dark theme',
     '15-settings-models': 'Settings, Model and generation: the local chat model, whether it fits this PC, and the generation settings',
-    'phone-01-chat': 'The StarkLLM app for Android: an answer from the PC with source chips',
+    'phone-01-chat': 'The StarkLLM app for Android: an answer from the PC with source chips (German interface)',
   },
   videos: {
     'v1-letter-answer': { title: 'A letter, a question, an answer with its source', caption: 'A letter is added. The answer names the amount and the date, and a click on the source opens the page.' },

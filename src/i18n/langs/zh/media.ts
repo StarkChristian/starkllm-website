@@ -17,7 +17,7 @@ export default {
     '13-privacy-network': '设置 › 隐私与网络：列出每个连接的时间、主机和用途，以及“完全离线”开关',
     '14-themes': '“Settings › Appearance”（设置 › 外观）：主题库，一个浅色主题和一个深色主题（英文界面）',
     '15-settings-models': '设置 › 模型与生成：本地聊天模型、它是否适合这台电脑，以及生成设置',
-    'phone-01-chat': 'StarkLLM Android应用：来自电脑的回答，附有来源标签（英文界面）',
+    'phone-01-chat': 'StarkLLM Android应用：来自电脑的回答，附有来源标签（德文界面）',
   },
   videos: {
     'v1-letter-answer': { title: '一封信、一个问题、一个附带来源的回答', caption: '添加一封信件。回答给出金额和日期，点击来源即可打开对应页面。' },

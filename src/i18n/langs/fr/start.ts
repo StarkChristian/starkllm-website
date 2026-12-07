@@ -43,7 +43,7 @@ export default {
   },
   privacy: {
     h2: 'Vos données restent ici.',
-    lede: 'Tout ce qui figure à gauche se passe sur votre PC. La partie droite ne passe en ligne que si vous l’activez, et Paramètres › Confidentialité et réseau liste chaque connexion.',
+    lede: 'Tout ce qui figure sous « Sur votre PC » se passe sur votre PC. Ce qui figure dans l’autre liste ne passe en ligne que si vous l’activez, et Paramètres › Confidentialité et réseau liste chaque connexion.',
     pcTitle: 'Sur votre PC',
     pcSub: 'toujours, même entièrement hors ligne',
     pc: ['Documents, scans et photos', 'Conversations et index de recherche', 'Modèles d’IA (Ollama)', 'Boîte de réception, échéances et montants', 'Enregistrements et leur texte'],
@@ -90,7 +90,7 @@ export default {
     h2: 'Vos questions, nos réponses.',
     items: [
       ['StarkLLM est-il gratuit ?', 'Oui. StarkLLM est gratuit et open source sous licence Apache 2.0, pour un usage personnel, de recherche et commercial. Pas de compte, pas d’abonnement, pas de version payante.'],
-      ['Quelque chose quitte-t-il mon PC ?', 'Pas tant que vous ne l’activez pas. La recherche web, les tâches web, les modèles cloud, les imports depuis le web, les cours du marché, le relais du téléphone et la vérification des mises à jour sont désactivés jusqu’à ce que vous les activiez ou les lanciez. Paramètres › Confidentialité et réseau liste chaque connexion, et « Entièrement hors ligne » les refuse toutes.'],
+      ['Quelque chose quitte-t-il mon PC ?', 'Pas tant que vous ne l’activez pas. La recherche web, les tâches web, les modèles cloud, les imports depuis le web, les cours du marché, le relais du téléphone et la vérification des mises à jour sont désactivés jusqu’à ce que vous les activiez ou les lanciez. Paramètres › Confidentialité et réseau liste chaque connexion, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes.'],
       ['De quoi mon PC a-t-il besoin ?', 'Windows 10 ou 11 (64 bits), 16 Go de RAM (8 Go au minimum), 15 Go d’espace disque libre et Ollama, que StarkLLM peut installer pour vous. Une carte graphique NVIDIA avec 8 Go de mémoire vidéo rend les réponses bien plus rapides ; les puces graphiques intégrées AMD Radeon et Intel Arc ou Iris sont aussi utilisées.'],
       ['Ai-je besoin de Docker ?', 'Non. Depuis la version 2.2, StarkLLM apporte son propre moteur dans l’installeur. Docker Desktop est une option pour les utilisateurs avancés, rien de plus.'],
       ['Existe-t-il une application pour téléphone ?', 'Oui, pour Android, en aperçu. Elle fonctionne avec votre PC : les documents et le modèle d’IA restent sur le PC. Il n’existe pas d’application pour iPhone. L’application Android est sur Google Play en phase de test. Si vous souhaitez l’obtenir sur Google Play, envoyez votre adresse e-mail à info@starkllm.com : vous recevrez le lien vers Google Play.'],

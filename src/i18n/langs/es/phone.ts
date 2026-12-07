@@ -41,7 +41,7 @@ export default {
     h2: 'Conviene saber',
     items: [
       'La app es una vista previa. No hay app para iPhone.',
-      'Fuera de casa solo funciona mientras el PC está encendido, StarkLLM está en marcha y no está totalmente sin conexión.',
+      'Fuera de casa solo funciona mientras el PC está encendido, StarkLLM está en marcha y el interruptor de privacidad está en «Conectado».',
       'Fuera de casa se intenta primero una conexión directa cifrada, y el relé es el respaldo. Una conexión directa depende de las redes y no siempre es posible.',
       'Una pregunta desde el teléfono se responde en su PC sin búsqueda web y sin modelos en la nube, también fuera de casa.',
       'Android 10 o posterior. La app no tiene analítica, ni servicio de informes de errores, ni servicios de Google Play.',

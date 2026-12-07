@@ -11,10 +11,10 @@ export default {
   stripText: 'Lucy es la guía de StarkLLM.',
   hero: { line: '¡Hola, soy Lucy! Sus documentos se quedan en su PC. Pregúnteme lo que quiera sobre StarkLLM, ¿o prefiere que le enseñe la página?' },
   download: {
-    news: '¡Ya está aquí la versión {v}!',
+    news: 'Ya está disponible la versión {v}.',
     newsDate: 'Publicada el {d}.',
     point:
-      'El botón violeta grande descarga el instalador. Desde la v2.1.2 está firmado por «Open Source Developer Christian Stark», para que Windows pueda verificar el editor. Para comprobarlo usted mismo: clic derecho en el archivo, Propiedades, Firmas digitales. Si Windows sigue avisando, compruebe ese nombre y compare la suma de comprobación que aparece más abajo.',
+      'El botón violeta grande descarga el instalador. Desde la v2.1.2 está firmado por «Open Source Developer Christian Stark», para que Windows pueda verificar el editor. Para comprobarlo usted mismo: clic derecho en el archivo, Propiedades, Firmas digitales. Si Windows sigue avisando, compruebe ese nombre y compare la suma de comprobación que aparece más arriba.',
   },
   privacy: 'Sus documentos, su índice de búsqueda, sus chats y sus modelos se quedan en este PC. Algunas funciones adicionales pueden conectarse a internet, pero solo cuando usted las activa, y el chat le avisa cuando una pregunta sale de su PC.',
   localModels: 'Los modelos de lenguaje se ejecutan en su propio PC con Ollama. Después de la primera descarga, StarkLLM sigue funcionando sin internet.',

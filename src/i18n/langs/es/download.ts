@@ -22,7 +22,7 @@ export default {
     portable: 'Portable (.exe)',
     github: 'GitHub',
     shaH: 'Sumas de comprobación SHA-256',
-    shaLede: 'Para verificar la integridad del archivo antes de ejecutarlo, compare el hash SHA-256 de su descarga:',
+    shaLede: 'Para verificar la integridad del archivo antes de ejecutarlo, compare la suma de comprobación SHA-256 de su descarga:',
     setupLabel: `StarkLLM-v${V}-Setup.exe (instalador de Windows)`,
     portableLabel: `StarkLLM-v${V}-Portable.exe (ejecutable portable)`,
     verify: 'Compruébelo en PowerShell:',
@@ -77,7 +77,7 @@ export default {
   faq: {
     h2: 'Preguntas frecuentes',
     items: [
-      ['¿Mis datos salen de mi equipo?', 'StarkLLM está diseñado para mantener sus datos en su equipo. Los documentos se guardan en una base de datos local de ChromaDB en su PC y la inferencia de IA se ejecuta con Ollama en su PC. Nada sale de su PC salvo que usted active una función en línea opcional: la búsqueda web, una tarea web, un proveedor de modelos en la nube, una importación desde la web, los precios de mercado, el relé del teléfono o la comprobación de actualizaciones. Ajustes › Privacidad y red enumera cada conexión que hace StarkLLM, y «Totalmente sin conexión» las rechaza todas. Los comandos que usted permite en el Terminal y los servidores de herramientas que añade se ejecutan como sus propios programas y no aparecen en la lista.'],
+      ['¿Mis datos salen de mi equipo?', 'StarkLLM está diseñado para mantener sus datos en su equipo. Los documentos se guardan en una base de datos local de ChromaDB en su PC y la inferencia de IA se ejecuta con Ollama en su PC. Nada sale de su PC salvo que usted active una función en línea opcional: la búsqueda web, una tarea web, un proveedor de modelos en la nube, una importación desde la web, los precios de mercado, el relé del teléfono o la comprobación de actualizaciones. Ajustes › Privacidad y red enumera cada conexión que hace StarkLLM, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas. Los comandos que usted permite en el Terminal y los servidores de herramientas que añade se ejecutan como sus propios programas y no aparecen en la lista.'],
       ['¿Hay una app para mi teléfono?', 'Sí, para Android, como vista previa. Funciona junto con StarkLLM en su PC. La app para Android está en Google Play en fase de prueba. Si desea obtenerla en Google Play, mande su dirección de correo electrónico a info@starkllm.com y recibirá el enlace a Google Play.'],
       ['¿StarkLLM es gratuito?', 'Sí. Es gratuito y de código abierto, con licencia Apache 2.0, para uso personal, de investigación y comercial. Sin suscripciones, sin telemetría y sin niveles ocultos. Se ofrece «tal cual», sin garantía.'],
       ['¿Por qué pueden ser lentas las respuestas?', 'La velocidad depende de su hardware. Sin una GPU dedicada, Ollama recurre a la inferencia con la CPU, que es mucho más lenta. Una GPU NVIDIA dedicada con 8 GB o más de VRAM genera mucho más deprisa.'],
@@ -98,8 +98,8 @@ export default {
     safeH: 'Más seguro: descargar, leer y después ejecutar',
     safeText: `Descargue el script, léalo y después ejecútelo. -NoRun solo descarga y verifica el instalador; -Version ${V} elige una versión concreta.`,
     macH: 'macOS',
-    soon: 'Próximamente',
-    macText: 'La versión para Mac está en desarrollo. Entonces este comando la instalará del mismo modo, tras comprobar la firma y la notarización de Apple. Hasta entonces solo indica que la versión para Mac está en camino.',
+    soon: 'En desarrollo',
+    macText: 'La versión para Mac está en desarrollo. Entonces este comando la instalará del mismo modo, tras comprobar la firma y la notarización de Apple. Hasta entonces solo indica que la versión para Mac está en desarrollo.',
     copy: 'Copiar',
     copied: 'Copiado',
     docs: 'Qué comprueba el script, paso a paso (GitHub)',

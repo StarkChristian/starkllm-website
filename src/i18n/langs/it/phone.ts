@@ -43,7 +43,7 @@ export default {
     h2: 'Buono a sapersi',
     items: [
       'L’app è un’anteprima. Non esiste un’app per iPhone.',
-      'Fuori casa funziona solo mentre il PC è acceso, StarkLLM è in esecuzione e non è completamente offline.',
+      'Fuori casa funziona solo mentre il PC è acceso, StarkLLM è in esecuzione e l’interruttore della privacy è su «Connesso».',
       'Fuori casa viene provata prima una connessione diretta e cifrata, e il relay è la riserva. Una connessione diretta dipende dalle reti e non è sempre possibile.',
       'Una domanda dal telefono riceve risposta sul Suo PC senza ricerca web e senza modelli cloud, anche fuori casa.',
       'Android 10 o successivo. L’app non ha strumenti di analisi, né un servizio di segnalazione degli arresti anomali, né i servizi Google Play.',

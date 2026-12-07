@@ -7,7 +7,7 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'zh-CN';
 
 export default {
-  meta: { title: '下载 | StarkLLM', description: `下载适用于Windows 10和11的StarkLLM ${V}：免费开源的AI助手，在您自己的电脑上根据您的文档作答。安装程序、SHA-256校验值、安装步骤和系统要求。` },
+  meta: { title: '下载 | StarkLLM', description: `下载适用于Windows 10和11的StarkLLM ${V}：免费开源的AI助手，在您自己的电脑上根据您的文档作答。安装程序、SHA-256校验和、安装步骤和系统要求。` },
   hero: { eyebrow: '下载', h1: '下载StarkLLM', lede: '免费，适用于Windows 10和11。您的文档留在这台电脑上。' },
   helpCallout: { h: '安装不成功？', text: 'StarkLLM自带运行引擎；唯一还需要的程序是用于AI模型的Ollama，而StarkLLM也可以为您安装它。帮助页面提供一份检查清单，每一步都有对应的测试，并列出最常见问题的解决方法。', link: '打开帮助与故障排除' },
   release: {
@@ -22,7 +22,7 @@ export default {
     portable: '便携版（.exe）',
     github: 'GitHub',
     shaH: 'SHA-256校验和',
-    shaLede: '运行前如需验证文件完整性，请比对您下载文件的SHA-256哈希值：',
+    shaLede: '运行前如需验证文件完整性，请比对您下载文件的SHA-256校验和：',
     setupLabel: `StarkLLM-v${V}-Setup.exe（Windows安装程序）`,
     portableLabel: `StarkLLM-v${V}-Portable.exe（便携版可执行文件）`,
     verify: '在PowerShell中验证：',
@@ -77,7 +77,7 @@ export default {
   faq: {
     h2: '常见问题',
     items: [
-      ['我的数据会离开我的电脑吗？', 'StarkLLM的设计目标是让您的数据留在您的电脑上。文档保存在您电脑上的本地ChromaDB数据库中，AI推理通过您电脑上的Ollama运行。除非您开启某项可选的联网功能，否则任何数据都不会离开您的电脑：网络搜索、网页任务、云端模型提供商、从网络导入、市场价格、离家时使用手机（直接连接或通过StarkLLM中继）或检查更新。“设置 › 隐私与网络”列出StarkLLM建立的每一个连接，而 “完全离线”会拒绝所有这些连接。您在终端中允许的命令以及您添加的工具服务器，作为您自己的程序运行，不会列在其中。'],
+      ['我的数据会离开我的电脑吗？', 'StarkLLM的设计目标是让您的数据留在您的电脑上。文档保存在您电脑上的本地ChromaDB数据库中，AI推理通过您电脑上的Ollama运行。除非您开启某项可选的联网功能，否则任何数据都不会离开您的电脑：网络搜索、网页任务、云端模型提供商、从网络导入、市场价格、离家时使用手机（直接连接或通过StarkLLM中继）或检查更新。“设置 › 隐私与网络”列出StarkLLM建立的每一个连接，而隐私开关的“离线”级别会拒绝所有这些连接。您在终端中允许的命令以及您添加的工具服务器，作为您自己的程序运行，不会列在其中。'],
       ['有手机应用吗？', '有，适用于Android，目前为预览版。它与您电脑上的StarkLLM配合使用。Android应用正在Google Play上进行测试。如果您希望从Google Play获取，请将您的电子邮件地址发送至info@starkllm.com，您将收到Google Play的链接。'],
       ['StarkLLM免费吗？', '是的。它免费且开源，采用Apache 2.0许可证，可用于个人、研究和商业用途。没有订阅、没有遥测，也没有隐藏的付费等级。按“原样”提供，不附带任何保证。'],
       ['为什么回答可能很慢？', '速度取决于您的硬件。没有独立显卡时，Ollama会改用CPU推理，速度会慢很多。配备8 GB或以上显存的NVIDIA独立显卡生成速度要快得多。'],
@@ -98,8 +98,8 @@ export default {
     safeH: '更安全的方式：先下载、阅读，再运行',
     safeText: `先下载脚本并阅读，然后再运行。-NoRun只下载并校验安装程序；-Version ${V}可指定某个版本。`,
     macH: 'macOS',
-    soon: '即将推出',
-    macText: 'Mac版正在开发中。届时此命令会以同样的方式安装它，并先校验Apple的签名与公证。在此之前，它只会提示Mac版即将推出。',
+    soon: '开发中',
+    macText: 'Mac版正在开发中。届时此命令会以同样的方式安装它，并先校验Apple的签名与公证。在此之前，它只会提示Mac版正在开发中。',
     copy: '复制',
     copied: '已复制',
     docs: '脚本会逐步检查哪些内容（GitHub）',

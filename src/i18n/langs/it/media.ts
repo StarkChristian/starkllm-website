@@ -18,7 +18,7 @@ export default {
     '13-privacy-network': 'Impostazioni, Privacy e rete: l’elenco di tutte le connessioni con ora, host e scopo, e l’interruttore «Completamente offline»',
     '14-themes': 'Impostazioni, Aspetto: la galleria dei temi, con un tema chiaro e uno scuro',
     '15-settings-models': 'Impostazioni, Modello e generazione: il modello di chat locale, se è adatto a questo PC, e le impostazioni di generazione',
-    'phone-01-chat': 'L’app StarkLLM per Android: una risposta del PC con le fonti',
+    'phone-01-chat': 'L’app StarkLLM per Android: una risposta del PC con le fonti (interfaccia in tedesco)',
   },
   videos: {
     'v1-letter-answer': { title: 'Una lettera, una domanda, una risposta con la sua fonte', caption: 'Viene aggiunta una lettera. La risposta indica l’importo e la data, e un clic sulla fonte apre la pagina.' },

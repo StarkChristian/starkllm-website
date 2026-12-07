@@ -44,7 +44,7 @@ export default {
   },
   privacy: {
     h2: 'Verileriniz burada kalır.',
-    lede: 'Soldaki her şey bilgisayarınızda olur. Sağ taraf yalnızca siz açtığınızda çevrimiçi olur ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
+    lede: '“Bilgisayarınızda” başlığı altındaki her şey bilgisayarınızda olur. Diğer listedekiler yalnızca siz açtığınızda çevrimiçi olur ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
     pcTitle: 'Bilgisayarınızda',
     pcSub: 'her zaman, tamamen çevrimdışıyken de',
     pc: ['Belgeler, taramalar ve fotoğraflar', 'Sohbetler ve arama dizini', 'Yapay zekâ modelleri (Ollama)', 'Gelen kutusu, son tarihler ve tutarlar', 'Kayıtlar ve metinleri'],
@@ -91,7 +91,7 @@ export default {
     h2: 'Sorular ve yanıtlar.',
     items: [
       ['StarkLLM ücretsiz mi?', 'Evet. StarkLLM, Apache 2.0 lisansı altında ücretsiz ve açık kaynaklıdır; kişisel, araştırma ve ticari kullanım için. Hesap, abonelik veya ücretli bir sürüm yoktur.'],
-      ['Bilgisayarımdan dışarı bir şey çıkar mı?', 'Siz açmadıkça hayır. Web araması, web görevleri, bulut modelleri, web’den içe aktarmalar, piyasa fiyatları, telefon aktarıcısı ve güncelleme denetimi, siz açana veya başlatana kadar kapalıdır. Ayarlar › Gizlilik ve ağ her bağlantıyı listeler ve “Tamamen çevrimdışı” hepsini reddeder.'],
+      ['Bilgisayarımdan dışarı bir şey çıkar mı?', 'Siz açmadıkça hayır. Web araması, web görevleri, bulut modelleri, web’den içe aktarmalar, piyasa fiyatları, telefon aktarıcısı ve güncelleme denetimi, siz açana veya başlatana kadar kapalıdır. Ayarlar › Gizlilik ve ağ her bağlantıyı listeler ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder.'],
       ['Bilgisayarımın neye ihtiyacı var?', 'Windows 10 veya 11 (64 bit), 16 GB RAM (en az 8 GB), 15 GB boş disk alanı ve StarkLLM’in sizin için kurabileceği Ollama. 8 GB video belleğine sahip bir NVIDIA ekran kartı yanıtları çok hızlandırır; tümleşik AMD Radeon ve Intel Arc veya Iris grafik birimleri de kullanılır.'],
       ['Docker gerekli mi?', 'Hayır. StarkLLM 2.2 sürümünden beri kendi motorunu yükleyicinin içinde getirir. Docker Desktop yalnızca ileri düzey kullanıcılar için bir seçenektir, o kadar.'],
       ['Telefon uygulaması var mı?', 'Evet, Android için, önizleme olarak. Bilgisayarınızla birlikte çalışır: belgeler ve yapay zekâ modeli bilgisayarda kalır. iPhone uygulaması yoktur. Android uygulaması Google Play’de test aşamasındadır. Uygulamayı Google Play’den almak isterseniz e-posta adresinizi info@starkllm.com adresine gönderin; size Google Play bağlantısı gönderilir.'],

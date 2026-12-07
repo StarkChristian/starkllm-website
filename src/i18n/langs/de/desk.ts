@@ -2,7 +2,7 @@
 // sind Demo-Daten mit erfundenen Namen und Nummern. [[...]] markiert den Teil einer Briefzeile, den das Leseblatt aufgreift.
 export default {
   hero: { cta2: 'So funktioniert es' },
-  dl: { mac: 'Windows 10 und 11. Mac: kommt bald.' },
+  dl: { mac: 'Windows 10 und 11. Die Mac-Version entsteht gerade.' },
   letter: {
     aria: 'Beispielbrief',
     from1: 'Wasserwerk Grauwerder',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Frage', a: 'Antwort', src: 'Quelle', demoq: 'Bis wann muss ich zahlen?', demoa: 'Bis zum 15. Dezember 2026. Offen sind 186,40 €.', demosrc: 'Brief vom Wasserwerk Grauwerder, Seite 1' },
   stamps: { year: '2026', received: ['Eingang', '27. Nov.'], read: ['Gelesen', '27. Nov.'], looked: ['Gesucht', '2. Dez.'], away: ['Schublade', '27. Nov.'], way: ['Unterwegs', '6. Dez.'], filed: ['Abgelegt', '16. Dez.'] },
   paper: {
-    h2: 'Viel Papier, und zu privat, um es irgendwo hochzuladen.',
+    h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen.',
     p1: 'Eine Rechnung, ein Steuerbescheid, ein Arztbrief, vierzig Seiten Vertrag. Irgendwo darin stehen Termine, die Sie nicht verpassen dürfen.',
     p2: 'Eine KI könnte das alles lesen, aber die meisten Dienste wollen Ihre Papiere zuerst auf ihren Servern haben.',
     p3: 'StarkLLM dreht das um: Das Modell kommt auf Ihren PC, und Ihre Papiere bleiben, wo sie sind.',
@@ -82,7 +82,7 @@ export default {
     wait: 'Beantworten Sie die Fragen, dann steht das Ergebnis hier.',
     ok: 'Ihr PC reicht. StarkLLM wählt ein Modell, das zu ihm passt.',
     slow: 'Es läuft, mit dem kleinsten Modell. Antworten dauern länger; {good} Arbeitsspeicher machen es schneller.',
-    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Eine Mac-Version kommt bald.',
+    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Die Mac-Version entsteht gerade.',
     noRam: 'Mit weniger als {min} Arbeitsspeicher passen die KI-Modelle nicht.',
     noDisk: 'Machen Sie zuerst {disk} frei: App, Engine und Modelle brauchen den Platz.',
     unknown: 'Sehen Sie unter Einstellungen › System › Info nach und antworten Sie dann noch einmal.',

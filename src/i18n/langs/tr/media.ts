@@ -18,7 +18,7 @@ export default {
     '13-privacy-network': 'Ayarlar, Gizlilik ve ağ: zamanı, sunucusu ve amacıyla her bağlantının listesi ve “Tamamen çevrimdışı” anahtarı',
     '14-themes': 'Ayarlar, Görünüm: tema galerisi, bir açık ve bir koyu tema',
     '15-settings-models': 'Ayarlar, Model ve Üretim: yerel sohbet modeli, bu bilgisayara uyup uymadığı ve üretim ayarları',
-    'phone-01-chat': 'Android için StarkLLM uygulaması: bilgisayardan gelen bir yanıt ve altında kaynaklar',
+    'phone-01-chat': 'Android için StarkLLM uygulaması: bilgisayardan gelen bir yanıt ve altında kaynaklar (arayüz Almanca)',
   },
   videos: {
     'v1-letter-answer': { title: 'Bir mektup, bir soru, kaynağıyla bir yanıt', caption: 'Bir mektup eklenir. Yanıt tutarı ve tarihi söyler; kaynağa tıklayınca ilgili sayfa açılır.' },

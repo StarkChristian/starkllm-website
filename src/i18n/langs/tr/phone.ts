@@ -43,7 +43,7 @@ export default {
     h2: 'Bilmenizde yarar var',
     items: [
       'Uygulama bir önizlemedir. iPhone uygulaması yoktur.',
-      'Evden uzakta kullanım yalnızca bilgisayar açıkken, StarkLLM çalışırken ve tamamen çevrimdışı değilken mümkündür.',
+      'Evden uzakta kullanım yalnızca bilgisayar açıkken, StarkLLM çalışırken ve gizlilik anahtarı “Bağlı” düzeyindeyken mümkündür.',
       'Evden uzakta önce doğrudan, şifreli bir bağlantı denenir; aktarıcı yedek yoldur. Doğrudan bağlantı ağlara bağlıdır ve her zaman mümkün değildir.',
       'Telefondan gelen bir soru bilgisayarınızda web araması ve bulut modelleri olmadan yanıtlanır; evden uzaktayken de.',
       'Android 10 veya daha yenisi. Uygulamada analiz aracı, çökme raporlama hizmeti ve Google Play hizmetleri yoktur.',

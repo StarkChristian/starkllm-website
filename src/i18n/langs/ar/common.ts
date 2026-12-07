@@ -35,9 +35,9 @@ export default {
   trust: [
     { icon: 'shield', k: 'موقَّع', v: `باسم ${L('«Open Source Developer Christian Stark»')}` },
     { icon: 'check', k: L('Apache 2.0'), v: 'مجاني ومفتوح المصدر' },
-    { icon: 'eyeoff', k: 'بلا قياس عن بُعد', v: 'بلا أدوات تحليل، وبلا حساب' },
+    { icon: 'eyeoff', k: 'بلا قياس عن بُعد', v: 'ولا أدوات تحليل ولا حساب' },
     { icon: 'list', k: 'SBOM', v: 'مع كل إصدار' },
-    { icon: 'code', k: 'على GitHub', v: 'كل سطر من الشيفرة المصدرية' },
+    { icon: 'code', k: 'كل سطر من الشيفرة', v: 'منشور على GitHub' },
   ],
   media: {
     shotPending: `لقطة شاشة من StarkLLM قريبًا`,

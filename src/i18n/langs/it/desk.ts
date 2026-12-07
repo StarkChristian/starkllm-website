@@ -2,7 +2,7 @@
 // sono dati dimostrativi con nomi e numeri inventati. [[...]] segna la parte di una riga della lettera che la scheda evidenzia.
 export default {
   hero: { cta2: 'Guardi come funziona' },
-  dl: { mac: 'Windows 10 e 11. Mac: prossimamente.' },
+  dl: { mac: 'Windows 10 e 11. La versione per Mac è in fase di sviluppo.' },
   letter: {
     aria: 'Lettera di esempio',
     from1: 'Acque di Valgrigia',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Domanda', a: 'Risposta', src: 'Fonte', demoq: 'Entro quando devo pagare?', demoa: 'Entro il 15 dicembre 2026. Il saldo è di 186,40 €.', demosrc: 'Lettera di Acque di Valgrigia, pagina 1' },
   stamps: { year: '2026', received: ['Ricevuta', '27 nov.'], read: ['Letta', '27 nov.'], looked: ['Cercata', '2 dic.'], away: ['Riposta', '27 nov.'], way: ['In viaggio', '6 dic.'], filed: ['Archiviata', '16 dic.'] },
   paper: {
-    h2: 'Tanta carta, e troppo privata per caricarla da qualche parte.',
+    h2: 'Ha tanti documenti di carta, e quasi tutti sono troppo privati per caricarli da qualche parte.',
     p1: 'Una bolletta, un avviso fiscale, la lettera del medico, quaranta pagine di contratto. Da qualche parte ci sono scadenze che non può perdere.',
     p2: 'Un’IA potrebbe leggere tutto, ma la maggior parte dei servizi vuole prima i Suoi documenti sui propri server.',
     p3: 'StarkLLM rovescia le cose: il modello viene sul Suo PC e i Suoi documenti restano dove sono.',
@@ -82,7 +82,7 @@ export default {
     wait: 'Risponda alle domande e il risultato comparirà qui.',
     ok: 'Il Suo PC basta. StarkLLM sceglie un modello adatto.',
     slow: 'Funziona, con il modello più piccolo. Le risposte richiedono più tempo; con {good} di memoria è più veloce.',
-    noOs: 'StarkLLM richiede Windows 10 o 11 (64 bit). Una versione per Mac arriverà prossimamente.',
+    noOs: 'StarkLLM richiede Windows 10 o 11 (64 bit). La versione per Mac è in fase di sviluppo.',
     noRam: 'Con meno di {min} di memoria i modelli di IA non ci stanno.',
     noDisk: 'Liberi prima {disk}: l’app, il motore e i modelli hanno bisogno di questo spazio.',
     unknown: 'Controlli in Impostazioni › Sistema › Informazioni, poi risponda di nuovo.',

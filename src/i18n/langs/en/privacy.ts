@@ -59,8 +59,8 @@ export default {
     note: 'Commands you allow in Terminal and tool servers you add run as your own programs: they are not listed, and what they connect to is up to them. Ollama and Windows have their own update checks, which StarkLLM does not control.',
   },
   offline: {
-    h2: 'One switch: fully offline',
-    text: '"Fully offline" in Settings › Privacy & network refuses every online feature, closes the link to your phone and the relay, and never downloads anything, not even an update. Your documents, the inbox and the local models keep working. The first start asks once whether to stay online or go fully offline.',
+    h2: 'One switch, three levels: Connected, Offline, Confidential',
+    text: 'Since 2.8.0, a switch in the top bar of every page of the app has three levels. Connected: the internet features you turned on are allowed, and every connection is listed in Settings › Privacy & network. Offline (the "Fully offline" mode of earlier versions): nothing goes to the internet; no web search, web tasks, updates, downloads, online AI providers, tool servers or phone link. Confidential: like Offline, and StarkLLM also runs no tasks in a project folder and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. On every level your documents, the inbox and the local models keep working. The first start asks once whether to stay connected or go offline.',
   },
   atRest: {
     h2: 'Protection at rest',
@@ -84,9 +84,9 @@ export default {
   },
   check: {
     h2: 'Check it yourself',
-    lede: 'You do not have to trust StarkLLM\'s own screens. Turn "Fully offline" on, use the app, and look.',
+    lede: 'You do not have to trust StarkLLM\'s own screens. Set the privacy switch to "Offline", use the app, and look.',
     steps: [
-      { t: 'Resource Monitor', v: 'Win + R, "resmon", Network tab. With fully offline on, StarkLLM.exe, python.exe and ollama.exe should talk to 127.0.0.1 only.' },
+      { t: 'Resource Monitor', v: 'Win + R, "resmon", Network tab. With the switch on "Offline", StarkLLM.exe, python.exe and ollama.exe should talk to 127.0.0.1 only.' },
       { t: 'PowerShell', v: 'List every open connection that does not go to this PC, with the program that made it:' },
       { t: 'Wireshark', v: 'The strongest check: capture on your network adapter and filter out local traffic. Then turn web search on and watch DuckDuckGo appear, so you know the check works.' },
     ],

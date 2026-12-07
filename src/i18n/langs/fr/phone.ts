@@ -42,7 +42,7 @@ export default {
     h2: 'Bon à savoir',
     items: [
       'L’application est un aperçu. Il n’existe pas d’application pour iPhone.',
-      'Hors de chez vous, cela ne fonctionne que si le PC est allumé, que StarkLLM tourne et qu’il n’est pas entièrement hors ligne.',
+      'Hors de chez vous, cela ne fonctionne que si le PC est allumé, que StarkLLM tourne et que l’interrupteur de confidentialité est sur « Connecté ».',
       'Hors de chez vous, une connexion directe chiffrée est d’abord essayée, et le relais sert de solution de repli. Une connexion directe dépend des réseaux et n’est pas toujours possible.',
       'Une question posée depuis le téléphone reçoit sa réponse sur votre PC, sans recherche web ni modèles cloud, hors de chez vous également.',
       'Android 10 ou plus récent. L’application n’a ni outil d’analyse, ni service de rapport de plantage, ni services Google Play.',

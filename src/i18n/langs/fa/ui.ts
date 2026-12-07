@@ -1,7 +1,7 @@
 const L = (s: string) => `⁦${s}⁩`;
 
 export default {
-  nav: { home: 'خانه', product: 'محصول', manual: 'راهنما', download: 'دانلود', about: 'درباره', contact: 'تماس', github: 'GitHub' },
+  nav: { home: 'خانه', product: 'محصول', manual: 'راهنمای کاربر', download: 'دانلود', about: 'درباره', contact: 'تماس', github: 'GitHub' },
   menu: 'منو',
   skip: 'رفتن به محتوا',
   footer: {
@@ -13,7 +13,7 @@ export default {
       'به سخت‌افزار، تنظیمات و مدل‌های محلی‌ای که انتخاب می‌کنید بستگی دارد.',
       'جایگزین قضاوت متخصص نیست.',
     ],
-    help: 'راهنما و رفع اشکال',
+    help: 'رفع اشکال',
     related: 'پروژه‌های مرتبط',
     repo: 'مخزن GitHub',
     legal: 'اطلاعات حقوقی',

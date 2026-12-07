@@ -1,5 +1,5 @@
 export default {
-  manual: { title: 'Manual de usuario | StarkLLM' },
+  manual: { title: 'Manual de usuario | StarkLLM', description: 'El manual de usuario de StarkLLM: instalación, primer inicio, documentos, cartas y plazos, conversación con fuentes, base de conocimiento, herramientas, ajustes y solución de problemas.' },
   about: { title: 'Acerca de | StarkLLM' },
   contact: { title: 'Contacto y soporte | StarkLLM', description: 'Contacto y soporte para StarkLLM: correo electrónico, GitHub y comunidad.' },
   legal: {

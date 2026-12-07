@@ -57,8 +57,8 @@ export default {
     note: 'Les commandes que vous autorisez dans le Terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes : ils ne figurent pas dans la liste, et ce à quoi ils se connectent ne dépend que d’eux. Ollama et Windows ont leurs propres vérifications de mises à jour, que StarkLLM ne contrôle pas.',
   },
   offline: {
-    h2: 'Un seul interrupteur : entièrement hors ligne',
-    text: '« Entièrement hors ligne », dans Paramètres › Confidentialité et réseau, refuse toute fonction en ligne, ferme la liaison avec votre téléphone et la connexion au relais, et ne télécharge jamais rien, pas même une mise à jour. Vos documents, la boîte de réception et les modèles locaux continuent de fonctionner. Au premier démarrage, StarkLLM vous demande une fois s’il doit rester en ligne ou passer entièrement hors ligne.',
+    h2: 'Un interrupteur, trois niveaux : Connecté, Hors ligne, Confidentiel',
+    text: 'Depuis la 2.8.0, un interrupteur dans la barre du haut de chaque page de l’application offre trois niveaux. Connecté : les fonctions Internet que vous avez activées sont autorisées, et chaque connexion figure dans Paramètres › Confidentialité et réseau. Hors ligne (le mode « Entièrement hors ligne » des versions précédentes) : rien ne part vers Internet ; pas de recherche web, de tâches web, de mises à jour, de téléchargements, de fournisseurs d’IA en ligne, de serveurs d’outils ni de liaison avec le téléphone. Confidentiel : comme Hors ligne, et en plus StarkLLM n’exécute aucune tâche dans un dossier de projet et ne copie rien dans le presse-papiers. Un niveau plus privé s’applique aussitôt ; un niveau moins privé demande d’abord. À chaque niveau, vos documents, la boîte de réception et les modèles locaux continuent de fonctionner. Au premier démarrage, StarkLLM vous demande une fois s’il doit rester connecté ou passer hors ligne.',
   },
   atRest: {
     h2: 'Protection des données au repos',
@@ -82,9 +82,9 @@ export default {
   },
   check: {
     h2: 'Vérifiez par vous-même',
-    lede: 'Vous n’avez pas à vous fier aux écrans de StarkLLM. Activez « Entièrement hors ligne », utilisez l’application, et regardez.',
+    lede: 'Vous n’avez pas à vous fier aux écrans de StarkLLM. Mettez l’interrupteur de confidentialité sur « Hors ligne », utilisez l’application, et regardez.',
     steps: [
-      { t: 'Moniteur de ressources', v: 'Win + R, « resmon », onglet Réseau. Entièrement hors ligne, StarkLLM.exe, python.exe et ollama.exe ne doivent communiquer qu’avec 127.0.0.1.' },
+      { t: 'Moniteur de ressources', v: 'Win + R, « resmon », onglet Réseau. Avec l’interrupteur sur « Hors ligne », StarkLLM.exe, python.exe et ollama.exe ne doivent communiquer qu’avec 127.0.0.1.' },
       { t: 'PowerShell', v: 'Listez chaque connexion ouverte qui ne va pas vers ce PC, avec le programme qui l’a établie :' },
       { t: 'Wireshark', v: 'La vérification la plus poussée : capturez le trafic de votre carte réseau et filtrez le trafic local. Activez ensuite la recherche web et regardez DuckDuckGo apparaître : vous savez alors que la vérification fonctionne.' },
     ],

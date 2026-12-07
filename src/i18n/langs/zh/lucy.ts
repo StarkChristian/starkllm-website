@@ -11,10 +11,10 @@ export default {
   stripText: 'Lucy是StarkLLM的向导。',
   hero: { line: '您好，我是Lucy！您的文档留在您的电脑上。关于StarkLLM的任何问题都可以问我，或者让我带您看看？' },
   download: {
-    news: '{v}版已发布！',
+    news: '{v}版已发布。',
     newsDate: '发布于{d}。',
     point:
-      '紫色的大按钮用于下载安装程序。自v2.1.2起，它由“Open Source Developer Christian Stark”签名，因此Windows可以验证发布者。自己检查的方法：右键点击文件，选择“Properties”（属性），再打开“Digital Signatures”（数字签名）。如果Windows仍然发出警告，请核对这个名称，并比对下方的校验和。',
+      '紫色的大按钮用于下载安装程序。自v2.1.2起，它由“Open Source Developer Christian Stark”签名，因此Windows可以验证发布者。自己检查的方法：右键点击文件，选择“Properties”（属性），再打开“Digital Signatures”（数字签名）。如果Windows仍然发出警告，请核对这个名称，并比对上方的校验和。',
   },
   privacy: '您的文档、检索索引、聊天和模型都留在这台电脑上。少数附加功能可以联网，但只有在您开启时才会联网，而且当问题离开您的电脑时，聊天会告诉您。',
   localModels: '语言模型通过Ollama在您自己的电脑上运行。首次下载之后，StarkLLM无需联网也能继续工作。',
@@ -23,7 +23,7 @@ export default {
     'tech-rag': '这是应用中的一个回答。来源列在它的下方，方便您核对。',
     'tech-knowledge-base': '这是知识库，其中有一个已建立索引的文件夹。',
     'tech-voice': '语音选项在设置中。',
-    'tech-themes': '这是“Settings › Appearance”（设置 › 外观）中的主题库。点击一个主题，它会立即生效。',
+    'tech-themes': '这是“设置 › 外观”中的主题库。点击一个主题，它会立即生效。',
   },
   lost: { line: '嗯，那个页面去哪儿了？我到处都找过了，还是找不到。', back: '返回首页' },
   about: {

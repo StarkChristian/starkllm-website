@@ -22,7 +22,7 @@ export default {
     portable: 'Taşınabilir (.exe)',
     github: 'GitHub',
     shaH: 'SHA-256 sağlama toplamları',
-    shaLede: 'Çalıştırmadan önce dosyanın bütünlüğünü doğrulamak için indirdiğiniz dosyanın SHA-256 özetini aşağıdakiyle karşılaştırın:',
+    shaLede: 'Çalıştırmadan önce dosyanın bütünlüğünü doğrulamak için indirdiğiniz dosyanın SHA-256 sağlama toplamını aşağıdakiyle karşılaştırın:',
     setupLabel: `StarkLLM-v${V}-Setup.exe (Windows yükleyicisi)`,
     portableLabel: `StarkLLM-v${V}-Portable.exe (taşınabilir çalıştırılabilir dosya)`,
     verify: 'PowerShell’de doğrulayın:',
@@ -67,7 +67,7 @@ export default {
     h2: 'Uygulamaya genel bakış',
     lede: 'StarkLLM’i makinenizde çalıştırdığınızda sizi nelerin beklediğine adım adım bir bakış.',
     steps: [
-      { t: 'Adım 1: Bilgi Tabanı ve çalışma alanları', v: 'Belgeleri kalıcı bir Bilgi Tabanı (Knowledge Base) katmanına dizinlemek için yerel klasörleri bağlayın.', kind: 'kb', alt: 'StarkLLM bilgi tabanı yapılandırması (arayüz İngilizce)' },
+      { t: 'Adım 1: Bilgi Tabanı ve çalışma alanları', v: 'Belgeleri kalıcı bir Bilgi Tabanı (Knowledge Base) katmanına dizinlemek için yerel klasörleri bağlayın.', kind: 'kb', alt: 'StarkLLM Bilgi Tabanı yapılandırması (arayüz İngilizce)' },
       { t: 'Adım 2: Belgeye dayalı sohbet', v: 'Dizinlenmiş belgelere dayanan sorular sorun; kaynak dosya göstergeleriyle birlikte.', kind: 'chat', alt: 'StarkLLM belgeye dayalı sohbet (arayüz İngilizce)' },
       { t: 'Adım 3: Kontrol edebileceğiniz kaynaklar', v: 'Bir yanıtın altındaki kaynağa tıklayarak dayandığı pasajları kelimesi kelimesine okuyun ve belgeyi o sayfada açın.', kind: 'sources', alt: 'Bir yanıtın dayandığı pasajlar kelimesi kelimesine ve sayfaya bağlantıyla gösteriliyor (arayüz İngilizce)' },
       { t: 'Adım 4: Güvenli yerel araçlar', v: 'Süreç içi model aracı çağrılarını doğrudan sohbette inceleyin, düzenleyin ve onaylayın.', kind: 'tool' },
@@ -77,7 +77,7 @@ export default {
   faq: {
     h2: 'Sık sorulan sorular',
     items: [
-      ['Verilerim bilgisayarımdan çıkıyor mu?', 'StarkLLM, verilerinizi makinenizde tutacak şekilde tasarlanmıştır. Belgeler bilgisayarınızdaki yerel bir ChromaDB veritabanında saklanır ve yapay zekâ çıkarımı bilgisayarınızda Ollama ile çalışır. Web araması, bir web görevi, bir bulut model sağlayıcısı, web’den içe aktarma, piyasa fiyatları veya güncelleme denetimi gibi isteğe bağlı bir çevrimiçi özelliği siz açmadığınız sürece hiçbir şey bilgisayarınızdan çıkmaz. Ayarlar › Gizlilik ve ağ, StarkLLM’in kurduğu her bağlantıyı listeler ve “Tamamen çevrimdışı” hepsini reddeder. Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır ve listede yer almaz.'],
+      ['Verilerim bilgisayarımdan çıkıyor mu?', 'StarkLLM, verilerinizi makinenizde tutacak şekilde tasarlanmıştır. Belgeler bilgisayarınızdaki yerel bir ChromaDB veritabanında saklanır ve yapay zekâ çıkarımı bilgisayarınızda Ollama ile çalışır. Web araması, bir web görevi, bir bulut model sağlayıcısı, web’den içe aktarma, piyasa fiyatları veya güncelleme denetimi gibi isteğe bağlı bir çevrimiçi özelliği siz açmadığınız sürece hiçbir şey bilgisayarınızdan çıkmaz. Ayarlar › Gizlilik ve ağ, StarkLLM’in kurduğu her bağlantıyı listeler ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder. Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır ve listede yer almaz.'],
       ['Telefonum için bir uygulama var mı?', 'Evet, Android için, önizleme olarak. Bilgisayarınızdaki StarkLLM ile birlikte çalışır. Android uygulaması Google Play’de test aşamasındadır. Uygulamayı Google Play’den almak isterseniz e-posta adresinizi info@starkllm.com adresine gönderin; size Google Play bağlantısı gönderilir.'],
       ['StarkLLM ücretsiz mi?', 'Evet. Kişisel, araştırma ve ticari kullanım için Apache 2.0 altında ücretsiz ve açık kaynaklıdır. Abonelik, telemetri veya gizli kademe yoktur. Garanti verilmeksizin “olduğu gibi” sunulur.'],
       ['Yanıtlar neden yavaş olabilir?', 'Hız donanımınıza bağlıdır. Ayrı bir GPU yoksa Ollama CPU çıkarımına geçer; bu çok daha yavaştır. 8 GB+ VRAM’li ayrı bir NVIDIA GPU çok daha hızlı üretir.'],
@@ -98,8 +98,8 @@ export default {
     safeH: 'Daha güvenli: indirin, okuyun, sonra çalıştırın',
     safeText: `Betiği indirin, okuyun ve sonra çalıştırın. -NoRun yalnızca yükleyiciyi indirir ve doğrular; -Version ${V} belirli bir sürümü seçer.`,
     macH: 'macOS',
-    soon: 'Çok yakında',
-    macText: 'Mac sürümü geliştiriliyor. Hazır olduğunda bu komut onu da aynı şekilde, Apple imzasını ve noter onayını (notarization) doğruladıktan sonra kuracak. O zamana kadar yalnızca Mac sürümünün yolda olduğunu söyler.',
+    soon: 'Geliştiriliyor',
+    macText: 'Mac sürümü geliştiriliyor. Hazır olduğunda bu komut onu da aynı şekilde, Apple imzasını ve noter onayını (notarization) doğruladıktan sonra kuracak. O zamana kadar yalnızca Mac sürümünün geliştirilmekte olduğunu söyler.',
     copy: 'Kopyala',
     copied: 'Kopyalandı',
     docs: 'Betiğin neleri doğruladığı, adım adım (GitHub)',
