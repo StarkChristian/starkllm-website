@@ -12,3 +12,4 @@ src/data/release.json
 # written by tools/make_crops.mjs from the screenshots and src/data/shot-crops.json before every build
 src/assets/crops/
 .astro-cache
+.dist-*
