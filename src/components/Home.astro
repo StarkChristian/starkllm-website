@@ -7,6 +7,7 @@
 // Text: start.ts (2026 home) and desk.ts (letter, slip, drawings, web panel, check); 2.8.0 texts in release280.ts.
 import Icon from './Icon.astro';
 import ShotCard from './ShotCard.astro';
+import { shotFile } from '../lib/shots';
 import TrustBar from './TrustBar.astro';
 import RequirementsBox from './RequirementsBox.astro';
 import PcCheck from './PcCheck.astro';
@@ -172,7 +173,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
         {tiles.map((t) => (
           <article class="dcard">
             <div class="dcard-copy"><span class="tag">{t.tag}</span><h3>{t.title}</h3><p>{t.text}</p></div>
-            <div class="dcard-media"><ShotCard name={t.shot} lang={lang} /></div>
+            {shotFile(t.shot, lang) && <div class="dcard-media"><ShotCard name={t.shot} lang={lang} /></div>}
           </article>
         ))}
       </div>
