@@ -135,8 +135,9 @@ export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }
     // the first frame is frame 0 exactly (time 0), the same picture as the pre-rendered image under the canvas
     const dt = first ? 0 : Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; time += dt;
     const px = sx(ptr.x, dt), py = sy(ptr.y, dt);
-    const yaw = Math.sin(time * 0.16) * 0.22 + px * 0.28;
-    const pitch = 0.07 + Math.sin(time * 0.12 + 1.3) * 0.08 + py * 0.18;
+    // idle sway plus the turn towards the pointer: up to about 30 degrees of yaw and 17 degrees of pitch
+    const yaw = Math.sin(time * 0.16) * 0.22 + px * 0.52;
+    const pitch = 0.07 + Math.sin(time * 0.12 + 1.3) * 0.08 + py * 0.3;
     const breathe = 1 + Math.sin(time * 0.55) * 0.012;
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix4fv(uMv, false, modelView(yaw, pitch, breathe, 12.9));
