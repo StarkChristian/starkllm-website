@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: 'ab 2.8',
+  path: 'Einstellungen → Darstellung',
+  strip: {
+    h2: 'Wählen Sie Ihr Design',
+    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Designs. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
+    more: 'Alle {n} Designs ansehen',
+  },
+  page: {
+    title: 'Designs | StarkLLM',
+    description: 'Alle {n} Designs von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Designs mit Muster. Sie wählen eines unter Einstellungen → Darstellung.',
+    h1: 'Designs',
+    lede: 'StarkLLM bietet {n} Designs. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
+    groups: { dark: 'Dunkel', light: 'Hell', contrast: 'Hoher Kontrast', pattern: 'Mit Muster' },
+    defaultDark: 'Dunkles Standard-Design',
+    defaultLight: 'Helles Standard-Design',
+    zoomHint: 'Wählen Sie ein Bild aus, um es größer zu sehen.',
+  },
+  suits: {
+    midnight: 'Ruhiges dunkles Schiefergrau mit Violett und goldenem Logo: ein dezenter dunkler Look für jeden Tag.',
+    oled: 'Reines Schwarz mit Himmelblau: für OLED-Bildschirme und dunkle Räume.',
+    ember: 'Warmes Anthrazit mit Orange: gemütlich für die Arbeit am Abend.',
+    fjord: 'Tiefes Blaugrau mit Cyan: kühl und ruhig für lange Sitzungen.',
+    forest: 'Dunkles Grüngrau mit Mint: angenehm für die Augen.',
+    rose: 'Dunkles Pflaumenrot mit Rosa: sanft und warm.',
+    paper: 'Ruhiges, warmes Papier: gut zum Lesen von Briefen.',
+    mist: 'Kühles Hellgrau mit Petrol: frisch und klar bei Tageslicht.',
+    'contrast-dark': 'Schwarz und Weiß mit Gelb und kräftigen Fokusrahmen: bei Sehschwäche.',
+    'contrast-light': 'Weiß und Schwarz mit Tiefblau und kräftigen Fokusrahmen: bei Sehschwäche in hellen Räumen.',
+    'doodle-plus': 'Die kleinen Zeichnungen auf warmem Papier, in ruhigeren Farben.',
+    dark: 'Das Aussehen von StarkLLM bis 2.7: tiefes Schiefergrau mit Violett.',
+    pink: 'Neonpink auf fast Schwarz: für einen lebhaften Bildschirm.',
+    black: 'Reines Schwarz mit blauen Akzenten: spart Strom auf OLED-Bildschirmen.',
+    emerald: 'Dunkel mit Smaragdgrün: ein klassischer Look für die Arbeit am Abend.',
+    amber: 'Dunkel mit warmem Bernstein: schont nachts die Augen.',
+    nord: 'Marineblau mit kühlem Cyan: ein ruhiger, kühler Bildschirm.',
+    light: 'Hell und klar mit sanften Schatten: für helle Büros.',
+    doodle: 'Warmes Papier mit kleinen Zeichnungen: freundlich für die ganze Familie.',
+    'doodle-night': 'Die kleinen Zeichnungen auf ruhigem, dunklem Hintergrund.',
+    flowers: 'Kleine Blumen auf zartem Rosé: ein fröhlicher heller Bildschirm.',
+    matrix: 'Grüner Code-Regen auf Schwarz, in einer Schrift mit fester Zeichenbreite.',
+    stars: 'Ein stiller Nachthimmel mit goldenen Akzenten: für entspannte Abende.',
+  },
+};

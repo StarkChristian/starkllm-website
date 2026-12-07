@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: 'with 2.8',
+  path: 'Settings → Appearance',
+  strip: {
+    h2: 'Choose your look',
+    text: 'Dark or light, calm or playful, or high contrast for low vision: StarkLLM has {n} themes. You pick one in {path}, and the change shows at once.',
+    more: 'See all {n} themes',
+  },
+  page: {
+    title: 'Themes | StarkLLM',
+    description: 'All {n} themes of StarkLLM 2.8 with a picture of each: dark, light, high contrast and themes with a pattern. You pick one in Settings → Appearance.',
+    h1: 'Themes',
+    lede: 'StarkLLM has {n} themes. You pick one in {path}; the change shows at once and stays for the next start. Each picture shows the start page of StarkLLM 2.8 in that theme.',
+    groups: { dark: 'Dark', light: 'Light', contrast: 'High contrast', pattern: 'With a pattern' },
+    defaultDark: 'Default dark theme',
+    defaultLight: 'Default light theme',
+    zoomHint: 'Select a picture to see it larger.',
+  },
+  suits: {
+    midnight: 'Calm dark slate with violet and a gold mark: a quiet dark look for every day.',
+    oled: 'Pure black with sky blue: for OLED screens and dark rooms.',
+    ember: 'Warm charcoal with orange: cosy for evening work.',
+    fjord: 'Deep blue-grey with cyan: cool and calm for long sessions.',
+    forest: 'Dark green-grey with mint: easy on the eyes.',
+    rose: 'Dark plum with pink: soft and warm.',
+    paper: 'Calm, warm paper: good for reading letters.',
+    mist: 'Cool light grey with teal: fresh and clear in daylight.',
+    'contrast-dark': 'Black and white with yellow and thick focus rings: for low vision.',
+    'contrast-light': 'White and black with deep blue and thick focus rings: for low vision in a bright room.',
+    'doodle-plus': 'The doodles on warm paper, in calmer colours.',
+    dark: 'The look of StarkLLM up to 2.7: deep slate with violet.',
+    pink: 'Neon pink on near black: for a lively screen.',
+    black: 'Pure black with blue accents: saves power on OLED screens.',
+    emerald: 'Dark with emerald green: a classic look for evening work.',
+    amber: 'Dark with warm amber: gentle on the eyes at night.',
+    nord: 'Navy with cool cyan: a calm, cool screen.',
+    light: 'Bright and clean with soft shadows: for bright offices.',
+    doodle: 'Warm paper with little drawings: friendly for the whole family.',
+    'doodle-night': 'The doodles on a calm dark background.',
+    flowers: 'Small flowers on soft blush: a cheerful light screen.',
+    matrix: 'Green code rain on black, in a monospace font.',
+    stars: 'A quiet night sky with gold accents: for relaxed evenings.',
+  },
+};

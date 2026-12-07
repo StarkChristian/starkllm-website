@@ -16,8 +16,6 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const data = readData();
   const ASPECT = 1050 / 1080, M = 16;
   const BLOCK = 'a,button,input,select,textarea,summary,label,[role=button],[role=link]';
-  // phones: she must not cover text either (in RTL her corner is where the lines end)
-  const TEXT = BLOCK + ',p,li,h1,h2,h3,h4,dt,dd,td,th,figcaption,blockquote,pre,img,picture,svg:not(.lucy)';
   const narrow = () => innerWidth < 600;
   const TUCK = 14;   // px of her left visible when she tucks into the page margin
   // right-to-left pages (ar, fa): her corner is the bottom-left one, and she steps aside to the right
@@ -63,17 +61,38 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const schedule = () => { if (!raf) raf = requestAnimationFrame(frame); };
 
   // after scrolling stops: if links, buttons or fields are under her, stand somewhere free (right edge higher up, then left)
+  // phones: also the text itself. Each line's own boxes count (a Range over the text), not the whole block, so a short
+  // right-to-left line leaves the left corner free while a line that runs under her does not.
+  const MEDIA = 'img,picture,video,svg:not(.lucy),pre,table';
+  function hitsText(el: Element, r: { x: number; y: number; w: number; h: number }) {
+    for (const n of Array.from(el.childNodes)) {
+      if (n.nodeType !== 3 || !n.textContent?.trim()) continue;
+      const g = document.createRange();
+      g.selectNodeContents(n);
+      for (const b of Array.from(g.getClientRects())) {
+        if (b.right > r.x - 4 && b.left < r.x + r.w + 4 && b.bottom > r.y - 4 && b.top < r.y + r.h + 4) return true;
+      }
+    }
+    return false;
+  }
   function free(s: number, l: number) {
-    const w = size(), h = w * ASPECT, d = docked(w, s, l, false), sel = narrow() ? TEXT : BLOCK;
-    for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) {
+    const w = size(), h = w * ASPECT, d = docked(w, s, l, false), phone = narrow();
+    const box = { x: d.x, y: d.y, w, h }, seen = new Set<Element>();
+    const steps = phone ? [0, 1 / 3, 2 / 3, 1] : [0, 0.5, 1];
+    for (const fx of steps) for (const fy of steps) {
       const x = Math.min(innerWidth - 1, Math.max(0, d.x + fx * w)), y = Math.min(innerHeight - 1, Math.max(0, d.y + fy * h));
-      for (const el of document.elementsFromPoint(x, y)) if (!el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host') && el.closest(sel)) return false;
+      for (const el of document.elementsFromPoint(x, y)) {
+        if (seen.has(el) || el.closest('[data-lucy-dock],.lucy-panel,.lucy-chip,.lucy-host')) continue;
+        seen.add(el);
+        if (el.closest(BLOCK)) return false;
+        if (phone && (el.closest(MEDIA) || hitsText(el, box))) return false;
+      }
     }
     return true;
   }
   function settle() {
     if (open || p < 1 || document.hidden) return;
-    const options: [number, number][] = [[home, 0], [home, 80], [home, 160], [-home, 0], [-home, 80]];
+    const options: [number, number][] = [[home, 0], [home, 80], [home, 160], [-home, 0], [-home, 80], [-home, 160], [home, 240], [-home, 240]];
     const pick = options.find(([s, l]) => free(s, l));
     const t = !pick && narrow();
     const [s, l] = pick || options[0];
@@ -90,6 +109,7 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   root.classList.add('lucy-js');
   frame();
   setTimeout(settle, 500);
+  setTimeout(settle, 1600);   // again once fonts and pictures have taken their place
 
   // the chat panel (lazy)
   async function toggleChat() {

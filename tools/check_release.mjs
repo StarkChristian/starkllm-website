@@ -1,6 +1,6 @@
 // The guard before a real build: src/data/release.json must describe a public GitHub release exactly.
 // Runs in `npm run build` after tools/fetch_release.mjs. It stops the build when
-//   - the SHA-256 is not 64 hex characters, or is all zeros (a hand-written placeholder),
+//   - the SHA-256 is not 64 hex characters, or is all zeros, or the file is marked "placeholder" (hand-written),
 //   - the release v<version> is not public (missing, draft or pre-release),
 //   - the installer's name, size or SHA-256 differ from that release's asset,
 //   - SITE_VERSION is set (e.g. SITE_VERSION=2.8.0 for the 2.8 go-live) and the version is another one.
@@ -26,6 +26,7 @@ const setup = rel.setup ?? {};
 const sha = String(setup.sha256 ?? '');
 if (!/^[0-9a-f]{64}$/.test(sha)) fail(`the SHA-256 "${sha}" is not 64 hex characters.`);
 if (/^0+$/.test(sha)) fail('the SHA-256 is all zeros: release.json holds placeholders.');
+if (rel.placeholder === true || /placeholder/i.test(String(rel.note ?? ''))) fail('release.json is marked as a placeholder (hand-written for a preview).');
 if (!/^\d+\.\d+\.\d+$/.test(String(rel.version ?? ''))) fail(`"${rel.version}" is not a version like 2.8.0.`);
 const want = process.env.SITE_VERSION;
 if (want && want !== rel.version) fail(`SITE_VERSION is ${want}, but the release is ${rel.version}.`);

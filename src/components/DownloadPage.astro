@@ -10,7 +10,7 @@ import RequirementsBox from './RequirementsBox.astro';
 import { download, GITHUB_URL } from '../i18n/download';
 import { localePath, languages, type Lang } from '../i18n/ui';
 import { lucy, fill } from '../i18n/lucy';
-import { RELEASE } from '../data/release';
+import { RELEASE, PENDING, PENDING_TEXT } from '../data/release';
 import { rel260 } from '../i18n/release260';
 import { newsPill } from '../i18n/release280';
 import { start } from '../i18n/site';
@@ -53,7 +53,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
       <div class="dl-band-in" style="align-items:start">
         <div class="stack" style="--flow:var(--space-m)">
           <h2 id="rel-h" style="font-size:var(--step-3)">{c.release.h2}</h2>
-          <ul class="facts">{c.release.facts.map(([k, v]) => (<li><span>{k}</span><span>{v}</span></li>))}</ul>
+          <ul class="facts">{c.release.facts.map(([k, v], i) => (<li><span>{k}</span>{PENDING && i === 2 ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{v}</span>}</li>))}</ul>
           <div class="btn-row">
             <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{c.release.installer}</a>
             {RELEASE.portable && <a class="btn" href={RELEASE.portable.url}>{c.release.portable}</a>}
@@ -64,7 +64,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
         <div class="stack" style="--flow:var(--space-s)">
           <h3>{c.release.shaH}</h3>
           <p class="small">{c.release.shaLede}</p>
-          <div class="sha"><span>{c.release.setupLabel}</span><code>{RELEASE.setup.sha256}</code></div>
+          <div class="sha"><span>{c.release.setupLabel}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <code>{RELEASE.setup.sha256}</code>}</div>
           {RELEASE.portable && <div class="sha"><span>{c.release.portableLabel}</span><code>{RELEASE.portable.sha256}</code></div>}
           <p class="small">{c.release.verify}</p>
           <code style="display:block;padding:.6rem .8rem;border-radius:var(--r-sm);background:oklch(22% 0.03 292);border:1px solid oklch(32% 0.04 295);font-size:var(--step--2);overflow-wrap:anywhere">Get-FileHash -Algorithm SHA256 {RELEASE.setup.name}</code>

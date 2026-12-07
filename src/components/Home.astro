@@ -17,7 +17,8 @@ import { start, common, desk, fill } from '../i18n/site';
 import { localePath, languages, dirOf, type Lang } from '../i18n/ui';
 import { newsPill, rel280, has280 } from '../i18n/release280';
 import { stepDrawing, phoneDrawing } from '../lib/drawings';
-import { RELEASE, V, SIZE_MB } from '../data/release';
+import { RELEASE, V, SIZE_MB, PENDING, PENDING_TEXT } from '../data/release';
+import ThemeStrip from './ThemeStrip.astro';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = start[lang];
@@ -55,7 +56,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
         <a class="btn primary" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
         <a class="link-arrow" href="#how">{d.hero.cta2}<Icon name="arrow" size={17} /></a>
       </div>
-      <p class="hero-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+      <p class="hero-meta">{fill(PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
     </div>
 
     <div class="desk" id="letter" data-letter>
@@ -223,6 +224,8 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
   </div>
 </section>
 
+<ThemeStrip lang={lang} />
+
 <section class="sec mgn" id="who" aria-labelledby="who-h">
   <div class="wrap">
     <Postmark label={d.stamps.filed[0]} date={d.stamps.filed[1]} year={d.stamps.year} />
@@ -250,9 +253,9 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
           <ul class="facts">
             <li><span>{c.download.version}</span><span>{V}</span></li>
             <li><span>{c.download.released}</span><span>{published}</span></li>
-            <li><span>{c.download.size}</span><span>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</span></li>
+            <li><span>{c.download.size}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</span>}</li>
           </ul>
-          <div class="sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code>{RELEASE.setup.sha256}</code></div>
+          <div class="sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <code>{RELEASE.setup.sha256}</code>}</div>
           <div class="bars" aria-hidden="true"></div>
         </div>
         <div class="stack" style="--flow:var(--space-s)">

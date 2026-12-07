@@ -3,7 +3,7 @@
 import Icon from './Icon.astro';
 import { common } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
-import { V, SIZE_MB } from '../data/release';
+import { V, SIZE_MB, PENDING } from '../data/release';
 const { lang, id = 'cta-h' } = Astro.props as { lang: Lang; id?: string };
 const c = common[lang].cta;
 ---
@@ -20,7 +20,7 @@ const c = common[lang].cta;
             <a class="btn primary" href={localePath(lang, '/download')}><Icon name="download" size={18} />{c.btn}</a>
             <a class="btn" href={localePath(lang, '/manual')}>{c.alt}</a>
           </div>
-          <p class="small mono muted">v{V} · {SIZE_MB} MB · Apache 2.0</p>
+          <p class="small mono muted">v{V}{PENDING ? '' : ` · ${SIZE_MB} MB`} · Apache 2.0</p>
         </div>
       </div>
     </div>

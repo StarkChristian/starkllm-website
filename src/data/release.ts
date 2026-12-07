@@ -18,3 +18,16 @@ if (!r?.version || !r.published || !r.setup?.url || !r.setup.size || !r.setup.sh
 export const RELEASE: Release = r;
 export const V = RELEASE.version;
 export const SIZE_MB = Math.round(RELEASE.setup.size / 1_000_000); // decimal megabytes (10^6 bytes)
+// A hand-written release.json for a private preview (SHA-256 all zeros, or "placeholder": true): the pages then show
+// PENDING_TEXT in place of size and checksum, never invented numbers. tools/check_release.mjs stops every real build
+// (npm run build) on such a file, so it never reaches the live site.
+export const PENDING = /^0+$/.test(RELEASE.setup.sha256) || (data as { placeholder?: boolean }).placeholder === true;
+export const PENDING_TEXT: Record<string, string> = {
+  en: 'filled in at release', de: 'wird bei der Veröffentlichung eingetragen', es: 'se indicará al publicar la versión',
+  fr: 'sera indiqué à la publication', it: 'sarà indicato al rilascio', tr: 'sürüm yayımlanınca eklenecek',
+  zh: '发布时填写', ja: 'リリース時に記入されます', fa: 'هنگام انتشار درج می‌شود', ar: 'يُضاف عند الإصدار',
+};
+// second lock, for a bare `astro build` that skips tools/check_release.mjs: placeholders only with SITE_PREVIEW=1
+if (PENDING && process.env.SITE_PREVIEW !== '1') {
+  throw new Error('[release] src/data/release.json holds placeholders. A private preview builds with SITE_PREVIEW=1; the live site only with real release data (npm run build).');
+}

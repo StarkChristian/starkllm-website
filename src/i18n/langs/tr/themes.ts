@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: '2.8 ile',
+  path: 'Ayarlar → Görünüm',
+  strip: {
+    h2: 'Görünümünüzü seçin',
+    text: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de {n} tema var. {path} bölümünden birini seçtiğinizde değişiklik hemen görünür.',
+    more: '{n} temanın hepsini görün',
+  },
+  page: {
+    title: 'Temalar | StarkLLM',
+    description: 'StarkLLM 2.8’in {n} teması, her biri bir resimle: koyu, açık, yüksek kontrastlı ve desenli temalar. Ayarlar → Görünüm bölümünden birini seçebilirsiniz.',
+    h1: 'Temalar',
+    lede: 'StarkLLM’de {n} tema var. {path} bölümünden birini seçtiğinizde değişiklik hemen görünür ve bir sonraki açılışta da korunur. Her resim, StarkLLM 2.8’in başlangıç sayfasını o temayla gösterir.',
+    groups: { dark: 'Koyu', light: 'Açık', contrast: 'Yüksek kontrast', pattern: 'Desenli' },
+    defaultDark: 'Varsayılan koyu tema',
+    defaultLight: 'Varsayılan açık tema',
+    zoomHint: 'Büyük görmek için bir resim seçin.',
+  },
+  suits: {
+    midnight: 'Mor tonlar ve altın renkli logoyla sakin, koyu arduvaz grisi: her gün için sade bir koyu görünüm.',
+    oled: 'Gök mavisi vurgulu saf siyah: OLED ekranlar ve karanlık odalar için.',
+    ember: 'Turuncu vurgulu sıcak antrasit: akşam çalışmaları için rahat bir görünüm.',
+    fjord: 'Camgöbeği vurgulu derin mavi-gri: uzun çalışmalar için serin ve sakin.',
+    forest: 'Nane yeşili vurgulu koyu yeşil-gri: gözü yormaz.',
+    rose: 'Pembe vurgulu koyu mürdüm: yumuşak ve sıcak.',
+    paper: 'Sakin, sıcak bir kâğıt: mektup okumak için ideal.',
+    mist: 'Turkuaz vurgulu serin açık gri: gün ışığında ferah ve net.',
+    'contrast-dark': 'Sarı vurgulu siyah-beyaz ve kalın odak çerçeveleri: az görenler için.',
+    'contrast-light': 'Koyu mavi vurgulu beyaz-siyah ve kalın odak çerçeveleri: aydınlık odada az görenler için.',
+    'doodle-plus': 'Küçük çizimler sıcak kâğıt üzerinde, daha sakin renklerle.',
+    dark: 'StarkLLM’in 2.7’ye kadarki görünümü: mor vurgulu derin arduvaz grisi.',
+    pink: 'Siyaha yakın zemin üzerinde neon pembe: canlı bir ekran için.',
+    black: 'Mavi vurgulu saf siyah: OLED ekranlarda enerji tasarrufu sağlar.',
+    emerald: 'Zümrüt yeşili vurgulu koyu tema: akşam çalışmaları için klasik bir görünüm.',
+    amber: 'Sıcak kehribar vurgulu koyu tema: geceleri gözü yormaz.',
+    nord: 'Soğuk camgöbeği vurgulu lacivert: sakin, serin bir ekran.',
+    light: 'Yumuşak gölgelerle aydınlık ve sade: aydınlık ofisler için.',
+    doodle: 'Küçük çizimlerle sıcak kâğıt: tüm aile için sevimli.',
+    'doodle-night': 'Küçük çizimler sakin, koyu bir zemin üzerinde.',
+    flowers: 'Yumuşak pudra pembesi üzerinde küçük çiçekler: neşeli, açık bir ekran.',
+    matrix: 'Siyah üzerinde yeşil kod yağmuru, eş aralıklı yazı tipiyle.',
+    stars: 'Altın vurgulu sakin bir gece göğü: huzurlu akşamlar için.',
+  },
+};

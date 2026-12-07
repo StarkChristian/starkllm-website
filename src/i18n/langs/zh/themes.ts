@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: '2.8 起',
+  path: '设置 → 外观',
+  strip: {
+    h2: '选择您喜欢的外观',
+    text: '深色或浅色，沉静或活泼，还有为低视力用户准备的高对比度：StarkLLM 共有 {n} 款主题。在“{path}”中选择一款，立即生效。',
+    more: '查看全部 {n} 款主题',
+  },
+  page: {
+    title: '主题 | StarkLLM',
+    description: 'StarkLLM 2.8 的全部 {n} 款主题，每款均附图片：深色、浅色、高对比度以及带图案的主题。可在“设置 → 外观”中选择。',
+    h1: '主题',
+    lede: 'StarkLLM 共有 {n} 款主题。在“{path}”中选择一款即可立即生效，下次启动时也会保留。每张图片展示的是 StarkLLM 2.8 在该主题下的起始页。',
+    groups: { dark: '深色', light: '浅色', contrast: '高对比度', pattern: '带图案' },
+    defaultDark: '默认深色主题',
+    defaultLight: '默认浅色主题',
+    zoomHint: '选择图片即可放大查看。',
+  },
+  suits: {
+    midnight: '沉静的深石板灰，配紫色与金色标志：适合日常使用的低调深色外观。',
+    oled: '纯黑配天蓝：适合 OLED 屏幕和昏暗的房间。',
+    ember: '暖炭灰配橙色：晚间工作时温馨舒适。',
+    fjord: '深蓝灰配青色：清爽沉静，适合长时间使用。',
+    forest: '深灰绿配薄荷绿：看久了眼睛也不累。',
+    rose: '深梅紫配粉色：柔和温暖。',
+    paper: '沉静温暖的纸张色调：适合阅读信件。',
+    mist: '冷调浅灰配青绿色：白天看起来清新明快。',
+    'contrast-dark': '黑白配黄色，焦点框加粗：适合低视力用户。',
+    'contrast-light': '白黑配深蓝，焦点框加粗：适合低视力用户在明亮的房间中使用。',
+    'doodle-plus': '暖色纸面上的手绘小图，配色更沉静。',
+    dark: 'StarkLLM 2.7 及之前版本的外观：深石板灰配紫色。',
+    pink: '近黑底色上的霓虹粉：让屏幕更有活力。',
+    black: '纯黑配蓝色点缀：在 OLED 屏幕上更省电。',
+    emerald: '深色配祖母绿：适合晚间工作的经典外观。',
+    amber: '深色配暖琥珀色：夜间使用不刺眼。',
+    nord: '海军蓝配冷青色：沉静清爽的屏幕。',
+    light: '明亮简洁，阴影柔和：适合光线充足的办公室。',
+    doodle: '暖色纸面配手绘小图：亲切友好，适合全家使用。',
+    'doodle-night': '沉静深色背景上的手绘小图。',
+    flowers: '淡粉底色上的小花：明快活泼的浅色屏幕。',
+    matrix: '黑底上的绿色代码雨，使用等宽字体。',
+    stars: '宁静的夜空配金色点缀：适合悠闲的夜晚。',
+  },
+};

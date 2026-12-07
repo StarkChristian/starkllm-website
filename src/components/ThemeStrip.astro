@@ -1,0 +1,26 @@
+---
+// Home: "Choose your look", a few themes (src/i18n/themes.ts STRIP) with a link to the page /themes. Shown only when the
+// release the site offers has the themes (src/data/themesGate.ts).
+import { STRIP, themesText, themeFill } from '../i18n/themes';
+import { hasThemes } from '../data/themesGate';
+import { localePath, type Lang } from '../i18n/ui';
+import ThemeCard from './ThemeCard.astro';
+import Icon from './Icon.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = themesText[lang];
+---
+{hasThemes && (
+  <section class="sec" id="themes" aria-labelledby="themes-h">
+    <div class="wrap">
+      <div class="body">
+        <p class="eb"><span class="badge">{t.since}</span></p>
+        <h2 id="themes-h">{t.strip.h2}</h2>
+        <p class="lead">{themeFill(t.strip.text, lang)}</p>
+        <ul class="theme-grid strip" role="list">{STRIP.map((id) => <ThemeCard id={id} lang={lang} />)}</ul>
+        <p class="more"><a class="link-arrow" href={localePath(lang, '/themes')}>{themeFill(t.strip.more, lang)}<Icon name="arrow" size={17} /></a></p>
+      </div>
+    </div>
+  </section>
+)}

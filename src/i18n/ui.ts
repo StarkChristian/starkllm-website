@@ -1,3 +1,4 @@
+import { hasThemes } from '../data/themesGate';
 // Languages of the site and the strings shared by header and footer. Page bodies are translated in src/i18n/*.ts.
 // To add a language see "Adding a language" in README.md: everything that differs per language is listed here or in the
 // per-page files next to this one, and the routes, canonical URLs, hreflang tags and the language switcher follow from it.
@@ -119,7 +120,7 @@ export const ui = { ...uiBase, ...uiMore } as unknown as Record<Lang, typeof uiB
 // policy and its English translation exist once, and links from other languages go to that single page.
 const translated = ['/', '/features', '/phone', '/privacy', '/changelog', '/download', '/help', '/manual', '/about', '/contact',
   '/tech-rag', '/tech-hybrid-search', '/tech-semantic-chunking', '/tech-knowledge-base', '/tech-workspaces', '/tech-multimodal',
-  '/tech-local-models', '/tech-privacy', '/tech-local-tools', '/tech-voice', '/tech-themes'];
+  '/tech-local-models', '/tech-privacy', '/tech-local-tools', '/tech-voice', '/tech-themes', ...(hasThemes ? ['/themes'] : [])];
 /** Pages that exist in each language. A new language may start with fewer pages: missing ones fall back to the default language. */
 // The legal texts are not translated into the new languages: they get a short notice page (/legal) that links to the English courtesy translation and the German originals.
 export const localizedPaths: Record<Lang, string[]> = { en: translated, de: translated, es: [...translated, '/legal'], fr: [...translated, '/legal'], it: [...translated, '/legal'], tr: [...translated, '/legal'], ar: [...translated, '/legal'], fa: [...translated, '/legal'], zh: [...translated, '/legal'], ja: [...translated, '/legal'] };

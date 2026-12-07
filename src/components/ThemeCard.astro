@@ -1,0 +1,33 @@
+---
+// One theme: its picture (the top of the app's start page in that theme, src/assets/themes/<lang>/<id>.webp) as a
+// lightbox link, its name as the app shows it, and optionally the line on who it suits. Without a picture: a swatch
+// in the theme's own colours (src/i18n/themes.ts), so the list is complete even before the pictures exist.
+import { getImage } from 'astro:assets';
+import { themePic, themeName, themesText, THEMES, DEFAULT_DARK, DEFAULT_LIGHT } from '../i18n/themes';
+import { common } from '../i18n/site';
+import type { Lang } from '../i18n/ui';
+import Icon from './Icon.astro';
+
+interface Props { id: string; lang: Lang; line?: boolean; heading?: 'h3' | 'h4' }
+const { id, lang, line = false } = Astro.props;
+const t = themesText[lang];
+const th = THEMES.find((x) => x.id === id)!;
+const name = themeName(id, lang);
+const pic = themePic(id, lang);
+const one = pic ? await getImage({ src: pic.img, format: 'webp', width: Math.round(pic.img.width / 2) }) : null;
+const two = pic ? await getImage({ src: pic.img, format: 'webp', width: pic.img.width }) : null;
+const badge = id === DEFAULT_DARK ? t.page.defaultDark : id === DEFAULT_LIGHT ? t.page.defaultLight : '';
+const alt = `${name}: ${t.page.h1}`;
+---
+<li class="theme-card" data-theme-id={id}>
+  {pic && one && two ? (
+    <a class="theme-pic zoom" href={two.src} data-lightbox data-w={pic.img.width} data-h={pic.img.height} data-alt={alt}>
+      <img src={one.src} srcset={`${one.src} 1x, ${two.src} 2x`} width={Math.round(pic.img.width / 2)} height={Math.round(pic.img.height / 2)} alt={alt} loading="lazy" decoding="async" />
+      <span class="zoom-tag"><Icon name="zoom" size={16} /><span class="sr-only">{common[lang].media.zoom}</span></span>
+    </a>
+  ) : (
+    <div class="theme-swatch" aria-hidden="true" style={`--sw-bg:${th.bg};--sw-card:${th.card};--sw-accent:${th.accent}`}><span></span><span></span><span></span></div>
+  )}
+  <p class="theme-name"><b><bdi>{name}</bdi></b>{badge && <span class="badge">{badge}</span>}</p>
+  {line && <p class="theme-suits">{(t.suits as Record<string, string>)[id]}</p>}
+</li>

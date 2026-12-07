@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: '2.8 から',
+  path: '設定 → 外観',
+  strip: {
+    h2: 'お好みの見た目に',
+    text: 'ダークかライトか、落ち着いた雰囲気か遊び心のあるものか。ロービジョンの方向けのハイコントラストもあります。StarkLLM のテーマは全 {n} 種類。「{path}」で選ぶと、すぐに切り替わります。',
+    more: '{n} 種類のテーマをすべて見る',
+  },
+  page: {
+    title: 'テーマ | StarkLLM',
+    description: 'StarkLLM 2.8 の全 {n} 種類のテーマを画像付きで紹介します：ダーク、ライト、ハイコントラスト、模様入り。「設定 → 外観」で選べます。',
+    h1: 'テーマ',
+    lede: 'StarkLLM のテーマは全 {n} 種類。「{path}」で選ぶとすぐに切り替わり、次回の起動時もそのまま保たれます。各画像は、そのテーマで表示した StarkLLM 2.8 のスタートページです。',
+    groups: { dark: 'ダーク', light: 'ライト', contrast: 'ハイコントラスト', pattern: '模様入り' },
+    defaultDark: '標準のダークテーマ',
+    defaultLight: '標準のライトテーマ',
+    zoomHint: '画像を選ぶと拡大表示されます。',
+  },
+  suits: {
+    midnight: '落ち着いたダークスレートにバイオレットと金色のロゴ：毎日使える静かなダーク。',
+    oled: '純粋な黒にスカイブルー：OLED 画面や暗い部屋に。',
+    ember: '温かみのあるチャコールにオレンジ：夜の作業をくつろいだ雰囲気に。',
+    fjord: '深いブルーグレーにシアン：涼しげで落ち着いた、長時間の作業向け。',
+    forest: 'ダークグリーングレーにミント：目にやさしい配色。',
+    rose: 'ダークプラムにピンク：やわらかく温かな印象。',
+    paper: '落ち着いた温かみのある紙の色：手紙を読むのにぴったり。',
+    mist: 'クールなライトグレーにティール：日中もさわやかで見やすい。',
+    'contrast-dark': '黒と白に黄色、太いフォーカス枠：ロービジョンの方に。',
+    'contrast-light': '白と黒に濃い青、太いフォーカス枠：明るい部屋で使うロービジョンの方に。',
+    'doodle-plus': '温かみのある紙に手描きのイラスト、より落ち着いた色で。',
+    dark: 'StarkLLM 2.7 までの見た目：深いスレートにバイオレット。',
+    pink: 'ほぼ黒の背景にネオンピンク：にぎやかな画面に。',
+    black: '純粋な黒に青のアクセント：OLED 画面で電力を節約。',
+    emerald: 'ダークにエメラルドグリーン：夜の作業に定番の見た目。',
+    amber: 'ダークに温かなアンバー：夜も目にやさしい。',
+    nord: 'ネイビーにクールなシアン：落ち着いた涼しげな画面。',
+    light: '明るくすっきり、やわらかな影：明るいオフィスに。',
+    doodle: '温かみのある紙に小さなイラスト：家族みんなで親しめる。',
+    'doodle-night': '落ち着いたダークの背景に手描きのイラスト。',
+    flowers: 'やわらかな淡いピンクに小さな花：明るく楽しい画面。',
+    matrix: '黒地に流れる緑のコードの雨、等幅フォントで。',
+    stars: '金色のアクセントが入った静かな夜空：くつろぎの夜に。',
+  },
+};

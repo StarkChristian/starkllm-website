@@ -36,10 +36,10 @@ const policy = lang === 'de' ? '/datenschutz' : '/privacy-policy';
   <div class="wrap">
     <div class="sec-head"><h2 id="online-h">{c.online.h2}</h2><p class="lede">{c.online.lede}</p></div>
     <div class="table-wrap" tabindex="0" role="region" aria-labelledby="online-h">
-      <table class="table">
+      <table class="table stack-sm">
         <thead><tr>{c.online.cols.map((h) => <th scope="col">{h}</th>)}</tr></thead>
         <tbody>
-          {c.online.rows.map((r) => (<tr><th scope="row">{r.what}</th><td>{r.host}</td><td>{r.when}</td><td><span class="pill-off">{r.def}</span></td></tr>))}
+          {c.online.rows.map((r) => (<tr><th scope="row">{r.what}</th><td data-label={c.online.cols[1]}>{r.host}</td><td data-label={c.online.cols[2]}>{r.when}</td><td data-label={c.online.cols[3]}><span class="pill-off">{r.def}</span></td></tr>))}
         </tbody>
       </table>
     </div>

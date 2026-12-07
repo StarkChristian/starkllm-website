@@ -5,6 +5,7 @@ import Home from './Home.astro';
 import FeaturesPage from './FeaturesPage.astro';
 import PhonePage from './PhonePage.astro';
 import PrivacyPage from './PrivacyPage.astro';
+import ThemesPage from './ThemesPage.astro';
 import ChangelogPage from './ChangelogPage.astro';
 import AboutPage from './AboutPage.astro';
 import DownloadPage from './DownloadPage.astro';
@@ -16,7 +17,7 @@ import { pages } from '../i18n/pages';
 import { help } from '../i18n/help';
 import { absoluteUrl, defaultLang, type Lang } from '../i18n/ui';
 import { metaOf } from '../lib/pagemeta';
-import { RELEASE, V } from '../data/release';
+import { RELEASE, V, PENDING } from '../data/release';
 
 const { lang, path } = Astro.props as { lang: Lang; path: string };
 // Plain-HTML pages (manual, contact): src/content-html/<name>.main[.<lang>].html (English has no suffix).
@@ -35,7 +36,7 @@ const app = {
   applicationCategory: 'ProductivityApplication',
   softwareVersion: V,
   datePublished: RELEASE.published,
-  fileSize: `${Math.round(RELEASE.setup.size / 1_000_000)} MB`,
+  ...(PENDING ? {} : { fileSize: `${Math.round(RELEASE.setup.size / 1_000_000)} MB` }),
   downloadUrl: RELEASE.setup.url,
   url: absoluteUrl(lang, '/'),
   license: 'https://www.apache.org/licenses/LICENSE-2.0',
@@ -62,6 +63,7 @@ const jsonLd = def.kind === 'home' || def.kind === 'download' ? app : def.kind =
   {def.kind === 'features' && <FeaturesPage lang={lang} />}
   {def.kind === 'phone' && <PhonePage lang={lang} />}
   {def.kind === 'privacy' && <PrivacyPage lang={lang} />}
+  {def.kind === 'themes' && <ThemesPage lang={lang} />}
   {def.kind === 'changelog' && <ChangelogPage lang={lang} />}
   {def.kind === 'about' && <AboutPage lang={lang} />}
   {def.kind === 'download' && <DownloadPage lang={lang} />}

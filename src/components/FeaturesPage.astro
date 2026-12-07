@@ -5,10 +5,15 @@ import AppShot from './AppShot.astro';
 import CtaBand from './CtaBand.astro';
 import { features, common, type FeatureSection } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
+import { hasThemes } from '../data/themesGate';
+import { themesText, themeFill } from '../i18n/themes';
+const tt = themesText[Astro.props.lang as Lang];
 const { lang } = Astro.props as { lang: Lang };
 const c = features[lang];
 const cm = common[lang];
-const sections = c.sections as FeatureSection[];
+// 2.8: the themes section speaks of the new set (and no longer of the palette icon); the old texts stay for 2.7
+const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' && hasThemes
+  ? { ...s, h2: tt.strip.h2, points: s.points.slice(1) } : s));
 ---
 <div class="wrap">
   <header class="page-hero">
@@ -24,13 +29,15 @@ const sections = c.sections as FeatureSection[];
     <section class="feature" id={s.id} aria-labelledby={`${s.id}-h`}>
       <div class="feature-in">
         <div class="feature-copy">
-          <span class="eyebrow">{s.tag}</span>
+          <span class="eyebrow">{s.tag}</span>{s.id === 'themes' && hasThemes && <span class="badge">{tt.since}</span>}
           <h2 id={`${s.id}-h`}>{s.h2}</h2>
           <p class="lede">{s.lede}</p>
           <ul class="points">
             {s.points.map((p) => <li><Icon name="check" size={18} /><span><b>{p.k}</b>{p.v}</span></li>)}
           </ul>
           {s.limits && <p class="limits"><b>{cm.limits}</b>{s.limits}</p>}
+          {s.id === 'themes' && hasThemes && <p>{themeFill(tt.strip.text, lang)}</p>}
+          {s.id === 'themes' && hasThemes && <p><a class="link-arrow" href={localePath(lang, '/themes')}>{themeFill(tt.strip.more, lang)}<Icon name="arrow" size={17} /></a></p>}
         </div>
         <div class="feature-media reveal">
           {/* No video before 2.8 (owner, Dec 2026): a still of the app in the page's language. */}

@@ -1,0 +1,47 @@
+// Themes of StarkLLM 2.8 (home strip "Choose your look" and the page /themes). The theme names are the app's own
+// (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
+// theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings → Appearance).
+export default {
+  since: 'dès la 2.8',
+  path: 'Paramètres → Apparence',
+  strip: {
+    h2: 'Choisissez votre style',
+    text: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose {n} thèmes. Vous en choisissez un dans {path}, et le changement s’applique aussitôt.',
+    more: 'Voir les {n} thèmes',
+  },
+  page: {
+    title: 'Thèmes | StarkLLM',
+    description: 'Les {n} thèmes de StarkLLM 2.8, chacun avec une image : sombres, clairs, à contraste élevé et à motifs. Vous en choisissez un dans Paramètres → Apparence.',
+    h1: 'Thèmes',
+    lede: 'StarkLLM propose {n} thèmes. Vous en choisissez un dans {path} ; le changement s’applique aussitôt et reste en place au prochain démarrage. Chaque image montre la page d’accueil de StarkLLM 2.8 dans ce thème.',
+    groups: { dark: 'Sombres', light: 'Clairs', contrast: 'Contraste élevé', pattern: 'À motifs' },
+    defaultDark: 'Thème sombre par défaut',
+    defaultLight: 'Thème clair par défaut',
+    zoomHint: 'Sélectionnez une image pour l’agrandir.',
+  },
+  suits: {
+    midnight: 'Ardoise sombre et apaisante, violet et logo doré : un look sombre et discret pour tous les jours.',
+    oled: 'Noir pur et bleu ciel : pour les écrans OLED et les pièces sombres.',
+    ember: 'Anthracite chaud et orange : douillet pour travailler le soir.',
+    fjord: 'Gris-bleu profond et cyan : frais et apaisant pour les longues séances.',
+    forest: 'Gris-vert foncé et menthe : reposant pour les yeux.',
+    rose: 'Prune foncé et rose : doux et chaleureux.',
+    paper: 'Un papier chaud et apaisant : idéal pour lire vos courriers.',
+    mist: 'Gris clair froid et bleu canard : frais et net à la lumière du jour.',
+    'contrast-dark': 'Noir et blanc avec du jaune et des contours de focus épais : pour les personnes malvoyantes.',
+    'contrast-light': 'Blanc et noir avec du bleu profond et des contours de focus épais : pour les personnes malvoyantes, dans une pièce lumineuse.',
+    'doodle-plus': 'Les petits dessins sur papier chaud, dans des couleurs plus douces.',
+    dark: 'Le look de StarkLLM jusqu’à la 2.7 : ardoise profonde et violet.',
+    pink: 'Rose néon sur fond presque noir : pour un écran plein de peps.',
+    black: 'Noir pur avec des touches de bleu : économise l’énergie sur les écrans OLED.',
+    emerald: 'Sombre avec du vert émeraude : un look classique pour travailler le soir.',
+    amber: 'Sombre avec un ambre chaleureux : doux pour les yeux la nuit.',
+    nord: 'Bleu marine et cyan froid : un écran calme et frais.',
+    light: 'Lumineux et net, avec des ombres douces : pour les bureaux bien éclairés.',
+    doodle: 'Papier chaud et petits dessins : convivial pour toute la famille.',
+    'doodle-night': 'Les petits dessins sur un fond sombre et apaisant.',
+    flowers: 'Petites fleurs sur un rose poudré : un écran clair et joyeux.',
+    matrix: 'Une pluie de code verte sur fond noir, en police à chasse fixe.',
+    stars: 'Un ciel nocturne paisible aux touches dorées : pour des soirées détendues.',
+  },
+};

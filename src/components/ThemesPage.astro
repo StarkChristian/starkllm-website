@@ -1,0 +1,28 @@
+---
+// /themes: every theme of StarkLLM 2.8 (Liquid Glass was removed in 2.8), grouped, with the app's name, a picture and
+// one line on who it suits. Texts: src/i18n/langs/<lang>/themes.ts; list and colours: src/i18n/themes.ts.
+import { THEMES, themesText, themeFill, type ThemeGroup } from '../i18n/themes';
+import type { Lang } from '../i18n/ui';
+import ThemeCard from './ThemeCard.astro';
+import CtaBand from './CtaBand.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = themesText[lang];
+const groups: ThemeGroup[] = ['dark', 'light', 'contrast', 'pattern'];
+---
+<div class="wrap">
+  <header class="page-hero">
+    <span class="eyebrow">{t.since}</span>
+    <h1>{t.page.h1}</h1>
+    <p class="lede">{themeFill(t.page.lede, lang)}</p>
+    <p class="small muted">{t.page.zoomHint}</p>
+  </header>
+  {groups.map((g) => (
+    <section class="feature" aria-labelledby={`tg-${g}`}>
+      <h2 id={`tg-${g}`}>{t.page.groups[g]}</h2>
+      <ul class="theme-grid" role="list">{THEMES.filter((x) => x.group === g).map((x) => <ThemeCard id={x.id} lang={lang} line />)}</ul>
+    </section>
+  ))}
+</div>
+<CtaBand lang={lang} />
