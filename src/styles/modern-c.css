@@ -30,7 +30,7 @@ html.m-c { --m-bg: #06070d; }
 .c-knot.gl-on .c-fallback { opacity: 0; }
 .c-floats { position: absolute; inset: 0; pointer-events: none; }
 .c-f { position: absolute; display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 0.9rem; border-radius: 14px; font-size: 0.82rem; white-space: nowrap; color: var(--m-fg);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04)); border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 20px 40px -20px #000;
+  background: linear-gradient(135deg, rgba(40, 30, 66, 0.82), rgba(16, 14, 28, 0.78)); border: 1px solid rgba(255, 255, 255, 0.18); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 20px 40px -20px #000;
   translate: calc(var(--px) * var(--z) * -18px) calc(var(--py) * var(--z) * -14px); transition: translate 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
 .c-f svg { color: var(--m-v2); }
 .c-f.f1 { top: 14%; inset-inline-start: -2%; }
