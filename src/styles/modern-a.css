@@ -92,6 +92,7 @@
 .a-under { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-block-start: 1.2rem; font-size: 0.82rem; color: var(--m-fg3); flex-wrap: wrap; text-align: center; }
 .a-replay { display: inline-flex; align-items: center; gap: 0.4rem; border: 1px solid var(--m-line2); background: transparent; border-radius: 999px; padding: 0.35rem 0.85rem; cursor: pointer; color: var(--m-fg2); font-size: 0.82rem; }
 .a-replay:hover { color: var(--m-fg); border-color: var(--m-v2); }
+.a-replay[hidden] { display: none; }
 
 /* the film: only while .play is set (an inline script sets it unless reduced motion is asked for) */
 .a-win.play .a-paper { animation: a-drop 0.9s 0.25s cubic-bezier(0.2, 0.9, 0.25, 1.15) both; }
@@ -251,3 +252,17 @@
 @media (max-width: 1000px) { .a-who-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .a-who-list { grid-template-columns: minmax(0, 1fr); } }
 
+
+/* three questions in the live window (A and D): 2 and 3 follow the first one, each lighting up its line of the letter */
+.a-qa { display: flex; flex-direction: column; gap: 0.8rem; }
+.a-qa + .a-qa { padding-block-start: 0.2rem; }
+.a-l { border-radius: 6px; transition: background-color 0.6s, box-shadow 0.6s; }
+.a-l.hit { background-color: rgba(140, 20, 252, 0.1); box-shadow: 0 0 0 5px rgba(140, 20, 252, 0.1); }
+.a-fields li { transition: border-color 0.6s, background-color 0.6s; }
+.a-fields li.hit { border-color: rgba(183, 140, 255, 0.7); background-color: rgba(140, 20, 252, 0.14); }
+.a-win.play .a-qa + .a-qa:not(.on) { visibility: hidden; }
+.a-win.play .a-qa + .a-qa .a-q, .a-win.play .a-qa + .a-qa .a-ans { animation: none; }
+.a-win.play .a-qa + .a-qa.on .a-q { animation: a-pop 0.5s both; }
+.a-win.play .a-qa + .a-qa.on .a-ans { animation: a-fade 0.4s 0.9s both; }
+.a-win.play .a-qa + .a-qa .a-src { animation: none; opacity: 0; }
+.a-win.play .a-qa + .a-qa.done .a-src { opacity: 1; animation: a-pop 0.55s both, a-ring 1.6s 0.3s ease-out; }

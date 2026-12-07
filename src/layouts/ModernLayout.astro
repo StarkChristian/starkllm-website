@@ -13,6 +13,8 @@ import { langList, languages, langTag, dirOf, localePath, prefix, type Lang } fr
 
 interface Props { lang: Lang; concept: 'a' | 'b' | 'c' | 'd'; title: string; description?: string; grain?: boolean }
 const { lang, concept, title, description, grain = true } = Astro.props;
+// The concept switcher is for the private design preview only: it renders only in a SITE_PREVIEW=1 build, never on the live site.
+const SWITCH = process.env.SITE_PREVIEW === '1';
 const cm = common[lang];
 const m = modern(lang);
 const L = (p: string) => localePath(lang, p);
@@ -82,13 +84,17 @@ const font = rtl ? vazirUrl : geistUrl;
       </div>
     </footer>
 
+    {SWITCH && (
+      <Fragment>
     <details class="m-switch" open>
-      <summary aria-label={m.preview}><b>{m.concepts[['a', 'b', 'c', 'd'].indexOf(concept)].split(' · ')[0]}</b><i aria-hidden="true"></i></summary>
-      <nav aria-label={m.preview}>
-        <span class="m-sw-t">{m.preview}</span>
-        {(['a', 'b', 'c', 'd'] as const).map((c, i) => { const [k, n] = m.concepts[i].split(' · '); return <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}><b>{k}</b><span class="m-sw-n"> · {n}</span></a>; })}
-      </nav>
-    </details>
-    <script is:inline>if(matchMedia('(max-width: 760px)').matches)document.currentScript.previousElementSibling.open=false</script>
+        <summary aria-label={m.preview}><b>{m.concepts[['a', 'b', 'c', 'd'].indexOf(concept)].split(' · ')[0]}</b><i aria-hidden="true"></i></summary>
+        <nav aria-label={m.preview}>
+          <span class="m-sw-t">{m.preview}</span>
+          {(['a', 'b', 'c', 'd'] as const).map((c, i) => { const [k, n] = m.concepts[i].split(' · '); return <a href={here(lang, c)} aria-current={c === concept ? 'page' : undefined}><b>{k}</b><span class="m-sw-n"> · {n}</span></a>; })}
+        </nav>
+      </details>
+      <script is:inline>if(matchMedia('(max-width: 760px)').matches)document.currentScript.previousElementSibling.open=false</script>
+      </Fragment>
+    )}
   </body>
 </html>

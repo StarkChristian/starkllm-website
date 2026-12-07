@@ -205,3 +205,23 @@ const NAMES: Record<string, string[]> = {
   __JSON__: [],
 };
 export const themeNames = (lang: Lang): string[] => NAMES[lang] ?? NAMES.en;
+
+// Questions 2 and 3 of the live app window (A and D). {acct}, {bank} and {date} are filled from the sample letter of the
+// same language (desk.ts: slip.fields.account.v / .s and slip.fields.object.v), so the answers always match the letter.
+const MORE_Q: Record<Lang, [string, string, string, string]> = {
+  en: ['Which account do I pay to?', 'To account {acct} at {bank}. Please quote your customer number.', 'Until when can I object?', 'Your objection must reach them in writing by {date}.'],
+  de: ['Auf welches Konto zahle ich?', 'Auf das Konto {acct} bei der {bank}, mit Ihrer Kundennummer als Verwendungszweck.', 'Bis wann kann ich widersprechen?', 'Ihr Widerspruch muss bis zum {date} schriftlich dort eingehen.'],
+  fr: ['Sur quel compte dois-je payer ?', 'Sur le compte {acct} à la {bank}, en indiquant votre numéro client.', 'Jusqu’à quand puis-je contester ?', 'Votre contestation doit leur parvenir par écrit avant le {date}.'],
+  es: ['¿A qué cuenta tengo que pagar?', 'A la cuenta {acct} del {bank}, indicando su número de cliente.', '¿Hasta cuándo puedo reclamar?', 'Su reclamación debe llegarles por escrito hasta el {date}.'],
+  it: ['Su quale conto devo pagare?', 'Sul conto {acct} presso la {bank}, indicando il Suo numero cliente.', 'Fino a quando posso fare reclamo?', 'Il reclamo deve pervenire per iscritto entro il {date}.'],
+  tr: ['Hangi hesaba ödeme yapacağım?', '{bank}’daki {acct} numaralı hesaba, abone numaranızı belirterek.', 'Ne zamana kadar itiraz edebilirim?', 'İtirazınız en geç {date} tarihinde yazılı olarak ulaşmış olmalıdır.'],
+  ja: ['どの口座に振り込めばいいですか？', '{bank}の口座 {acct} です。お客様番号を添えてお振り込みください。', '異議はいつまで申し立てられますか？', '書面が{date}までに届く必要があります。'],
+  zh: ['我应该汇到哪个账户？', '汇入{bank}账户 {acct}，并注明您的客户编号。', '异议最晚什么时候提出？', '您的书面异议须在{date}前送达。'],
+  ar: ['إلى أي حساب أدفع؟', 'إلى الحساب {acct} لدى {bank}، مع ذكر رقم المشترك.', 'حتى متى يمكنني الاعتراض؟', 'يجب أن يصلهم اعتراضكم كتابيًا حتى {date}.'],
+  fa: ['به کدام حساب واریز کنم؟', 'به حساب {acct} نزد {bank}، با ذکر شمارهٔ اشتراک.', 'تا کی می‌توانم اعتراض کنم؟', 'نامهٔ اعتراض شما باید تا {date} به دست آن بخش رسیده باشد.'],
+};
+export function moreQ(lang: Lang, f: { acct: string; bank: string; date: string }) {
+  const [q2, a2, q3, a3] = MORE_Q[lang] ?? MORE_Q.en;
+  const put = (s: string) => s.replace('{acct}', f.acct).replace('{bank}', f.bank).replace('{date}', f.date);
+  return [{ q: q2, a: put(a2) }, { q: q3, a: put(a3) }];
+}

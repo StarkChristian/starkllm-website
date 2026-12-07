@@ -6,7 +6,7 @@
 import '../../styles/modern-a.css';
 import Icon from '../Icon.astro';
 import { start, common, desk, fill } from '../../i18n/site';
-import { heroLede, modern } from '../../i18n/modern';
+import { heroLede, modern, moreQ } from '../../i18n/modern';
 import { localePath, languages, dirOf, type Lang } from '../../i18n/ui';
 import { newsPill, rel280 } from '../../i18n/release280';
 import { stepDrawing } from '../../lib/drawings';
@@ -23,6 +23,7 @@ const L = (p: string) => localePath(lang, p);
 const pill = newsPill(lang);
 const r280 = rel280[lang] ?? rel280.en!;
 const loc = languages[lang].locale.replace('_', '-');
+const pad2 = (n: number) => n.toLocaleString(loc, { minimumIntegerDigits: 2 }); // counters in the digits of the language
 const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
 const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
@@ -31,6 +32,8 @@ const F = d.slip.fields;
 const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
 const pendText = PENDING_TEXT[lang] ?? PENDING_TEXT.en;
 const lines = [d.letter.amount, d.letter.due, d.letter.account, d.letter.object];
+// the three questions of the live window; line: which line of the letter (0 = first paragraph) the answer comes from
+const qas = [{ q: d.reply.demoq, a: d.reply.demoa, line: 2 }, ...moreQ(lang, { acct: F.account.v, bank: F.account.s, date: F.object.v }).map((x, i) => ({ ...x, line: 3 + i }))];
 const chips = [F.amount, F.due, F.account, F.object];
 const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: await shot(t.shot, lang, t.size === 'w4' ? 900 : 640) })));
 ---
@@ -74,14 +77,18 @@ const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: awa
           </ul>
         </div>
         <div class="a-chat">
-          <p class="a-q">{d.reply.demoq}</p>
-          <div class="a-ans">
-            <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
-            <div>
-              <p data-type>{d.reply.demoa}</p>
-              <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
+          {qas.map((x) => (
+            <div class="a-qa" data-line={x.line}>
+              <p class="a-q">{x.q}</p>
+              <div class="a-ans">
+                <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
+                <div>
+                  <p data-type>{x.a}</p>
+                  <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
+                </div>
+              </div>
             </div>
-          </div>
+          ))}
           <div class="a-input" aria-hidden="true"><span>{m.a.ask}</span><i><Icon name="arrow" size={16} /></i></div>
         </div>
       </div>
@@ -99,7 +106,7 @@ const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: awa
     <div class="m-head rv"><p class="m-eb">{d.paper.envelopes.join(' · ')}</p><h2 id="a-prom-h" class="m-h2">{d.paper.h2}</h2><p class="m-lede">{d.paper.p3}</p></div>
     <ol class="a-prom">
       {c.promises.items.map((p, i) => (
-        <li class="rv"><span class="a-pn" aria-hidden="true">{(i + 1).toLocaleString(loc).padStart(2, (0).toLocaleString(loc))}</span><div><p class="m-eb">{p.k}</p><h3>{p.title}</h3><p>{p.text}</p></div></li>
+        <li class="rv"><span class="a-pn" aria-hidden="true">{pad2(i + 1)}</span><div><p class="m-eb">{p.k}</p><h3>{p.title}</h3><p>{p.text}</p></div></li>
       ))}
     </ol>
   </div>
@@ -108,7 +115,7 @@ const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: awa
 <section class="m-sec a-story" id="story" aria-labelledby="a-story-h">
   <div class="m-wrap a-story-in">
     <div class="a-stick">
-      <div class="m-head"><p class="m-eb">01 — 04</p><h2 id="a-story-h" class="m-h2">{d.how.h2}</h2><p class="m-lede">{d.how.lede}</p></div>
+      <div class="m-head"><p class="m-eb">{pad2(1)} — {pad2(4)}</p><h2 id="a-story-h" class="m-h2">{d.how.h2}</h2><p class="m-lede">{d.how.lede}</p></div>
       <div class="a-screen" aria-hidden="true">
         {d.how.steps.map((s, i) => <div class="a-fig" data-n={i} set:html={stepDrawing((i + 1) as 1 | 2 | 3 | 4, rtl)} />)}
         <div class="a-prog"><i></i></div>

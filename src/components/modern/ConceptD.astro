@@ -10,7 +10,7 @@ import '../../styles/modern-d.css';
 import Icon from '../Icon.astro';
 import KnotHero from './KnotHero.astro';
 import { start, common, desk, fill } from '../../i18n/site';
-import { modern, THEMES, themeNames } from '../../i18n/modern';
+import { modern, moreQ, THEMES, themeNames } from '../../i18n/modern';
 import { localePath, languages, type Lang } from '../../i18n/ui';
 import { rel280 } from '../../i18n/release280';
 import { marked } from '../../lib/modern';
@@ -30,6 +30,8 @@ const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(
 const F = d.slip.fields;
 const pendText = PENDING_TEXT[lang] ?? PENDING_TEXT.en;
 const lines = [d.letter.amount, d.letter.due, d.letter.account, d.letter.object];
+// the three questions of the live window; line: which line of the letter (0 = first paragraph) the answer comes from
+const qas = [{ q: d.reply.demoq, a: d.reply.demoa, line: 2 }, ...moreQ(lang, { acct: F.account.v, bank: F.account.s, date: F.object.v }).map((x, i) => ({ ...x, line: 3 + i }))];
 const chips = [F.amount, F.due, F.account, F.object];
 
 // letter 1 is the sample letter of the 2026 home (desk.ts); 2 and 3 come from modern.ts. dl: the field that is the deadline.
@@ -83,14 +85,18 @@ const faq = c.faq.items.slice(0, 5);
           </ul>
         </div>
         <div class="a-chat">
-          <p class="a-q">{d.reply.demoq}</p>
-          <div class="a-ans">
-            <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
-            <div>
-              <p data-type>{d.reply.demoa}</p>
-              <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
+          {qas.map((x) => (
+            <div class="a-qa" data-line={x.line}>
+              <p class="a-q">{x.q}</p>
+              <div class="a-ans">
+                <img src="/assets/logo-f-dark.svg" width="26" height="26" alt="" />
+                <div>
+                  <p data-type>{x.a}</p>
+                  <span class="a-src"><Icon name="doc" size={14} /><span>{d.reply.demosrc}</span></span>
+                </div>
+              </div>
             </div>
-          </div>
+          ))}
           <div class="a-input" aria-hidden="true"><span>{m.a.ask}</span><i><Icon name="arrow" size={16} /></i></div>
         </div>
       </div>
