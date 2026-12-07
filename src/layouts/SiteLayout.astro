@@ -5,6 +5,7 @@ import '../styles/base.css';
 import '../styles/components.css';
 import '../styles/cjk.css';
 import '../styles/desk.css';
+import '../styles/site-d.css';
 import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import LucyGuide from '../components/LucyGuide.astro';
@@ -29,9 +30,11 @@ interface Props {
   /** Structured data (schema.org), one object or a list. */
   jsonLd?: object | object[];
   ogType?: string;
+  /** Extra classes on <html>, e.g. the home of design D ("m-d m-b": the page wears the chosen app theme). */
+  htmlClass?: string;
   /** Older callers pass the label of the download button; the 2026 nav has its own. */
 }
-const { title, description, canonical, headExtra = '', lang = 'en', contentLang, path = '/', alternates, jsonLd, ogType = 'website' } = Astro.props;
+const { title, description, canonical, headExtra = '', lang = 'en', contentLang, path = '/', alternates, jsonLd, ogType = 'website', htmlClass } = Astro.props;
 const ownCanonical = headExtra.includes('rel="canonical"');
 const canonicalUrl = canonical ?? (ownCanonical ? undefined : absoluteUrl(lang, path));
 const hreflangs = alternates ?? alternatesFor(path);
@@ -61,14 +64,14 @@ const speculation = JSON.stringify({
 });
 ---
 <!doctype html>
-<html lang={contentLang ?? langTag(lang)} dir={dirOf(contentLang ?? lang)}>
+<html lang={contentLang ?? langTag(lang)} dir={dirOf(contentLang ?? lang)} class={htmlClass}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     {langTargets && <script is:inline data-lang-targets={langTargets} set:html={langScript} />}
-    <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0D0C13" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#07090F" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
@@ -113,7 +116,7 @@ const speculation = JSON.stringify({
         var b = e.target.closest && e.target.closest('[data-theme-toggle]');
         if (!b) return;
         var d = document.documentElement, cur = d.getAttribute('data-theme');
-        var dark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        var dark = cur ? cur === 'dark' : true; // design D: dark unless light was picked
         var next = dark ? 'light' : 'dark';
         d.setAttribute('data-theme', next);
         try { localStorage.setItem('theme', next); } catch (err) {}

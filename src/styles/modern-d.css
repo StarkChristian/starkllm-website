@@ -53,3 +53,13 @@ html.m-d .c-hero { background: transparent; }
   .d-two { grid-template-columns: minmax(0, 1fr); }
 }
 html.m-d .c-sky { -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+
+/* On the live home (SiteLayout): header, footer and Lucy wear the chosen app theme too. */
+html.m-b {
+  --bg: var(--t-bg); --bg-2: var(--t-bg); --surface: var(--t-card); --surface-2: color-mix(in srgb, var(--t-card) 85%, var(--t-text));
+  --fg: var(--t-text); --fg-2: color-mix(in srgb, var(--t-text) 80%, var(--t-bg)); --fg-3: var(--t-muted);
+  --line: var(--t-line); --line-strong: color-mix(in srgb, var(--t-text) 18%, transparent);
+  --accent: var(--t-hi); --accent-soft: color-mix(in srgb, var(--t-acc) 18%, var(--t-bg)); --accent-line: color-mix(in srgb, var(--t-acc) 45%, transparent);
+  --glass: color-mix(in srgb, var(--t-card) 70%, transparent); --glass-2: var(--t-card);
+}
+html.m-b .site-foot a { color: var(--fg-2); }

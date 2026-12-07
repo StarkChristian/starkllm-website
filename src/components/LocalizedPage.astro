@@ -1,7 +1,7 @@
 ---
 // One template for every translated page: picks the body component, title, description and structured data for (lang, path).
 import SiteLayout from '../layouts/SiteLayout.astro';
-import Home from './Home.astro';
+import HomeD from './HomeD.astro';
 import FeaturesPage from './FeaturesPage.astro';
 import PhonePage from './PhonePage.astro';
 import PrivacyPage from './PrivacyPage.astro';
@@ -69,8 +69,8 @@ const manualThemes = `<p>${escH(themeFill(tth.strip.text, lang))}</p>
   + (hasThemes ? `
                 <p><a href="${localePath(lang, '/themes')}">${escH(themeFill(tth.strip.more, lang))}</a></p>` : '');
 ---
-<SiteLayout title={title} description={description} lang={lang} path={path} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
-  {def.kind === 'home' && <Home lang={lang} />}
+<SiteLayout title={title} description={description} lang={lang} path={path} htmlClass={def.kind === 'home' ? 'm-d m-b' : undefined} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
+  {def.kind === 'home' && <HomeD lang={lang} />}
   {def.kind === 'features' && <FeaturesPage lang={lang} />}
   {def.kind === 'phone' && <PhonePage lang={lang} />}
   {def.kind === 'privacy' && <PrivacyPage lang={lang} />}

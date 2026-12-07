@@ -1,0 +1,171 @@
+/* Design D on every page (owner's choice, Dec 2026): the look of the new home, the dark navy with the brand violets
+   #8c14fc / #b78cff, glass header, round glass cards with a soft violet edge, pill buttons, quiet glows. Only colours,
+   shapes and spacing change here; every page keeps its markup and its texts (site/desk-2026-12). Loaded last by
+   SiteLayout, so it overrides tokens.css and components.css. Dark is the default look; the toggle still offers light. */
+
+:root {
+  color-scheme: dark;
+  /*                      light (toggle)            dark (default) */
+  --bg:          light-dark(#F7F5FB,               #07090F);
+  --bg-2:        light-dark(#F0ECF7,               #0A0D14);
+  --surface:     light-dark(#FFFFFF,               #10121B);
+  --surface-2:   light-dark(#FAF8FD,               #151826);
+  --line:        light-dark(#E4DEEE,               #1E2130);
+  --line-strong: light-dark(#CEC6DD,               #2D3145);
+  --fg:          light-dark(#15121F,               #F4F2FB);
+  --fg-2:        light-dark(#3D3850,               #CDC8DD);
+  --fg-3:        light-dark(#5B5570,               #A29CB6);
+  --brand:       #7A12E6;
+  --brand-hover: #8C14FC;
+  --accent:      light-dark(#6A11D6,               #B78CFF);
+  --accent-soft: light-dark(#F1E9FF,               #1A1230);
+  --accent-line: light-dark(#D6C2FA,               #4B3577);
+  --gold:        light-dark(#8C14FC,               #B78CFF);
+  --glass:       light-dark(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.035));
+  --glass-2:     light-dark(rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.06));
+  --glow:        light-dark(rgba(140, 20, 252, 0.16), rgba(140, 20, 252, 0.42));
+  --r-md: 16px;
+  --r-lg: 20px;
+  --r-xl: 26px;
+  --shadow-color: light-dark(oklch(35% 0.06 295 / 0.12), oklch(3% 0.02 290 / 0.7));
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+@supports not (color: light-dark(#000, #fff)) {
+  :root { --bg: #07090F; --bg-2: #0A0D14; --surface: #10121B; --surface-2: #151826; --line: #1E2130; --line-strong: #2D3145; --fg: #F4F2FB; --fg-2: #CDC8DD; --fg-3: #A29CB6; --accent: #B78CFF; --accent-soft: #1A1230; --accent-line: #4B3577; --gold: #B78CFF; --glass: rgba(255, 255, 255, 0.035); --glass-2: rgba(255, 255, 255, 0.06); --glow: rgba(140, 20, 252, 0.42); }
+}
+
+/* ---- type ---------------------------------------------------------------------------------------------------------- */
+h1, h2, h3, h4 { font-weight: 650; }
+h1 { letter-spacing: var(--tracking-tight); }
+.sec-head h2 em, .hero h1 em, .page-hero h1 em {
+  background: linear-gradient(100deg, var(--fg) 0%, var(--accent) 60%, #9f5bff 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.eyebrow { letter-spacing: 0.12em; font-size: 0.78rem; }
+.eyebrow::before { background: var(--brand-hover); box-shadow: 0 0 10px var(--glow); border-radius: 50%; }
+:root:is(:lang(fa), :lang(ar), :lang(zh), :lang(ja)) .eyebrow { letter-spacing: 0.02em; font-size: 0.9rem; }
+::selection { background: rgba(140, 20, 252, 0.45); }
+
+/* ---- page background: one soft violet light at the top of every page ----------------------------------------------- */
+body { background: radial-gradient(70rem 36rem at 70% -8rem, var(--glow), transparent 70%) no-repeat, var(--bg); }
+[dir='rtl'] body { background: radial-gradient(70rem 36rem at 30% -8rem, var(--glow), transparent 70%) no-repeat, var(--bg); }
+
+/* ---- header: glass bar, also behind the iOS status bar ------------------------------------------------------------- */
+.nav {
+  background: color-mix(in srgb, var(--bg) 62%, transparent); border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5);
+  padding-top: env(safe-area-inset-top);
+}
+.nav::before { content: ''; position: absolute; inset: 0 0 auto; height: env(safe-area-inset-top); background: var(--bg); }
+.brand { font-weight: 700; letter-spacing: -0.02em; }
+.nav-menu a.nav-link { border-radius: 999px; }
+.nav-menu a.nav-link[aria-current='page'] { background: var(--accent-soft); color: var(--fg); }
+.icon-btn { border-radius: 999px; }
+.lang-menu { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; box-shadow: var(--shadow-3); }
+
+/* ---- buttons ------------------------------------------------------------------------------------------------------- */
+.btn { border-radius: 999px; }
+.btn.primary {
+  background: linear-gradient(180deg, #9b30ff, #7411e0); color: #fff; border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 1px rgba(140, 20, 252, 0.45), 0 12px 36px -14px rgba(140, 20, 252, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+.btn.primary:hover { background: linear-gradient(180deg, #a443ff, #7d14f0); box-shadow: 0 0 0 1px rgba(183, 140, 255, 0.7), 0 16px 44px -12px rgba(140, 20, 252, 1), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+.btn:not(.primary) { background: var(--glass); border-color: var(--line-strong); }
+.btn:not(.primary):hover { background: var(--glass-2); border-color: var(--accent-line); }
+.news-pill { border-radius: 999px; background: var(--glass); border-color: var(--line-strong); backdrop-filter: blur(8px); }
+.chip, .badge { border-radius: 999px; }
+
+/* ---- cards and bento: glass with a soft violet edge on hover ------------------------------------------------------- */
+:is(.card, .tile, .promise, .callout, .feature-in, .icon-panel, .toc, .faq details, .theme-card, .kv > div, .audience, .tech-links a, .log-entry) {
+  border-radius: var(--r-lg);
+}
+:is(.card, .tile, .promise, .icon-panel, .toc, .theme-card, .audience, .tech-links a, .log-entry) {
+  background: var(--glass); border: 1px solid var(--line); box-shadow: none;
+  transition: transform 0.3s var(--ease-out), border-color 0.3s, background-color 0.3s;
+}
+:is(a.card, .tile, .theme-card, .tech-links a):hover { border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: var(--glass-2); transform: translateY(-3px); }
+.callout { background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.ico-tile, .kv-ico .ico, .points li .ico { color: var(--accent); }
+.ico-tile { background: color-mix(in srgb, var(--brand-hover) 18%, transparent); border-radius: 12px; }
+
+/* sections: no hard bands, a faint glass band instead */
+.section.alt { background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--brand-hover) 5%, transparent) 30%, transparent); border-block: 0; }
+
+/* page heads: a quiet violet light behind the title */
+.page-hero { position: relative; isolation: isolate; }
+.page-hero::before {
+  content: ''; position: absolute; z-index: -1; inset: -3rem 0 auto; height: 22rem; pointer-events: none;
+  background: radial-gradient(40% 60% at 50% 30%, var(--glow), transparent 70%); filter: blur(30px); opacity: 0.8;
+}
+
+/* pictures and windows: round, with a violet glow */
+:is(.shot-frame, .window) { border-radius: var(--r-lg); }
+.window { border: 1px solid var(--line-strong); box-shadow: 0 30px 80px -30px var(--glow), var(--shadow-2); }
+
+/* tables, FAQ, prose */
+.table-wrap { border-radius: var(--r-lg); border-color: var(--line); background: var(--glass); }
+.table thead th { background: var(--surface-2); }
+.faq details { background: var(--glass); border: 1px solid var(--line); margin-block-end: 0.6rem; padding-inline: 1.1rem; }
+.faq details[open] { border-color: var(--accent-line); }
+.prose :is(.content-block, .glass-panel, .feature-card) { background: var(--glass); border-color: var(--line); border-radius: var(--r-lg); }
+.prose .manual-nav { border-radius: var(--r-lg); }
+
+/* download band and facts */
+.dl-band { border-radius: var(--r-xl); background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--brand-hover) 30%, transparent), transparent 60%), var(--surface); border: 1px solid var(--line-strong); }
+
+/* footer */
+.site-foot { background: transparent; border-top: 1px solid var(--line); }
+
+/* light motion: cards rise in as they enter (CSS only, nothing with reduced motion) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main :is(.card, .tile, .promise, .theme-card, .faq details, .log-entry) { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(a.card, .tile, .theme-card, .tech-links a):hover { transform: none; }
+}
+
+/* dark is the default now (not only when the system asks for it): the violet mark and the sun icon unless light was picked */
+:root:not([data-theme='light']) .brand-mark-light { display: none; }
+:root:not([data-theme='light']) .brand-mark-dark { display: block; }
+:root:not([data-theme='light']) .theme-toggle .ico-sun { display: block; }
+:root:not([data-theme='light']) .theme-toggle .ico-moon { display: none; }
+
+/* ---- undo the letter-desk look of desk.css (paper sheets, square stamps, ink rules) where D has its own ----------- */
+.nav { animation: none; border-bottom: 1px solid var(--line); }
+.nav-menu a.nav-link { border-radius: 999px; font-weight: 520; }
+.nav-menu a.nav-link:hover { background: var(--glass-2); text-decoration: none; }
+.nav-menu a.nav-link[aria-current='page'] { background: var(--accent-soft); box-shadow: none; }
+.brand { font-weight: 700; }
+.btn, .btn.small { border-radius: 999px; font-weight: 600; }
+.icon-btn, .lang summary { border-radius: 999px; }
+h1, h2, :root:is(:lang(fa), :lang(ar)) :is(h1, h2) { font-weight: 680; }
+.page-hero h1 { font-weight: 700; }
+.eyebrow { font: 560 0.78rem / 1.3 var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); }
+.eyebrow::before { inline-size: 0.45em; block-size: 0.45em; border-radius: 50%; background: var(--brand-hover); }
+:root:is(:lang(ar), :lang(fa), :lang(zh), :lang(ja)) .eyebrow { font-family: inherit; letter-spacing: 0.02em; font-size: 0.9rem; text-transform: none; }
+:is(.card, .tile, .callout, .steps > li, .table-wrap, .tech-links a, .window, .shot-frame, .req-box, .lang-menu) { border-radius: var(--r-lg); }
+.toc a { border-radius: 10px; }
+.card, .tile { box-shadow: none; }
+.callout { background: var(--accent-soft); border: 1px solid var(--accent-line); border-inline-start-width: 1px; }
+.callout.plain { background: var(--glass); border-color: var(--line); }
+.ico-tile { border-radius: 12px; }
+.badge, .chip, .news-pill, .news-pill b { border-radius: 999px; }
+.page-hero { border-bottom: 1px solid var(--line); }
+.trust { border-radius: var(--r-lg); background: var(--line); overflow: hidden; }
+.trust li { background: var(--surface); }
+.faq { border-top: 0; }
+.dl-band { border-radius: var(--r-xl); color: var(--fg); border: 1px solid var(--line-strong); box-shadow: 0 30px 80px -40px var(--glow); background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--brand-hover) 28%, transparent), transparent 60%), var(--surface); }
+.dl-band h2, .dl-band h3, .dl-band b { color: var(--fg); }
+.dl-band p, .dl-band .muted { color: var(--fg-2); }
+.dl-band .btn:not(.primary) { --_bg: var(--glass); --_fg: var(--fg); --_bd: var(--line-strong); }
+.dl-band .facts li { border-color: var(--line); background: transparent; }
+.dl-band .facts li span:first-child { color: var(--fg-3); }
+.dl-band .sha code, .dl-band code { background: var(--surface-2) !important; border-color: var(--line) !important; color: var(--fg) !important; }
+.dl-band a:not(.btn) { color: var(--accent); }
+.site-foot { padding-top: var(--space-2xl); }
+.site-foot::before { content: none; }
+.pccheck { border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--glass); }
+.pccheck label { border-radius: 999px; border-width: 1px; }
+.pcc-out { border-radius: 12px; }

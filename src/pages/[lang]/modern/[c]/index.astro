@@ -2,7 +2,9 @@
 // Modern home concepts in the other languages: /de/modern/a/ ... (design preview, not indexed).
 import ModernHome from '../../../../components/modern/ModernHome.astro';
 import { otherLangs, type Lang } from '../../../../i18n/ui';
+// Design preview only: built in SITE_PREVIEW=1 builds (not with NO_MODERN=1, used for the site checks), never on the live site.
 export function getStaticPaths() {
+  if (process.env.SITE_PREVIEW !== '1' || process.env.NO_MODERN === '1') return []; // getStaticPaths cannot see module constants
   return otherLangs.flatMap((lang) => (['a', 'b', 'c', 'd'] as const).map((c) => ({ params: { lang, c } })));
 }
 ---

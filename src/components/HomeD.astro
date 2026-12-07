@@ -1,0 +1,10 @@
+---
+// Home page in design D (owner's choice, Dec 2026): the 3D knot, the live app window with three questions, the
+// playground (sample letters, privacy switch, 23 themes) and one compact bento. The body is ConceptD of the design
+// preview; header, footer, Lucy and the head come from SiteLayout like on every other page.
+import '../styles/modern.css';
+import ConceptD from './modern/ConceptD.astro';
+import type { Lang } from '../i18n/ui';
+const { lang } = Astro.props as { lang: Lang };
+---
+<ConceptD lang={lang} />
