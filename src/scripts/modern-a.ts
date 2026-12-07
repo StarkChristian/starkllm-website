@@ -16,14 +16,20 @@ export function initA() {
       lines.forEach((l, k) => l.classList.toggle('hit', k === line));
       fields.forEach((f, k) => f.classList.toggle('hit', k === line - 1));
     };
-    const type = (n: number, done: () => void) => {
+    // an answer before it types: empty, with its full text kept invisible (.a-rest) so the bubble has its final size
+    const prep = (n: number) => {
       const p = qas[n].querySelector<HTMLElement>('[data-type]')!;
-      const full = texts[n];
-      const chars = Array.from(full);
       const vis = document.createElement('span');
       const rest = document.createElement('span');
       rest.className = 'a-rest';
+      rest.textContent = texts[n];
       p.replaceChildren(vis, rest);
+      return [p, vis, rest] as const;
+    };
+    const type = (n: number, done: () => void) => {
+      const [p, vis, rest] = prep(n);
+      const full = texts[n];
+      const chars = Array.from(full);
       let i = 0;
       const step = () => {
         i = Math.min(chars.length, i + 2);
@@ -40,7 +46,7 @@ export function initA() {
       hit(-1);
     };
     const ask = (n: number, at: number) => {
-      later(at, () => { qas[n].classList.add('on'); hit(Number(qas[n].dataset.line)); });
+      later(at, () => { prep(n); qas[n].classList.add('on'); hit(Number(qas[n].dataset.line)); });
       later(at + 1300, () => type(n, () => {
         qas[n].classList.add('done');
         if (n + 1 < qas.length) ask(n + 1, 3600);
@@ -50,8 +56,7 @@ export function initA() {
     const run = (since: number) => {
       reset();
       // question 1: bubble at 3.8 s and answer at 4.2 s come from the CSS; typing starts at 4.3 s
-      const p0 = qas[0].querySelector<HTMLElement>('[data-type]')!;
-      p0.textContent = '';
+      prep(0);
       later(Math.max(0, 3800 - since), () => hit(Number(qas[0].dataset.line)));
       later(Math.max(0, 4300 - since), () => type(0, () => { qas[0].classList.add('on', 'done'); if (qas.length > 1) ask(1, 3600); else if (replay) replay.hidden = false; }));
     };

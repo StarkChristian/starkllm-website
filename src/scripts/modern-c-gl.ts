@@ -94,8 +94,10 @@ const spring = (k: number) => {
   };
 };
 
-export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }): boolean {
-  const gl = canvas.getContext('webgl', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'default' });
+/** opts.onFirst: called in the same frame as the first picture (fade the canvas in then). opts.still: draw frame 0
+ *  only and keep it as canvas.dataset.png (used once to render public/assets/knot-3d-*.webp, the first paint). */
+export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }, opts: { onFirst?: () => void; still?: boolean } = {}): boolean {
+  const gl = canvas.getContext('webgl', { antialias: true, alpha: true, premultipliedAlpha: true, powerPreference: 'default', preserveDrawingBuffer: !!opts.still });
   if (!gl) return false;
   const sh = (type: number, src: string) => { const s = gl.createShader(type)!; gl.shaderSource(s, src); gl.compileShader(s); return s; };
   const prog = gl.createProgram()!;
@@ -128,9 +130,10 @@ export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }
   size();
 
   const sx = spring(2.4), sy = spring(2.4);
-  let on = true, raf = 0, last = performance.now(), time = 0;
+  let on = true, raf = 0, last = performance.now(), time = 0, first = true;
   const frame = (now: number) => {
-    const dt = Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; time += dt;
+    // the first frame is frame 0 exactly (time 0), the same picture as the pre-rendered image under the canvas
+    const dt = first ? 0 : Math.min(0.05, Math.max(0, (now - last) / 1000)); last = now; time += dt;
     const px = sx(ptr.x, dt), py = sy(ptr.y, dt);
     const yaw = Math.sin(time * 0.16) * 0.22 + px * 0.28;
     const pitch = 0.07 + Math.sin(time * 0.12 + 1.3) * 0.08 + py * 0.18;
@@ -139,9 +142,14 @@ export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }
     gl.uniformMatrix4fv(uMv, false, modelView(yaw, pitch, breathe, 12.9));
     gl.uniform1f(uT, time);
     gl.drawElements(gl.TRIANGLES, mesh.idx.length, gl.UNSIGNED_SHORT, 0);
+    if (first) {
+      first = false;
+      if (opts.still) { canvas.dataset.png = canvas.toDataURL('image/png'); on = false; return; }
+      opts.onFirst?.();
+    }
     if (on) raf = requestAnimationFrame(frame);
   };
-  const wake = () => { if (!on) { on = true; last = performance.now(); raf = requestAnimationFrame(frame); } };
+  const wake = () => { if (!on && !opts.still) { on = true; last = performance.now(); raf = requestAnimationFrame(frame); } };
   const sleep = () => { on = false; cancelAnimationFrame(raf); };
   new IntersectionObserver(([e]) => (e.isIntersecting && !document.hidden ? wake() : sleep())).observe(canvas);
   document.addEventListener('visibilitychange', () => (document.hidden ? sleep() : wake()));

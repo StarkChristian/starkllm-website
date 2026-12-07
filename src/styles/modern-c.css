@@ -24,13 +24,14 @@ html.m-c { --m-bg: #06070d; }
 .c-meta { font-size: 0.85rem; color: var(--m-fg3); }
 .c-knot { --px: 0; --py: 0; position: relative; aspect-ratio: 1; width: 100%; max-width: 620px; justify-self: center; }
 .c-halo { position: absolute; inset: 12%; border-radius: 50%; background: radial-gradient(closest-side, rgba(140, 20, 252, 0.55), rgba(140, 20, 252, 0.08) 70%, transparent); filter: blur(30px); }
-.c-fallback { position: absolute; inset: 16%; width: 68%; height: 68%; filter: drop-shadow(0 0 40px rgba(183, 140, 255, 0.55)) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6)); transition: opacity 0.9s; }
+.c-fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
+.c-fallback.flat { inset: 16%; width: 68%; height: 68%; filter: drop-shadow(0 0 40px rgba(183, 140, 255, 0.55)) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6)); }
 .c-floor { position: absolute; inset-inline: 22%; bottom: 3%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(140, 20, 252, 0.45), rgba(20, 6, 48, 0.5) 55%, transparent); filter: blur(18px); }
 @media (prefers-reduced-motion: no-preference) { .c-floor { animation: c-breathe 11.4s ease-in-out infinite alternate; } }
 @keyframes c-breathe { to { transform: scaleX(1.08); opacity: 0.8; } }
-.c-gl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s; }
+.c-gl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.3s; }
 .c-knot.gl-on .c-gl { opacity: 1; }
-.c-knot.gl-on .c-fallback { opacity: 0; }
+.c-knot.gl-on .c-fallback { opacity: 0; transition: opacity 0s 0.35s; }
 @media (prefers-reduced-motion: no-preference) {
   .c-copy > * { animation: c-in 1s var(--m-ease) both; }
   .c-copy > :nth-child(2) { animation-delay: 0.08s; } .c-copy > :nth-child(3) { animation-delay: 0.16s; } .c-copy > :nth-child(4) { animation-delay: 0.24s; } .c-copy > :nth-child(5) { animation-delay: 0.32s; }

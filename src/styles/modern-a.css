@@ -266,3 +266,9 @@
 .a-win.play .a-qa + .a-qa.on .a-ans { animation: a-fade 0.4s 0.9s both; }
 .a-win.play .a-qa + .a-qa .a-src { animation: none; opacity: 0; }
 .a-win.play .a-qa + .a-qa.done .a-src { opacity: 1; animation: a-pop 0.55s both, a-ring 1.6s 0.3s ease-out; }
+
+/* With JavaScript (html.js, set in the head before the first paint) and motion allowed, nothing of the window's film
+   shows before it starts; without JS or with reduced motion everything stands there statically. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .a-win:not(.play) :is(.a-q, .a-ans, .a-src, .a-fields li, .a-toast) { visibility: hidden; }
+}

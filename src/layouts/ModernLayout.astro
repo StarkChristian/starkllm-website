@@ -26,6 +26,7 @@ const font = rtl ? vazirUrl : geistUrl;
 <html lang={langTag(lang)} dir={dirOf(lang)} class={concept === 'd' ? 'm-d m-b' : `m-${concept}`}>
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
     <meta name="color-scheme" content="dark" />

@@ -1,4 +1,6 @@
-// Concept C: the WebGL knot (loaded when idle, with motion allowed) and the leaning glass cards.
+// Concept C and D: the WebGL knot (started at once, with motion allowed) and the leaning glass cards of C.
+import { runKnot } from './modern-c-gl';
+
 export function initC() {
   const knot = document.querySelector<HTMLElement>('[data-knot]');
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -10,17 +12,14 @@ export function initC() {
       ptr.y = (e.clientY / innerHeight) * 2 - 1;
     }, { passive: true });
   }
-  // WebGL knot: only with motion allowed and a WebGL context; loaded when the page is idle
+  // WebGL knot, started at once: the picture under it (img.c-fallback) is the same knot pre-rendered at frame 0, so the
+  // canvas fades in over an identical image. Reduced motion keeps that image; without WebGL the flat mark is shown.
   const canvas = knot?.querySelector<HTMLCanvasElement>('canvas');
-  const start = () => {
-    if (!canvas) return;
-    import('./modern-c-gl').then(({ runKnot }) => {
-      if (runKnot(canvas, ptr)) knot!.classList.add('gl-on');
-    });
-  };
-  if (canvas && !calm) {
-    const go = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 1200 }) : setTimeout(start, 300));
-    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+  const img = knot?.querySelector<HTMLImageElement>('.c-fallback');
+  const still = location.hash === '#knot-still';
+  if (canvas && (!calm || still)) {
+    const ok = runKnot(canvas, ptr, { still, onFirst: () => knot!.classList.add('gl-on') });
+    if (!ok && img) { img.removeAttribute('srcset'); img.src = '/assets/logo-f-dark.svg'; img.classList.add('flat'); }
   }
   // glass cards lean towards the pointer
   const cards = document.querySelector<HTMLElement>('[data-tilt]');
