@@ -6,12 +6,12 @@
 import '../../styles/modern-a.css';
 import Icon from '../Icon.astro';
 import { start, common, desk, fill } from '../../i18n/site';
-import { modern } from '../../i18n/modern';
+import { heroLede, modern } from '../../i18n/modern';
 import { localePath, languages, dirOf, type Lang } from '../../i18n/ui';
 import { newsPill, rel280 } from '../../i18n/release280';
 import { stepDrawing } from '../../lib/drawings';
 import { marked, shot } from '../../lib/modern';
-import { RELEASE, V, SIZE_MB } from '../../data/release';
+import { RELEASE, V, SIZE_MB, PENDING, PENDING_TEXT } from '../../data/release';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = start[lang];
@@ -27,6 +27,9 @@ const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n
 const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
 const F = d.slip.fields;
+// size and checksum only from real release data; a placeholder release shows "filled in at release"
+const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
+const pendText = PENDING_TEXT[lang] ?? PENDING_TEXT.en;
 const lines = [d.letter.amount, d.letter.due, d.letter.account, d.letter.object];
 const chips = [F.amount, F.due, F.account, F.object];
 const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: await shot(t.shot, lang, t.size === 'w4' ? 900 : 640) })));
@@ -37,12 +40,12 @@ const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: awa
   <div class="m-wrap a-hero-in">
     {pill && <a class="m-pill a-in" style="--d:0" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
     <h1 id="a-h1" class="a-h1"><span class="a-in" style="--d:1">{c.hero.h1[0]}</span> <span class="m-grad a-in" style="--d:2">{c.hero.h1[1]}</span></h1>
-    <p class="m-lede a-lede a-in" style="--d:3">{c.hero.lede}</p>
+    <p class="m-lede a-lede a-in" style="--d:3">{heroLede(lang)}</p>
     <div class="a-ctas a-in" style="--d:4">
       <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
       <a class="m-btn" href="#story">{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
     </div>
-    <p class="a-meta a-in" style="--d:5">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+    <p class="a-meta a-in" style="--d:5">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
   </div>
 
   <div class="m-wrap a-stage">
@@ -194,9 +197,9 @@ const tiles = await Promise.all(c.bento.items.map(async (t) => ({ ...t, img: awa
       <dl class="m-facts">
         <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
         <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
-        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
       </dl>
-      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="m-pend">{pendText}</span> : <code dir="ltr">{RELEASE.setup.sha256}</code>}</p>
     </div>
   </div>
 </section>

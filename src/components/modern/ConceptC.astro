@@ -5,11 +5,11 @@
 import '../../styles/modern-c.css';
 import Icon from '../Icon.astro';
 import { start, common, desk, fill } from '../../i18n/site';
-import { modern } from '../../i18n/modern';
+import { heroLede, modern } from '../../i18n/modern';
 import { localePath, languages, type Lang } from '../../i18n/ui';
 import { newsPill, rel280 } from '../../i18n/release280';
 import { shot } from '../../lib/modern';
-import { RELEASE, V, SIZE_MB } from '../../data/release';
+import { RELEASE, V, SIZE_MB, PENDING, PENDING_TEXT } from '../../data/release';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = start[lang];
@@ -24,6 +24,9 @@ const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n
 const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
 const F = d.slip.fields;
+// size and checksum only from real release data; a placeholder release shows "filled in at release"
+const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
+const pendText = PENDING_TEXT[lang] ?? PENDING_TEXT.en;
 const docs = d.paper.envelopes;
 const docIcons = ['doc', 'list', 'shield', 'book'];
 const picks = ['02-inbox', '04-source-page', '05-scam-warning', '07-image-question', '09-web-task', '10-terminal'];
@@ -35,12 +38,12 @@ const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.sho
     <div class="c-copy">
       {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
       <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
-      <p class="m-lede">{c.hero.lede}</p>
+      <p class="m-lede">{heroLede(lang)}</p>
       <div class="c-ctas">
         <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
         <a class="m-btn" href="#never">{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
       </div>
-      <p class="c-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+      <p class="c-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
     </div>
     <div class="c-knot" data-knot>
       <div class="c-halo" aria-hidden="true"></div>
@@ -144,9 +147,9 @@ const cards = await Promise.all(c.bento.items.filter((t) => picks.includes(t.sho
       <dl class="m-facts">
         <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
         <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
-        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
       </dl>
-      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="m-pend">{pendText}</span> : <code dir="ltr">{RELEASE.setup.sha256}</code>}</p>
     </div>
   </div>
 </section>

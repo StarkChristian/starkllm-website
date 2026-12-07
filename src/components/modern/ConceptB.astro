@@ -6,11 +6,11 @@
 import '../../styles/modern-b.css';
 import Icon from '../Icon.astro';
 import { start, common, desk, fill } from '../../i18n/site';
-import { modern, THEMES, themeNames } from '../../i18n/modern';
+import { heroLede, modern, THEMES, themeNames } from '../../i18n/modern';
 import { localePath, languages, type Lang } from '../../i18n/ui';
 import { newsPill, rel280 } from '../../i18n/release280';
 import { marked } from '../../lib/modern';
-import { RELEASE, V, SIZE_MB } from '../../data/release';
+import { RELEASE, V, SIZE_MB, PENDING, PENDING_TEXT } from '../../data/release';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = start[lang];
@@ -25,6 +25,9 @@ const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n
 const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(loc, { dateStyle: 'long', timeZone: 'UTC' });
 const F = d.slip.fields;
+// size and checksum only from real release data; a placeholder release shows "filled in at release"
+const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
+const pendText = PENDING_TEXT[lang] ?? PENDING_TEXT.en;
 
 // letter 1 is the sample letter of the 2026 home (desk.ts); 2 and 3 come from modern.ts. dl: the field that is the deadline.
 const letters = [
@@ -48,12 +51,12 @@ const ui = { found: m.b.found, deadline: m.b.deadline, safe: m.b.safe, warnH: m.
   <div class="b-hero-in">
     {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
     <h1 id="b-h1" class="b-h1">{c.hero.h1[0]} <span class="b-acc">{c.hero.h1[1]}</span></h1>
-    <p class="m-lede">{c.hero.lede}</p>
+    <p class="m-lede">{heroLede(lang)}</p>
     <div class="b-ctas">
       <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
       <a class="m-btn" href="#try"><Icon name="play" size={16} />{m.b.h2}</a>
     </div>
-    <p class="b-meta">{fill(c.hero.meta, { v: V, mb: num(SIZE_MB) })}</p>
+    <p class="b-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
   </div>
   <div class="b-deck" aria-label={m.b.pick}>
     {letters.map((l, i) => (
@@ -190,9 +193,9 @@ const ui = { found: m.b.found, deadline: m.b.deadline, safe: m.b.safe, warnH: m.
       <dl class="m-facts">
         <div><dt>{c.download.version}</dt><dd><bdi>{V}</bdi></dd></div>
         <div><dt>{c.download.released}</dt><dd>{published}</dd></div>
-        <div><dt>{c.download.size}</dt><dd>{lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
+        <div><dt>{c.download.size}</dt><dd>{PENDING ? <span class="m-pend">{pendText}</span> : lang === 'fa' ? sizeText : <bdi dir="ltr">{sizeText}</bdi>}</dd></div>
       </dl>
-      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span><code dir="ltr">{RELEASE.setup.sha256}</code></p>
+      <p class="m-sha"><span>{c.download.sha} · <bdi dir="ltr">{RELEASE.setup.name}</bdi></span>{PENDING ? <span class="m-pend">{pendText}</span> : <code dir="ltr">{RELEASE.setup.sha256}</code>}</p>
     </div>
   </div>
 </section>

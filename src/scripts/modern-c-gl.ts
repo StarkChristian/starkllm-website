@@ -1,5 +1,5 @@
 // Concept C: the StarkLLM trefoil band knot in plain WebGL (no library). A flat band (elliptic cross-section) follows
-// the trefoil curve; violet shading with a soft rim light. Turns slowly, follows the pointer, sleeps when off screen.
+// the trefoil (2,3 torus knot) curve; violet shading with a soft rim light. Turns slowly, follows the pointer, sleeps when off screen.
 
 const VS = `attribute vec3 p;attribute vec3 n;attribute float u;uniform mat4 mv;uniform mat4 pr;varying vec3 vn;varying vec3 vp;varying float vu;
 void main(){vec4 q=mv*vec4(p,1.);vp=q.xyz;vn=mat3(mv)*n;vu=u;gl_Position=pr*q;}`;
@@ -15,7 +15,8 @@ c=c*(.32+.9*d1)+vec3(.35,.45,1.)*d2*.25+s*vec3(1.,.96,1.)+f*vec3(.72,.55,1.)*.85
 gl_FragColor=vec4(c,1.);}`;
 
 function knotMesh(S = 520, R = 22) {
-  const P = (t: number) => [Math.sin(t) + 2 * Math.sin(2 * t), Math.cos(t) - 2 * Math.cos(2 * t), -Math.sin(3 * t)];
+  // (2,3) torus knot: three round loops around a small centre, one loop pointing up, like the StarkLLM mark
+  const P = (t: number) => { const r = Math.cos(3 * t) + 2, a = 2 * t + Math.PI / 2; return [r * Math.cos(a), r * Math.sin(a), -Math.sin(3 * t)]; };
   const pos: number[] = [], nor: number[] = [], uu: number[] = [], idx: number[] = [];
   const rx = 0.56, ry = 0.13; // band: wide in the drawing plane, thin in depth
   for (let i = 0; i <= S; i++) {
@@ -97,7 +98,7 @@ export function runKnot(canvas: HTMLCanvasElement, ptr: { x: number; y: number }
     cur.x += (ptr.x - cur.x) * Math.min(1, dt * 3); cur.y += (ptr.y - cur.y) * Math.min(1, dt * 3);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix4fv(uPr, false, persp(0.62, w / h, 0.1, 50));
-    gl.uniformMatrix4fv(uMv, false, modelView(Math.sin(time * 0.3) * 0.38 + cur.x * 0.55, 0.06 + Math.cos(time * 0.23) * 0.16 + cur.y * 0.4, time * 0.1, 12.8));
+    gl.uniformMatrix4fv(uMv, false, modelView(Math.sin(time * 0.3) * 0.32 + cur.x * 0.45, 0.1 + Math.cos(time * 0.23) * 0.14 + cur.y * 0.35, Math.sin(time * 0.17) * 0.12, 13.2));
     gl.uniform1f(uT, time);
     gl.drawElements(gl.TRIANGLES, mesh.idx.length, gl.UNSIGNED_SHORT, 0);
     if (on) raf = requestAnimationFrame(frame);

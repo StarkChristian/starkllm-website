@@ -151,6 +151,23 @@ const fa: M = {
   },
 };
 
+// Hero lede for the concepts. The 2026 home said "fully offline", which over-claims (MSI review, Dec 2026): the AI model
+// has to be downloaded once. Same sentence in every language until the desk site's corrected text is merged.
+const S = I('StarkLLM');
+const LEDE: Record<Lang, string> = {
+  en: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
+  de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
+  fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانهٔ خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
+  ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ رسائلك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
+  es: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
+  fr: 'StarkLLM est un assistant IA qui fonctionne sur votre propre PC : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne sans internet une fois le modèle d’IA téléchargé.',
+  it: 'StarkLLM è un assistente IA che funziona sul Suo PC: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
+  tr: 'StarkLLM, kendi bilgisayarınızda çalışan bir yapay zekâ asistanıdır: mektuplarınızı ve belgelerinizi okur, sorularınızı kaynak sayfasıyla yanıtlar ve yapay zekâ modeli indirildikten sonra internetsiz de çalışır.',
+  zh: 'StarkLLM是一款在您自己的电脑上运行的AI助手：它阅读您的信件和文档，回答问题时注明出处页码；下载AI模型后，无需联网即可使用。',
+  ja: 'StarkLLMは、あなた自身のPCで動くAIアシスタントです。手紙や文書を読み、質問には出典のページを添えて答えます。AIモデルをダウンロードすれば、インターネットなしでも動きます。',
+};
+export const heroLede = (lang: Lang): string => LEDE[lang] ?? LEDE.en;
+
 const all: Partial<Record<Lang, M>> = { en, de, fa };
 export const modern = (lang: Lang): M => all[lang] ?? en;
 
@@ -185,14 +202,6 @@ export const THEMES: [string, boolean, string, string, string, string, string, s
 // Theme names as the app shows them (frontend/src/i18n/<lang>.json of the app), same order as THEMES.
 const NAMES: Record<string, string[]> = {
   en: ['Midnight Indigo', 'Cyberpunk Rose', 'OLED Pitch Black', 'Matrix Emerald', 'Sunset Volcano', 'Arctic Frost', 'Daylight Minimal', 'Doodle Chat', 'Doodle Night', 'Flower Meadow', 'Matrix Code', 'Starry Night', 'Midnight', 'True Black', 'Ember', 'Fjord', 'Forest', 'Paper', 'High Contrast Dark', 'High Contrast Light', 'Rose Dusk', 'Mist', 'Doodle'],
-  de: ["Mitternachtsindigo", "Cyberpunk-Rosé", "OLED-Tiefschwarz", "Matrix-Smaragd", "Vulkan im Abendrot", "Arktischer Frost", "Tageslicht minimal", "Kritzel-Chat", "Kritzel-Nacht", "Blumenwiese", "Matrix-Code", "Sternennacht", "Mitternacht", "Echtes Schwarz", "Glut", "Fjord", "Wald", "Papier", "Hoher Kontrast dunkel", "Hoher Kontrast hell", "Rosendämmerung", "Nebel", "Kritzelei"],
-  fa: ["نیلی نیمه‌شب", "رز سایبرپانک", "مشکی مطلق OLED", "زمرد ماتریکس", "آتشفشان غروب", "یخبندان قطبی", "روز ساده", "گفتگوی خط‌خطی", "شب خط‌خطی", "دشت گل", "کد ماتریکس", "شب پرستاره", "نیمه‌شب", "سیاه مطلق", "اخگر", "آبدره", "جنگل", "کاغذ", "پرتضاد تیره", "پرتضاد روشن", "غروب گلگون", "مه", "خط‌خطی"],
-  ar: ["نيلي منتصف الليل", "وردي سايبربانك", "أسود OLED حالك", "زمرد ماتريكس", "بركان الغروب", "صقيع قطبي", "نهاري بسيط", "محادثة الرسومات", "رسومات ليلية", "مرج الزهور", "كود ماتريكس", "ليلة مرصّعة بالنجوم", "منتصف الليل", "أسود خالص", "جمر", "مضيق", "غابة", "ورق", "تباين عالٍ داكن", "تباين عالٍ فاتح", "غسق وردي", "ضباب", "خربشة"],
-  es: ["Índigo medianoche", "Rosa ciberpunk", "Negro puro OLED", "Esmeralda Matrix", "Volcán al atardecer", "Escarcha ártica", "Luz de día minimalista", "Chat de garabatos", "Noche de garabatos", "Prado de flores", "Código Matrix", "Noche estrellada", "Medianoche", "Negro puro", "Brasa", "Fiordo", "Bosque", "Papel", "Alto contraste oscuro", "Alto contraste claro", "Crepúsculo rosa", "Niebla", "Garabatos"],
-  fr: ["Indigo minuit", "Rose cyberpunk", "Noir profond OLED", "Émeraude Matrix", "Volcan au crépuscule", "Givre arctique", "Lumière du jour minimaliste", "Chat gribouillis", "Gribouillis de nuit", "Prairie fleurie", "Code Matrix", "Nuit étoilée", "Minuit", "Noir absolu", "Braise", "Fjord", "Forêt", "Papier", "Contraste élevé sombre", "Contraste élevé clair", "Crépuscule rose", "Brume", "Gribouillis"],
-  it: ["Indaco mezzanotte", "Rosa cyberpunk", "Nero assoluto OLED", "Smeraldo Matrix", "Vulcano al tramonto", "Gelo artico", "Luce diurna minimale", "Chat scarabocchi", "Scarabocchi notturni", "Prato fiorito", "Codice Matrix", "Notte stellata", "Mezzanotte", "Nero assoluto", "Brace", "Fiordo", "Foresta", "Carta", "Contrasto elevato scuro", "Contrasto elevato chiaro", "Crepuscolo rosa", "Nebbia", "Scarabocchi"],
-  tr: ["Gece Yarısı Çivit", "Siberpunk Gül", "OLED Zifiri Siyah", "Matrix Zümrüt", "Gün Batımı Volkanı", "Arktik Ayaz", "Minimal Gün Işığı", "Karalama Sohbet", "Karalama Gece", "Çiçek Çayırı", "Matrix Kodu", "Yıldızlı Gece", "Gece Yarısı", "Tam Siyah", "Kor", "Fiyort", "Orman", "Kâğıt", "Yüksek Karşıtlık Koyu", "Yüksek Karşıtlık Açık", "Gül Alacakaranlığı", "Sis", "Karalama"],
-  zh: ["午夜靛蓝", "赛博朋克玫瑰", "OLED 深邃黑", "矩阵翡翠", "日落火山", "北极霜", "日光极简", "涂鸦对话", "涂鸦之夜", "花之草地", "矩阵代码", "星空", "午夜", "纯黑", "余烬", "峡湾", "森林", "纸张", "高对比度深色", "高对比度浅色", "玫瑰暮色", "薄雾", "涂鸦"],
-  ja: ["ミッドナイト・インディゴ", "サイバーパンク・ローズ", "OLED ピッチブラック", "マトリックス・エメラルド", "サンセット・ボルケーノ", "アークティック・フロスト", "デイライト・ミニマル", "落書きチャット", "落書きナイト", "花畑", "マトリックスコード", "星降る夜", "ミッドナイト", "トゥルーブラック", "残り火", "フィヨルド", "森", "ペーパー", "ハイコントラスト（ダーク）", "ハイコントラスト（ライト）", "ローズダスク", "ミスト", "落書き"],
+  __JSON__: [],
 };
 export const themeNames = (lang: Lang): string[] => NAMES[lang] ?? NAMES.en;

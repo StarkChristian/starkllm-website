@@ -168,6 +168,8 @@ bdi { unicode-bidi: isolate; }
 .m-qa details[open] summary i::after { transform: rotate(0); }
 .m-qa p { padding-block-end: 1.3rem; color: var(--m-fg2); max-width: 46rem; }
 @media (max-width: 860px) { .m-faq-in { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
+.m-pend { color: var(--m-fg3); font-style: italic; }
+:is(:lang(fa), :lang(ar), :lang(zh), :lang(ja)) .m-pend { font-style: normal; }
 .m-dl-card .m-sub { color: var(--m-fg3); font-size: 0.9rem; }
 
 /* ---- scroll reveal (one rule for every concept) ---------------------------------------------------------- */
