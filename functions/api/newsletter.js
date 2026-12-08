@@ -93,7 +93,8 @@ export async function onRequestPost({ request, env }) {
     const body = new URLSearchParams({
       resfmt: 'JSON',
       listkey: env.ZOHO_LIST_KEY || DEFAULT_LIST_KEY,
-      contactinfo: JSON.stringify({ 'Contact Email': email }),
+      // Zoho decodes contactinfo once more, so a literal "+" (name+tag@...) would arrive as a space (code 2004)
+      contactinfo: JSON.stringify({ 'Contact Email': email.replace(/\+/g, '%2B') }),
       source: 'starkllm.com',
     });
     const r = await fetch(`https://campaigns.zoho.${dc}/api/v1.1/json/listsubscribe`, {
