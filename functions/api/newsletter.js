@@ -6,7 +6,8 @@
 //   ZOHO_CLIENT_ID, ZOHO_CLIENT_SECRET, ZOHO_REFRESH_TOKEN  (Zoho API console, EU, "Self Client", scope ZohoCampaigns.contact.UPDATE)
 // Optional plain variables: ZOHO_LIST_KEY (default: the list "StarkLLM updates"), ZOHO_DC (default: eu).
 
-const DEFAULT_LIST_KEY = '1431c696918f8a33';
+// API list key of "StarkLLM updates" (not the form's zcld digest, which the API rejects with code 2501).
+const DEFAULT_LIST_KEY = '3zfc8bb08c5ae74bf54a0112c753af52cfb6c8ca573de3205c2806846bcb8bcdfa';
 const ALLOWED_ORIGIN = /^https:\/\/((www\.)?starkllm\.com|([a-z0-9-]+\.)?starkllm-website\.pages\.dev)$/;
 const EMAIL = /^[^\s@<>"']+@[^\s@<>"']+\.[^\s@<>"']{2,}$/;
 const PER_IP_PER_10_MIN = 5;
