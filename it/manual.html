@@ -392,10 +392,6 @@
                     <li>Se preferisce che il modello proceda senza eseguire lo strumento, faccia clic su <strong>Annulla</strong>. Il token della chiamata in sospeso viene annullato e la sessione di chat continua senza interruzioni.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Architettura di sicurezza</h4>
-                    <p>Le chiamate agli strumenti vengono eseguite tramite <code>POST /api/v1/mcp/execute</code>, con token di convalida monouso lato server. Le chiamate dirette non registrate vengono rifiutate con HTTP 403 Forbidden. I modelli <code>```tool_call```</code> racchiusi tra apici inversi, presenti nei chunk di documenti recuperati, vengono tolti automaticamente prima dell'iniezione nel prompt, il che rende più difficile la prompt injection tramite documenti (nessuna tecnica elimina del tutto questo rischio).</p>
-                </div>
 
                 <h3>Server di strumenti aggiunti da Lei</h3>
                 <p>Dalla 2.5.0 può anche aggiungere i Suoi server di strumenti MCP in <strong>Impostazioni › Strumenti locali</strong>. Girano su questo PC come programmi scelti da Lei, con i Suoi permessi. Ogni strumento resta spento finché Lei non lo attiva. Ogni chiamata attende il Suo sì nella chat, a meno che Lei non abbia consentito uno strumento di lettura con <em>Consenti questo strumento di lettura senza chiedere finché StarkLLM non viene chiuso</em>; gli strumenti che modificano, eseguono, inviano o eliminano qualcosa chiedono ogni volta. StarkLLM non controlla a che cosa si collega un programma del genere, e queste connessioni non compaiono in Impostazioni › Privacy e rete.</p>

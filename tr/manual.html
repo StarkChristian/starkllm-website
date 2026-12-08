@@ -391,10 +391,6 @@
                     <li>Modelin aracı çalıştırmadan devam etmesini tercih ederseniz <strong>İptal</strong> düğmesine tıklayın. Bekleyen çağrı belirteci iptal edilir ve sohbet oturumunuz kesintisiz sürer.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Güvenlik mimarisi</h4>
-                    <p>Araç çağrıları, tek kullanımlık sunucu tarafı doğrulama belirteçleriyle <code>POST /api/v1/mcp/execute</code> üzerinden yürütülür. Kayıtsız doğrudan çağrılar HTTP 403 Forbidden ile reddedilir. Getirilen belge parçalarının içindeki çitli <code>```tool_call```</code> kalıpları, isteme ulaşmadan önce otomatik olarak ayıklanır; bu da belgeler üzerinden istem enjeksiyonunu (prompt injection) zorlaştırır (hiçbir teknik bu riski tamamen ortadan kaldırmaz).</p>
-                </div>
 
                 <h3>Eklediğiniz araç sunucuları</h3>
                 <p>2.5.0’dan beri <strong>Ayarlar › Yerel Araçlar</strong> bölümünde kendi MCP araç sunucularınızı da ekleyebilirsiniz. Bunlar bu bilgisayarda, seçtiğiniz programlar olarak sizin haklarınızla çalışır. Her araç siz açana kadar kapalıdır. Her çağrı sohbette onayınızı bekler; bir okuma aracına <em>StarkLLM kapatılana kadar bu okuma aracına sormadan izin ver</em> ile izin verdiyseniz beklemez. Bir şeyi değiştiren, çalıştıran, gönderen veya silen araçlar her seferinde sorar. Böyle bir programın nereye bağlandığını StarkLLM denetlemez ve bu bağlantılar Ayarlar › Gizlilik ve ağ listesinde yer almaz.</p>

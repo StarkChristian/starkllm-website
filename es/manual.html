@@ -393,10 +393,6 @@
                     <li>Si prefiere que el modelo continúe sin ejecutar la herramienta, haga clic en <strong>Cancelar</strong>. El token de la llamada pendiente se cancela y su sesión de chat continúa sin interrupciones.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Arquitectura de seguridad</h4>
-                    <p>Las llamadas a herramientas se ejecutan mediante <code>POST /api/v1/mcp/execute</code>, con tokens de validación del lado del servidor de un solo uso. Las llamadas directas no registradas se rechazan con HTTP 403 Forbidden. Los patrones <code>```tool_call```</code> delimitados que aparezcan dentro de los fragmentos de documento recuperados se eliminan automáticamente antes de que lleguen al prompt, lo que dificulta la inyección de instrucciones (prompt injection) a través de documentos (ninguna técnica elimina ese riesgo por completo).</p>
-                </div>
 
                 <h3>Servidores de herramientas que usted añade</h3>
                 <p>Desde la 2.5.0 también puede añadir sus propios servidores de herramientas MCP en <strong>Ajustes › Herramientas locales</strong>. Se ejecutan en este PC como programas elegidos por usted, con sus permisos. Cada herramienta está desactivada hasta que usted la activa. Cada llamada espera su sí en el chat, salvo que usted haya permitido una herramienta de lectura con <em>Permitir esta herramienta de lectura sin preguntar hasta que se cierre StarkLLM</em>; las herramientas que cambian, ejecutan, envían o borran algo preguntan cada vez. StarkLLM no controla a qué se conecta un programa así, y esas conexiones no aparecen en Ajustes › Privacidad y red.</p>

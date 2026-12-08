@@ -401,10 +401,6 @@ if(Object.prototype.hasOwnProperty.call(t,c)){l.replace(t[c]+l.search+l.hash);re
                     <li>If you prefer the model to proceed without running the tool, click <strong>Cancel</strong>. The pending call token is cancelled, and your chat session continues uninterrupted.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Security Architecture</h4>
-                    <p>Tool calls execute via <code>POST /api/v1/mcp/execute</code> with single-use server-side validation tokens. Unregistered direct calls are rejected with HTTP 403 Forbidden. Fenced <code>```tool_call```</code> patterns inside retrieved document chunks are automatically stripped before they reach the prompt, which makes prompt injection through documents harder (no technique removes that risk completely).</p>
-                </div>
 
                 <h3>Tool servers you add</h3>
                 <p>Since 2.5.0 you can also add your own MCP tool servers in <strong>Settings › Local Tools</strong>. They run on this PC as programs you chose, with your rights. Every tool is off until you turn it on. Each call waits for your yes in the chat, unless you allowed a reading tool with <em>Allow this reading tool without asking until StarkLLM is closed</em>; tools that change, run, send or delete something ask every time. What such a program connects to is not controlled by StarkLLM and is not listed in Settings › Privacy &amp; network.</p>

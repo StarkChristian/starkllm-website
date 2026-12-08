@@ -393,10 +393,6 @@
                     <li>Wenn das Modell ohne Ausführung des Tools fortfahren soll, klicken Sie auf <strong>Abbrechen</strong>. Das ausstehende Aufruf-Token wird verworfen, und Ihre Chat-Sitzung läuft ungestört weiter.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Sicherheitsarchitektur</h4>
-                    <p>Tool-Aufrufe werden über <code>POST /api/v1/mcp/execute</code> mit serverseitig geprüften Einmal-Tokens ausgeführt. Nicht registrierte direkte Aufrufe werden mit HTTP 403 Forbidden abgelehnt. Mit Backticks umschlossene <code>```tool_call```</code>-Muster in abgerufenen Dokument-Chunks werden vor dem Einfügen in den Prompt automatisch entfernt, was Prompt-Injection über Dokumente erschwert (keine Technik beseitigt dieses Risiko vollständig).</p>
-                </div>
 
                 <h3>Werkzeug-Server, die Sie hinzufügen</h3>
                 <p>Seit 2.5.0 können Sie unter <strong>Einstellungen › Lokale Werkzeuge</strong> auch eigene MCP-Werkzeug-Server hinzufügen. Sie laufen auf diesem PC als Programme Ihrer Wahl, mit Ihren Rechten. Jedes Werkzeug ist aus, bis Sie es einschalten. Jeder Aufruf wartet im Chat auf Ihr Ja, außer Sie haben ein lesendes Werkzeug mit <em>Dieses lesende Werkzeug ohne Nachfrage erlauben, bis StarkLLM geschlossen wird</em> erlaubt; Werkzeuge, die etwas ändern, ausführen, senden oder löschen, fragen jedes Mal. Womit sich ein solches Programm verbindet, kontrolliert StarkLLM nicht, und es steht nicht in Einstellungen › Datenschutz &amp; Netzwerk.</p>

@@ -390,10 +390,6 @@
                     <li>Si vous préférez que le modèle poursuive sans exécuter l’outil, cliquez sur <strong>Annuler</strong>. Le jeton de l’appel en attente est annulé, et votre discussion se poursuit sans interruption.</li>
                 </ol>
 
-                <div class="alert info">
-                    <h4>Architecture de sécurité</h4>
-                    <p>Les appels d’outils s’exécutent via <code>POST /api/v1/mcp/execute</code>, avec des jetons de validation côté serveur à usage unique. Les appels directs non enregistrés sont rejetés avec une erreur HTTP 403 Forbidden. Les motifs <code>```tool_call```</code> délimités qui se trouvent dans les segments de documents récupérés sont automatiquement retirés avant l’injection dans le prompt, ce qui rend plus difficile l’injection de prompt par des documents (aucune technique ne supprime complètement ce risque).</p>
-                </div>
 
                 <h3>Serveurs d’outils que vous ajoutez</h3>
                 <p>Depuis la 2.5.0, vous pouvez aussi ajouter vos propres serveurs d’outils MCP dans <strong>Paramètres › Outils locaux</strong>. Ils tournent sur ce PC comme des programmes de votre choix, avec vos droits. Chaque outil reste désactivé jusqu’à ce que vous l’activiez. Chaque appel attend votre oui dans la discussion, sauf si vous avez autorisé un outil de lecture avec <em>Autoriser cet outil de lecture sans demander jusqu'à la fermeture de StarkLLM</em> ; les outils qui modifient, exécutent, envoient ou suppriment quelque chose demandent à chaque fois. StarkLLM ne contrôle pas à quoi un tel programme se connecte, et ces connexions ne figurent pas dans Paramètres › Confidentialité et réseau.</p>
