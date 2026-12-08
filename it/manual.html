@@ -560,8 +560,9 @@
             var trap = form.querySelector('[data-nl-hp]');
             if ((trap && trap.value) || form.dataset.preview || !form.getAttribute('action')) { done(); return; }
             button.disabled = true;
-            // no-cors: Zoho's answer cannot be read; a request that went through counts as sent, Zoho mails the confirmation
-            fetch(form.getAttribute('action'), { method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer', body: new URLSearchParams(new FormData(form)) })
+            // no-cors: Zoho's answer cannot be read; a request that went through counts as sent, Zoho mails the confirmation.
+            // The referrer is only the site origin (https://www.starkllm.com/): without it, Zoho seemed to hold sign-ups as possible spam (no confirmation mail), while its own form page worked.
+            fetch(form.getAttribute('action'), { method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'strict-origin-when-cross-origin', body: new URLSearchParams(new FormData(form)) })
               .then(done, function () { say(form.dataset.failed); HTMLFormElement.prototype.submit.call(form); })
               .finally(function () { button.disabled = false; });
           });
