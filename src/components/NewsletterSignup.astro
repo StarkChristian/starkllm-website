@@ -81,6 +81,8 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
   .nl-page h2 { font-size: var(--step-1); }
   .nl-consent { margin: 0.3rem 0 0; font-size: var(--step--1); color: var(--fg-3); max-width: 62ch; }
   .nl-consent a { color: var(--accent); }
+  /* Persian and Arabic: the underline sat on the dot under ب, so «به» read as «یه»; move it below the dots */
+  :global([dir='rtl']) .nl-consent a { text-underline-offset: 0.45em; text-decoration-skip-ink: auto; }
   .nl-form { display: flex; gap: var(--space-2xs, 0.4rem); align-items: center; min-width: 0; }
   .nl-input {
     flex: 1 1 auto; min-width: 0; min-height: 2.35rem; padding: 0.45rem 1rem; border-radius: 999px;
