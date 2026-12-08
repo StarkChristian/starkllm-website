@@ -18,7 +18,7 @@ export default {
   why: {
     h2: 'Warum es StarkLLM gibt',
     p: [
-      'Die meisten KI-Assistenten verlangen, dass Sie hochladen, wozu Sie fragen. Bei einem Steuerbescheid, einem Arztbrief oder einem Vertrag ist das viel verlangt. StarkLLM zeigt, dass nützliche Antworten mit Quellen möglich sind, während die Dokumente den Schreibtisch nie verlassen.',
+      'Die meisten KI-Assistenten verlangen, dass Sie hochladen, worüber Sie etwas fragen möchten. Bei einem Steuerbescheid, einem Arztbrief oder einem Vertrag ist das viel verlangt. StarkLLM zeigt, dass nützliche Antworten mit Quellen möglich sind, während die Dokumente den Schreibtisch nie verlassen.',
       'Es ist für Menschen gebaut, die ihre Dokumente nicht hochladen können oder wollen: Haushalte mit Papierkram, Selbstständige, Studierende, Forschende und kleine Büros.',
     ],
   },

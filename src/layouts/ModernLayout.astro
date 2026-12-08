@@ -34,7 +34,7 @@ const font = rtl ? vazirUrl : geistUrl;
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=11" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=12" />
     {langList.map((l) => <link rel="alternate" hreflang={langTag(l)} href={here(l)} />)}
     <slot name="head" />
   </head>

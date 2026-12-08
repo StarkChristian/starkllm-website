@@ -155,11 +155,11 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
     'tech-themes': {
       title: 'Themes | StarkLLM', eyebrow: 'Appearance',
       shot: 'appearance', shotAlt: 'StarkLLM settings, Appearance: the theme gallery',
-      h1: 'Themes', lede: 'Thirteen colour themes, from pure black for OLED screens to light themes and pattern themes.',
+      h1: 'Themes', lede: 'Dark or light, calm or playful, or high contrast for low vision: StarkLLM has 23 themes.',
       sections: [
-        { h: en.what, p: 'StarkLLM has thirteen themes: Midnight Indigo (default), OLED Pitch Black, Liquid Glass, Cyberpunk Rose, Matrix Emerald, Sunset Volcano, Arctic Frost and Daylight Minimal, plus five pattern themes: Doodle Chat, Doodle Night, Flower Meadow, Matrix Code and Starry Night.' },
+        { h: en.what, p: 'StarkLLM has 23 themes.' },
         { h: en.why, p: 'Long sessions are easier on the eyes when contrast and brightness fit your screen and your room.' },
-        { h: en.how, p: 'Change the theme with the palette button at the bottom of the sidebar or in Settings, Appearance. The choice is saved and applied immediately.' },
+        { h: en.how, p: 'You pick one in Settings › Appearance; the change shows at once and stays for the next start.' },
       ],
     },
   },
@@ -286,11 +286,11 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
     'tech-themes': {
       title: 'Farbschemata | StarkLLM', eyebrow: 'Darstellung',
       shot: 'appearance', shotAlt: 'StarkLLM-Einstellungen, Darstellung: die Auswahl der Farbschemata',
-      h1: 'Farbschemata', lede: 'Dreizehn Farbschemata, dunkle und helle: von reinem Schwarz für OLED-Bildschirme bis zu Mustern.',
+      h1: 'Farbschemata', lede: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet 23 Farbschemata.',
       sections: [
-        { h: de.what, p: 'StarkLLM hat dreizehn Farbschemata: Mitternachtsindigo (Standard), OLED-Tiefschwarz, Flüssigglas, Cyberpunk-Rosé, Matrix-Smaragd, Vulkan im Abendrot, Arktischer Frost und Tageslicht minimal, dazu fünf Farbschemata mit Muster: Kritzel-Chat, Kritzel-Nacht, Blumenwiese, Matrix-Code und Sternennacht.' },
-        { h: de.why, p: 'Lange Sitzungen schonen die Augen, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },
-        { h: de.how, p: 'Wechseln Sie das Farbschema mit der Paletten-Schaltfläche unten in der Seitenleiste oder unter Einstellungen, Darstellung. Die Wahl wird gespeichert und sofort übernommen.' },
+        { h: de.what, p: 'StarkLLM bietet 23 Farbschemata.' },
+        { h: de.why, p: 'Bei langen Sitzungen werden die Augen geschont, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },
+        { h: de.how, p: 'Sie wählen eines unter Einstellungen › Darstellung; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten.' },
       ],
     },
   },
@@ -301,7 +301,7 @@ const techMore = byLang(import.meta.glob('./langs/*/tech.ts', { eager: true, imp
 export const techLabels = { ...techLabelsBase, ...Object.fromEntries(Object.entries(techMore).map(([l, v]) => [l, v.labels])) } as Record<Lang, L>;
 const techAll = { ...techBase, ...Object.fromEntries(Object.entries(techMore).map(([l, v]) => [l, v.pages])) } as Record<Lang, Record<TechSlug, Tech>>;
 // From 2.8 the themes page speaks of the 2.8 set (src/i18n/themes.ts: 23 themes, Doodle Night and Paper by default, no
-// Liquid Glass): lede and "what" come from the themes texts; the stored texts above describe 2.7.
+// Liquid Glass): lede and "what" come from the themes texts (the stored texts above are short 2.8 fallbacks).
 if (hasThemes) {
   for (const [lang, pages] of Object.entries(techAll) as [Lang, Record<TechSlug, Tech>][]) {
     const t = themesText[lang], lab = techLabels[lang], old = pages['tech-themes'];

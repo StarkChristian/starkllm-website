@@ -6,6 +6,8 @@
 /* Fluid root size: 100% (the visitor's setting) up to a 1680px window, then up to 112.5% at 2560px. Everything in rem
    (type, spacing, containers) scales with it, so a wide window is filled instead of showing a small page in the middle. */
 html { font-size: clamp(100%, 76.1% + 0.2273vw, 112.5%); }
+/* Past 2560px (ultrawide 3440px and larger) the root keeps growing a little, to 120% at 3440px. */
+@media (min-width: 2561px) { html { font-size: clamp(112.5%, 90.7% + 0.1364vw, 120%); } }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 5rem; hanging-punctuation: first last; }
 body {
   min-height: 100dvh;

@@ -67,8 +67,10 @@
      1620px on a 2560px screen; wrap-wide (hero, nav, footer) 100rem. Section bands (.section.alt, hero glow, footer)
      stay full-bleed. */
   --gutter: clamp(1rem, 0.4rem + 3vw, 4rem);
-  --wrap: 90rem;
-  --wrap-wide: 100rem;
+  /* On wide screens the containers also take a share of the window (about 72-76%), so a 2560px or 3440px window is
+     not a small column in the middle; capped so lines and cards stay readable. Below about 1900px nothing changes. */
+  --wrap: clamp(90rem, 72vw, 120rem);
+  --wrap-wide: clamp(100rem, 76vw, 130rem);
   --wrap-narrow: 48rem;
   --measure-text: 75ch;
 

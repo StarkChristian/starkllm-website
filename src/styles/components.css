@@ -251,7 +251,8 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .faq summary::after { content: ''; flex: none; width: 0.65rem; height: 0.65rem; border-right: 2px solid var(--fg-3); border-bottom: 2px solid var(--fg-3); rotate: 45deg; translate: 0 -0.2rem; transition: rotate var(--dur-2) var(--ease-out); }
 .faq details[open] summary::after { rotate: 225deg; translate: 0 0.15rem; }
 .faq summary:hover { color: var(--accent); }
-.faq .faq-a { padding: 0 0 var(--space-m); color: var(--fg-2); max-width: 72ch; display: grid; gap: var(--space-2xs); }
+.faq .faq-a { padding: 0 0 var(--space-m); color: var(--fg-2); max-width: 72ch; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+.faq .faq-a :is(ol, ul, li) { min-width: 0; }
 .faq details::details-content { block-size: 0; overflow: clip; transition: block-size var(--dur-2) var(--ease-out), content-visibility var(--dur-2) allow-discrete; }
 .faq details[open]::details-content { block-size: auto; }
 @supports (interpolate-size: allow-keywords) { :root { interpolate-size: allow-keywords; } }
@@ -282,6 +283,8 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .steps > li > b { font-size: var(--step-1); letter-spacing: -0.01em; }
 .steps .check-line { display: block; color: var(--fg-3); font-size: var(--step--1); padding-top: 0.3rem; border-top: 1px dashed var(--line); margin-top: 0.3rem; }
 .steps.row { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+/* Plain step lists: two columns when there is room (at most two), so a step is not one 150-character line wide. */
+.steps:not(.row) { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(34rem, calc(50% - var(--space-s)))), 1fr)); }
 
 /* ---- privacy diagram ---------------------------------------------------------------------------------------------- */
 .pdiag { width: 100%; height: auto; font-family: var(--font-sans); }

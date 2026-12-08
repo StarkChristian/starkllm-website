@@ -137,11 +137,11 @@ const pages = {
   'tech-themes': {
     title: 'Thèmes | StarkLLM', eyebrow: 'Apparence',
     shot: 'appearance', shotAlt: 'Les paramètres de StarkLLM, Appearance : la galerie de thèmes (interface en anglais)',
-    h1: 'Thèmes', lede: 'Treize thèmes de couleurs, du noir pur pour les écrans OLED aux thèmes clairs et aux thèmes à motifs.',
+    h1: 'Thèmes', lede: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose 23 thèmes.',
     sections: [
-      { h: fr.what, p: 'StarkLLM propose treize thèmes : Indigo minuit (par défaut), Noir profond OLED, Verre liquide, Rose cyberpunk, Émeraude Matrix, Volcan au crépuscule, Givre arctique et Lumière du jour minimaliste, plus cinq thèmes à motifs : Chat gribouillis, Gribouillis de nuit, Prairie fleurie, Code Matrix et Nuit étoilée.' },
+      { h: fr.what, p: 'StarkLLM propose 23 thèmes.' },
       { h: fr.why, p: 'Les longues séances fatiguent moins les yeux quand le contraste et la luminosité conviennent à votre écran et à votre pièce.' },
-      { h: fr.how, p: 'Changez de thème avec le bouton de palette en bas de la barre latérale, ou dans Paramètres › Apparence. Votre choix est enregistré et appliqué immédiatement.' },
+      { h: fr.how, p: 'Vous en choisissez un dans Paramètres › Apparence ; le changement s’applique aussitôt et reste en place au prochain démarrage.' },
     ],
   },
 };

@@ -46,7 +46,7 @@ export default {
     seek: '视频进度',
     speed: '播放速度',
     timeOf: '{t} / {d}',
-    demo: '演示数据，名称和数字均为虚构。截图为英文界面。',
+    demo: '演示数据，名称和数字均为虚构。',
     zoom: '查看完整截图',
     close: '关闭',
   },

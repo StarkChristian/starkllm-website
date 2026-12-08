@@ -24,6 +24,6 @@ export default {
       contact: 'お問い合わせ',
     },
     contact: 'お問い合わせ',
-    bottom: '© 2026 Christian Stark. 「現状のまま」提供され、保証および責任は一切負いません。',
+    bottom: '© 2026 Christian Stark。「現状のまま」提供され、保証および責任は一切負いません。',
   },
 };

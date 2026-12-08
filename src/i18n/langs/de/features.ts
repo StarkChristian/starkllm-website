@@ -27,7 +27,7 @@ export default {
       lede: 'Ein Schalter in der oberen Leiste jeder Seite legt fest, wie privat StarkLLM arbeitet.',
       points: [
         { k: 'Verbunden', v: 'Die Online-Funktionen, die Sie eingeschaltet haben, arbeiten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.' },
-        { k: 'Offline', v: 'Nichts geht ins Internet: keine Websuche, keine Web-Aufgaben, keine Updates, keine Downloads, keine Cloud-Modelle, keine Werkzeug-Server und keine Telefonverbindung. Dokumente, Posteingang und die lokalen Modelle arbeiten weiter.' },
+        { k: 'Offline', v: 'Nichts geht ins Internet: keine Websuche, keine Web-Aufgaben, keine Updates, keine Downloads, keine Cloud-Modelle, keine Werkzeug-Server und keine Handy-Verbindung. Dokumente, Posteingang und die lokalen Modelle arbeiten weiter.' },
         { k: 'Vertraulich', v: 'Wie Offline; zusätzlich startet StarkLLM keine Aufgabe in einem Projektordner und kopiert nichts in die Zwischenablage.' },
       ],
       limits: 'Eine privatere Stufe gilt sofort; eine weniger private fragt zuerst nach. Programme, die Sie selbst starten, sind nicht erfasst.',
@@ -184,10 +184,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Darstellung', shot: '14-themes',
-      h2: 'Dreizehn Farbschemata',
+      h2: 'Wählen Sie Ihr Design',
       lede: 'Hell und dunkel, ruhig und verspielt oder mit hohem Kontrast: von Kritzel-Nacht und Papier bis Echtes Schwarz und Hoher Kontrast hell, dazu Farbschemata mit Muster wie Kritzelei und Sternennacht.',
       points: [
-        { k: 'Sofort umgeschaltet', v: 'Ein Klick auf das Paletten-Symbol in der Seitenleiste wechselt das Farbschema ohne Neustart.' },
+        { k: 'Sofort umgeschaltet', v: 'Sie wählen eines unter Einstellungen › Darstellung; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten.' },
         { k: 'Zehn Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Daten folgen Ihrer Sprache (auf Persisch im Sonnenkalender, Sonnen-Hidschri) oder dem Kalender, den Sie unter Einstellungen › Sprache › Kalender wählen: Gregorianisch, Sonnen-Hidschri oder Islamisch (Hidschri).' },
       ],
     },

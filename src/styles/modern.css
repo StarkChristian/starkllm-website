@@ -23,7 +23,7 @@
   --m-font: 'Geist', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
   --m-mono: 'Geist Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
   --m-r: 20px;
-  --m-wrap: 76rem;
+  --m-wrap: clamp(76rem, 70vw, 120rem); /* grows on wide screens, see --wrap in tokens.css */
   --m-gut: clamp(1.1rem, 0.5rem + 3vw, 3rem);
   --m-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --m-lh: 1.6;

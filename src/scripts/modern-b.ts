@@ -96,10 +96,36 @@ export function initNet() {
     const p = pc.getBoundingClientRect();
     svg.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
     svg.innerHTML = '';
+    const ob = outs.map((o) => o.getBoundingClientRect());
+    if (ob.length > 1 && Math.abs(ob[0].left - ob[1].left) < 2 && ob[1].top > ob[0].bottom - 1) {
+      // narrow screens: one column of cards; each wire leaves on the free side and runs down in its own lane to the
+      // PC box. The top card takes the outermost lane, so no wire crosses another one or a card.
+      const rtl = getComputedStyle(net).direction === 'rtl';
+      const dir = rtl ? -1 : 1;
+      const edge = (rtl ? Math.min(...ob.map((b) => b.left)) : Math.max(...ob.map((b) => b.right))) - r.left;
+      const n = ob.length, gapX = 14, lane = 18, rad = 8, y2 = p.top - r.top;
+      const seg = (d: string, cls: string) => { const e = document.createElementNS(NS, 'path'); e.setAttribute('d', d); e.setAttribute('class', cls); svg.append(e); };
+      ob.forEach((b, i) => {
+        const x1 = (rtl ? b.left : b.right) - r.left, y1 = b.top + b.height / 2 - r.top;
+        const lx = edge + dir * (gapX + (n - 1 - i) * lane);
+        const next = i + 1 < n ? ob[i + 1].top + ob[i + 1].height / 2 - r.top : y2;
+        const my = (y1 + next) / 2;
+        seg(`M${x1} ${y1}H${lx - dir * rad}Q${lx} ${y1} ${lx} ${y1 + rad}V${my}`, 'w w1');
+        seg(`M${lx} ${my}V${y2}`, 'w w2');
+        const g = document.createElementNS(NS, 'g');
+        g.setAttribute('class', 'cut');
+        g.setAttribute('transform', `translate(${lx} ${my})`);
+        g.innerHTML = '<circle r="11"/><path d="M-4-4l8 8M4-4l-8 8"/>';
+        svg.append(g);
+      });
+      return;
+    }
     outs.forEach((o, i) => {
       const b = o.getBoundingClientRect();
       const x1 = b.left + b.width / 2 - r.left, y1 = b.bottom - r.top;
-      const x2 = p.left + p.width * (0.2 + (0.6 * i) / Math.max(1, outs.length - 1)) - r.left, y2 = p.top - r.top;
+      // land in the same left-to-right order as the cards (in RTL the first card is on the right), so wires never cross
+      const k = ob.filter((q) => q.left < b.left).length;
+      const x2 = p.left + p.width * (0.2 + (0.6 * k) / Math.max(1, outs.length - 1)) - r.left, y2 = p.top - r.top;
       const my = (y1 + y2) / 2;
       // cubic from the node down to the PC, split at t = 0.5 so the cut opens in the middle
       const P = [[x1, y1], [x1, my], [x2, my], [x2, y2]];
@@ -116,14 +142,65 @@ export function initNet() {
       svg.append(g);
     });
   };
+  // wires between the chips in the PC box: documents -> search index -> AI model, locked chips -> AI model
+  const chips = pc.querySelector<HTMLElement>('.b-chips');
+  const pcw = pc.querySelector<SVGSVGElement>('.b-pcw');
+  const drawPc = () => {
+    if (!chips || !pcw) return;
+    const get = (n: string) => chips.querySelector<HTMLElement>(`[data-n="${n}"]`);
+    const els = ['doc', 'idx', 'model', 'clip', 'folder'].map(get);
+    if (els.some((e) => !e)) return;
+    chips.classList.remove('stack');
+    if (chips.scrollWidth > chips.clientWidth + 1) chips.classList.add('stack');
+    const h = pc.getBoundingClientRect();
+    type R = { l: number; r: number; t: number; b: number; x: number; y: number };
+    const [D, I, M, C, F] = els.map((e): R => {
+      const b = e!.getBoundingClientRect();
+      const l = b.left - h.left, t = b.top - h.top;
+      return { l, r: l + b.width, t, b: t + b.height, x: l + b.width / 2, y: t + b.height / 2 };
+    });
+    const rtl = getComputedStyle(pc).direction === 'rtl';
+    const row = Math.abs(D.y - I.y) < 4;
+    const f = (n: number) => Math.round(n * 10) / 10;
+    const cub = (p: number[][]) => `M${f(p[0][0])} ${f(p[0][1])}C${p.slice(1).map((q) => `${f(q[0])} ${f(q[1])}`).join(' ')}`;
+    const midOf = (p: number[][]) => [(p[0][0] + 3 * p[1][0] + 3 * p[2][0] + p[3][0]) / 8, (p[0][1] + 3 * p[1][1] + 3 * p[2][1] + p[3][1]) / 8];
+    // horizontal step between two chips in one row (works both ways, so RTL needs nothing extra)
+    const hz = (a: R, b: R) => { const fw = b.x > a.x, x1 = fw ? a.r : a.l, x2 = fw ? b.l : b.r, mx = (x1 + x2) / 2; return [[x1, a.y], [mx, a.y], [mx, b.y], [x2, b.y]]; };
+    // vertical step from the bottom of a to the top of b (or from the top of a up to the bottom of b)
+    const vt = (a: R, b: R, x2 = b.x) => { const up = b.y < a.y, y1 = up ? a.t : a.b, y2 = up ? b.b : b.t, my = (y1 + y2) / 2; return [[a.x, y1], [a.x, my], [x2, my], [x2, y2]]; };
+    const main = row ? [hz(D, I), hz(I, M)] : [vt(D, I), vt(I, M)];
+    let locked: number[][][];
+    if (row) {
+      const s = C.x < M.x ? -1 : 1;
+      locked = [vt(C, M, M.x + s * 9), vt(F, M, M.x - s * 9)];
+    } else {
+      // stacked: the clipboard sits right under the model, the folder line goes round it on the free side
+      const ex = rtl ? Math.min(C.l, F.l, M.l) - 22 : Math.max(C.r, F.r, M.r) + 22;
+      const fx = rtl ? F.l : F.r, mx = rtl ? M.l : M.r;
+      locked = [vt(C, M), [[fx, F.y], [ex, F.y], [ex, M.y], [mx, M.y]]];
+    }
+    // one continuous path (it runs behind the index chip), so the single light dot travels the whole way
+    const mainD = main.map(cub).join('').replace(/(\d)M(?=-?\d)/g, '$1L');
+    let out = `<path class="pw-main" d="${mainD}"/>`;
+    locked.forEach((p) => {
+      const [x, y] = midOf(p);
+      out += `<path class="pw-lk" d="${cub(p)}"/><g class="pw-lock" transform="translate(${f(x)} ${f(y)})"><circle r="8.5"/><path d="M-2.6-0.8v-1.6a2.6 2.6 0 0 1 5.2 0v1.6"/><rect x="-3.8" y="-0.8" width="7.6" height="5.2" rx="1"/></g>`;
+    });
+    // the light dot runs over the main path; CSS shows it only without reduced motion
+    out += `<path class="pw-dot" pathLength="100" d="${mainD}"/>`;
+    pcw.setAttribute('viewBox', `0 0 ${f(h.width)} ${f(h.height)}`);
+    pcw.innerHTML = out;
+  };
   const set = (lvl: number) => {
     box.dataset.level = String(lvl);
     status.textContent = states[lvl] ?? '';
+    requestAnimationFrame(drawPc);
   };
   box.querySelectorAll<HTMLInputElement>('input[name="b-level"]').forEach((inp) => inp.addEventListener('change', () => set(Number(inp.value))));
-  draw();
-  new ResizeObserver(() => draw()).observe(net);
-  document.fonts?.ready.then(draw);
+  const all = () => { draw(); drawPc(); };
+  all();
+  new ResizeObserver(() => all()).observe(net);
+  document.fonts?.ready.then(all);
 }
 
 /* ---- the 23 themes ------------------------------------------------------------------------------------------- */

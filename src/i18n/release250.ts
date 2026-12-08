@@ -64,7 +64,7 @@ const en = {
     phone: {
       tag: 'Android · preview',
       h2: 'Your phone joins in',
-      lede: 'The StarkLLM app for Android works together with your PC. The documents and the AI model stay on the PC; the phone asks, sends photos of letters and shows your deadlines. There is no iPhone app, and the Android app is a preview. At home it connects over your home network; away from home only if you allow it for that phone.',
+      lede: 'The StarkLLM app for Android works together with your PC. The documents and the AI model stay on the PC; the phone asks, sends photos of letters and shows your deadlines. The Android app is a preview, and the iPhone app is coming soon. At home it connects over your home network; away from home only if you allow it for that phone.',
       items: [
         { k: 'Paired by QR code', v: 'Settings › Phone shows a QR code. A phone reaches your PC only after it was paired, and it stays paired until you remove it, or until the StarkLLM account on the PC that paired it signs out or changes its password. Pairing works at home only, never through the relay.' },
         { k: 'At home: direct and encrypted', v: 'At home the phone connects over your home network. The connection is encrypted, and the phone accepts only your PC\'s own certificate, fixed at pairing, so no other device on your Wi-Fi can pose as your PC.' },
@@ -139,7 +139,7 @@ const de: typeof en = {
     phone: {
       tag: 'Android · Vorschau',
       h2: 'Ihr Handy macht mit',
-      lede: 'Die StarkLLM-App für Android arbeitet mit Ihrem PC zusammen. Die Dokumente und das KI-Modell bleiben auf dem PC; das Handy fragt, sendet Fotos von Briefen und zeigt Ihre Fristen. Eine iPhone-App gibt es nicht, und die Android-App ist eine Vorschau. Zu Hause verbindet sie sich über Ihr Heimnetz, unterwegs nur, wenn Sie es für dieses Handy erlauben.',
+      lede: 'Die StarkLLM-App für Android arbeitet mit Ihrem PC zusammen. Die Dokumente und das KI-Modell bleiben auf dem PC; das Handy fragt, sendet Fotos von Briefen und zeigt Ihre Fristen. Die Android-App ist eine Vorschau, und die iPhone-App erscheint in Kürze. Zu Hause verbindet sie sich über Ihr Heimnetz, unterwegs nur, wenn Sie es für dieses Handy erlauben.',
       items: [
         { k: 'Gekoppelt per QR-Code', v: 'Einstellungen › Telefon zeigt einen QR-Code. Ein Handy erreicht Ihren PC erst, wenn es gekoppelt wurde, und bleibt gekoppelt, bis Sie es entfernen oder bis sich das StarkLLM-Konto am PC, mit dem es gekoppelt wurde, abmeldet oder dessen Passwort geändert wird. Gekoppelt wird nur zu Hause, nie über das Relay.' },
         { k: 'Zu Hause: direkt und verschlüsselt', v: 'Zu Hause verbindet sich das Handy über Ihr Heimnetz. Die Verbindung ist verschlüsselt, und das Handy akzeptiert nur das eigene Zertifikat Ihres PCs, das beim Koppeln festgelegt wird. So kann sich kein anderes Gerät im WLAN als Ihr PC ausgeben.' },
@@ -224,7 +224,7 @@ const es: Rel = {
     phone: {
       tag: 'Android · vista previa',
       h2: 'Su teléfono se suma',
-      lede: 'La app StarkLLM para Android trabaja junto con su PC. Los documentos y el modelo de IA se quedan en el PC; el teléfono pregunta, envía fotos de cartas y muestra sus plazos. No hay app para iPhone, y la app para Android es una vista previa. En casa se conecta por la red de su casa; fuera de casa, solo si usted lo permite para ese teléfono.',
+      lede: 'La app StarkLLM para Android trabaja junto con su PC. Los documentos y el modelo de IA se quedan en el PC; el teléfono pregunta, envía fotos de cartas y muestra sus plazos. La app para Android es una vista previa, y la app para iPhone llegará pronto. En casa se conecta por la red de su casa; fuera de casa, solo si usted lo permite para ese teléfono.',
       items: [
         { k: 'Vinculado con un código QR', v: 'Ajustes › Teléfono muestra un código QR. Un teléfono solo llega a su PC después de vincularlo, y sigue vinculado hasta que usted lo quite, o hasta que su cuenta cierre la sesión o cambie su contraseña. Solo se vincula en casa, nunca a través del relé.' },
         { k: 'En casa: directo y cifrado', v: 'En casa el teléfono se conecta a través de la red de su casa. La conexión está cifrada, y el teléfono solo acepta el certificado propio de su PC, fijado al vincularlo, así que ningún otro dispositivo de la wifi puede hacerse pasar por su PC.' },
@@ -309,7 +309,7 @@ const fr: Rel = {
     phone: {
       tag: 'Android · aperçu',
       h2: 'Votre téléphone s’y met aussi',
-      lede: 'L’application StarkLLM pour Android travaille avec votre PC. Les documents et le modèle d’IA restent sur le PC ; le téléphone pose les questions, envoie des photos de courriers et affiche vos échéances. Il n’existe pas d’application pour iPhone, et l’application Android est un aperçu. À la maison, elle se connecte par votre réseau domestique ; hors de chez vous, seulement si vous l’autorisez pour ce téléphone.',
+      lede: 'L’application StarkLLM pour Android travaille avec votre PC. Les documents et le modèle d’IA restent sur le PC ; le téléphone pose les questions, envoie des photos de courriers et affiche vos échéances. L’application pour iPhone arrive bientôt, et l’application Android est un aperçu. À la maison, elle se connecte par votre réseau domestique ; hors de chez vous, seulement si vous l’autorisez pour ce téléphone.',
       items: [
         { k: 'Associé par code QR', v: 'Paramètres › Téléphone affiche un code QR. Un téléphone n’accède à votre PC qu’après avoir été associé, et il le reste jusqu’à ce que vous le retiriez, ou jusqu’à ce que son compte se déconnecte ou change de mot de passe. L’association se fait uniquement à la maison, jamais via le relais.' },
         { k: 'À la maison : direct et chiffré', v: 'À la maison, le téléphone se connecte par votre réseau domestique. La connexion est chiffrée, et le téléphone n’accepte que le certificat propre à votre PC, fixé lors de l’association : aucun autre appareil du Wi-Fi ne peut se faire passer pour votre PC.' },
@@ -320,7 +320,7 @@ const fr: Rel = {
       ],
       levelsH: 'Pour chaque téléphone, vous choisissez ce qu’il peut faire',
       levels: [
-        { k: 'Seulement poser des questions', v: 'Lit les espaces de travail, les chats, la boîte de réception et les échéances, et pose des questions. N’envoie pas de documents et ne modifie pas les échéances.' },
+        { k: 'Seulement poser des questions', v: 'Lit les espaces de travail, les discussions, la boîte de réception et les échéances, et pose des questions. N’envoie pas de documents et ne modifie pas les échéances.' },
         { k: 'Poser des questions, envoyer et ranger', v: 'Envoie aussi des photos et des documents, marque des échéances comme faites et peut supprimer des discussions.' },
         { k: 'Poser des questions, envoyer et gérer ce PC', v: 'Lance aussi une sauvegarde et peut passer StarkLLM au niveau « Hors ligne ». Le téléphone demande d’abord votre empreinte.' },
       ],
@@ -355,7 +355,7 @@ const it: Rel = {
     items: [
       { icon: 'web', title: 'Attività web in una propria finestra del browser', text: "StarkLLM apre una propria finestra del browser e lavora sui siti web, per esempio per trovare il volo più economico in un certo giorno. Lei vede ogni passaggio. È fatto per chiedere prima dei passaggi importanti; non è una garanzia, quindi segua l’attività e usi «Ferma». È fatto per lasciare a Lei accessi, pagamenti e verifiche «Non sono un robot». Un'attività può essere ripetuta ogni giorno o ogni settimana." },
       { icon: 'terminal', title: 'Aiuto con il codice in una cartella di progetto', text: 'Scelga una cartella con «Terminale»: StarkLLM legge e modifica i file lì dentro ed esegue comandi PowerShell. Ogni modifica viene mostrata prima, ogni comando che può cambiare qualcosa parte solo dopo il Suo sì, e «Annulla le modifiche ai file» rimette a posto i file.' },
-      { icon: 'image', title: "Domande su un'immagine", text: "Incolli uno screenshot o scelga una foto, e risponde un modello visivo sul Suo PC. L'immagine viene rimpicciolita, i suoi dati nascosti (luogo, fotocamera) vengono rimossi e non viene salvata." },
+      { icon: 'image', title: "Domande su un'immagine", text: "Incolli uno screenshot o scelga una foto, e risponde un modello per immagini sul Suo PC. L'immagine viene rimpicciolita, i suoi dati nascosti (luogo, fotocamera) vengono rimossi e non viene salvata." },
       { icon: 'audio', title: 'Le registrazioni diventano documenti', text: 'Riunioni, lezioni e memo vocali vengono trascritti sul Suo PC con i tempi, da Whisper large-v3-turbo (scaricato una volta, circa 1,6 GB). Poi Lei può fare domande su di essi come su qualsiasi documento.' },
       { icon: 'compare', title: 'Due modelli fianco a fianco', text: '«Confronta modelli» pone la stessa domanda a un secondo modello locale. Lei tiene la risposta migliore.' },
       { icon: 'export', title: 'Word e PDF, con le fonti', text: "Salvi un'intera chat o una singola risposta come documento Word o PDF, con le fonti su cui si basa." },
@@ -394,7 +394,7 @@ const it: Rel = {
     phone: {
       tag: 'Android · anteprima',
       h2: 'Anche il Suo telefono partecipa',
-      lede: "L'app StarkLLM per Android lavora insieme al Suo PC. I documenti e il modello di IA restano sul PC; il telefono fa domande, invia foto di lettere e mostra le Sue scadenze. Non esiste un’app per iPhone, e l’app Android è un’anteprima. A casa si collega tramite la Sua rete di casa; fuori casa solo se Lei lo consente per quel telefono.",
+      lede: "L'app StarkLLM per Android lavora insieme al Suo PC. I documenti e il modello di IA restano sul PC; il telefono fa domande, invia foto di lettere e mostra le Sue scadenze. L’app per iPhone arriverà presto, e l’app Android è un’anteprima. A casa si collega tramite la Sua rete di casa; fuori casa solo se Lei lo consente per quel telefono.",
       items: [
         { k: 'Abbinato con un codice QR', v: "Impostazioni › Telefono mostra un codice QR. Un telefono raggiunge il Suo PC solo dopo l'abbinamento, e resta abbinato finché Lei non lo rimuove, o finché il suo account non si disconnette o cambia la password. L'abbinamento avviene solo a casa, mai tramite il relay." },
         { k: 'A casa: diretto e cifrato', v: "A casa il telefono si collega attraverso la Sua rete di casa. La connessione è cifrata, e il telefono accetta solo il certificato del Suo PC, fissato all'abbinamento: nessun altro dispositivo nella rete Wi-Fi può spacciarsi per il Suo PC." },
@@ -440,7 +440,7 @@ const tr: Rel = {
     items: [
       { icon: 'web', title: 'Kendi tarayıcı penceresinde web görevleri', text: 'StarkLLM kendi tarayıcı penceresini açar ve web sitelerinde çalışır; örneğin belirli bir gündeki en ucuz uçuşu bulmak için. Her adımı görürsünüz. Önemli adımlardan önce sormak için tasarlanmıştır; bu bir garanti değildir, bu yüzden görevi izleyin ve “Durdur”u kullanın. Oturum açmayı, ödemeleri ve “Robot musunuz?” doğrulamalarını size bırakmak için tasarlanmıştır. Bir görev her gün veya her hafta tekrarlanabilir.' },
       { icon: 'terminal', title: 'Bir proje klasöründe kod yardımı', text: '“Terminal” ile bir klasör seçin: StarkLLM oradaki dosyaları okur ve değiştirir, PowerShell komutları çalıştırır. Her değişiklik önce gösterilir, bir şeyi değiştirebilecek her komut ancak onayınızdan sonra çalışır ve “Dosya değişikliklerini geri al” dosyaları eski hâline getirir.' },
-      { icon: 'image', title: 'Bir görsel hakkında sorular', text: 'Bir ekran görüntüsü yapıştırın veya bir fotoğraf seçin; bilgisayarınızdaki bir görme modeli yanıt verir. Görsel küçültülür, gizli verileri (konum, kamera) silinir ve kaydedilmez.' },
+      { icon: 'image', title: 'Bir görsel hakkında sorular', text: 'Bir ekran görüntüsü yapıştırın veya bir fotoğraf seçin; bilgisayarınızdaki bir görsel modeli yanıt verir. Görsel küçültülür, gizli verileri (konum, kamera) silinir ve kaydedilmez.' },
       { icon: 'audio', title: 'Kayıtlar belgeye dönüşür', text: 'Toplantılar, dersler ve sesli notlar, Whisper large-v3-turbo ile (bir kez indirilir, yaklaşık 1,6 GB) bilgisayarınızda zaman bilgileriyle yazıya dökülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorarsınız.' },
       { icon: 'compare', title: 'Yan yana iki model', text: '“Modelleri karşılaştır” aynı soruyu ikinci bir yerel modele sorar. Daha iyi yanıtı siz seçersiniz.' },
       { icon: 'export', title: 'Kaynaklarıyla Word ve PDF', text: 'Bir sohbetin tamamını veya tek bir yanıtı, dayandığı kaynaklarla birlikte Word belgesi ya da PDF olarak kaydedin.' },
@@ -479,13 +479,13 @@ const tr: Rel = {
     phone: {
       tag: 'Android · önizleme',
       h2: 'Telefonunuz da işin içinde',
-      lede: 'Android için StarkLLM uygulaması bilgisayarınızla birlikte çalışır. Belgeler ve yapay zekâ modeli bilgisayarda kalır; telefon soru sorar, mektup fotoğrafları gönderir ve son tarihlerinizi gösterir. iPhone uygulaması yok ve Android uygulaması bir önizlemedir. Evde ev ağınız üzerinden bağlanır; evden uzakta yalnızca o telefon için izin verirseniz.',
+      lede: 'Android için StarkLLM uygulaması bilgisayarınızla birlikte çalışır. Belgeler ve yapay zekâ modeli bilgisayarda kalır; telefon soru sorar, mektup fotoğrafları gönderir ve son tarihlerinizi gösterir. iPhone uygulaması yakında geliyor; Android uygulaması bir önizlemedir. Evde ev ağınız üzerinden bağlanır; evden uzakta yalnızca o telefon için izin verirseniz.',
       items: [
-        { k: 'QR koduyla eşleştirme', v: 'Ayarlar › Telefon bir QR kodu gösterir. Bir telefon bilgisayarınıza ancak eşleştirildikten sonra ulaşır ve siz onu kaldırana kadar ya da hesabı oturumu kapatana veya parolasını değiştirene kadar eşleşmiş kalır. Eşleştirme yalnızca evde yapılır, asla aktarıcı üzerinden değil.' },
+        { k: 'QR koduyla eşleştirme', v: 'Ayarlar › Telefon bir QR kodu gösterir. Bir telefon bilgisayarınıza ancak eşleştirildikten sonra ulaşır ve siz onu kaldırana kadar ya da hesabın oturumu kapatılana veya parolası değiştirilene kadar eşleşmiş kalır. Eşleştirme yalnızca evde yapılır, asla aktarıcı üzerinden değil.' },
         { k: 'Evde: doğrudan ve şifreli', v: 'Evde telefon ev ağınız üzerinden bağlanır. Bağlantı şifrelidir ve telefon yalnızca bilgisayarınızın eşleştirme sırasında sabitlenen kendi sertifikasını kabul eder; böylece Wi-Fi’daki başka hiçbir cihaz kendini bilgisayarınız gibi gösteremez.' },
         { k: 'Evden uzakta: yalnızca izin verirseniz', v: 'Her telefon için Ayarlar › Telefon › “Evden uzaktayken de (doğrudan veya aktarıcı üzerinden)” seçeneği, telefonun bilgisayarınıza her ağdan ulaşmasını sağlar: önce şifreli doğrudan bir bağlantı denenir, StarkLLM aktarıcısı (relay.starkllm.com) yedek yoldur. Varsayılan olarak kapalıdır. Telefon o zaman “Bağlı · evden uzakta · doğrudan” veya “Bağlı · evden uzakta · aktarıcı üzerinden” gösterir.' },
         { k: 'Aktarıcının gördükleri', v: 'Şifreleme, evdekiyle aynı sertifikayla telefondan bilgisayarınıza kadar uzanır; bu yüzden aktarıcı yalnızca şifreli baytları iletir: soru, yanıt, belge, cihaz belirteci veya hesap yok. Hiçbir içeriği saklamaz ve kaydetmez. Bir bağlantının hangi bilgisayar için olduğunu, ne zaman ve ne kadar veri aktığını ve telefonla bilgisayarın IP adreslerini (yalnızca kötüye kullanıma karşı kullanılır, saklanmaz) görür; her bilgisayar için rastgele bir kimlik ve bir sırrın özetini (hash) saklar.' },
-        { k: 'Web araması yok, bulut modelleri yok', v: 'Telefondan gelen bir soru bilgisayarınızda yanıtlanır: evden uzaktayken de web araması yok, bulut modelleri yok. Bilgisayardaki “Çevrimdışı” ve “Gizli” düzeyleri bağlantıyı ve aktarıcıyla bağlantıyı kapatır.' },
+        { k: 'Web araması yok, bulut modelleri yok', v: 'Telefondan gelen bir soru bilgisayarınızda yanıtlanır: evden uzaktayken de web araması yok, bulut modelleri yok. Bilgisayardaki “Çevrimdışı” ve “Gizli” düzeyleri telefon bağlantısını ve aktarıcıyla bağlantıyı kapatır.' },
         { k: 'Bir bilgisayarda birden fazla hesap', v: 'Her telefon, QR kodunu gösteren StarkLLM hesabına aittir.' },
       ],
       levelsH: 'Her telefonun neler yapabileceğini siz seçersiniz',
