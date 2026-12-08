@@ -29,7 +29,7 @@ export default {
       h2: 'Bir anahtar, üç düzey',
       lede: 'Her sayfanın üst çubuğundaki bir anahtar, StarkLLM’in ne kadar gizli çalışacağını belirler.',
       points: [
-        { k: 'Bağlı', v: 'Açtığınız çevrim içi özellikler çalışır ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.' },
+        { k: 'Bağlı', v: 'Açtığınız çevrimiçi özellikler çalışır ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.' },
         { k: 'Çevrimdışı', v: 'İnternete hiçbir şey gitmez: web araması, web görevleri, güncellemeler, indirmeler, bulut modelleri, araç sunucuları ve telefon bağlantısı yoktur. Belgeler, gelen kutusu ve yerel modeller çalışmaya devam eder.' },
         { k: 'Gizli', v: 'Çevrimdışı gibidir; ayrıca StarkLLM proje klasöründe görev başlatmaz ve panoya hiçbir şey kopyalamaz.' },
       ],

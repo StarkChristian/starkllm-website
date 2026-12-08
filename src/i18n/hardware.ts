@@ -40,7 +40,7 @@ const texts: Record<Lang, T> = {
   it: { h4: 'Che cosa serve al PC', p: 'La velocità e la qualità delle risposte dipendono dal PC. Una scheda grafica con memoria propria rende le risposte molto più veloci. Al primo avvio StarkLLM esamina il PC e sceglie il modello di IA adatto (sezione 6).',
     items: [
       ['Ogni PC', 'Windows 10 o 11 (64 bit), almeno 8 GB di RAM (consigliati 16 GB). Senza una scheda grafica dedicata l’IA lavora sul processore: funziona, ma le risposte arrivano più lentamente.'],
-      ['Scheda grafica con da 6 a 10 GB di memoria video', 'Per esempio una NVIDIA RTX 3060 da 8 GB o una RTX 4060: lo stesso modello piccolo, ma risposte molto più veloci.'],
+      ['Scheda grafica con 6-10 GB di memoria video', 'Per esempio una NVIDIA RTX 3060 da 8 GB o una RTX 4060: lo stesso modello piccolo, ma risposte molto più veloci.'],
       ['11 GB di memoria video o più', 'Per esempio una RTX 3060 da 12 GB o una RTX 4070: un modello di chat più grande, con risposte migliori.'],
       ['20 GB di memoria video o più', 'Per esempio una RTX 3090 o una RTX 4090: il modello di chat più grande, il migliore per le attività web e il terminale.'],
       ['Disco', 'Almeno 15 GB liberi. I modelli del primo avvio occupano da circa 3 a 10 GB, a seconda del PC; il modello per le immagini arriva quando una scansione o un’immagine contiene troppo poco testo leggibile (da circa 3 a 8 GB). Calcoli da 30 a 50 GB se vuole tenere più modelli grandi.'],
@@ -61,10 +61,10 @@ const texts: Record<Lang, T> = {
       ['显存 20 GB 或以上', '例如 RTX 3090 或 RTX 4090：最大的聊天模型，最适合网页任务和终端。'],
       ['磁盘', '至少 15 GB 可用空间。首次启动的模型根据电脑约占 3 到 10 GB；图像模型在扫描件或图片中可读文字太少时下载（约 3 到 8 GB）。如果想保留多个大模型，请预留 30 到 50 GB。'],
     ] },
-  ja: { h4: 'PCに必要なもの', p: 'AIの回答の速さと質はPCによって決まります。専用メモリを持つグラフィックカードがあると、回答がずっと速くなります。StarkLLMは初回起動時にPCを調べ、合ったAIモデルを選びます（第6節）。',
+  ja: { h4: 'PCに必要なもの', p: 'AIの回答の速さと質はPCによって決まります。専用メモリを持つグラフィックスカードがあると、回答がずっと速くなります。StarkLLMは初回起動時にPCを調べ、合ったAIモデルを選びます（第6節）。',
     items: [
-      ['すべてのPC', 'Windows 10または11（64ビット）、メモリ8 GB以上（推奨16 GB）。専用のグラフィックカードがない場合、AIはプロセッサーで動きます。使えますが、回答は遅くなります。'],
-      ['専用メモリ6〜10 GBのグラフィックカード', '例：NVIDIA RTX 3060 8 GBやRTX 4060。同じ小さなモデルですが、回答はずっと速くなります。'],
+      ['すべてのPC', 'Windows 10または11（64ビット）、メモリ8 GB以上（推奨16 GB）。専用のグラフィックスカードがない場合、AIはプロセッサーで動きます。使えますが、回答は遅くなります。'],
+      ['専用メモリ6〜10 GBのグラフィックスカード', '例：NVIDIA RTX 3060 8 GBやRTX 4060。同じ小さなモデルですが、回答はずっと速くなります。'],
       ['ビデオメモリ11 GB以上', '例：RTX 3060 12 GBやRTX 4070。より大きなチャットモデルで、回答がよくなります。'],
       ['ビデオメモリ20 GB以上', '例：RTX 3090やRTX 4090。最大のチャットモデルで、ウェブタスクやターミナルに最適です。'],
       ['ディスク', '空き容量15 GB以上。初回起動のモデルはPCに応じて約3〜10 GB、画像モデルは、スキャンや画像に読み取れる文字が少なすぎるときに追加されます（約3〜8 GB）。大きなモデルを複数残したい場合は30〜50 GBを見込んでください。'],

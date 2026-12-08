@@ -68,7 +68,7 @@ const de: M = {
   a: { local: 'Auf diesem PC', added: 'Brief hinzugefügt', reading: 'Liest Seite 1', ask: 'Fragen Sie Ihre Dokumente', win: 'Demo: StarkLLM liest einen Beispielbrief und antwortet mit der Quelle' },
   b: {
     h2: 'Probieren Sie es hier aus.',
-    lede: 'Drei Beispielbriefe mit erfundenen Namen. Wählen Sie einen und sehen Sie, was StarkLLM findet. Alles läuft in dieser Seite: keine KI, nichts wird gesendet.',
+    lede: 'Drei Beispielbriefe mit erfundenen Namen. Wählen Sie einen und sehen Sie, was StarkLLM findet. Alles läuft auf dieser Seite: keine KI, nichts wird gesendet.',
     pick: 'Beispielbriefe', found: 'Im Brief gefunden', deadline: 'Frist', safe: 'Keine Warnzeichen in diesem Brief.', warnH: 'Warnung',
     ask: 'Frage', answer: 'Antwort', src: 'Quelle', tab1: 'Wasserrechnung',
     switchLede: 'Drücken Sie den Schalter und sehen Sie, wie die Verbindungen getrennt werden.',
@@ -144,8 +144,8 @@ const fa: M = {
     ],
   },
   c: {
-    h2: 'داده‌های شما روی همین رایانه می‌ماند، مگر خودتان امکانی آنلاین را روشن کنید.',
-    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانهٔ شما می‌آیند و همان‌جا می‌مانند، مگر خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
+    h2: 'داده‌های شما روی همین رایانه می‌ماند، مگر آنکه خودتان امکانی آنلاین را روشن کنید.',
+    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانهٔ شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
     cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانهٔ شما', read: 'خوانده شد',
     logo: `نشان ${I('StarkLLM')}: گره سه‌پر بنفش از یک نوار`,
   },
@@ -158,7 +158,7 @@ const LEDE: Record<Lang, string> = {
   en: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
   de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
   fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانهٔ خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
-  ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ رسائلك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
+  ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ خطاباتك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
   es: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
   fr: 'StarkLLM est un assistant IA qui fonctionne sur votre propre PC : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne sans internet une fois le modèle d’IA téléchargé.',
   it: 'StarkLLM è un assistente IA che funziona sul Suo PC: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
@@ -254,7 +254,7 @@ const it: M = {
     states: [
       'Connesso: le funzioni online funzionano, ognuna solo quando Lei la attiva o la avvia.',
       'Offline: ogni linea verso l’esterno è interrotta. I Suoi documenti e l’IA continuano a funzionare.',
-      'Riservato: offline e, in più, nessun compito web, nessun compito in una cartella di progetto e niente negli appunti.',
+      'Riservato: offline e, in più, nessuna attività web, nessuna attività in una cartella di progetto e niente negli appunti.',
     ],
     pc: 'Il Suo PC', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
@@ -393,7 +393,7 @@ const ar: M = {
     switchLede: '',
     states: [
       'متصل: الميزات عبر الإنترنت تعمل، كل منها فقط عندما تشغّلها أو تبدؤها بنفسك.',
-      'دون اتصال: كل الخطوط إلى الخارج مقطوعة. مستنداتك والذكاء الاصطناعي يواصلون العمل.',
+      'دون اتصال: كل الخطوط إلى الخارج مقطوعة. مستنداتك والذكاء الاصطناعي يواصلان العمل.',
       'سرّي: دون اتصال، وفوق ذلك لا مهام ويب ولا مهام في مجلد مشروع ولا نسخ لأي شيء إلى الحافظة.',
     ],
     pc: 'حاسوبك', local: ['المستندات', 'نموذج الذكاء الاصطناعي', 'فهرس البحث'], clip: 'الحافظة', folder: 'مجلد المشروع',

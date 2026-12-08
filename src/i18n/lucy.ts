@@ -187,7 +187,7 @@ const lucyBase = {
       you: 'Sie',
       lucy: 'Lucy',
       clear: 'Gespräch löschen',
-      hrefs: { help: '/de/help', manual: '/de/manual', contact: '/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/datenschutz', imprint: '/impressum' },
+      hrefs: { help: '/de/help', manual: '/de/manual', contact: '/de/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/datenschutz', imprint: '/impressum' },
       links: { help: 'Hilfe und Problemlösung', manual: 'Handbuch', issues: 'GitHub-Issues', contact: 'Kontakt', privacy: 'Datenschutzerklärung', imprint: 'Impressum' },
     },
     tours: {

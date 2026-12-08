@@ -93,7 +93,7 @@ export default {
     ],
     manual: [
       { sel: '#what-it-is', text: 'マニュアルは、StarkLLMとは何かから始まります。上の目次で各章に移動できます。' },
-      { sel: '#hardware', text: 'PCに必要なもの：メモリ、グラフィックボード、ディスク容量。' },
+      { sel: '#hardware', text: 'PCに必要なもの：メモリ、グラフィックスカード、ディスク容量。' },
       { sel: '#installation', text: 'StarkLLMのインストールと起動の方法。' },
       { sel: '#first-week', text: '最初の1週間の進め方：何をどの順番で試すか。' },
       { sel: '#inbox', text: '受信箱：手紙を案件ごとにまとめ、期限と金額も表示します。' },

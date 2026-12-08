@@ -289,7 +289,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       h1: 'Farbschemata', lede: 'Dreizehn Farbschemata, dunkle und helle: von reinem Schwarz für OLED-Bildschirme bis zu Mustern.',
       sections: [
         { h: de.what, p: 'StarkLLM hat dreizehn Farbschemata: Mitternachtsindigo (Standard), OLED-Tiefschwarz, Flüssigglas, Cyberpunk-Rosé, Matrix-Smaragd, Vulkan im Abendrot, Arktischer Frost und Tageslicht minimal, dazu fünf Farbschemata mit Muster: Kritzel-Chat, Kritzel-Nacht, Blumenwiese, Matrix-Code und Sternennacht.' },
-        { h: de.why, p: 'Lange Sitzungen schonen die Augen, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },
+        { h: de.why, p: 'Bei langen Sitzungen werden die Augen geschont, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },
         { h: de.how, p: 'Wechseln Sie das Farbschema mit der Paletten-Schaltfläche unten in der Seitenleiste oder unter Einstellungen, Darstellung. Die Wahl wird gespeichert und sofort übernommen.' },
       ],
     },

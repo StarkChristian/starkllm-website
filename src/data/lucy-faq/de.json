@@ -197,7 +197,7 @@
  "links": {
   "help": "/de/help",
   "manual": "/de/manual",
-  "contact": "/contact",
+  "contact": "/de/contact",
   "issues": "https://github.com/StarkChristian/StarkLLM/issues"
  },
  "faq": [
@@ -239,7 +239,7 @@
     "Wie lauten die Lizenzbedingungen?"
    ],
    "page": "/de/download",
-   "match": "StarkLLM ist kostenlos und quelloffen (Apache 2.0), für private, wissenschaftliche und kommerzielle Nutzung"
+   "match": "StarkLLM ist kostenlos und quelloffen (Apache 2.0), für private, wissenschaftliche und gewerbliche Nutzung"
   },
   {
    "id": "leave",

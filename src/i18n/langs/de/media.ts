@@ -13,7 +13,7 @@ export default {
     '11-compare-models': 'Modelle vergleichen: dieselbe Frage, beantwortet von zwei lokalen Modellen nebeneinander',
     '12-settings-phone': 'Einstellungen, Telefon: ein gekoppeltes Android-Handy mit dem Schalter „Auch unterwegs (über das Relay)“',
     '13-privacy-network': 'Einstellungen, Datenschutz & Netzwerk: die Liste jeder Verbindung mit Zeit, Host und Zweck und der Privatsphäre-Schalter mit seinen Stufen',
-    '14-themes': 'Einstellungen, Darstellung: die Theme-Galerie, ein helles und ein dunkles Theme',
+    '14-themes': 'Einstellungen, Darstellung: die Galerie der Farbschemata, ein helles und ein dunkles Farbschema',
     '15-settings-models': 'Einstellungen, Modell und Antworten: das lokale Chatmodell, ob es zu diesem PC passt, und die Einstellungen für die Antworten',
     'phone-01-chat': 'Die StarkLLM-App für Android: eine Antwort vom PC mit Quellen-Chips',
   },
