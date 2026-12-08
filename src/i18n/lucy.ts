@@ -157,7 +157,7 @@ const lucyBase = {
       'tech-rag': 'Hier sehen Sie eine Antwort in der App. Die Quellen stehen darunter, damit Sie sie prüfen können.',
       'tech-knowledge-base': 'Das ist die Wissensdatenbank mit einem Ordner, der indexiert wurde.',
       'tech-voice': 'Die Sprachoptionen finden Sie in den Einstellungen.',
-      'tech-themes': 'Das ist die Theme-Galerie unter Einstellungen, Darstellung. Ein Klick auf ein Theme, und es gilt sofort.',
+      'tech-themes': 'Das ist die Auswahl der Farbschemata unter Einstellungen, Darstellung. Ein Klick auf ein Farbschema, und es gilt sofort.',
     } as Record<string, string>,
     lost: { line: 'Hm, wo ist diese Seite hin? Ich habe überall gesucht, aber ich finde sie nicht.', back: 'Zurück zur Startseite' },
     about: {
@@ -210,7 +210,7 @@ const lucyBase = {
         { sel: '#documents-h', text: 'Von der Datei zur Antwort, Schritt für Schritt.' },
         { sel: '#inbox-h', text: 'Der Posteingang für Briefe: ein Vorgang pro Absender.' },
         { sel: '#inbox .points', text: 'Fristen aus Ihren Briefen, auf der Startseite.' },
-        { sel: '#themes-h', text: 'Die App hat 23 Themes.' },
+        { sel: '#themes-h', text: 'Die App hat 23 Farbschemata.' },
         { sel: '#cta-h', text: 'Lust, es auszuprobieren? Der Download steht am Ende der Seite.' },
       ],
       tech: [

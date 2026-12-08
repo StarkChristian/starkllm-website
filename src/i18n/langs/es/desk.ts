@@ -14,7 +14,7 @@ export default {
     p1: 'El año pasado su consumo fue de 142 metros cúbicos. Sus pagos a cuenta ya están descontados.',
     amount: 'Queda un saldo pendiente de [[186,40 €]].',
     due: 'Le rogamos que lo pague [[hasta el 15 de diciembre de 2026]]. Después se añadirán gastos de reclamación.',
-    account: 'Cuenta [[0012 558 90]] en el Banco Muestra, indicando su número de cliente.',
+    account: 'Le rogamos que pague en la cuenta [[0012 558 90]] del Banco Muestra, indicando su número de cliente.',
     object: 'Si desea presentar una reclamación, debe llegarnos por escrito [[hasta el 24 de diciembre de 2026]].',
     bye: 'Atentamente',
     sign: 'Facturación de clientes',
@@ -36,10 +36,10 @@ export default {
   reply: { q: 'Pregunta', a: 'Respuesta', src: 'Fuente', demoq: '¿Hasta cuándo tengo que pagar?', demoa: 'Hasta el 15 de diciembre de 2026. El saldo es de 186,40 €.', demosrc: 'Carta de Aguas de Valgris, página 1' },
   stamps: { year: '2026', received: ['Recibida', '27 nov.'], read: ['Leída', '27 nov.'], looked: ['Buscada', '2 dic.'], away: ['Guardada', '27 nov.'], way: ['En camino', '6 dic.'], filed: ['Archivada', '16 dic.'] },
   paper: {
-    h2: 'Tiene muchos papeles, y la mayoría son demasiado privados para subirlos a ningún sitio.',
+    h2: 'Tiene muchos papeles, y la mayoría son demasiado privados para subirlos a ningún sitio. La solución está aquí mismo.',
     p1: 'Una factura, una notificación de Hacienda, una carta del médico, cuarenta páginas de contrato. En alguna parte hay fechas que no puede dejar pasar.',
     p2: 'Una IA podría leerlo todo, pero la mayoría de los servicios quieren primero sus papeles en sus servidores.',
-    p3: 'StarkLLM lo da la vuelta: el modelo viene a su PC y sus papeles se quedan donde están.',
+    p3: 'StarkLLM le da la vuelta a esto: el modelo viene a su PC y sus papeles se quedan donde están.',
     envelopes: ['Factura', 'Notificación de Hacienda', 'Carta del médico', 'Contrato, 40 páginas'],
   },
   how: {
@@ -63,7 +63,7 @@ export default {
     stopped: 'La tarea está detenida.',
     holdsH: 'Lo decide usted',
     holds: ['Inicio de sesión', 'Pago', 'Comprobación de robot'],
-    limits: 'Funciona mejor con un modelo de 14B o más. Los modelos más pequeños se detienen más a menudo sin dar resultado.',
+    limits: 'Funciona mejor con un modelo local de 14B o más, que necesita una tarjeta gráfica potente. Los modelos más pequeños completan las tareas sencillas, pero a menudo se detienen en las más largas.',
   },
   phone: { home: 'En casa', away: 'Fuera de casa', phone: 'Teléfono', pc: 'PC', relay: 'Relé', drawHome: 'Dibujo: el teléfono habla con el PC por la red de casa, con cifrado.', drawAway: 'Dibujo: fuera de casa, la conexión cifrada va directa o a través del relé.' },
   privacy: {
@@ -73,7 +73,7 @@ export default {
   check: {
     h2: '¿Le basta su PC?',
     lede: 'Tres preguntas. No se detecta nada y no se envía nada: la respuesta sale de sus elecciones.',
-    how: 'Windows muestra ambos datos en Configuración › Sistema › Información.',
+    how: 'Windows muestra la versión y la memoria en Configuración › Sistema › Información; el espacio libre está en Configuración › Sistema › Almacenamiento.',
     q: [
       { k: 'os', q: '¿Qué Windows tiene su PC?', a: ['Windows 11', 'Windows 10', 'Otro sistema', 'No lo sé'] },
       { k: 'ram', q: '¿Cuánta memoria (RAM) tiene?', a: ['Menos de {min}', '{min} o más, menos de {good}', '{good} o más', 'No lo sé'] },

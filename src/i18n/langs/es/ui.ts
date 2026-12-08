@@ -8,7 +8,7 @@ export default {
     disclaimer: [
       'Se ofrece «tal cual», sin garantías de ningún tipo.',
       'Sin responsabilidad por daños, pérdida de datos ni resultados.',
-      'Depende del hardware, de la configuración y de los modelos locales que elijas.',
+      'Depende del hardware, de la configuración y de los modelos locales que elija.',
       'No sustituye el criterio profesional.',
     ],
     help: 'Ayuda y solución de problemas',

@@ -15,14 +15,14 @@ export default {
     news: 'Sürüm {v} yayımlandı.',
     newsDate: 'Yayım tarihi: {d}.',
     point:
-      'Büyük mor düğme yükleyiciyi indirir. v2.1.2’den itibaren yükleyici “Open Source Developer Christian Stark” tarafından imzalanmıştır; böylece Windows yayımcıyı doğrulayabilir. Kendiniz kontrol etmek için: Dosyaya sağ tıklayın, Özellikler, Dijital İmzalar. Windows yine de uyarırsa bu adı kontrol edin ve yukarıdaki sağlama toplamını karşılaştırın.',
+      'Yukarıdaki indirme düğmesi yükleyiciyi indirir. v2.1.2’den itibaren yükleyici “Open Source Developer Christian Stark” tarafından imzalanmıştır; böylece Windows yayımcıyı doğrulayabilir. Kendiniz kontrol etmek için: Dosyaya sağ tıklayın, Özellikler, Dijital İmzalar. Windows yine de uyarırsa bu adı kontrol edin ve yukarıdaki sağlama toplamını karşılaştırın.',
   },
   privacy: 'Belgeleriniz, arama dizininiz, sohbetleriniz ve modelleriniz bu bilgisayarda kalır. Birkaç ek özellik çevrimiçi olabilir, ama yalnızca siz açarsanız; bir soru bilgisayarınızdan çıktığında da sohbet bunu size söyler.',
   localModels: 'Dil modelleri kendi bilgisayarınızda Ollama ile çalışır. İlk indirmeden sonra StarkLLM internet olmadan da çalışmayı sürdürür.',
   shot: {
-    product: 'Bu, sohbet ekranı.Belgelerinizle ilgili soru sorun; yanıt nereden geldiğini gösterir.',
+    product: 'Bu, sohbet ekranı. Belgelerinizle ilgili soru sorun; yanıt nereden geldiğini gösterir.',
     'tech-rag': 'İşte uygulamada bir yanıt. Kaynaklar altında listelenir; böylece kontrol edebilirsiniz.',
-    'tech-knowledge-base': 'Bu, dizinlenmiş bir klasörü olan Bilgi Tabanı (Knowledge Base).',
+    'tech-knowledge-base': 'Bu, dizinlenmiş bir klasörü olan Bilgi Tabanı.',
     'tech-voice': 'Ses seçeneklerini ayarlarda bulursunuz.',
     'tech-themes': 'Bu, Ayarlar › Görünüm bölümündeki tema galerisi. Bir temaya tıklayın; hemen uygulanır.',
   },

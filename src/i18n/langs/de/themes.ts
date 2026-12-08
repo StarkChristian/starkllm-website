@@ -2,18 +2,18 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: 'ab 2.8',
+  since: 'Neu in 2.8',
   path: 'Einstellungen › Darstellung',
   strip: {
     h2: 'Wählen Sie Ihr Design',
-    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Themes. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
-    more: 'Alle {n} Themes ansehen',
+    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Farbschemata. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
+    more: 'Alle {n} Farbschemata ansehen',
   },
   page: {
-    title: 'Themes | StarkLLM',
-    description: 'Alle {n} Themes von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Themes mit Muster. Sie wählen eines unter Einstellungen › Darstellung.',
-    h1: 'Themes',
-    lede: 'StarkLLM bietet {n} Themes. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
+    title: 'Farbschemata | StarkLLM',
+    description: 'Alle {n} Farbschemata von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Farbschemata mit Muster. Sie wählen eines unter Einstellungen › Darstellung.',
+    h1: 'Farbschemata',
+    lede: 'StarkLLM bietet {n} Farbschemata. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
     groups: { dark: 'Dunkel', light: 'Hell', contrast: 'Hoher Kontrast', pattern: 'Mit Muster' },
     defaultDark: 'Dunkles Standard-Design',
     defaultLight: 'Helles Standard-Design',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: 'Ruhiges dunkles Schiefergrau mit Violett und goldenem Logo: ein dezenter dunkler Look für jeden Tag.',
-    oled: 'Reines Schwarz mit Himmelblau: für OLED-Bildschirme und dunkle Räume.',
+    oled: 'Reines Schwarz mit sanftem Himmelblau und silbernem Zeichen: das ruhigste dunkle Farbschema für dunkle Räume.',
     ember: 'Warmes Anthrazit mit Orange: gemütlich für die Arbeit am Abend.',
     fjord: 'Tiefes Blaugrau mit Cyan: kühl und ruhig für lange Sitzungen.',
     forest: 'Dunkles Grüngrau mit Mint: angenehm für die Augen.',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': 'Die kleinen Zeichnungen auf warmem Papier, in ruhigeren Farben.',
     dark: 'Das Aussehen von StarkLLM bis 2.7: tiefes Schiefergrau mit Violett.',
     pink: 'Neonpink auf fast Schwarz: für einen lebhaften Bildschirm.',
-    black: 'Reines Schwarz mit blauen Akzenten: spart Strom auf OLED-Bildschirmen.',
+    black: 'Reines Schwarz mit hellblauen Akzenten: das klassische OLED-Farbschema von StarkLLM.',
     emerald: 'Dunkel mit Smaragdgrün: ein klassischer Look für die Arbeit am Abend.',
     amber: 'Dunkel mit warmem Bernstein: schont nachts die Augen.',
     nord: 'Marineblau mit kühlem Cyan: ein ruhiger, kühler Bildschirm.',

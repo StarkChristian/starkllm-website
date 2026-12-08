@@ -5,7 +5,7 @@
 export default {
   meta: {
     title: 'Privacy: che cosa resta sul Suo PC | StarkLLM',
-    description: 'Che cosa non lascia mai il Suo PC, ogni connessione che StarkLLM può stabilire e quando, la protezione dei dati salvati, le versioni firmate, una distinta dei componenti software e come verificare tutto di persona.',
+    description: 'Che cosa non lascia mai il Suo PC, ogni connessione che StarkLLM può stabilire e quando, la cifratura sul Suo PC, i file di programma firmati, una distinta dei componenti software e come verificare tutto di persona.',
   },
   hero: {
     eyebrow: 'Privacy',
@@ -14,7 +14,7 @@ export default {
   },
   stays: {
     h2: 'Che cosa non lascia mai il Suo PC',
-    lede: 'Questi dati restano sul Suo disco e sul Suo processore o sulla Sua scheda grafica, qualunque cosa Lei attivi.',
+    lede: 'Questi dati restano sul Suo disco e sul Suo processore o sulla Sua scheda grafica, a meno che Lei non scelga un modello cloud o colleghi da sé un altro programma.',
     items: [
       { icon: 'doc', title: 'I Suoi documenti', text: 'Lettere, contratti, libri, scansioni, foto e registrazioni, e il testo ricavato da essi.' },
       { icon: 'chat', title: 'Le Sue chat', text: 'Domande, risposte e le loro fonti, a meno che non sia Lei a scegliere un modello cloud.' },
@@ -31,55 +31,55 @@ export default {
   },
   online: {
     h2: 'Che cosa va online, e quando',
-    lede: 'Ogni connessione che StarkLLM può stabilire, come in Impostazioni › Privacy e rete. Ognuna resta spenta finché Lei non la attiva o la avvia, oppure avviene una sola volta per un download che Lei ha richiesto.',
+    lede: 'Ogni connessione che StarkLLM può stabilire, come in Impostazioni › Privacy e rete. Ognuna resta spenta finché Lei non la attiva o la avvia; l’unica eccezione è una parte mancante di cui l’app ha bisogno (modelli di IA, motore), che viene scaricata quando serve.',
     cols: ['Connessione', 'Destinazione', 'Quando', 'In una nuova installazione'],
     rows: [
       { what: 'Controllo degli aggiornamenti', host: 'api.github.com', when: 'All’avvio, se Lei ha acconsentito al primo avvio', def: 'Spento finché Lei non acconsente' },
       { what: 'Download degli aggiornamenti', host: 'github.com', when: 'Solo dopo «Scarica e installa»', def: 'Spento' },
       { what: 'Modelli di IA', host: 'registry.ollama.ai (tramite Ollama)', when: 'Al primo avvio, per i modelli mancanti', def: 'Quando servono' },
-      { what: 'Download del motore', host: 'ghcr.io o github.com; se non funziona: Docker Hub, pypi.org, deb.debian.org (il motore viene costruito sul Suo PC)', when: 'All’avvio, solo se il motore di questa versione non è ancora sul Suo PC', def: 'Quando serve' },
-      { what: 'Modello di riordino per la ricerca', host: 'huggingface.co', when: 'Solo dopo che Lei lo ha scaricato in Impostazioni › Ricerca nei documenti', def: 'Spento' },
+      { what: 'Download del motore', host: 'github.com; per il motore Docker (avanzato): ghcr.io e, se non funziona, Docker Hub, pypi.org, deb.debian.org', when: 'Solo se il motore di questa versione non è ancora sul Suo PC: l’installer lo contiene, quindi di norma mai', def: 'Quando serve' },
+      { what: 'Modello di ricerca aggiuntivo (ordine migliore dei risultati in molte lingue)', host: 'huggingface.co', when: 'Solo dopo che Lei lo ha scaricato in Impostazioni › Ricerca nei documenti', def: 'Spento' },
       { what: 'Installer di Ollama', host: 'ollama.com', when: 'Solo dopo «Installa Ollama per me»', def: 'Spento' },
       { what: 'Ricerca web', host: 'DuckDuckGo; se non risponde: Startpage, Mojeek, Wikipedia', when: 'Per ogni domanda, con il pulsante «Ricerca web» attivo', def: 'Spento' },
       { what: 'Attività web', host: 'I siti dell’attività che Lei ha scritto', when: 'Solo per un’attività web che Lei avvia', def: 'Spento' },
       { what: 'Importazioni dal web', host: 'L’indirizzo che Lei inserisce, YouTube, GitHub', when: 'Solo dopo «+ URL web», «+ Video YouTube» o «+ Repository GitHub»', def: 'Spento' },
       { what: 'Provider di modelli cloud', host: 'Il provider che Lei inserisce (per esempio OpenAI, DeepSeek, OpenRouter, Groq)', when: 'Ogni chat, finché un tale provider è selezionato; la chat mostra un contrassegno', def: 'Spento' },
-      { what: 'Modelli cloud di Ollama', host: 'ollama.com (tramite Ollama)', when: 'Solo se Lei sceglie un modello il cui nome finisce con «cloud»', def: 'Spento' },
+      { what: 'Modelli cloud di Ollama', host: 'ollama.com (tramite Ollama)', when: 'Solo se Lei sceglie un modello il cui nome finisce con «cloud» (per esempio «:cloud» o «-cloud»)', def: 'Spento' },
       { what: 'Prezzi di mercato', host: 'Yahoo Finance, CoinGecko', when: 'Solo dopo che Lei ha attivato il widget', def: 'Spento' },
-      { what: 'Lettere dalle e-mail', host: 'Il server IMAP dell’account di posta che Lei aggiunge, sempre con TLS', when: 'Ogni 15 minuti per impostazione predefinita mentre StarkLLM è in esecuzione, e con «Controlla ora», dopo che Lei ha aggiunto un account in Impostazioni › Lettere dalle e-mail', def: 'Spento' },
+      { what: 'Lettere dalle e-mail', host: 'Il server del Suo provider di posta (IMAP), sempre cifrato (TLS)', when: 'Ogni 15 minuti per impostazione predefinita mentre StarkLLM è in esecuzione, e con «Controlla ora», dopo che Lei ha aggiunto un account in Impostazioni › Lettere dalle e-mail', def: 'Spento' },
       { what: 'Installazione di una connessione', host: 'registry.npmjs.org, pypi.org, files.pythonhosted.org, github.com', when: 'Solo dopo che Lei ha premuto «Installa» in Impostazioni › Connessioni', def: 'Spento' },
       { what: 'Home Assistant', host: 'L’indirizzo di Home Assistant nella Sua rete di casa che Lei ha inserito', when: 'Solo dopo che Lei ha aggiunto la connessione in Impostazioni › Connessioni', def: 'Spento' },
-      { what: 'Modelli vocali', host: 'huggingface.co', when: 'Al primo uso dell’input vocale o di una registrazione', def: 'Spento fino al primo uso' },
+      { what: 'Modelli di riconoscimento vocale', host: 'huggingface.co', when: 'Al primo uso dell’input vocale o di una registrazione', def: 'Spento fino al primo uso' },
       { what: 'Lingue per il riconoscimento del testo', host: 'github.com', when: 'Solo dopo «Scarica» nelle Impostazioni', def: 'Spento' },
       { what: 'Telefono a casa', host: 'In entrata, da un telefono abbinato nella Sua rete di casa', when: 'Dopo che Lei ha attivato il collegamento con il telefono e abbinato un telefono', def: 'Spento' },
       { what: 'Telefono fuori casa', host: 'relay.starkllm.com (cifrato dal telefono al Suo PC)', when: 'Solo per i telefoni che Lei ha autorizzato fuori casa', def: 'Spento' },
       { what: 'Telefono fuori casa, direttamente', host: 'Il telefono abbinato stesso (cifrato dal telefono al Suo PC)', when: 'Solo per i telefoni che Lei ha autorizzato fuori casa, finché «Prova prima una connessione diretta (più veloce; il relay resta la riserva)» è attivo', def: 'Spento' },
-      { what: 'Porta del router per i telefoni', host: 'Solo il router della Sua rete di casa (UPnP / NAT-PMP)', when: 'Solo dopo che Lei ha attivato «Apri una porta sul router per le connessioni dirette (UPnP / NAT-PMP)»', def: 'Spento' },
+      { what: 'Porta del router per i telefoni', host: 'Solo il router della Sua rete di casa (UPnP / NAT-PMP: permette al router di aprire una porta automaticamente)', when: 'Solo dopo che Lei ha attivato «Apri una porta sul router per le connessioni dirette (UPnP / NAT-PMP)»', def: 'Spento' },
     ],
     note: 'I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi: non sono elencati, e a che cosa si collegano dipende da loro. Ollama e Windows hanno i propri controlli degli aggiornamenti, che StarkLLM non controlla.',
   },
   offline: {
     h2: 'Un interruttore, tre livelli: Connesso, Offline, Riservato',
-    text: 'Dalla 2.8.0 un interruttore nella barra in alto di ogni pagina dell’app ha tre livelli. Connesso: sono consentite le funzioni Internet che ha attivato, e ogni connessione è elencata in Impostazioni › Privacy e rete. Offline (la modalità «Completamente offline» delle versioni precedenti): niente va su Internet; niente ricerca web, attività web, aggiornamenti, download, fornitori di IA online, server di strumenti né collegamento con il telefono. Riservato: come Offline, e inoltre StarkLLM non esegue attività in una cartella di progetto e non copia nulla negli appunti. Un livello più privato vale subito; uno meno privato chiede prima. A ogni livello i Suoi documenti, la posta in arrivo e i modelli locali continuano a funzionare. Al primo avvio StarkLLM chiede una volta se restare connesso o passare offline.',
+    text: 'Dalla 2.8.0 un interruttore nella barra in alto di ogni pagina dell’app ha tre livelli. Connesso: sono consentite le funzioni Internet che ha attivato, e ogni connessione è elencata in Impostazioni › Privacy e rete. Offline (la modalità «Completamente offline» delle versioni precedenti): niente va su Internet; niente ricerca web, attività web, aggiornamenti, download, modelli cloud, server di strumenti né collegamento con il telefono. Riservato: come Offline, e inoltre StarkLLM non esegue attività in una cartella di progetto e non copia nulla negli appunti. Un livello più privato vale subito; uno meno privato chiede prima. A ogni livello i Suoi documenti, la posta in arrivo e i modelli locali continuano a funzionare. Al primo avvio StarkLLM chiede una volta se restare connesso o passare offline.',
   },
   atRest: {
-    h2: 'Protezione dei dati salvati',
-    lede: 'Facoltativa, in Impostazioni › Protezione: per un portatile perso, per un altro utente sullo stesso PC o per un backup in una cartella cloud.',
+    h2: 'Cifratura sul Suo PC',
+    lede: 'Facoltativa (Impostazioni › Protezione). Utile se il portatile viene perso, se altre persone usano lo stesso PC o se tiene i backup in una cartella cloud.',
     items: [
       { k: 'Cifrati sul disco', v: 'Documenti, chat, nomi e titoli vengono cifrati sul disco, e anche l’indice di ricerca può essere bloccato. La chiave è legata al Suo account Windows.' },
       { k: 'Passphrase all’avvio', v: 'Una passphrase facoltativa con una chiave di ripristino. La passphrase non viene mai salvata.' },
-      { k: 'Backup cifrato', v: 'Un unico file di backup che può conservare ovunque, anche in una cartella cloud; senza la passphrase è solo rumore. Un backup settimanale automatico conserva più copie.' },
+      { k: 'Backup cifrato', v: 'Un unico file di backup che può conservare ovunque, anche in una cartella cloud; senza la passphrase nessuno può leggerlo. Un backup settimanale automatico conserva più copie.' },
     ],
-    limits: 'Non protegge da un malware che gira con il Suo account mentre StarkLLM è aperto. BitLocker resta consigliato: protegge anche i programmi e i modelli.',
+    limits: 'Con più account su un PC, il primo account è l’amministratore e può fare il backup di tutti i documenti, anche di quelli degli altri account. Non protegge da un malware che gira con il Suo account mentre StarkLLM è aperto. La cifratura dell’unità di Windows (BitLocker) resta consigliata: protegge anche i programmi e i modelli.',
   },
   signed: {
-    h2: 'Versioni firmate',
+    h2: 'File di programma firmati',
     text: 'Dalla 2.1.2 l’installer, StarkLLM.exe, il programma di disinstallazione e i file di programma del motore sono firmati con un certificato Certum intestato a «Open Source Developer Christian Stark». L’aggiornamento integrato installa solo aggiornamenti firmati con questo nome.',
     link: 'Criteri di firma del codice',
   },
   sbom: {
     h2: 'Una distinta dei componenti per ogni versione',
-    text: 'Ogni versione su GitHub include una distinta dei componenti software (SBOM, CycloneDX) per l’app e per il motore: l’elenco di tutte le librerie contenute, con la loro versione.',
+    text: 'Ogni versione su GitHub include una distinta dei componenti software (SBOM) per l’app e per il motore: l’elenco di tutte le librerie contenute, con la loro versione.',
     link: 'Le versioni su GitHub',
   },
   check: {
@@ -95,7 +95,7 @@ export default {
   },
   site: {
     h2: 'E questo sito?',
-    text: 'Non imposta cookie, non usa strumenti di analisi e non carica caratteri, script o video da altri server. Lucy, l’assistente di queste pagine, risponde nel Suo browser; le Sue domande non vengono inviate da nessuna parte.',
+    text: 'Non imposta cookie, non usa strumenti di analisi e non carica caratteri, script o video da altri server. Lucy, l’assistente di queste pagine (da non confondere con la finestra del browser delle attività web nell’app, che ha lo stesso nome), risponde nel Suo browser; le Sue domande non vengono inviate da nessuna parte.',
     link: 'Informativa sulla privacy di questo sito',
   },
 };

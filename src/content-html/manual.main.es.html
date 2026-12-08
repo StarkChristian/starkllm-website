@@ -12,25 +12,25 @@
                 <li><a href="#software">5. Software necesario</a></li>
                 <li><a href="#models">6. Modelos recomendados</a></li>
                 <li><a href="#installation">7. Resumen de la instalación</a></li>
-                <li><a href="#first-launch">8. Cómo abrir StarkLLM (v{{V}} Native Desktop)</a></li>
+                <li><a href="#first-launch">8. Cómo iniciar StarkLLM</a></li>
                 <li><a href="#first-week">9. Plan de uso para la primera semana</a></li>
                 <li><a href="#workspaces">10. Crear un espacio de trabajo</a></li>
-                <li><a href="#documents">11. Subir documentos y buenas prácticas</a></li>
+                <li><a href="#documents">11. Añadir documentos</a></li>
                 <li><a href="#inbox">12. Bandeja de entrada, expedientes y plazos</a></li>
                 <li><a href="#warnings">13. Avisos de cartas falsas</a></li>
                 <li><a href="#chat">14. Usar el chat con documentos</a></li>
-                <li><a href="#knowledge-base">15. Usar la base de conocimiento y buenas prácticas</a></li>
+                <li><a href="#knowledge-base">15. Usar la base de conocimiento</a></li>
                 <li><a href="#workspace-vs-kb">16. Espacio de trabajo o base de conocimiento</a></li>
                 <li><a href="#switching-models">17. Cambiar de modelo</a></li>
                 <li><a href="#voice">18. Funciones de voz</a></li>
-                <li><a href="#local-tools">19. Usar las herramientas locales integradas (host MCP)</a></li>
+                <li><a href="#local-tools">19. Herramientas integradas</a></li>
                 <li><a href="#other-apps">20. Usar StarkLLM desde otros programas</a></li>
-                <li><a href="#themes">21. Personalizar los temas y la apariencia</a></li>
-                <li><a href="#citations">22. Citas honestas e indicadores de ubicación</a></li>
-                <li><a href="#folders">23. Carpetas de chat y organización</a></li>
-                <li><a href="#export">24. Exportar conversaciones en varios formatos</a></li>
+                <li><a href="#themes">21. Temas</a></li>
+                <li><a href="#citations">22. Fuentes bajo una respuesta</a></li>
+                <li><a href="#folders">23. Carpetas de chat</a></li>
+                <li><a href="#export">24. Exportar un chat</a></li>
                 <li><a href="#languages">25. Idiomas</a></li>
-                <li><a href="#telemetry">26. Telemetría de hardware y monitor de VRAM</a></li>
+                <li><a href="#telemetry">26. Monitor de hardware</a></li>
                 <li><a href="#troubleshooting">27. Solución de problemas</a></li>
                 <li><a href="#limitations">28. Limitaciones</a></li>
                 <li><a href="#faq">29. Preguntas frecuentes</a></li>
@@ -40,38 +40,42 @@
         <article class="manual-content">
             <section id="new-280">
                 <h2>Novedades de la 2.8.0</h2>
-                <p>StarkLLM 2.8.0 tiene un interruptor de privacidad con tres niveles, responde con más prudencia sobre las cartas y la ventana del navegador de sus tareas web ahora tiene nombre: Lucy by StarkLLM. Todo lo nuevo de la 2.7.0, la 2.6.0 y la 2.5.0 (más abajo) sigue formando parte de la app.</p>
+                <p>StarkLLM 2.8.0 tiene un interruptor de privacidad con tres niveles, responde con más prudencia sobre las cartas y hace mejor las tareas web. Todo lo nuevo de la 2.7.0, la 2.6.0 y la 2.5.0 (más abajo) sigue formando parte de la app.</p>
                 <ul>
-                    <li><strong>Un interruptor para su privacidad:</strong> Un interruptor en la barra superior de cada página tiene tres niveles: <em>Conectado</em>, <em>Sin conexión</em> (el modo «Totalmente sin conexión» que ya conoce) y <em>Confidencial</em>. Confidencial también funciona sin conexión y, además, no inicia ninguna tarea web ni ninguna tarea en una carpeta de proyecto, y no copia nada al portapapeles. Un nivel más privado se aplica de inmediato; uno menos privado pregunta primero. Al dejar Conectado también se detienen las descargas que siguen en curso, y Ajustes muestra lo que se detuvo. Los botones que necesitan internet muestran una breve nota en lugar de iniciarse, el pódcast de Studio usa las voces de este PC, y los servidores de herramientas que estaban en marcha vuelven a iniciarse cuando regresa a Conectado. La pregunta del primer inicio aparece ahora en los diez idiomas de la app.</li>
+                    <li><strong>Un interruptor para su privacidad:</strong> Un interruptor en la barra superior de cada página tiene tres niveles: <em>Conectado</em>, <em>Sin conexión</em> (el modo <em>Totalmente sin conexión</em> que ya conoce) y <em>Confidencial</em>. Confidencial también funciona sin conexión y, además, no inicia ninguna tarea web ni ninguna tarea en una carpeta de proyecto, y no copia nada al portapapeles. Un nivel más privado se aplica de inmediato; uno menos privado pregunta primero. Al dejar Conectado también se detienen las descargas que siguen en curso, y Ajustes muestra lo que se detuvo. Los botones que necesitan internet muestran una breve nota en lugar de iniciarse, el Estudio IA (que convierte documentos en un pódcast hablado) usa las voces de este PC, y los servidores de herramientas que estaban en marcha vuelven a iniciarse cuando regresa a Conectado. La pregunta del primer inicio aparece ahora en los diez idiomas de la app.</li>
                     <li><strong>Respuestas más prudentes sobre cartas:</strong> Cuando una carta pide pagar con tarjetas regalo, vales o criptomonedas, StarkLLM pone una advertencia clara delante de la respuesta. Con más frecuencia que antes, dice claramente cuándo no encontró ningún documento adecuado, en lugar de adivinar. Las instrucciones ocultas en los documentos se siguen dejando fuera y se señalan. Estas advertencias le ayudan, pero no pueden detectar todas las estafas.</li>
                     <li><strong>Preparados para lo que viene:</strong> Seguimos los nuevos métodos de estafa y los ataques a asistentes de IA, y antes de publicar cada versión la probamos con un conjunto creciente de ataques de ejemplo (vea <a href="/es/about#road-h">Qué viene después</a> en la página «Acerca de»).</li>
-                    <li><strong>Lucy by StarkLLM:</strong> La ventana del navegador de las tareas web ahora tiene nombre. Las tareas web funcionan mejor con modelos de IA más pequeños: ven una vista más corta de la página y necesitan menos pasos, y se le avisa antes de empezar una tarea cuando el modelo elegido no es adecuado para ella. Un aviso de cookies le pregunta una sola vez y su respuesta se recuerda; la casilla de condiciones la marca usted, y la casilla de un boletín se queda sin marcar. En Ajustes &rsaquo; Privacidad y red puede permitir una herramienta que se ejecuta en este PC (por ejemplo n8n) por su dirección exacta.</li>
-                    <li><strong>Preguntar sobre un texto seleccionado:</strong> Seleccione texto en una respuesta o en un documento y elija «Preguntar sobre esto»: un pequeño panel junto a la conversación responde a su pregunta sobre él. La conversación sigue sin interrupciones.</li>
+                    <li><strong>Tareas web:</strong> Su ventana de navegador ahora tiene nombre: Lucy by StarkLLM. Las tareas web funcionan mejor con modelos de IA más pequeños: ven una vista más corta de la página y necesitan menos pasos, y se le avisa antes de empezar una tarea cuando el modelo elegido no es adecuado para ella. Ante un aviso de cookies, StarkLLM le pregunta una sola vez y recuerda su respuesta. La casilla que acepta unas condiciones se deja para que la marque usted, y las casillas de boletines se quedan sin marcar. En Ajustes &rsaquo; Privacidad y red puede permitir que las tareas web abran un programa de este PC (por ejemplo n8n) indicando su dirección exacta.</li>
+                    <li><strong>Preguntar sobre un texto seleccionado:</strong> Seleccione texto en una respuesta o en un documento y elija <em>Preguntar sobre esto</em>: un pequeño panel junto al chat responde a su pregunta sobre él. El chat sigue sin interrupciones.</li>
                     <li><strong>Persa y árabe:</strong> En el cuadro de mensaje y en los campos de búsqueda, cada línea se escribe en su propia dirección, de modo que una línea en persa o árabe y una en inglés pueden ir juntas. El texto mixto de derecha a izquierda y de izquierda a derecha conserva su orden en las respuestas, y las exportaciones a Word y PDF van de derecha a izquierda donde el texto lo hace. Las preguntas con un número de referencia encuentran su carta también en persa y árabe.</li>
-                    <li><strong>El calendario que prefiera:</strong> Ajustes &rsaquo; Idioma y región &rsaquo; Calendario: automático (según el idioma, como antes), gregoriano, hégira solar o islámico. Los plazos, la bandeja de entrada, las conversaciones y las exportaciones siguen su elección.</li>
+                    <li><strong>El calendario que prefiera:</strong> Ajustes &rsaquo; Idioma y región &rsaquo; Calendario: automático (según el idioma, como antes), gregoriano, hégira solar o islámico. Los plazos, la bandeja de entrada, los chats y las exportaciones siguen su elección.</li>
                     <li><strong>Más fácil de ver:</strong> En los temas oscuros, el símbolo de StarkLLM es ahora dorado, con un breve destello cada pocos segundos (ninguno si su sistema pide menos movimiento). El texto de los temas claros tiene más contraste, y con texto grande o en una ventana estrecha el cuadro de mensaje y Enviar se quedan dentro de la ventana. El icono de la app también es dorado ahora, y más nítido en tamaños pequeños: en la barra de título, la barra de tareas, el menú Inicio y junto al reloj.</li>
-                    <li><strong>Conversación y búsqueda:</strong> Después de Detener puede hacer la siguiente pregunta enseguida. El texto escrito hasta ese momento se conserva al cerrar la app, y una respuesta continúa mientras abre otra conversación. Si el modelo de IA elegido ya no está instalado, StarkLLM usa el mejor instalado y se lo indica. Un código exacto o un número de referencia en su pregunta cuenta primero, y una pregunta que nombra varios archivos recibe fragmentos de cada uno.</li>
+                    <li><strong>23 temas:</strong> Once temas nuevos, entre ellos Alto contraste oscuro y Alto contraste claro para personas con baja visión. Las instalaciones nuevas empiezan con Noche de garabatos o Papel. Liquid Glass se ha retirado: si lo usaba, StarkLLM cambia a Medianoche.</li>
+                    <li><strong>Texto en fotos y escaneos en diez idiomas:</strong> El reconocimiento de texto para los diez idiomas de la app viene ahora incluido; no hay que descargar nada.</li>
+                    <li><strong>Ajustes</strong> se abre con una vista general por grupos y un campo de búsqueda (<em>Buscar en los ajustes</em>).</li>
+                    <li><strong>App para Android 0.4.0:</strong> un aspecto nuevo, los 23 temas y mejor texto de derecha a izquierda.</li>
+                    <li><strong>Chat y búsqueda:</strong> Después de Detener puede hacer la siguiente pregunta enseguida. El texto escrito hasta ese momento se conserva al cerrar la app, y una respuesta continúa mientras abre otro chat. Si el modelo de IA elegido ya no está instalado, StarkLLM usa el mejor instalado y se lo indica. Un código exacto o un número de referencia en su pregunta cuenta primero, y una pregunta que nombra varios archivos recibe pasajes de cada uno de ellos.</li>
                     <li><strong>Muchas correcciones menores y mejoras de seguridad:</strong> un índice de búsqueda dañado se detecta al iniciar y se vuelve a crear; antes de cada actualización se hace una copia de sus datos, y la actualización espera si esa copia no se puede escribir; solo el administrador instala y elimina modelos de IA; los archivos que no se pueden abrir indican un motivo claro; las fechas y los importes de las cartas se leen con más exactitud; las cartas de respuesta están disponibles en los diez idiomas; la página de inicio y la bandeja de entrada siguen siendo rápidas con muchas cartas.</li>
                 </ul>
-                <p>Los documentos, las conversaciones y el índice de búsqueda se quedan como están. <strong>Desde la 2.0.7 o posterior:</strong> Ajustes &rsaquo; Acerca de StarkLLM &rsaquo; «Buscar actualizaciones» &rsaquo; «Descargar e instalar».</p>
+                <p>Los documentos, los chats y el índice de búsqueda se quedan como están. <strong>Desde la 2.0.7 o posterior:</strong> Ajustes &rsaquo; Acerca de StarkLLM &rsaquo; <em>Buscar actualizaciones</em> &rsaquo; <em>Descargar e instalar</em>.</p>
             </section>
 
             <section id="new-270">
                 <h2>Novedades de la 2.7.0</h2>
-                <p>StarkLLM 2.7.0 habla árabe, persa, chino y japonés, lee cartas en estos idiomas, tiene un aspecto nuevo y se puede instalar desde la terminal. Todo lo nuevo de la 2.6.0 y de la 2.5.0 (más abajo) sigue formando parte de la app.</p>
+                <p>StarkLLM 2.7.0 habla árabe, persa, chino y japonés, lee cartas en estos idiomas, tiene un aspecto nuevo y se puede instalar desde el terminal. Todo lo nuevo de la 2.6.0 y de la 2.5.0 (más abajo) sigue formando parte de la app.</p>
                 <ul>
-                    <li><strong>Cuatro idiomas nuevos en la app:</strong> árabe, persa, chino y japonés, con la interfaz completa de derecha a izquierda en árabe y persa (Ajustes › Idioma y región). La dirección de escritura sigue a sus palabras, y los nombres o números en inglés dentro de una respuesta de derecha a izquierda siguen siendo legibles.</li>
+                    <li><strong>Cuatro idiomas nuevos en la app:</strong> árabe, persa, chino y japonés, con la interfaz completa de derecha a izquierda en árabe y persa (Ajustes &rsaquo; Idioma y región). La dirección de escritura sigue a sus palabras, y los nombres o números en inglés dentro de una respuesta de derecha a izquierda siguen siendo legibles.</li>
                     <li><strong>Cartas en estos idiomas:</strong> las fechas de vencimiento, los importes, los remitentes, los plazos y los plazos de recurso se leen en las cartas en árabe, persa, chino y japonés. Los importes escritos con 万 o 億 se cuentan correctamente. En las cartas en chino y japonés, un plazo que corre desde el día en que la carta se considera recibida se calcula desde ese día, cuando la carta indica esa fecha. Los nombres de remitente en los PDF en árabe se leen mejor; a algunas palabras árabes todavía les puede faltar una letra.</li>
-                    <li><strong>Fechas del calendario solar persa:</strong> la interfaz en persa muestra las fechas del calendario solar persa (hégira solar); la fecha gregoriana de cada plazo también se muestra, a su lado en la bandeja de entrada y en la lista de plazos, y en los demás sitios como información emergente. El árabe sigue con el calendario gregoriano. La app para Android también muestra en persa las fechas del calendario solar.</li>
+                    <li><strong>Fechas de la hégira solar:</strong> la interfaz en persa muestra las fechas de la hégira solar; la fecha gregoriana de cada plazo también se muestra, a su lado en la bandeja de entrada y en la lista de plazos, y en los demás sitios como información emergente. El árabe sigue con el calendario gregoriano. La app para Android también muestra en persa las fechas de la hégira solar.</li>
                     <li><strong>Avisos de estafa cuando usted pregunta por ellos:</strong> cuando pregunta qué cartas son una estafa, se comprueban todas las cartas que la bandeja de entrada ha marcado, así que el aviso rojo aparece aunque la búsqueda no haya encontrado esa carta.</li>
                     <li><strong>Nuevo logotipo y nuevos colores:</strong> un nudo violeta, una animación de carga más tranquila y el logotipo en el instalador, la pantalla de inicio y la app para Android.</li>
-                    <li><strong>Instalar desde la terminal:</strong> en Windows, <code>install.ps1</code> descarga el instalador y comprueba su suma SHA-256; <code>SHA256SUMS</code> se adjunta a la versión publicada. Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma. Los comandos están en la <a href="/es/download">página de descarga</a>.</li>
-                    <li><strong>Chat:</strong> un cuadro de texto más redondeado con un solo &laquo;+&raquo; para archivos, imágenes y plantillas, una opción clara para una conversación nueva, y la comparación de dos respuestas se puede desactivar. Los resultados de las herramientas se responden en el idioma de su pregunta, y las marcas internas se eliminan de las respuestas.</li>
+                    <li><strong>Instalar desde el terminal:</strong> en Windows, <code>install.ps1</code> descarga el instalador y comprueba su suma SHA-256; <code>SHA256SUMS</code> se adjunta a la versión publicada. Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma. Los comandos están en la <a href="/es/download">página de descarga</a>.</li>
+                    <li><strong>Chat:</strong> un cuadro de texto más redondeado con un solo &laquo;+&raquo; para archivos, imágenes y plantillas, una opción clara para un chat nuevo, y la comparación de dos respuestas se puede desactivar. Los resultados de las herramientas se responden en el idioma de su pregunta, y las marcas internas se eliminan de las respuestas.</li>
                     <li><strong>Herramientas y conexiones:</strong> se ofrecen herramientas para preguntas sobre sus archivos. Una llamada a una herramienta aparece como una tarjeta en el chat y solo se ejecuta cuando usted pulsa <em>Confirmar y ejecutar</em>, salvo que haya permitido esa herramienta de lectura para esta sesión. Antes de quitar un servidor de herramientas, la app pregunta. Las tareas web se detienen limpiamente, y su ventana se cierra con la ventana principal.</li>
-                    <li><strong>Las cartas de respuesta y el paquete para el asesor fiscal</strong> siguen el año correcto e indican lo que se dejó fuera.</li>
-                    <li><strong>App para Android:</strong> fechas del calendario solar en persa, y una pregunta o una subida nunca se envía dos veces cuando se corta la conexión.</li>
+                    <li><strong>Las cartas de respuesta que redacta StarkLLM y la exportación para su asesor fiscal (&laquo;Exportar para mi asesor fiscal&raquo;: las cartas financieras de un año en un solo archivo ZIP)</strong> siguen el año correcto e indican lo que se dejó fuera.</li>
+                    <li><strong>App para Android:</strong> fechas de la hégira solar en persa, y una pregunta o una subida nunca se envía dos veces cuando se corta la conexión.</li>
                 </ul>
-                <p><strong>Límite conocido:</strong> en una carta fotografiada en árabe, persa, chino o japonés, la lista de plazos puede tomar la fecha de la carta por una fecha de vencimiento (observado sin su idioma de reconocimiento de texto, Ajustes › Lectura de fotos y escaneos). Compruebe las fechas de estas cartas con el papel.</p>
+                <p><strong>Límite conocido:</strong> en una carta fotografiada en árabe, persa, chino o japonés, la lista de plazos puede tomar la fecha de la carta por una fecha de vencimiento (observado sin el idioma de reconocimiento de texto correspondiente, Ajustes &rsaquo; Lectura de fotos y escaneos). Compruebe las fechas de estas cartas con el papel. Desde la 2.8.0, los archivos de reconocimiento de texto de estos idiomas vienen incluidos.</p>
             </section>
 
             <section id="new-260">
@@ -91,7 +95,7 @@
                     <li>En <strong>Ajustes › Teléfono</strong>, en <em>Teléfonos fuera de casa</em>, active <em>También fuera de casa (directamente o a través del relé)</em> para ese teléfono. Está desactivado por defecto.</li>
                     <li>Fuera de casa (datos móviles u otra wifi), la app intenta primero una conexión directa cifrada con este PC; el relé de StarkLLM (<code>relay.starkllm.com</code>) es el respaldo. Una conexión directa depende de las redes y no siempre es posible. El teléfono muestra <em>Conectado · fuera de casa · directo</em> o <em>Conectado · fuera de casa · a través del relé</em>. En casa el teléfono sigue usando directamente la red de su casa.</li>
                 </ol>
-                <p><strong>Lo que puede ver el relé:</strong> el teléfono comprueba, como en casa, el certificado propio de este PC fijado al vincularlo, y el cifrado va del teléfono a este PC. Por eso el relé solo pasa bytes cifrados: ninguna pregunta, respuesta, documento, token del dispositivo ni cuenta. No guarda ni registra contenido. Ve para qué PC es una conexión, cuándo y cuántos datos pasan, y guarda para cada PC un identificador aleatorio y un hash de un secreto. Ajustes › Privacidad y red enumera la conexión con el relé y las conexiones del teléfono que llegaron por él.</p>
+                <p><strong>Lo que puede ver el relé:</strong> el teléfono comprueba, como en casa, el certificado propio de este PC fijado al vincularlo, y el cifrado va del teléfono a este PC. Por eso el relé solo pasa bytes cifrados: ninguna pregunta, respuesta, documento, token del dispositivo ni cuenta. No guarda ni registra contenido. Ve a qué PC va dirigida una conexión, cuándo, cuántos datos pasan y las direcciones IP del teléfono y del PC (solo se usan contra abusos y no se guardan), y guarda para cada PC un identificador aleatorio y un hash de un secreto. Ajustes › Privacidad y red enumera la conexión con el relé y las conexiones del teléfono que llegaron por él.</p>
                 <p><strong>Límites:</strong></p>
                 <ul>
                     <li>El PC debe estar encendido, con StarkLLM en marcha y fuera del nivel <em>Sin conexión</em>; <em>Sin conexión</em> cierra la conexión con el relé.</li>
@@ -103,41 +107,37 @@
 
             <section id="new-250">
                 <h2>Novedades de la 2.5.0</h2>
-                <p>StarkLLM 2.5.0 también puede hacer tareas por usted. Muestra cada paso y está pensado para preguntar antes de los pasos importantes; no es una garantía, así que vigile la tarea y use <em>Detener</em>. Cada función en línea está desactivada hasta que usted la usa, y el nivel <strong>Sin conexión</strong> del interruptor de privacidad (Ajustes › Privacidad y red) las rechaza todas.</p>
+                <p>StarkLLM 2.5.0 también puede hacer tareas por usted. Muestra cada paso y está pensado para preguntar antes de los pasos importantes; no es una garantía, así que vigile la tarea y use <em>Detener</em>. Cada función en línea está desactivada hasta que usted la usa, y el nivel <strong>Sin conexión</strong> del interruptor de privacidad las rechaza todas.</p>
                 <ul>
-                    <li><strong>Tareas web:</strong> active <em>Tarea web</em> en el chat y describa la tarea. StarkLLM abre su propia ventana de navegador y trabaja en sitios web; usted ve cada paso. Está pensado para preguntar antes de los pasos importantes; no es una garantía, así que vigile la tarea y use <em>Detener</em>. Está pensado para dejar en sus manos los inicios de sesión, los pagos y las comprobaciones «¿es usted un robot?».</li>
+                    <li><strong>Tareas web:</strong> active <em>Tarea web</em> en el chat y describa la tarea. StarkLLM abre su propia ventana de navegador y trabaja en sitios web; usted ve cada paso. Está pensado para preguntar antes de los pasos importantes; no es una garantía, así que vigile la tarea y use <em>Detener</em>. Está pensado para dejar en sus manos los inicios de sesión, los pagos y las comprobaciones &laquo;¿es usted un robot?&raquo;.</li>
                     <li><strong>Terminal:</strong> elija una carpeta de proyecto con <em>Terminal</em>. StarkLLM lee y cambia archivos allí y ejecuta comandos de PowerShell. Cada cambio se muestra primero, cada comando que puede cambiar algo se ejecuta solo después de su sí, y <em>Deshacer los cambios de archivos</em> devuelve los archivos a su estado anterior.</li>
-                    <li><strong>Preguntas sobre una imagen:</strong> pegue una captura de pantalla o elija una foto; responde un modelo de visión en este PC. La imagen se reduce, se eliminan sus datos ocultos (lugar, cámara) y no se guarda.</li>
+                    <li><strong>Preguntas sobre una imagen:</strong> pegue una captura de pantalla o elija una foto; responde un modelo de imágenes en este PC. La imagen se reduce, se eliminan sus datos ocultos (lugar, cámara) y no se guarda.</li>
                     <li><strong>Grabaciones:</strong> Whisper large-v3-turbo transcribe en este PC, con marcas de tiempo, reuniones, clases y notas de voz (MP3, M4A, WAV, el sonido de vídeos y más); se descarga una sola vez con la primera grabación (unos 1,6 GB). Después puede preguntar sobre ellas como sobre cualquier documento.</li>
-                    <li><strong>Comparar modelos:</strong> <em>Comparar modelos</em> hace la misma pregunta a un segundo modelo local; usted elige la respuesta que prefiera.</li>
+                    <li><strong>Comparar modelos:</strong> <em>Comparar modelos</em> hace la misma pregunta a un segundo modelo local; usted se queda con la mejor respuesta.</li>
                     <li><strong>Word y PDF:</strong> guarde un chat completo o una sola respuesta como documento de Word o PDF, con sus fuentes.</li>
                     <li><strong>Sus propios servidores de herramientas (MCP):</strong> en Ajustes › Herramientas locales puede añadir servidores MCP que se ejecutan en este PC. Cada herramienta está desactivada hasta que usted la activa. Cada llamada espera su sí en el chat, salvo que usted haya permitido una herramienta de lectura sin preguntar hasta que se cierre StarkLLM; las herramientas que cambian, ejecutan, envían o borran algo preguntan cada vez.</li>
-                    <li><strong>Su teléfono Android (vista previa):</strong> Ajustes › Teléfono vincula la app StarkLLM para Android mediante un código QR. El teléfono pregunta sobre sus documentos, envía fotos de cartas y muestra sus plazos, a través de la red de su casa y, desde la 2.6.0, también fuera de casa si usted lo permite (véase <a href="#phone-away">más arriba</a>). La app para Android está en Google Play en fase de prueba. Envíe su dirección de correo electrónico a info@starkllm.com para recibir el enlace.</li>
+                    <li><strong>Su teléfono Android (vista previa):</strong> Ajustes › Teléfono vincula la app StarkLLM para Android mediante un código QR. El teléfono pregunta sobre sus documentos, envía fotos de cartas y muestra sus plazos, a través de la red de su casa y, desde la 2.6.0, también fuera de casa si usted lo permite (véase <a href="#phone-away">Su teléfono fuera de casa</a>). La app para Android está en Google Play en fase de prueba. Envíe su dirección de correo electrónico a info@starkllm.com para recibir el enlace.</li>
                 </ul>
-                <p>Las tareas web y el Terminal rinden más con un modelo local de 14B o más (por ejemplo <code>qwen3:14b</code>); los modelos pequeños de 7B se detienen de forma segura, pero completan pocas tareas.</p>
+                <p>Las tareas web y el Terminal funcionan mejor con un modelo local de 14B o más (por ejemplo <code>qwen3:14b</code>); los modelos más pequeños completan tareas sencillas, pero a menudo se detienen en las más largas.</p>
             </section>
 
             <section id="what-it-is">
                 <h2>1. Qué es StarkLLM</h2>
-                <p>StarkLLM es un asistente de IA privado y local, pensado para Windows. Ofrece una interfaz segura
-                    para chatear con modelos de lenguaje de gran tamaño (LLM) de pesos abiertos que se ejecutan directamente en su equipo. También funciona como una bandeja de entrada privada para cartas: lee facturas, notificaciones de Hacienda, contratos y otras cartas, encuentra en ellas el remitente, los importes y los plazos, y archiva juntas las cartas de un mismo remitente. Mediante la
-                    generación aumentada por recuperación (RAG, Retrieval-Augmented Generation), le permite subir documentos (PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imágenes (PNG, JPG, WEBP, TIFF, con OCR local para escaneos e imágenes), hasta 100 MB; grabaciones hasta 500 MB) y guardarlos en una base de datos vectorial local para ofrecer respuestas basadas en las fuentes a sus
-                    preguntas.</p>
+                <p>StarkLLM es un asistente de IA privado que se ejecuta en su PC con Windows. Los modelos de IA (modelos abiertos que puede descargar gratis) se ejecutan en su propio ordenador. También funciona como una bandeja de entrada privada para cartas: lee facturas, notificaciones de Hacienda, contratos y otras cartas, encuentra en ellas el remitente, los importes y los plazos, y archiva juntas las cartas de un mismo remitente. Puede añadir documentos (PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imágenes (PNG, JPG, WEBP, TIFF, con reconocimiento de texto (OCR) en su PC para escaneos y fotos), hasta 100 MB; grabaciones hasta 500 MB); StarkLLM busca en ellos los pasajes adecuados y responde a sus preguntas indicando la fuente.</p>
             </section>
 
             <section id="who-it-is-for">
                 <h2>2. Para quién es</h2>
                 <p>StarkLLM está hecho para quienes quieren mantener privadas sus cartas, facturas y contratos, y para investigadores, analistas, desarrolladores y profesionales preocupados por la privacidad que necesitan
-                    consultar documentos sensibles sin exponerlos a proveedores de nube de terceros. Si trabaja
-                    con políticas estrictas de gobernanza de datos o simplemente valora la privacidad de sus datos, esta herramienta está pensada para usted.
+                    hacer preguntas sobre documentos sensibles sin exponerlos a proveedores de nube de terceros. Si trabaja
+                    con normas estrictas de protección de datos o simplemente valora la privacidad de sus datos, esta herramienta está pensada para usted.
                 </p>
             </section>
 
             <section id="what-it-is-not">
                 <h2>3. Para qué no sirve</h2>
                 <p>StarkLLM <strong>no</strong> es un chatbot en la nube (como ChatGPT o Claude). No depende de granjas de
-                    servidores remotos. Tampoco es una aplicación de consumo sin configuración; la instalación inicial exige
-                    descargar modelos de IA de varios GB y Ollama para ejecutarlos (StarkLLM puede instalarlo por usted). Si quiere una IA inmediata y sin esfuerzo y
+                    servidores remotos. La primera configuración lleva un rato: StarkLLM descarga varios GB de modelos de IA y necesita Ollama para ejecutarlos (puede instalar Ollama por usted). Si quiere una IA inmediata y sin esfuerzo y
                     no le importa que los datos se transmitan a la nube, una suscripción en la nube le resultará más fácil y rápida.</p>
             </section>
 
@@ -151,11 +151,10 @@
                 <p>Como StarkLLM se ejecuta en local, solo necesita otro programa además de sí mismo:</p>
                 <ul>
                     <li><strong>Windows 10 u 11</strong> (64 bits).</li>
-                    <li><strong>Ollama:</strong> El motor de inferencia encargado de ejecutar los modelos de lenguaje en local, en su
-                        PC. StarkLLM ofrece «Instalar Ollama por mí» e instala la versión oficial y firmada; también puede descargarlo desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
+                    <li><strong>Ollama:</strong> El programa gratuito que ejecuta los modelos de IA en su PC. StarkLLM ofrece &laquo;Instalar Ollama por mí&raquo; e instala la versión oficial y firmada; también puede descargarlo desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li><strong>No necesarios desde la v2.2:</strong> Docker Desktop y WSL2. El motor de StarkLLM (base de datos vectorial, API del backend e
                         interfaz web) forma parte del instalador y se ejecuta directamente en Windows. Los usuarios avanzados todavía pueden ejecutarlo en Docker Desktop
-                        (menú de la bandeja: «Usar Docker Desktop para el motor (avanzado)»).</li>
+                        (menú de la bandeja: &laquo;Usar Docker Desktop para el motor (avanzado)&raquo;).</li>
                 </ul>
             </section>
 
@@ -169,36 +168,36 @@
                 <p>La instalación consta de tres pasos; no hay que preparar nada de antemano:</p>
                 <ol>
                     <li>Instale <code>StarkLLM-v{{V}}-Setup.exe</code> (recomendado). El motor forma parte del instalador; no hacen falta Docker Desktop ni WSL2.</li>
-                    <li>Abra StarkLLM. Si falta Ollama, elija «Instalar Ollama por mí», o instálelo usted mismo desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
-                    <li>En su primer arranque, la aplicación descarga los modelos de IA (entre 3 y 10 GB), muestra el progreso y después muestra StarkLLM en su propia ventana. Opcional: descargue usted mismo los modelos por defecto en un terminal:
+                    <li>Inicie StarkLLM. Si falta Ollama, elija &laquo;Instalar Ollama por mí&raquo;, o instálelo usted mismo desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
+                    <li>En su primer inicio, la aplicación descarga los modelos de IA (entre 3 y 10 GB), muestra el progreso y después muestra StarkLLM en su propia ventana. Opcional: descargue usted mismo los modelos en un terminal (el modelo de chat que encaja con su PC, véase la sección 6, por ejemplo qwen3:4b):
                         <div class="code-block">
-                            ollama pull qwen3:8b<br>
+                            ollama pull qwen3:4b<br>
                             ollama pull nomic-embed-text
                         </div>
                     </li>
-<li>Los desarrolladores pueden, en cambio, ejecutar el motor desde el código fuente de GitHub con <code>docker compose up --build -d</code> (necesita Docker Desktop; véase la opción 2 en la sección siguiente).</li>
 </ol>
+<p>Los desarrolladores pueden, en cambio, ejecutar el motor desde el código fuente de GitHub con <code>docker compose up --build -d</code> (necesita Docker Desktop; véase la opción 2 en la sección siguiente).</p>
 <p>Cada paso tiene una prueba y una lista de soluciones en la página <a href="/es/help">Ayuda y solución de problemas</a>.</p>
             </section>
 
             <section id="first-launch">
-                <h2>8. Cómo abrir StarkLLM (v{{V}} Native Desktop)</h2>
-                <p>StarkLLM v{{V}} se ejecuta como una ventana de aplicación de escritorio independiente (similar a Cursor y Claude Desktop). Elija la forma de abrirlo que prefiera. Desde la 2.0.13 ya no hay versión Portable; use el instalador:</p>
+                <h2>8. Cómo iniciar StarkLLM</h2>
+                <p>StarkLLM v{{V}} se ejecuta en su propia ventana, como un programa normal de Windows. Use el instalador (desde la 2.0.13 ya no hay versión portátil). Las formas de iniciarlo:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
-                    <strong>Nota sobre el primer arranque:</strong> En su primer arranque, la aplicación de escritorio inicia su motor integrado y Ollama
-                    (puede instalar Ollama por usted) y descarga los modelos de IA (entre 3 y 10 GB); la pantalla de inicio muestra cada paso. Los siguientes arranques tardan segundos.
+                    <strong>El primer inicio:</strong> En su primer inicio, la aplicación de escritorio arranca su motor integrado y Ollama
+                    (puede instalar Ollama por usted) y descarga los modelos de IA (entre 3 y 10 GB); la pantalla de inicio muestra cada paso. Los siguientes inicios tardan segundos.
                     Si falta alguna pieza, la ventana indica cuál y cómo solucionarlo (registros: <code>%APPDATA%\StarkLLM\engine.log</code> y <code>engine-native.log</code>).
                 </div>
 
                 <div class="alert info" id="signature">
                     <h4>Compruebe la firma del instalador</h4>
-                    <p>Desde la v2.1.2, el instalador, StarkLLM.exe y el desinstalador están firmados por «Open Source Developer Christian Stark» (certificado de Certum con sello de tiempo), para que Windows pueda verificar el editor. Para comprobarlo: clic derecho en <code>StarkLLM-v{{V}}-Setup.exe</code>, <strong>Propiedades</strong> (Properties), pestaña <strong>Firmas digitales</strong> (Digital Signatures). El firmante debe ser «Open Source Developer Christian Stark» y en <strong>Detalles</strong> (Details) Windows debe indicar que la firma es correcta (This digital signature is OK). Compare también la suma de comprobación SHA-256 con la de la <a href="/es/download">página de descarga</a>.</p>
-                    <p>Si SmartScreen o Smart App Control siguen avisando, continúe solo si el nombre y la suma de comprobación coinciden (en SmartScreen: <strong>Más información</strong> (More info) &rsaquo; <strong>Ejecutar de todas formas</strong> (Run anyway)). Si no, no ejecute el archivo: descárguelo de nuevo y escríbanos a <a href="mailto:info@starkllm.com">info@starkllm.com</a>. No desactive nunca Smart App Control, SmartScreen ni otros ajustes de seguridad para instalar StarkLLM.</p>
+                    <p>Desde la v2.1.2, el instalador, StarkLLM.exe y el desinstalador están firmados por &laquo;Open Source Developer Christian Stark&raquo; (certificado de Certum con sello de tiempo), para que Windows pueda verificar el editor. Para comprobarlo: haga clic derecho en <code>StarkLLM-v{{V}}-Setup.exe</code>, elija <strong>Propiedades</strong> y abra la pestaña <strong>Firmas digitales</strong>. El firmante debe ser &laquo;Open Source Developer Christian Stark&raquo;, y en <strong>Detalles</strong> debe poner &laquo;Esta firma digital es correcta&raquo;. Compare también la suma de comprobación SHA-256 con la de la <a href="/es/download">página de descarga</a>.</p>
+                    <p>Si SmartScreen o Smart App Control siguen avisando, continúe solo si el nombre y la suma de comprobación coinciden (en SmartScreen: <strong>Más información</strong> &rsaquo; <strong>Ejecutar de todas formas</strong>). Si no, no ejecute el archivo: descárguelo de nuevo y escríbanos a <a href="mailto:info@starkllm.com">info@starkllm.com</a>. No desactive nunca Smart App Control, SmartScreen ni otros ajustes de seguridad para instalar StarkLLM.</p>
                 </div>
 
-                <h3>Opción 1 &mdash; Instalador de escritorio para Windows (recomendada)</h3>
-                <p>Ejecute <code>StarkLLM-v{{V}}-Setup.exe</code> para instalar la aplicación nativa de Windows. Crea accesos directos en el escritorio y en el menú Inicio. Cuando usted la abre, inicia su motor integrado y Ollama, descarga los modelos que falten y después muestra StarkLLM en su propia ventana. Los datos se guardan en <code>%APPDATA%\StarkLLM\data</code> y la carpeta de la base de conocimiento es <code>Documents\StarkLLM Knowledge Base</code>. Cuando usted sale de StarkLLM, el motor también se detiene.</p>
+                <h3>Opción 1 &mdash; El instalador de Windows (recomendada)</h3>
+                <p>Ejecute <code>StarkLLM-v{{V}}-Setup.exe</code> para instalar la aplicación nativa de Windows. Crea accesos directos en el escritorio y en el menú Inicio. Cuando usted la inicia, arranca su motor integrado y Ollama, descarga los modelos que falten y después muestra StarkLLM en su propia ventana. Los datos se guardan en <code>%APPDATA%\StarkLLM\data</code> y la carpeta de la base de conocimiento es <code>Documents\StarkLLM Knowledge Base</code>. Cuando usted sale de StarkLLM, el motor también se detiene.</p>
 
                 <h3>Opción 2 &mdash; Desde el código fuente con Docker Compose (desarrolladores)</h3>
                 <p>Para entornos de desarrollo, sin interfaz gráfica o de servidor, inicie el motor desde el código fuente de GitHub en contenedores (necesita Docker):</p>
@@ -212,43 +211,39 @@
                 <ol>
                     <li><strong>Día 1:</strong> Empiece con poco. Cree un único espacio de trabajo, suba 2 o 3 documentos habituales
                         (como artículos de investigación o manuales) y practique haciendo preguntas. Observe cómo funcionan
-                        las citas.</li>
-                    <li><strong>Día 2:</strong> Experimente con el cambio de modelo. Descargue otro modelo con Ollama
-                        (por ejemplo, pruebe <code>qwen3:4b</code> frente a <code>qwen3:8b</code> o <code>llama3.2</code>) y
-                        compare cómo responden a las mismas preguntas sobre los documentos.</li>
-                    <li><strong>Día 3:</strong> Suba un informe complejo de varias páginas. Fíjese en cómo la fragmentación semántica lo divide
-                        en bloques lógicos.</li>
+                        las fuentes.</li>
+                    <li><strong>Día 2:</strong> Pruebe un segundo modelo. El administrador (la primera cuenta) puede instalar uno en el Centro de modelos, por ejemplo <code>qwen3:8b</code> junto a <code>qwen3:4b</code> si su PC puede ejecutarlo. Compare cómo responden ambos a las mismas preguntas sobre sus documentos.</li>
+                    <li><strong>Día 3:</strong> Suba un informe largo. Pregunte por detalles de distintas páginas y fíjese en qué páginas señalan las fuentes.</li>
                     <li><strong>Día 4:</strong> Organícese. Cree espacios de trabajo distintos para proyectos diferentes (por ejemplo,
                         «Finanzas», «Código», «Asuntos legales»).</li>
-                    <li><strong>Día 5 en adelante:</strong> Configure su base de conocimiento global. Indique a StarkLLM la carpeta de sus notas
-                        permanentes para poder consultarla desde todas las sesiones de chat.</li>
+                    <li><strong>Día 5 en adelante:</strong> Configure su base de conocimiento: elija una carpeta con las notas que conserva, para que todos los chats puedan usarla.</li>
                 </ol>
             </section>
 
             <section id="workspaces">
                 <h2>10. Crear un espacio de trabajo</h2>
-                <p>Los espacios de trabajo aíslan sus datos. En la barra lateral izquierda, haga clic en «Nuevo espacio de trabajo» para crear un contexto nuevo.
+                <p>Los espacios de trabajo aíslan sus datos. En la barra lateral izquierda, haga clic en «Nuevo espacio de trabajo» para crear un área nueva e independiente.
                     Por ejemplo, puede crear un espacio de trabajo «Revisión legal» y otro aparte, «Estudio de mercado».
-                    Los documentos y los chats de un espacio de trabajo no pueden contaminar los de otro.</p>
+                    Los documentos y los chats de un espacio de trabajo nunca se mezclan con los de otro.</p>
             </section>
 
             <section id="documents">
-                <h2>11. Subir documentos y buenas prácticas</h2>
+                <h2>11. Añadir documentos</h2>
                 <p>Dentro de un espacio de trabajo, haga clic en el botón «Subir archivos» o arrastre y suelte los archivos compatibles (documentos como PDF, Word, Excel, PowerPoint, EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imágenes de hasta 100 MB, y grabaciones como MP3, M4A, WAV o el sonido de un vídeo de hasta 500 MB) en la zona indicada. StarkLLM procesa el documento en
-                    segundo plano: extrae el texto, genera fragmentos semánticos e incrusta los vectores en la ChromaDB local.
+                    segundo plano: lee el texto y lo prepara para la búsqueda.
                 </p>
 
                 <div class="alert info">
-                    <h4>Buenas prácticas con RAG</h4>
+                    <h4>Consejos para obtener buenas respuestas</h4>
                     <p>Para obtener respuestas de calidad, asegúrese de que sus documentos tengan un texto limpio. Haga preguntas
-                        específicas y concretas en lugar de indicaciones vagas, para ayudar al motor de recuperación a localizar las secciones
+                        específicas y concretas en lugar de indicaciones vagas, para ayudar a la búsqueda a encontrar las secciones
                         más relevantes.</p>
                 </div>
             </section>
 
             <section id="inbox">
                 <h2>12. Bandeja de entrada, expedientes y plazos</h2>
-                <p>Añada una carta como PDF, escaneo o foto hecha con el móvil (arrástrela a la ventana o use <em>Añadir una carta o un documento</em> en la página de inicio). StarkLLM la lee en su PC y la muestra en la <strong>Bandeja de entrada</strong>. No se cambia el nombre de nada, ni se mueve, ni se borra en su disco; StarkLLM solo le hace sugerencias.</p>
+                <p>Añada una carta como PDF, escaneo o foto hecha con el teléfono (arrástrela a la ventana o use <em>Añadir una carta o un documento</em> en la página de inicio). StarkLLM la lee en su PC y la muestra en la <strong>Bandeja de entrada</strong>. No se cambia el nombre de nada, ni se mueve, ni se borra en su disco; StarkLLM solo le hace sugerencias.</p>
                 <ul>
                     <li><strong>Qué lee:</strong> el tipo de carta (factura, reclamación de pago, notificación de Hacienda, contrato, multa, reclamación de deuda, mensaje de texto y más), el remitente, la fecha de la carta, los números de referencia (de cliente, de contrato, fiscal y más), los importes, las cuentas bancarias y los plazos.</li>
                     <li><strong>Cada valor tiene su fuente:</strong> cada valor se encuentra literalmente en una página de la carta. Haga clic en él y la carta se abre en esa página con la línea marcada.</li>
@@ -261,7 +256,7 @@
                 </div>
                 <div class="alert info">
                     <h4>Encontrado con reglas, no adivinado</h4>
-                    <p>Los remitentes, las fechas, los importes y las cuentas bancarias se encuentran con reglas fijas sobre el texto en este PC, así que cada uno consta en la carta. Las reglas conocen las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés; una carta en otro idioma se archiva sin datos extraídos. Revise la carta antes de actuar. StarkLLM explica qué dice una carta y dónde; no da asesoramiento jurídico.</p>
+                    <p>Los remitentes, las fechas, los importes y las cuentas bancarias se encuentran con reglas fijas sobre el texto en este PC, así que cada uno consta en la carta. Las reglas conocen las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés; una carta en otro idioma se archiva, pero sin remitente, importes ni plazos. Revise la carta antes de actuar. StarkLLM explica qué dice una carta y dónde; no da asesoramiento jurídico.</p>
                 </div>
             </section>
 
@@ -279,29 +274,24 @@
 
             <section id="chat">
                 <h2>14. Usar el chat con documentos</h2>
-                <p>Cuando un documento está procesado, puede hacer preguntas en la interfaz del chat. StarkLLM realiza una búsqueda híbrida
-                    para encontrar los fragmentos más relevantes de los documentos que usted ha subido, entrega esos fragmentos a su
-                    LLM local y genera una respuesta con citas verificables.</p>
+                <p>Cuando un documento está procesado, puede hacer preguntas sobre él en el chat. StarkLLM busca en sus documentos por palabras y por significado, entrega los mejores pasajes al modelo de IA de su PC y responde con las fuentes, para que usted pueda comprobarlas.</p>
                 <p>Haga clic en una fuente bajo una respuesta para ver, palabra por palabra, los pasajes en los que se basó, y para abrir el documento en esa página. Las respuestas conocen la fecha de hoy, usan la carta corregida en lugar de una antigua y responden en el idioma de su pregunta.</p>
+                <p><strong>Preguntar sobre esto:</strong> Seleccione texto en una respuesta o en un documento y elija <em>Preguntar sobre esto</em>. Un pequeño panel junto al chat responde, y el chat sigue sin interrupciones.</p>
                 <div class="showcase-frame frame-dark" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-chat.webp?v=11" alt="Chat de StarkLLM: una pregunta sobre una carta se responde con el importe, la fecha de vencimiento y el documento y la página de origen (interfaz en inglés)" class="showcase-img zoomable-img">
                 </div>
             </section>
 
             <section id="knowledge-base">
-                <h2>15. Usar la base de conocimiento y buenas prácticas</h2>
-                <p>La función Base de conocimiento le permite vincular una carpeta local de su equipo Windows. StarkLLM lee
-                    de ella los documentos compatibles (PDF, Word, Excel, PowerPoint, EPUB, texto, Markdown, HTML, registros e imágenes; no grabaciones), en un solo sentido (los archivos nunca se modifican), y
-                    los indexa en una colección vectorial global. A diferencia de los documentos propios de un espacio de trabajo, la base de
-                    conocimiento actúa como una biblioteca de consulta global en la que puede buscar desde cualquier sesión de chat. El sistema revisa
-                    la carpeta vinculada cada 30 segundos y vuelve a indexar automáticamente los archivos nuevos o modificados.
-                    Los archivos de origen de su equipo nunca se borran ni se modifican.</p>
+                <h2>15. Usar la base de conocimiento</h2>
+                <p>Para la base de conocimiento, usted elige una carpeta de su PC. StarkLLM lee
+                    de ella los documentos compatibles (PDF, Word, Excel, PowerPoint, EPUB, texto, Markdown, HTML, registros e imágenes; no grabaciones) y los prepara para la búsqueda. Solo lee los archivos que hay allí y nunca los modifica ni los borra. A diferencia de los documentos de un espacio de trabajo, la base de conocimiento es una biblioteca que pueden usar todos los chats. StarkLLM revisa la carpeta cada 30 segundos y lee por sí solo los archivos nuevos o modificados.</p>
 
                 <h3>Cómo añadir una carpeta a la base de conocimiento</h3>
                 <p>En la aplicación, abra <strong>Base de conocimiento</strong> en la barra lateral. Ponga los documentos en su carpeta de la base de conocimiento (la ruta aparece en <em>Su carpeta de la base de conocimiento</em>; <strong>Copiar ruta</strong> la copia) o haga clic en <strong>Añadir carpeta</strong> para añadir otra carpeta de este PC. StarkLLM lee por sí solo los archivos nuevos y modificados; <strong>Sincronizar ahora</strong> lo hace al momento. No necesita un terminal para esto.</p>
 
                 <div class="alert info">
-                    <h4>Orientación sobre la base de conocimiento</h4>
+                    <h4>Consejos para la base de conocimiento</h4>
                     <p>Estructure su carpeta local de forma lógica, con documentos con mucho texto (Markdown, TXT, PDF limpios).
                         Evite apuntar la base de conocimiento a una unidad raíz entera que contenga miles de archivos
                         binarios del sistema.</p>
@@ -310,8 +300,7 @@
 
             <section id="workspace-vs-kb">
                 <h2>16. Espacio de trabajo o base de conocimiento</h2>
-                <p>StarkLLM ofrece dos maneras de dar contexto a la IA. Entender la diferencia es fundamental para
-                    organizar su información:</p>
+                <p>StarkLLM ofrece dos maneras de dar sus documentos a la IA:</p>
 
                 <div class="grid"
                     style="grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.5rem; margin-bottom: 2rem;">
@@ -320,7 +309,7 @@
                         <ul
                             style="padding-left: 1.2rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
                             <li>Ligados estrictamente a un único espacio de trabajo.</li>
-                            <li>Mantienen el trabajo aislado para evitar que se contamine el contexto.</li>
+                            <li>Mantienen los proyectos separados, así que los documentos de uno nunca aparecen en otro.</li>
                             <li>Ideales para conjuntos de documentos temporales o específicos de un proyecto.</li>
                         </ul>
                         <div
@@ -334,7 +323,7 @@
                         <h3 style="color: #d4af37; font-size: 1.3rem; margin-bottom: 0.8rem;">Base de conocimiento</h3>
                         <ul
                             style="padding-left: 1.2rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
-                            <li>Una capa de información permanente y global.</li>
+                            <li>Una biblioteca permanente que pueden usar todos los chats.</li>
                             <li>Disponible en todos los chats y espacios de trabajo a la vez.</li>
                             <li>Ideal para material de consulta permanente y archivos personales.</li>
                         </ul>
@@ -349,11 +338,7 @@
 
             <section id="switching-models">
                 <h2>17. Cambiar de modelo</h2>
-                <p>Si ha descargado varios modelos con Ollama (p. ej., <code>qwen3:8b</code>,
-                    <code>llama3.2</code> o <code>mistral</code>), puede cambiar entre ellos con el menú desplegable
-                    de la interfaz del chat de StarkLLM. Al cambiar de modelo se conserva el historial del chat, y se usa el modelo seleccionado
-                    para las respuestas nuevas.
-                </p>
+                <p>Elija el modelo de IA en el selector de modelos (<em>Modelo de IA</em>, abajo a la izquierda en la barra lateral). El Centro de modelos enumera los modelos e indica si encajan con este PC; solo el administrador (la primera cuenta) puede instalar o eliminar modelos. Un modelo nuevo responde a partir de la siguiente pregunta; el historial del chat se conserva.</p>
                 <div class="showcase-frame" style="margin: 1.5rem 0;">
                     <img src="/assets/shots/en-settings.webp?v=11" alt="Ajustes de StarkLLM: modelo, ventana de contexto y opciones de generación (interfaz en inglés)" class="showcase-img zoomable-img">
                 </div>
@@ -361,40 +346,38 @@
 
             <section id="voice">
                 <h2>18. Funciones de voz</h2>
-                <p>StarkLLM admite el reconocimiento de voz local (STT, Speech-to-Text) para dictar mensajes y la síntesis de voz (TTS, Text-to-Speech) para
-                    leer las respuestas en voz alta. En la aplicación de escritorio, Windows debe permitir el acceso al micrófono (Configuración de Windows › Privacidad y seguridad › Micrófono). El procesamiento de voz se
-                    hace en local, sin enviar audio a nubes externas.</p>
+                <p>StarkLLM puede escribir lo que usted dice (dictado) y leer las respuestas en voz alta. En la aplicación de escritorio, Windows debe permitir el acceso al micrófono (Configuración de Windows › Privacidad y seguridad › Micrófono). Su voz se procesa en su PC y no se envía a ningún sitio.</p>
             </section>
 
             <section id="local-tools">
-                <h2>19. Usar las herramientas locales integradas (host MCP)</h2>
-                <p>La fase 2 añade llamadas seguras a herramientas de solo lectura, dentro del propio proceso. Cuando un modelo de pesos abiertos determina que necesita más información para atender su petición, emite una llamada estructurada a una herramienta. StarkLLM ofrece tres herramientas integradas:</p>
+                <h2>19. Herramientas integradas</h2>
+                <p>La IA puede pedir usar tres herramientas integradas que solo leen. Cuando el modelo necesita más información para su petición, pide usar una de ellas:</p>
                 <ul>
-                    <li><code>list_workspace_files</code>: Descubre los nombres de documento, los tamaños de archivo, el número de fragmentos y las marcas de tiempo de subida de su espacio de trabajo actual, sin salirse del sistema de archivos.</li>
-                    <li><code>search_local_kb</code>: Ejecuta una búsqueda híbrida vectorial y BM25 en su base de conocimiento global para encontrar los pasajes que coinciden.</li>
-                    <li><code>fetch_cited_chunk</code>: Recupera directamente de las colecciones de Chroma el texto exacto almacenado del pasaje de cualquier indicador de cita.</li>
+                    <li><code>list_workspace_files</code>: enumera los documentos del espacio de trabajo actual con nombre, tamaño y hora de subida.</li>
+                    <li><code>search_local_kb</code>: busca en su base de conocimiento los pasajes que coinciden.</li>
+                    <li><code>fetch_cited_chunk</code>: muestra el texto exacto de un pasaje al que apunta una fuente.</li>
                 </ul>
 
-                <h3>Confirmación con intervención humana</h3>
-                <p>StarkLLM exige una confirmación manual para cada ejecución de una herramienta. Cuando el modelo invoca una herramienta:</p>
+                <h3>Usted confirma cada llamada a una herramienta</h3>
+                <p>StarkLLM le pregunta antes de cada llamada a una herramienta, salvo que haya permitido una herramienta de lectura para esta sesión. Cuando el modelo quiere usar una herramienta:</p>
                 <ol>
-                    <li>Aparece en el flujo del chat una tarjeta de confirmación con el nombre de la herramienta y sus argumentos.</li>
-                    <li>Puede revisar los argumentos, hacer clic en los campos de parámetros para ajustar valores (p. ej. afinar una consulta de búsqueda o aumentar <code>top_k</code>) y hacer clic en <strong>Confirmar y ejecutar</strong>.</li>
-                    <li>Si prefiere que el modelo continúe sin ejecutar la herramienta, haga clic en <strong>Cancelar</strong>. El token de la llamada pendiente se cancela y su sesión de chat continúa sin interrupciones.</li>
+                    <li>En el chat aparece una tarjeta que muestra la herramienta y lo que debe hacer.</li>
+                    <li>Puede revisarla, cambiar los valores (por ejemplo las palabras de búsqueda) y hacer clic en <strong>Confirmar y ejecutar</strong>.</li>
+                    <li>Si prefiere que el modelo continúe sin la herramienta, haga clic en <strong>Cancelar</strong>. El chat sigue sin más.</li>
                 </ol>
 
                 <div class="alert info">
-                    <h4>Arquitectura de seguridad</h4>
-                    <p>Las llamadas a herramientas se ejecutan mediante <code>POST /api/v1/mcp/execute</code>, con tokens de validación del lado del servidor de un solo uso. Las llamadas directas no registradas se rechazan con HTTP 403 Forbidden. Los patrones <code>```tool_call```</code> delimitados que aparezcan dentro de los fragmentos de documento recuperados se eliminan automáticamente antes de que lleguen al prompt, lo que dificulta la inyección de instrucciones (prompt injection) a través de documentos (ninguna técnica elimina ese riesgo por completo).</p>
+                    <h4>Seguridad</h4>
+                    <p>Cada llamada a una herramienta solo puede ejecutarse una vez y solo después de su sí. El texto de sus documentos que parece una orden para una herramienta se elimina antes de que llegue a la IA. Esto dificulta los trucos escondidos en documentos, pero ninguna técnica elimina ese riesgo por completo. Los detalles técnicos están en el código fuente en GitHub.</p>
                 </div>
 
                 <h3>Servidores de herramientas que usted añade</h3>
-                <p>Desde la 2.5.0 también puede añadir sus propios servidores de herramientas MCP en <strong>Ajustes › Herramientas locales</strong>. Se ejecutan en este PC como programas elegidos por usted, con sus permisos. Cada herramienta está desactivada hasta que usted la activa. Cada llamada espera su sí en el chat, salvo que usted haya permitido una herramienta de lectura con <em>Permitir esta herramienta de lectura sin preguntar hasta que se cierre StarkLLM</em>; las herramientas que cambian, ejecutan, envían o borran algo preguntan cada vez. StarkLLM no controla a qué se conecta un programa así, y esas conexiones no aparecen en Ajustes › Privacidad y red.</p>
+                <p>Desde la 2.5.0 también puede añadir sus propios servidores de herramientas (MCP, un estándar habitual para conectar herramientas de IA) en <strong>Ajustes › Herramientas locales</strong>. Se ejecutan en este PC como programas elegidos por usted, con sus permisos. Cada herramienta está desactivada hasta que usted la activa. Cada llamada espera su sí en el chat, salvo que usted haya permitido una herramienta de lectura con <em>Permitir esta herramienta de lectura sin preguntar hasta que se cierre StarkLLM</em>; las herramientas que cambian, ejecutan, envían o borran algo preguntan cada vez. StarkLLM no controla a qué se conecta un programa así, y esas conexiones no aparecen en Ajustes › Privacidad y red.</p>
             </section>
 
             <section id="other-apps">
                 <h2>20. Usar StarkLLM desde otros programas</h2>
-                <p>En <strong>Ajustes &rsaquo; Otras aplicaciones</strong> puede dejar que programas de este PC usen StarkLLM: editores como VS Code y Cursor, asistentes de IA compatibles con MCP o sus propios scripts. Pueden buscar en sus documentos y hacerles preguntas. No pueden modificar ni borrar nada.</p>
+                <p>En <strong>Ajustes &rsaquo; Otras aplicaciones</strong> puede dejar que programas de este PC usen StarkLLM: editores como VS Code y Cursor, asistentes de IA compatibles con MCP o sus propios scripts. Pueden buscar en sus documentos y hacer preguntas sobre ellos. No pueden modificar ni borrar nada.</p>
                 <ul>
                     <li><strong>Desactivado por defecto.</strong> Solo pueden conectarse los programas de este PC, y cada uno necesita una clave que usted crea en esa página.</li>
                     <li><strong>Dos vías de acceso:</strong> un servidor MCP y una API compatible con OpenAI (<code>/v1</code>). Si ya usaba antes la API <code>/v1</code>, ahora necesita una clave.</li>
@@ -403,87 +386,90 @@
             </section>
 
             <section id="themes">
-                <h2>21. Personalizar los temas y la apariencia</h2>
+                <h2>21. Temas</h2>
                 {{THEMES}}
 
-                <h3>Cómo cambiar de tema</h3>
+                <h3>Cómo cambiar el tema</h3>
                 <p>Puede cambiar de tema de dos maneras:</p>
                 <ul>
-                    <li><strong>Selector rápido:</strong> Haga clic en el icono de la paleta (&#127912;) en la parte inferior de la barra lateral izquierda. Se abre al instante un cuadro emergente; haga clic en cualquier tema para aplicarlo de inmediato.</li>
-                    <li><strong>Galería de ajustes:</strong> Abra Ajustes desde la barra lateral, vaya a <strong>Apariencia</strong> y explore todas las tarjetas de temas, con puntos de muestra en vivo, barras de degradado y descripciones.</li>
+                    <li><strong>Desde la barra lateral:</strong> Haga clic en el icono de la paleta (&#127912;) en la parte inferior de la barra lateral izquierda. Se abre al instante un cuadro emergente; haga clic en cualquier tema para aplicarlo de inmediato.</li>
+                    <li><strong>En Ajustes:</strong> Abra Ajustes desde la barra lateral, vaya a <strong>Apariencia</strong> y elija una tarjeta de tema. Cada tarjeta muestra los colores y una breve descripción.</li>
                 </ul>
-                <p>Su tema activo se recuerda automáticamente entre pestañas del navegador y reinicios del sistema mediante el almacenamiento del lado del cliente.</p>
+                <p>StarkLLM recuerda su tema.</p>
             </section>
 
             <section id="citations">
-                <h2>22. Citas honestas e indicadores de ubicación</h2>
-                <p>Las citas inventadas son un problema importante en muchos sistemas RAG. StarkLLM elimina las conjeturas con indicadores de ubicación verificables y honestos, que van desde la ingesta hasta la visualización:</p>
+                <h2>22. Fuentes bajo una respuesta</h2>
+                <p>Las fuentes inventadas son un problema habitual de los asistentes de IA. StarkLLM muestra exactamente dónde está cada fuente, para que usted pueda comprobarla:</p>
                 <ul>
-                    <li><strong>Documentos PDF:</strong> Las citas muestran el número de la página de origen, empezando por 1: <code>report.pdf (Page 4)</code>.</li>
-                    <li><strong>Documentos DOCX:</strong> Las citas agrupan el contenido por encabezados estructurales: <code>contract.docx (Section: 'Termination' Chunk 2)</code>.</li>
-                    <li><strong>Texto y Markdown:</strong> Las citas hacen referencia a la partición semántica exacta: <code>notes.md (Chunk 5)</code>.</li>
-                    <li><strong>Imágenes y visión:</strong> Los documentos escaneados y las imágenes llevan un indicador <code>Image</code>.</li>
+                    <li><strong>PDF:</strong> la página, por ejemplo <em>report.pdf &middot; Página 4</em>.</li>
+                    <li><strong>Word:</strong> el encabezado de la sección, por ejemplo <em>contract.docx &middot; Sección &laquo;Rescisión&raquo;</em>.</li>
+                    <li><strong>Texto y Markdown:</strong> la parte del archivo, por ejemplo <em>notes.md &middot; Parte 5</em>.</li>
+                    <li><strong>Hojas de cálculo:</strong> el nombre de la hoja.</li>
+                    <li><strong>Fotos y escaneos:</strong> <em>Foto</em>, con <em>leído de la imagen</em> o <em>descrito por el modelo de imágenes</em>.</li>
+                    <li><strong>Grabaciones:</strong> el momento, por ejemplo <em>a las 00:12:30</em>.</li>
                 </ul>
-                <p>Los encabezados aparecen claramente formateados sobre las respuestas de la IA, lo que le permite contrastar cualquier afirmación con el archivo de origen original de su equipo.</p>
+                <p>Las fuentes aparecen bajo cada respuesta, así que puede contrastar cualquier afirmación con el archivo original de su PC.</p>
             </section>
 
             <section id="folders">
-                <h2>23. Carpetas de chat y organización</h2>
-                <p>A medida que crece su investigación, StarkLLM mantiene su espacio de trabajo limpio y ordenado con carpetas de conversaciones en la barra lateral:</p>
+                <h2>23. Carpetas de chat</h2>
+                <p>A medida que crece su investigación, StarkLLM mantiene su espacio de trabajo limpio y ordenado con carpetas de chats en la barra lateral:</p>
                 <ul>
-                    <li><strong>Crear carpetas:</strong> Haga clic en el icono <strong>+ Nueva carpeta</strong> de la lista de conversaciones de la barra lateral para agrupar sesiones por proyecto, cliente o tema (p. ej., «Auditorías financieras», «Escritos jurídicos», «Revisiones de código»).</li>
-                    <li><strong>Arrastrar o asignar:</strong> Asigne cualquier conversación activa a una carpeta con el menú contextual de los tres puntos o con el desplegable de selección de carpeta.</li>
-                    <li><strong>Árbol plegable:</strong> Expanda o contraiga las carpetas para centrarse en su flujo activo sin desorden visual.</li>
-                    <li><strong>Filtrado por carpeta:</strong> Busque conversaciones dentro de una carpeta concreta o en todo el espacio de trabajo, en tiempo real.</li>
+                    <li><strong>Crear carpetas:</strong> Haga clic en el icono <strong>+ Nueva carpeta</strong> de la lista de chats de la barra lateral para agrupar chats por proyecto, cliente o tema (p. ej., «Auditorías financieras», «Escritos jurídicos», «Revisiones de código»).</li>
+                    <li><strong>Arrastrar o asignar:</strong> Asigne cualquier chat activo a una carpeta con el menú contextual de los tres puntos o con el desplegable de selección de carpeta.</li>
+                    <li><strong>Árbol plegable:</strong> Expanda o contraiga las carpetas para centrarse en lo que tiene entre manos sin desorden visual.</li>
+                    <li><strong>Filtrar por carpeta:</strong> Busque chats dentro de una carpeta concreta o en todo el espacio de trabajo, en tiempo real.</li>
                 </ul>
             </section>
 
             <section id="export">
-                <h2>24. Exportar conversaciones en varios formatos</h2>
-                <p>No pierda nunca sus conclusiones. StarkLLM ofrece la exportación con un clic directamente desde la cabecera del chat:</p>
+                <h2>24. Exportar un chat</h2>
+                <p>StarkLLM exporta un chat con un clic desde la barra superior del chat:</p>
                 <ul>
                     <li><strong>Word (.docx) y PDF (desde la 2.5.0):</strong> un chat completo o una sola respuesta, con las fuentes en las que se basa.</li>
-                    <li><strong>Markdown (.md):</strong> Con formato completo de encabezados, bloques de código, citas de las fuentes, marcas de tiempo, insignias con el recuento de palabras y estadísticas de velocidad de generación.</li>
-                    <li><strong>JSON limpio (.json):</strong> Exportación estructurada y legible por máquinas, que incluye los metadatos de los mensajes, los parámetros del prompt, las citas y los detalles del modelo, para flujos de datos.</li>
-                    <li><strong>HTML autónomo (.html):</strong> Documento independiente con estilo y estética de modo oscuro incrustada, perfecto para compartir o para «Imprimir en PDF» desde el navegador.</li>
-                    <li><strong>Texto sin formato (.txt):</strong> Texto sin formato ni adornos, para copiarlo de inmediato en correos, notas o borradores.</li>
+                    <li><strong>Markdown (.md):</strong> Con encabezados completos, bloques de código, citas de las fuentes, horas, recuento de palabras y velocidad de respuesta.</li>
+                    <li><strong>JSON limpio (.json):</strong> Para otros programas: los mensajes con sus detalles, las fuentes y el modelo usado.</li>
+                    <li><strong>HTML autónomo (.html):</strong> Un único archivo HTML con el estilo oscuro, ideal para compartir o para «Imprimir en PDF» desde el navegador.</li>
+                    <li><strong>Texto sin formato (.txt):</strong> Texto sin formato, para pegarlo en correos o notas.</li>
                 </ul>
             </section>
 
             <section id="languages">
                 <h2>25. Idiomas</h2>
                 <ul>
-                    <li><strong>Interfaz:</strong> inglés, alemán, español, francés, italiano y turco (desde la v2.1.2), árabe, persa, chino y japonés (desde la v2.7.0; árabe y persa de derecha a izquierda, persa con fechas del calendario solar persa). El idioma sigue el idioma de su sistema (un Windows en alemán muestra la interfaz en alemán) y se puede cambiar en Ajustes &rsaquo; Idioma y región.</li>
+                    <li><strong>Interfaz:</strong> inglés, alemán, español, francés, italiano y turco (desde la v2.1.2), árabe, persa, chino y japonés (desde la v2.7.0; árabe y persa de derecha a izquierda). El idioma sigue el idioma de su sistema (un Windows en alemán muestra la interfaz en alemán) y se puede cambiar en Ajustes &rsaquo; Idioma y región.</li>
+                    <li><strong>Fechas:</strong> las fechas siguen su idioma (hégira solar en persa) o el calendario que elija en Ajustes &rsaquo; Idioma y región &rsaquo; Calendario: gregoriano, hégira solar o islámico.</li>
                     <li><strong>Respuestas:</strong> StarkLLM responde en el idioma de su pregunta. La calidad de las respuestas en cada idioma depende del modelo que elija; los modelos pequeños son más fuertes en inglés y alemán.</li>
-                    <li><strong>Cartas:</strong> la bandeja de entrada entiende cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés (tipos de carta, remitentes, importes, plazos). Las fotos y los escaneos se leen como texto en inglés o alemán; en Ajustes › Lectura de fotos y escaneos se pueden añadir más idiomas de reconocimiento de texto. Las cartas en otros idiomas se archivan y se pueden buscar, pero sin plazos ni importes.</li>
+                    <li><strong>Cartas:</strong> la bandeja de entrada entiende cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés (tipos de carta, remitentes, importes, plazos). Las fotos y los escaneos se leen en los diez idiomas de la app; en Ajustes &rsaquo; Lectura de fotos y escaneos se pueden añadir otros idiomas de reconocimiento de texto. Las cartas en otros idiomas se archivan y se pueden buscar, pero sin plazos ni importes.</li>
                     <li><strong>Salida de voz:</strong> se incluyen voces locales de Piper para inglés y alemán.</li>
                 </ul>
             </section>
 
             <section id="telemetry">
-                <h2>26. Telemetría de hardware y monitor de VRAM</h2>
-                <p>La IA local exige ver con claridad los recursos del sistema. El panel de StarkLLM ofrece telemetría de hardware en tiempo real:</p>
+                <h2>26. Monitor de hardware</h2>
+                <p>El panel de StarkLLM muestra en su PC cuánta memoria usa la IA. Nada de esto se envía a ningún sitio.</p>
                 <ul>
-                    <li><strong>VRAM y uso de la GPU:</strong> Supervise la memoria de vídeo asignada para asegurarse de que el modelo que elija (3B, 7B, 14B) cabe cómodamente en la VRAM de su GPU sin desbordarse a la RAM del sistema.</li>
-                    <li><strong>Estado del sistema:</strong> Indicadores instantáneos del estado del backend FastAPI, del almacén vectorial ChromaDB y del demonio de inferencia de Ollama.</li>
-                    <li><strong>Métricas del espacio de trabajo:</strong> Total de fragmentos indexados, documentos activos, total de conversaciones y enlaces de acceso rápido a sus sesiones de chat recientes.</li>
+                    <li><strong>Memoria de vídeo:</strong> indica si el modelo elegido cabe en la memoria de la tarjeta gráfica; si no cabe, las respuestas son mucho más lentas.</li>
+                    <li><strong>Estado:</strong> si el motor de la aplicación, la base de datos de búsqueda y Ollama están en marcha.</li>
+                    <li><strong>Espacio de trabajo:</strong> cuántos documentos y chats hay, con enlaces a sus chats recientes.</li>
                 </ul>
             </section>
 
             <section id="troubleshooting">
                 <h2>27. Solución de problemas</h2>
-<p>La guía completa, con una lista de instalación y 27 problemas con sus soluciones, está en la página <a href="/es/help">Ayuda y solución de problemas</a>. Los más habituales:</p>
+<p>La guía completa, con una lista de comprobación de la instalación y 28 problemas con sus soluciones, está en la página <a href="/es/help">Ayuda y solución de problemas</a>. Los más habituales:</p>
 <ul>
                     <li><strong>«Ollama está sin conexión.»:</strong> Compruebe que Ollama se está ejecutando (su icono en la bandeja del sistema de
                         Windows). StarkLLM llega a él en <code>127.0.0.1:11434</code>. Verifique que haya descargado el modelo necesario
-                        (<code>ollama pull qwen3:8b</code>).
+                        (por ejemplo <code>ollama pull qwen3:4b</code>; la sección 6 indica qué modelo encaja con su PC).
                     </li>
                     <li><strong>«StarkLLM no pudo iniciarse»:</strong> La ventana nombra la pieza que falta (Ollama, un puerto ocupado, un archivo de programa
                         que Windows ha bloqueado o un error del motor) y tiene un botón «Reintentar». El registro del motor es <code>%APPDATA%\StarkLLM\engine-native.log</code>.
                         Si eligió el motor de Docker Desktop (avanzado), Docker Desktop debe estar en ejecución con WSL2.
                     </li>
-                    <li><strong>Respuestas lentas:</strong> Compruebe que Ollama está usando su GPU NVIDIA dedicada en lugar
-                        de recurrir a la inferencia con la CPU.</li>
+                    <li><strong>Respuestas lentas:</strong> Las respuestas son mucho más rápidas con una tarjeta gráfica que tenga 6 GB o más de memoria propia. El monitor de hardware (sección 26) muestra si el modelo elegido cabe en ella; si no cabe, elija un modelo más pequeño.</li>
+                    <li><strong>¿No encuentra un ajuste?</strong> Abra Ajustes y escríbalo en <em>Buscar en los ajustes</em>.</li>
                 </ul>
             </section>
 
@@ -492,11 +478,11 @@
                 <ul>
                     <li>La instalación inicial necesita Ollama (StarkLLM puede instalarlo por usted) y una descarga de entre 3 y 10 GB de modelos de IA.</li>
                     <li>La velocidad de respuesta y el rendimiento dependen de su hardware local.</li>
-                    <li>La calidad de la recuperación de documentos depende del formato y de la claridad del texto de entrada. Las preguntas en un idioma distinto al del documento, los archivos muy largos sin signos de puntuación (registros) y las versiones antiguas y nuevas de un documento mezcladas son las causas habituales de que se pasen por alto datos.</li>
-<li>El modelo de 7B por defecto puede confundir valores parecidos, calcular mal o pasar por alto un dato. Compruebe la fuente citada en las decisiones importantes.</li>
-<li>El primer arranque de la aplicación de escritorio descarga entre 3 y 10 GB de modelos de IA, lo que lleva un rato con una conexión lenta. La primera cuenta es la administradora y puede hacer una copia de seguridad de toda la base de datos, incluidos los documentos de las demás cuentas.</li>
+                    <li>La calidad de la búsqueda en los documentos depende del formato y de la claridad del texto de entrada. Las preguntas en un idioma distinto al del documento, los archivos muy largos sin signos de puntuación (registros) y las versiones antiguas y nuevas de un documento mezcladas son las causas habituales de que se pasen por alto datos.</li>
+<li>Los modelos locales pequeños pueden confundir valores parecidos, calcular mal o pasar por alto un dato. Compruebe la fuente citada en las decisiones importantes.</li>
+<li>El primer inicio de la aplicación de escritorio descarga entre 3 y 10 GB de modelos de IA, lo que lleva un rato con una conexión lenta. La primera cuenta es la de administrador y puede hacer una copia de seguridad de toda la base de datos, incluidos los documentos de las demás cuentas.</li>
 <li>Consulte <a href="/es/help">Ayuda y solución de problemas</a> para ver las causas y las soluciones.</li>
-                    <li>StarkLLM se ofrece «tal cual», como una Research Beta de código abierto con licencia Apache 2.0.</li>
+                    <li>StarkLLM es de código abierto con licencia Apache 2.0 y se ofrece «tal cual», sin garantía.</li>
                 </ul>
             </section>
 
@@ -504,14 +490,12 @@
                 <h2>29. Preguntas frecuentes</h2>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. ¿Mis datos salen
-                        de mi ordenador?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Solo si usted activa una función en línea opcional, como la búsqueda web, una tarea web o un modelo en la nube. Sus documentos, el índice y los modelos locales se quedan en su PC; Ajustes › Privacidad y red enumera cada conexión. Si usted permite un teléfono fuera de casa, se conecta directamente cuando las redes lo permiten y, si no, a través del relé de StarkLLM; en ambos casos la conexión va cifrada del teléfono al PC, así que el relé no puede leerla.</p>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">1. ¿Mis datos salen de mi ordenador?</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Solo si usted activa una función en línea opcional, como la búsqueda web, una tarea web o un modelo en la nube. Sus documentos, el índice y los modelos locales se quedan en su PC; Ajustes › Privacidad y red enumera cada conexión. Para estar seguro, ponga el interruptor de privacidad de la barra superior en <em>Sin conexión</em>: entonces nada sale a internet. Si usted permite un teléfono fuera de casa, se conecta directamente cuando las redes lo permiten y, si no, a través del relé de StarkLLM; en ambos casos la conexión va cifrada del teléfono al PC, así que el relé no puede leerla.</p>
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">2. ¿StarkLLM es
-                        gratuito y de código abierto?</h4>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">2. ¿StarkLLM es gratuito y de código abierto?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Sí. StarkLLM es gratuito y de código abierto,
                         con licencia Apache 2.0. El código fuente está disponible en <a
                             href="https://github.com/StarkChristian/StarkLLM" target="_blank"
@@ -519,8 +503,7 @@
                 </div>
 
                 <div style="margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">3. ¿Dónde puedo
-                        inspeccionar el código fuente o colaborar con él?</h4>
+                    <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">3. ¿Dónde puedo examinar el código fuente o colaborar con él?</h4>
                     <p style="color: var(--text-secondary); margin-bottom: 0;">Visite <a
                             href="https://github.com/StarkChristian/StarkLLM" target="_blank"
                             rel="noopener">github.com/StarkChristian/StarkLLM</a> para revisar el código fuente y abrir incidencias.</p>
@@ -528,7 +511,7 @@
 
                 <div style="margin-bottom: 1.5rem;">
                     <h4 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">4. ¿StarkLLM sigue funcionando después de cerrarlo?</h4>
-                    <p style="color: var(--text-secondary); margin-bottom: 0;">Desde la v2.2, no: cuando usted cierra o sale de StarkLLM, su motor también se detiene. Ollama es un programa independiente con su propio icono en la bandeja y sigue en marcha hasta que usted lo cierre allí. Sus documentos y preguntas se quedan en su PC; Ollama solo se conecta a internet para descargar modelos y para su propia comprobación de actualizaciones. Si eligió el motor de Docker Desktop (avanzado, menú de la bandeja), los contenedores del motor y Docker Desktop siguen en marcha después de salir, para que el siguiente inicio sea más rápido; para detenerlos, cierre Docker Desktop desde su icono de la bandeja del sistema o detenga los dos contenedores de StarkLLM en Docker Desktop.</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0;">Desde la v2.2, no: cuando usted cierra o sale de StarkLLM, su motor también se detiene. Ollama es un programa independiente con su propio icono en la bandeja y sigue en marcha hasta que usted lo cierre allí. Sus documentos y preguntas se quedan en su PC; Ollama solo se conecta a internet para descargar modelos, para su propia comprobación de actualizaciones y para los modelos en la nube, si usted elige uno. Si eligió el motor de Docker Desktop (avanzado, menú de la bandeja), los contenedores del motor y Docker Desktop siguen en marcha después de salir, para que el siguiente inicio sea más rápido; para detenerlos, cierre Docker Desktop desde su icono de la bandeja del sistema o detenga los dos contenedores de StarkLLM en Docker Desktop.</p>
                 </div>
             </section>
         </article>

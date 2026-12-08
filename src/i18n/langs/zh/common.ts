@@ -33,7 +33,7 @@ export default {
   trust: [
     { icon: 'shield', k: '已签名', v: '签名者为“Open Source Developer Christian Stark”' },
     { icon: 'check', k: 'Apache 2.0', v: '免费且开源' },
-    { icon: 'eyeoff', k: '无遥测', v: '无分析，无需账户' },
+    { icon: 'eyeoff', k: '不上传使用数据', v: '无分析，无需在线账户' },
     { icon: 'list', k: 'SBOM', v: '每个版本都附带' },
     { icon: 'code', k: '在GitHub上', v: '源代码的每一行' },
   ],

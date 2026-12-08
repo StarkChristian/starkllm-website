@@ -333,7 +333,7 @@
     "¿Cuáles son las condiciones de la licencia?"
    ],
    "page": "/es/download",
-   "match": "Con licencia Apache 2.0, gratuito para uso personal, de investigación y comercial"
+   "match": "StarkLLM es gratuito y de código abierto (Apache 2.0), para uso personal, de investigación y comercial"
   },
   {
    "id": "leave",
@@ -348,7 +348,7 @@
     "¿Es seguro para documentos confidenciales o sensibles?"
    ],
    "page": "/es/tech-privacy",
-   "match": "No tiene telemetría ni una cuenta en ningún servidor"
+   "match": "No tiene telemetría ni una cuenta en línea"
   },
   {
    "id": "online",
@@ -411,7 +411,7 @@
     "Verificar el hash del instalador"
    ],
    "page": "/es/download",
-   "match": "Para verificar la integridad del archivo antes de ejecutarlo"
+   "match": "Para asegurarse de que el archivo está completo y sin cambios antes de ejecutarlo"
   },
   {
    "id": "requirements",
@@ -489,7 +489,7 @@
     "¿Qué son los expedientes y los plazos?"
    ],
    "page": "/es/features",
-   "match": "Añada una carta como PDF, escaneo o foto hecha con el móvil"
+   "match": "Añada una carta como PDF, escaneo o foto hecha con el teléfono"
   },
   {
    "id": "phone",
@@ -760,7 +760,7 @@
     "¿Puede buscar un vuelo o rellenar un formulario en un sitio web?"
    ],
    "page": "/es/features",
-   "match": "StarkLLM abre una ventana de navegador aparte y usted ve cada paso"
+   "match": "StarkLLM abre su propia ventana de navegador, Lucy by StarkLLM"
   },
   {
    "id": "terminal",
@@ -770,7 +770,7 @@
     "¿Puede ejecutar comandos o cambiar archivos de mi proyecto?"
    ],
    "page": "/es/features",
-   "match": "Nunca sale de esa carpeta y nunca lee claves"
+   "match": "Solo trabaja dentro de esa carpeta y no lee ni cambia archivos de contraseñas o claves (como .env)"
   },
   {
    "id": "recordings",
@@ -790,7 +790,7 @@
     "¿Puede describir una imagen?"
    ],
    "page": "/es/features",
-   "match": "Pegue una captura de pantalla o elija una foto, y responde un modelo de visión en su PC"
+   "match": "Pegue una captura de pantalla o elija una foto, y responde un modelo de imágenes en su PC"
   },
   {
    "id": "pairing",

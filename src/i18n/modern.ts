@@ -78,9 +78,9 @@ const de: M = {
       'Vertraulich: offline und zusätzlich keine Web-Aufgabe, keine Aufgabe in einem Projektordner und nichts in der Zwischenablage.',
     ],
     pc: 'Ihr PC', local: ['Dokumente', 'KI-Modell', 'Suchindex'], clip: 'Zwischenablage', folder: 'Projektordner',
-    themesH: '23 Themes. Probieren Sie sie an.',
-    themesLede: 'Die Farben der 23 App-Themes. Wählen Sie eines, und diese Seite trägt es.',
-    themeNow: 'Theme',
+    themesH: '23 Farbschemata. Probieren Sie sie an.',
+    themesLede: 'Die Farben der 23 Farbschemata der App. Wählen Sie eines, und diese Seite trägt es.',
+    themeNow: 'Farbschema',
     more: 'Was es sonst noch kann',
     letters: [
       {
@@ -243,7 +243,7 @@ const es: M = {
 };
 const it: M = {
   preview: en.preview, concepts: en.concepts,
-  replay: 'Riproduci di nuovo',
+  replay: 'Ripeti la demo',
   a: { local: 'Su questo PC', added: 'Lettera aggiunta', reading: 'Lettura della pagina 1', ask: 'Chieda ai Suoi documenti', win: 'Demo: StarkLLM legge una lettera di esempio e risponde citando la fonte' },
   b: {
     h2: 'Lo provi qui.',
@@ -267,7 +267,7 @@ const it: M = {
         q: 'Devo pagarlo?', a: 'Attenzione. La lettera chiede il codice di una carta regalo tramite un link, entro 24 ore. Sono segnali di una lettera falsa: verifichi prima con il corriere.', src: 'Avviso pacco, pagina 1',
       },
       {
-        tab: 'Avviso fiscale', from: 'Ufficio delle Entrate di Esempiopoli', subj: 'Liquidazione dell’imposta sul reddito 2025',
+        tab: 'Avviso fiscale', from: 'Agenzia delle Entrate di Esempiopoli', subj: 'Liquidazione dell’imposta sul reddito 2025',
         lines: ['Abbiamo liquidato la Sua imposta sul reddito per il 2025.', 'Riceverà un rimborso di [[312,00 €]].', 'Sarà accreditato sul Suo conto che termina con [[0042]].', 'Può fare reclamo contro questo avviso [[entro l’11 gennaio 2027]].'],
         fields: [{ k: 'Rimborso', v: '312,00 €', line: 1 }, { k: 'Conto', v: 'Che termina con 0042', line: 2 }, { k: 'Reclamo entro il', v: '11 gennaio 2027', line: 3 }],
         q: 'Quanto mi viene rimborsato?', a: 'Un rimborso di 312,00 €, accreditato sul Suo conto che termina con 0042. Può fare reclamo entro l’11 gennaio 2027.', src: 'Avviso fiscale, pagina 1',
@@ -384,17 +384,17 @@ const zh: M = {
 const ar: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'تشغيل مرة أخرى',
-  a: { local: 'على هذا الحاسوب', added: 'أُضيفت الرسالة', reading: 'قراءة الصفحة 1', ask: 'اسأل عن مستنداتك', win: `عرض توضيحي: ${I('StarkLLM')} يقرأ رسالة نموذجية ويجيب مع ذكر المصدر` },
+  a: { local: 'على هذا الحاسوب', added: 'أُضيف الخطاب', reading: 'قراءة الصفحة 1', ask: 'اسأل عن مستنداتك', win: `عرض توضيحي: ${I('StarkLLM')} يقرأ خطابًا نموذجيًا ويجيب مع ذكر المصدر` },
   b: {
     h2: 'جرّبه هنا.',
-    lede: `ثلاث رسائل نموذجية بأسماء مختلقة. اختر واحدة وشاهد ما يجده ${I('StarkLLM')}. كل شيء يعمل داخل هذه الصفحة: لا ذكاء اصطناعي ولا يُرسل أي شيء.`,
-    pick: 'رسائل نموذجية', found: 'ما وُجد في الرسالة', deadline: 'المهلة', safe: 'لم تُعثر على علامات تحذير في هذه الرسالة.', warnH: 'تحذير',
+    lede: `ثلاثة خطابات نموذجية بأسماء مختلقة. اختر واحدًا وشاهد ما يجده ${I('StarkLLM')}. كل شيء يعمل داخل هذه الصفحة: لا ذكاء اصطناعي ولا يُرسل أي شيء.`,
+    pick: 'خطابات نموذجية', found: 'ما وُجد في الخطاب', deadline: 'المهلة', safe: 'لم يُعثر على علامات تحذير في هذا الخطاب.', warnH: 'تحذير',
     ask: 'سؤال', answer: 'إجابة', src: 'المصدر', tab1: 'فاتورة المياه',
     switchLede: '',
     states: [
       'متصل: الميزات عبر الإنترنت تعمل، كل منها فقط عندما تشغّلها أو تبدؤها بنفسك.',
       'دون اتصال: كل الخطوط إلى الخارج مقطوعة. مستنداتك والذكاء الاصطناعي يواصلون العمل.',
-      'سري: دون اتصال، وفوق ذلك لا مهام ويب ولا مهام في مجلد مشروع ولا نسخ لأي شيء إلى الحافظة.',
+      'سرّي: دون اتصال، وفوق ذلك لا مهام ويب ولا مهام في مجلد مشروع ولا نسخ لأي شيء إلى الحافظة.',
     ],
     pc: 'حاسوبك', local: ['المستندات', 'نموذج الذكاء الاصطناعي', 'فهرس البحث'], clip: 'الحافظة', folder: 'مجلد المشروع',
     themesH: '', themesLede: '', themeNow: 'السمة', more: '',
@@ -403,8 +403,8 @@ const ar: M = {
         tab: 'إشعار طرد', from: 'مركز الطرود السريع', subj: 'طردك محتجز',
         lines: [`تعذّر تسليم طردك ${I('PX-55-901')}.`, `ما زالت رسوم جمركية قدرها [[${I('2.99')} يورو]] غير مدفوعة.`, 'ادفعها [[خلال 24 ساعة]]، وإلا أُعيد الطرد.', `الدفع فقط بـ[[رمز بطاقة هدايا]] عبر [[${I('parcel-release.example')}]].`],
         fields: [{ k: 'المبلغ', v: `${I('2.99')} يورو`, line: 1 }, { k: 'الدفع حتى', v: 'خلال 24 ساعة', line: 2 }, { k: 'طريقة الدفع', v: 'رمز بطاقة هدايا عبر رابط', line: 3 }],
-        warn: 'دفع برمز بطاقة هدايا عبر رابط وتحت ضغط الوقت: علامات رسالة مزيفة. لا تدفع قبل أن تتحقق من المرسل عبر وسيلة اتصال تعرفها مسبقًا.',
-        q: 'هل يجب أن أدفع هذا؟', a: 'احذر. تطلب الرسالة رمز بطاقة هدايا عبر رابط خلال 24 ساعة. هذه علامات رسالة مزيفة: تحقق أولًا من شركة الشحن.', src: 'إشعار طرد، الصفحة 1',
+        warn: 'دفع برمز بطاقة هدايا عبر رابط وتحت ضغط الوقت: علامات خطاب مزيف. لا تدفع قبل أن تتحقق من المرسل عبر وسيلة اتصال تعرفها مسبقًا.',
+        q: 'هل يجب أن أدفع هذا؟', a: 'احذر. يطلب الخطاب رمز بطاقة هدايا عبر رابط خلال 24 ساعة. هذه علامات خطاب مزيف: تحقق أولًا من شركة الشحن.', src: 'إشعار طرد، الصفحة 1',
       },
       {
         tab: 'إشعار ضريبي', from: 'مصلحة الضرائب في المدينة النموذجية', subj: 'ربط ضريبة الدخل لعام 2025',
@@ -424,7 +424,7 @@ const SWITCH_LEDE: Record<Lang, string> = {
   de: 'Drücken Sie den Schalter und sehen Sie, wie die Verbindungen getrennt werden.',
   fr: 'Appuyez sur l’interrupteur et regardez les connexions se couper.',
   es: 'Pulse el interruptor y vea cómo se cortan las conexiones.',
-  it: 'Premi l’interruttore e guarda le connessioni interrompersi.',
+  it: 'Prema l’interruttore e guardi le connessioni interrompersi.',
   tr: 'Düğmeye basın ve bağlantıların kesildiğini görün.',
   ja: 'スイッチを押して、接続が切れる様子をご覧ください。',
   zh: '按下开关，看看连接如何被切断。',
@@ -478,7 +478,7 @@ const MORE_Q: Record<Lang, [string, string, string, string]> = {
   fr: ['Sur quel compte dois-je payer ?', 'Sur le compte {acct} à la {bank}, en indiquant votre numéro client.', 'Jusqu’à quand puis-je contester ?', 'Votre contestation doit leur parvenir par écrit avant le {date}.'],
   es: ['¿A qué cuenta tengo que pagar?', 'A la cuenta {acct} del {bank}, indicando su número de cliente.', '¿Hasta cuándo puedo reclamar?', 'Su reclamación debe llegarles por escrito hasta el {date}.'],
   it: ['Su quale conto devo pagare?', 'Sul conto {acct} presso la {bank}, indicando il Suo numero cliente.', 'Fino a quando posso fare reclamo?', 'Il reclamo deve pervenire per iscritto entro il {date}.'],
-  tr: ['Hangi hesaba ödeme yapacağım?', '{bank}’daki {acct} numaralı hesaba, abone numaranızı belirterek.', 'Ne zamana kadar itiraz edebilirim?', 'İtirazınız en geç {date} tarihinde yazılı olarak ulaşmış olmalıdır.'],
+  tr: ['Hangi hesaba ödeme yapacağım?', '{bank}’daki {acct} numaralı hesaba, abone numaranızı belirterek.', 'Ne zamana kadar itiraz edebilirim?', 'İtirazınızın en geç {date} tarihine kadar yazılı olarak ulaşması gerekir.'],
   ja: ['どの口座に振り込めばいいですか？', '{bank}の口座 {acct} です。お客様番号を添えてお振り込みください。', '異議はいつまで申し立てられますか？', '書面が{date}までに届く必要があります。'],
   zh: ['我应该汇到哪个账户？', '汇入{bank}账户 {acct}，并注明您的客户编号。', '异议最晚什么时候提出？', '您的书面异议须在{date}前送达。'],
   ar: ['إلى أي حساب أدفع؟', 'إلى الحساب {acct} لدى {bank}، مع ذكر رقم المشترك.', 'حتى متى يمكنني الاعتراض؟', 'يجب أن يصلهم اعتراضكم كتابيًا حتى {date}.'],

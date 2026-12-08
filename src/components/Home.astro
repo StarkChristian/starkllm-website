@@ -30,7 +30,7 @@ const pill = newsPill(lang);
 const r280 = has280 ? (rel280[lang] ?? rel280.en) : undefined;
 // Persian pages write their numbers in Persian digits and the size in words (download page too); other languages as before
 const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
-const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} MB`;
+const sizeText = lang === 'fa' ? `${num(SIZE_MB)} مگابایت` : `${SIZE_MB} ${lang === 'fr' ? 'Mo' : 'MB'}`;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 const esc = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const marked = (s: string) => esc(s).replace(/\[\[(.+?)\]\]/g, '<mark>$1</mark>');

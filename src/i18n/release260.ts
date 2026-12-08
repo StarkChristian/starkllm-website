@@ -31,7 +31,7 @@ const en: Rel260 = {
     { icon: 'list', title: 'The whole network list', text: 'Settings › Privacy & network lists all rows the app keeps (up to 3000), not only the last 500.' },
     { icon: 'phone', title: 'Android app 0.3.0', text: 'More compact with large text and display zoom, source chips in the language of the app, and the top bar shows when the answers come through the relay.' },
   ],
-  note: 'Away from home works only while the PC is on and StarkLLM runs and is not at the Offline level. A phone is paired at home only, never through the relay.',
+  note: 'Away from home works only while the PC is on, StarkLLM runs and its privacy switch is on Connected. A phone is paired at home only, never through the relay.',
   more: 'How the phone works away from home',
 };
 
@@ -48,7 +48,7 @@ const de: Rel260 = {
     { icon: 'list', title: 'Die ganze Netzwerkliste', text: 'Einstellungen › Datenschutz & Netzwerk zeigt alle Zeilen, die die App aufbewahrt (bis zu 3000), nicht nur die letzten 500.' },
     { icon: 'phone', title: 'Android-App 0.3.0', text: 'Kompakter bei großer Schrift und Anzeigezoom, Quellen-Chips in der Sprache der App („Seite 1“), und die obere Leiste zeigt, wenn die Antworten über das Relay kommen.' },
   ],
-  note: 'Der Zugriff von unterwegs funktioniert nur, solange der PC an ist, StarkLLM läuft und nicht in der Stufe „Offline“ ist. Gekoppelt wird ein Handy nur zu Hause, nie über das Relay.',
+  note: 'Der Zugriff von unterwegs funktioniert nur, solange der PC an ist, StarkLLM läuft und sein Privatsphäre-Schalter auf „Verbunden“ steht. Gekoppelt wird ein Handy nur zu Hause, nie über das Relay.',
   more: 'So funktioniert das Handy unterwegs',
 };
 
@@ -65,7 +65,7 @@ const es: Rel260 = {
     { icon: 'list', title: 'Toda la lista de red', text: 'Ajustes › Privacidad y red muestra todas las filas que guarda la app (hasta 3000), no solo las últimas 500.' },
     { icon: 'phone', title: 'App para Android 0.3.0', text: 'Más compacta con texto grande y zoom de pantalla, fuentes en el idioma de la app, y la barra superior indica cuándo las respuestas llegan a través del relé.' },
   ],
-  note: 'Fuera de casa funciona solo mientras el PC está encendido y StarkLLM se ejecuta y no está totalmente sin conexión. Un teléfono se vincula solo en casa, nunca a través del relé.',
+  note: 'Fuera de casa funciona solo mientras el PC está encendido, StarkLLM se ejecuta y su interruptor de privacidad está en «Conectado». Un teléfono se vincula solo en casa, nunca a través del relé.',
   more: 'Cómo funciona el teléfono fuera de casa',
 };
 
@@ -82,7 +82,7 @@ const fr: Rel260 = {
     { icon: 'list', title: 'Toute la liste réseau', text: 'Paramètres › Confidentialité et réseau affiche toutes les lignes que l’application conserve (jusqu’à 3000), pas seulement les 500 dernières.' },
     { icon: 'phone', title: 'Application Android 0.3.0', text: 'Plus compacte avec un grand texte et le zoom d’affichage, sources dans la langue de l’application, et la barre du haut indique quand les réponses passent par le relais.' },
   ],
-  note: 'Hors de chez vous, cela ne fonctionne que tant que le PC est allumé, que StarkLLM tourne et qu’il n’est pas entièrement hors ligne. Un téléphone s’associe uniquement à la maison, jamais via le relais.',
+  note: 'Hors de chez vous, cela ne fonctionne que tant que le PC est allumé, que StarkLLM tourne et que son interrupteur de confidentialité est sur « Connecté ». Un téléphone s’associe uniquement à la maison, jamais via le relais.',
   more: 'Comment fonctionne le téléphone hors de chez vous',
 };
 
@@ -99,7 +99,7 @@ const it: Rel260 = {
     { icon: 'list', title: "L'intero elenco di rete", text: "Impostazioni › Privacy e rete mostra tutte le righe che l'app conserva (fino a 3000), non solo le ultime 500." },
     { icon: 'phone', title: 'App Android 0.3.0', text: "Più compatta con testo grande e zoom dello schermo, fonti nella lingua dell'app, e la barra in alto mostra quando le risposte arrivano tramite il relay." },
   ],
-  note: 'Fuori casa funziona solo mentre il PC è acceso, StarkLLM è in esecuzione e non è completamente offline. Un telefono si abbina solo a casa, mai tramite il relay.',
+  note: 'Fuori casa funziona solo mentre il PC è acceso, StarkLLM è in esecuzione e il suo interruttore della privacy è su «Connesso». Un telefono si abbina solo a casa, mai tramite il relay.',
   more: 'Come funziona il telefono fuori casa',
 };
 
@@ -116,7 +116,7 @@ const tr: Rel260 = {
     { icon: 'list', title: 'Ağ listesinin tamamı', text: 'Ayarlar › Gizlilik ve ağ, uygulamanın sakladığı tüm satırları (en fazla 3000) gösterir, yalnızca son 500’ü değil.' },
     { icon: 'phone', title: 'Android uygulaması 0.3.0', text: 'Büyük yazı ve ekran yakınlaştırmasıyla daha derli toplu, kaynaklar uygulamanın dilinde ve üst çubuk yanıtların aktarıcı üzerinden gelip gelmediğini gösterir.' },
   ],
-  note: 'Evden uzakta kullanım yalnızca bilgisayar açıkken, StarkLLM çalışırken ve tamamen çevrimdışı değilken mümkündür. Bir telefon yalnızca evde eşleştirilir, asla aktarıcı üzerinden değil.',
+  note: 'Evden uzakta kullanım yalnızca bilgisayar açıkken, StarkLLM çalışırken ve gizlilik anahtarı “Bağlı” konumundayken mümkündür. Bir telefon yalnızca evde eşleştirilir, asla aktarıcı üzerinden değil.',
   more: 'Telefon evden uzakta nasıl çalışır',
 };
 

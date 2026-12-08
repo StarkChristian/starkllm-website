@@ -14,7 +14,7 @@ export default {
     p1: 'Nell’ultimo anno il Suo consumo è stato di 142 metri cubi. I Suoi acconti sono già stati detratti.',
     amount: 'Resta un saldo da pagare di [[186,40 €]].',
     due: 'La preghiamo di pagarlo [[entro il 15 dicembre 2026]]. Dopo tale data si aggiungono le spese di sollecito.',
-    account: 'Conto [[0012 558 90]] presso la Banca Esempio, indicando il Suo numero cliente.',
+    account: 'La preghiamo di versare l’importo sul conto [[0012 558 90]] presso la Banca Esempio, indicando il Suo numero cliente.',
     object: 'Un eventuale reclamo deve pervenirci per iscritto [[entro il 24 dicembre 2026]].',
     bye: 'Distinti saluti',
     sign: 'Fatturazione clienti',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Domanda', a: 'Risposta', src: 'Fonte', demoq: 'Entro quando devo pagare?', demoa: 'Entro il 15 dicembre 2026. Il saldo è di 186,40 €.', demosrc: 'Lettera di Acque di Valgrigia, pagina 1' },
   stamps: { year: '2026', received: ['Ricevuta', '27 nov.'], read: ['Letta', '27 nov.'], looked: ['Cercata', '2 dic.'], away: ['Riposta', '27 nov.'], way: ['In viaggio', '6 dic.'], filed: ['Archiviata', '16 dic.'] },
   paper: {
-    h2: 'Ha tanti documenti di carta, e quasi tutti sono troppo privati per caricarli da qualche parte.',
+    h2: 'Ha molti documenti cartacei, e quasi tutti sono troppo privati per caricarli da qualche parte. La soluzione è proprio qui.',
     p1: 'Una bolletta, un avviso fiscale, la lettera del medico, quaranta pagine di contratto. Da qualche parte ci sono scadenze che non può perdere.',
     p2: 'Un’IA potrebbe leggere tutto, ma la maggior parte dei servizi vuole prima i Suoi documenti sui propri server.',
     p3: 'StarkLLM rovescia le cose: il modello viene sul Suo PC e i Suoi documenti restano dove sono.',
@@ -63,7 +63,7 @@ export default {
     stopped: 'L’attività è ferma.',
     holdsH: 'Resta a Lei',
     holds: ['Accesso', 'Pagamento', 'Controllo anti-robot'],
-    limits: 'Funziona meglio con un modello da 14B o più. I modelli più piccoli si fermano più spesso senza un risultato.',
+    limits: 'Funziona meglio con un modello locale da 14B o più, che richiede una scheda grafica potente. I modelli più piccoli portano a termine le attività semplici, ma spesso si fermano in quelle più lunghe.',
   },
   phone: { home: 'A casa', away: 'Fuori casa', phone: 'Telefono', pc: 'PC', relay: 'Relay', drawHome: 'Disegno: il telefono parla con il PC attraverso la rete di casa, cifrato.', drawAway: 'Disegno: fuori casa, la connessione cifrata passa direttamente o tramite il relay.' },
   privacy: {
@@ -73,7 +73,7 @@ export default {
   check: {
     h2: 'Il Suo PC basta?',
     lede: 'Tre domande. Non viene rilevato nulla e non viene inviato nulla: il risultato nasce dalle Sue scelte.',
-    how: 'Windows mostra entrambi in Impostazioni › Sistema › Informazioni.',
+    how: 'Windows mostra la versione e la memoria in Impostazioni › Sistema › Informazioni; lo spazio libero è in Impostazioni › Sistema › Archiviazione.',
     q: [
       { k: 'os', q: 'Quale Windows c’è sul Suo PC?', a: ['Windows 11', 'Windows 10', 'Un altro sistema', 'Non lo so'] },
       { k: 'ram', q: 'Quanta memoria (RAM) ha?', a: ['Meno di {min}', '{min} o più, meno di {good}', '{good} o più', 'Non lo so'] },

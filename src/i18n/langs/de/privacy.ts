@@ -33,7 +33,7 @@ export default {
       { what: 'Update-Prüfung', host: 'api.github.com', when: 'Beim Start, wenn Sie beim ersten Start zugestimmt haben', def: 'Aus, bis Sie zustimmen' },
       { what: 'Update-Download', host: 'github.com', when: 'Nur nach „Herunterladen und installieren“', def: 'Aus' },
       { what: 'KI-Modelle', host: 'registry.ollama.ai (über Ollama)', when: 'Erster Start, für fehlende Modelle', def: 'Bei Bedarf' },
-      { what: 'Download der Engine', host: 'github.com; für die Docker-Engine (fortgeschritten): ghcr.io und, wenn das scheitert, Docker Hub, pypi.org, deb.debian.org', when: 'Nur wenn die Engine dieser Version nicht auf Ihrem PC ist: Der Installer enthält sie, also normalerweise nie', def: 'Bei Bedarf' },
+      { what: 'Download der Engine', host: 'github.com; für die Docker-Engine (für Fortgeschrittene): ghcr.io und, wenn das scheitert, Docker Hub, pypi.org, deb.debian.org', when: 'Nur wenn die Engine dieser Version nicht auf Ihrem PC ist: Der Installer enthält sie, also normalerweise nie', def: 'Bei Bedarf' },
       { what: 'Zusätzliches Suchmodell (bessere Reihenfolge der Treffer in vielen Sprachen)', host: 'huggingface.co', when: 'Nur nachdem Sie es unter Einstellungen › Dokumentensuche heruntergeladen haben', def: 'Aus' },
       { what: 'Ollama-Installer', host: 'ollama.com', when: 'Nur nach „Ollama für mich installieren“', def: 'Aus' },
       { what: 'Websuche', host: 'DuckDuckGo; antwortet es nicht: Startpage, Mojeek, Wikipedia', when: 'Je Frage, mit eingeschalteter Websuche', def: 'Aus' },
@@ -56,7 +56,7 @@ export default {
   },
   offline: {
     h2: 'Ein Schalter, drei Stufen: Verbunden, Offline, Vertraulich',
-    text: 'Seit 2.8.0 hat ein Schalter in der oberen Leiste jeder Seite der App drei Stufen. Verbunden: Die Internetfunktionen, die Sie eingeschaltet haben, sind erlaubt, und jede Verbindung steht unter Einstellungen › Datenschutz & Netzwerk. Offline (der Modus „Vollständig offline“ früherer Versionen): Nichts geht ins Internet; keine Websuche, keine Web-Aufgaben, keine Updates und Downloads, keine Online-KI-Anbieter, keine Werkzeug-Server und keine Verbindung zum Handy. Vertraulich: wie Offline, und StarkLLM führt außerdem keine Aufgaben in einem Projektordner aus und kopiert nichts in die Zwischenablage. Eine privatere Stufe gilt sofort; eine weniger private fragt zuerst. Auf jeder Stufe arbeiten Ihre Dokumente, der Posteingang und die lokalen Modelle weiter. Der erste Start fragt einmal, ob StarkLLM verbunden bleiben oder offline gehen soll.',
+    text: 'Seit 2.8.0 hat ein Schalter in der oberen Leiste jeder Seite der App drei Stufen. Verbunden: Die Internetfunktionen, die Sie eingeschaltet haben, sind erlaubt, und jede Verbindung steht unter Einstellungen › Datenschutz & Netzwerk. Offline (der Modus „Vollständig offline“ früherer Versionen): Nichts geht ins Internet; keine Websuche, keine Web-Aufgaben, keine Updates und Downloads, keine Cloud-Modelle, keine Werkzeug-Server und keine Verbindung zum Handy. Vertraulich: wie Offline, und StarkLLM führt außerdem keine Aufgaben in einem Projektordner aus und kopiert nichts in die Zwischenablage. Eine privatere Stufe gilt sofort; eine weniger private fragt zuerst. Auf jeder Stufe arbeiten Ihre Dokumente, der Posteingang und die lokalen Modelle weiter. Der erste Start fragt einmal, ob StarkLLM verbunden bleiben oder offline gehen soll.',
   },
   atRest: {
     h2: 'Verschlüsselung auf Ihrem PC',

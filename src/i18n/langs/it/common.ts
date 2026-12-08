@@ -34,7 +34,7 @@ export default {
   trust: [
     { icon: 'shield', k: 'Firmato', v: 'da «Open Source Developer Christian Stark»' },
     { icon: 'check', k: 'Apache 2.0', v: 'Gratuito e open source' },
-    { icon: 'eyeoff', k: 'Nessuna telemetria', v: 'Niente analisi, niente account' },
+    { icon: 'eyeoff', k: 'Nessuna telemetria', v: 'Niente analisi, nessun account online' },
     { icon: 'list', k: 'SBOM', v: 'Con ogni versione' },
     { icon: 'code', k: 'Su GitHub', v: 'Ogni riga del codice sorgente' },
   ],
@@ -54,7 +54,7 @@ export default {
   cta: {
     h2: 'Lo provi con i Suoi documenti.',
     text: 'Gratuito per uso personale, di ricerca e commerciale. Windows 10 e 11, 64 bit.',
-    btn: 'Scarica per Windows',
+    btn: 'Download per Windows',
     alt: 'Legga il manuale',
   },
   limits: 'Limiti',

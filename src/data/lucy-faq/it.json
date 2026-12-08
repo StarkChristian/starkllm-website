@@ -348,7 +348,7 @@
     "Posso usarlo in azienda?"
    ],
    "page": "/it/download",
-   "match": "Con licenza Apache 2.0, gratuito per uso personale, di ricerca e commerciale"
+   "match": "StarkLLM è gratuito e open source (Apache 2.0), per uso personale, di ricerca e commerciale"
   },
   {
    "id": "leave",
@@ -434,7 +434,7 @@
     "Verifica l'hash dell'installer"
    ],
    "page": "/it/download",
-   "match": "Per verificare l'integrità del file prima di eseguirlo"
+   "match": "Per essere sicuro che il file sia completo e invariato prima di eseguirlo"
   },
   {
    "id": "requirements",
@@ -448,7 +448,7 @@
     "Che specifiche deve avere il mio PC?"
    ],
    "page": "/it/download",
-   "match": "Minimo 8 GB di RAM (consigliati 16 GB) e 15 GB liberi su disco"
+   "match": "Almeno 8 GB di RAM (consigliati 16 GB) e 15 GB liberi su disco"
   },
   {
    "id": "os",
@@ -501,7 +501,7 @@
     "È disponibile anche in spagnolo?"
    ],
    "page": "/it/manual",
-   "match": "Lettere: l'inbox comprende le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese"
+   "match": "Lettere: la posta in arrivo comprende le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese"
   },
   {
    "id": "inbox",
@@ -776,7 +776,7 @@
     "Può cercare un volo o compilare un modulo su un sito?"
    ],
    "page": "/it/features",
-   "match": "StarkLLM apre una finestra del browser separata e Lei segue ogni passaggio"
+   "match": "StarkLLM apre una finestra del browser tutta sua, Lucy by StarkLLM"
   },
   {
    "id": "terminal",
@@ -786,7 +786,7 @@
     "Può eseguire comandi o modificare file del mio progetto?"
    ],
    "page": "/it/features",
-   "match": "Non esce mai da quella cartella e non legge mai chiavi"
+   "match": "Lavora solo dentro quella cartella e non legge né modifica file di password o di chiavi (come .env)"
   },
   {
    "id": "recordings",
@@ -806,7 +806,7 @@
     "Può descrivere un’immagine?"
    ],
    "page": "/it/features",
-   "match": "Incolli uno screenshot o scelga una foto, e risponde un modello visivo sul Suo PC"
+   "match": "Incolli uno screenshot o scelga una foto, e risponde un modello per immagini sul Suo PC"
   },
   {
    "id": "pairing",

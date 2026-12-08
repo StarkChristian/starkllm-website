@@ -2,12 +2,12 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: 'dalla 2.8',
+  since: 'Novità della 2.8',
   path: 'Impostazioni › Aspetto',
   strip: {
-    h2: 'Scelga il suo stile',
+    h2: 'Scelga il Suo stile',
     text: 'Scuro o chiaro, sobrio o giocoso, oppure ad alto contrasto per chi vede poco: StarkLLM ha {n} temi. Ne sceglie uno in {path} e la modifica si vede subito.',
-    more: 'Vedi tutti i {n} temi',
+    more: 'Tutti i {n} temi',
   },
   page: {
     title: 'Temi | StarkLLM',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: 'Grigio ardesia scuro e calmo con viola e logo dorato: un aspetto scuro e discreto per tutti i giorni.',
-    oled: 'Nero puro con azzurro cielo: per schermi OLED e stanze buie.',
+    oled: 'Nero puro con azzurro cielo morbido e un marchio argentato: il tema scuro più calmo per le stanze buie.',
     ember: 'Antracite calda con arancione: accogliente per lavorare la sera.',
     fjord: 'Grigio-blu profondo con ciano: fresco e rilassante per le sessioni lunghe.',
     forest: 'Grigio-verde scuro con menta: riposante per gli occhi.',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': 'I disegnini su carta calda, con colori più tenui.',
     dark: 'L’aspetto di StarkLLM fino alla 2.7: ardesia profonda con viola.',
     pink: 'Rosa neon su quasi nero: per uno schermo vivace.',
-    black: 'Nero puro con dettagli blu: fa risparmiare energia sugli schermi OLED.',
+    black: 'Nero puro con accenti blu vivaci: il classico tema OLED di StarkLLM.',
     emerald: 'Scuro con verde smeraldo: un aspetto classico per lavorare la sera.',
     amber: 'Scuro con ambra calda: delicato per gli occhi di notte.',
     nord: 'Blu navy con ciano freddo: uno schermo calmo e fresco.',

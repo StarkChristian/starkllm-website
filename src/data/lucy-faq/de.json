@@ -210,7 +210,7 @@
     "Erzähl mir etwas über StarkLLM"
    ],
    "page": "/de/about",
-   "match": "StarkLLM ist ein privater, Local-first-KI-Assistent für Windows"
+   "match": "StarkLLM ist ein privater KI-Assistent für Windows, der auf Ihrem eigenen PC läuft"
   },
   {
    "id": "free",
@@ -524,7 +524,7 @@
    "page": "/de/tech-themes",
    "match": [
     "Dunkles Standard-Design: Kritzel-Nacht",
-    "StarkLLM hat dreizehn Themen: Mitternachtsindigo (Standard)"
+    "StarkLLM hat dreizehn Farbschemata: Mitternachtsindigo (Standard)"
    ]
   },
   {
@@ -674,7 +674,7 @@
     "Kann es einen Flug suchen oder ein Formular auf einer Website ausfüllen?"
    ],
    "page": "/de/features",
-   "match": "StarkLLM öffnet ein separates Browserfenster, und Sie sehen jeden Schritt"
+   "match": "StarkLLM öffnet sein eigenes Browserfenster, Lucy by StarkLLM"
   },
   {
    "id": "terminal",

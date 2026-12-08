@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Frage', a: 'Antwort', src: 'Quelle', demoq: 'Bis wann muss ich zahlen?', demoa: 'Bis zum 15. Dezember 2026. Offen sind 186,40 €.', demosrc: 'Brief vom Wasserwerk Grauwerder, Seite 1' },
   stamps: { year: '2026', received: ['Eingang', '27. Nov.'], read: ['Gelesen', '27. Nov.'], looked: ['Gesucht', '2. Dez.'], away: ['Schublade', '27. Nov.'], way: ['Unterwegs', '6. Dez.'], filed: ['Abgelegt', '16. Dez.'] },
   paper: {
-    h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen.',
+    h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen. Wir haben die Lösung.',
     p1: 'Eine Rechnung, ein Steuerbescheid, ein Arztbrief, vierzig Seiten Vertrag. Irgendwo darin stehen Termine, die Sie nicht verpassen dürfen.',
     p2: 'Eine KI könnte das alles lesen, aber die meisten Dienste wollen Ihre Papiere zuerst auf ihren Servern haben.',
     p3: 'StarkLLM dreht das um: Das Modell kommt auf Ihren PC, und Ihre Papiere bleiben, wo sie sind.',
@@ -63,7 +63,7 @@ export default {
     stopped: 'Die Aufgabe ist gestoppt.',
     holdsH: 'Bleibt bei Ihnen',
     holds: ['Anmeldung', 'Zahlung', 'Roboter-Prüfung'],
-    limits: 'Am besten mit einem größeren KI-Modell (ab 14B, braucht eine starke Grafikkarte). Mit kleineren Modellen enden Aufgaben öfter ohne Ergebnis.',
+    limits: 'Am besten mit einem lokalen Modell ab 14B, das eine starke Grafikkarte braucht. Kleinere Modelle schaffen einfache Aufgaben, brechen bei längeren aber oft ab.',
   },
   phone: { home: 'Zu Hause', away: 'Unterwegs', phone: 'Handy', pc: 'PC', relay: 'Relay', drawHome: 'Zeichnung: Das Handy spricht über das Heimnetz verschlüsselt mit dem PC.', drawAway: 'Zeichnung: Unterwegs läuft die verschlüsselte Verbindung direkt oder über das Relay.' },
   privacy: {

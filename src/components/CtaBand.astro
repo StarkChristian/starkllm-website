@@ -20,7 +20,7 @@ const c = common[lang].cta;
             <a class="btn primary" href={localePath(lang, '/download')}><Icon name="download" size={18} />{c.btn}</a>
             <a class="btn" href={localePath(lang, '/manual')}>{c.alt}</a>
           </div>
-          <p class="small mono muted">v{V}{PENDING ? '' : ` · ${SIZE_MB} MB`} · Apache 2.0</p>
+          <p class="small mono muted">v{V}{PENDING ? '' : ` · ${SIZE_MB} ${lang === 'fr' ? 'Mo' : 'MB'}`} · Apache 2.0</p>
         </div>
       </div>
     </div>

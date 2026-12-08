@@ -2,7 +2,7 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: '2.8 起',
+  since: '2.8 新增',
   path: '设置 › 外观',
   strip: {
     h2: '选择您喜欢的外观',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: '沉静的深石板灰，配紫色与金色标志：适合日常使用的低调深色外观。',
-    oled: '纯黑配天蓝：适合 OLED 屏幕和昏暗的房间。',
+    oled: '纯黑配柔和的天蓝和银色标志：最平静的深色主题，适合昏暗的房间。',
     ember: '暖炭灰配橙色：晚间工作时温馨舒适。',
     fjord: '深蓝灰配青色：清爽沉静，适合长时间使用。',
     forest: '深灰绿配薄荷绿：看久了眼睛也不累。',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': '暖色纸面上的手绘小图，配色更沉静。',
     dark: 'StarkLLM 2.7 及之前版本的外观：深石板灰配紫色。',
     pink: '近黑底色上的霓虹粉：让屏幕更有活力。',
-    black: '纯黑配蓝色点缀：在 OLED 屏幕上更省电。',
+    black: '纯黑配明亮的蓝色点缀：StarkLLM经典的OLED主题。',
     emerald: '深色配祖母绿：适合晚间工作的经典外观。',
     amber: '深色配暖琥珀色：夜间使用不刺眼。',
     nord: '海军蓝配冷青色：沉静清爽的屏幕。',

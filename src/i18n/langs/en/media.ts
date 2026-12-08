@@ -9,7 +9,7 @@ export default {
     '04-source-page': 'A source opened at its page, with the passage the answer was based on marked',
     '05-scam-warning': 'A notice above an answer: the letter contains a hidden note to AI assistants, StarkLLM ignored it and advises checking the letter with the sender before paying',
     '06-book-summary': 'An answer about a whole book, built from chapter summaries, with the pages it covers',
-    '07-image-question': 'A question about a pasted screenshot, answered by a vision model on the PC',
+    '07-image-question': 'A question about a pasted screenshot, answered by an image model on the PC',
     '08-recording': 'A meeting recording written down as a document with times, and a question about it',
     '09-web-task': 'A web task in the StarkLLM browser window with its address bar, the steps listed next to the page',
     '10-terminal': 'Terminal in a project folder: a file change shown before it is made, with buttons to allow it or not',

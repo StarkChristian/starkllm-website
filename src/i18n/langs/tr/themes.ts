@@ -2,7 +2,7 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: '2.8 ile',
+  since: '2.8’de yeni',
   path: 'Ayarlar › Görünüm',
   strip: {
     h2: 'Görünümünüzü seçin',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: 'Mor tonlar ve altın renkli logoyla sakin, koyu arduvaz grisi: her gün için sade bir koyu görünüm.',
-    oled: 'Gök mavisi vurgulu saf siyah: OLED ekranlar ve karanlık odalar için.',
+    oled: 'Yumuşak gök mavisi ve gümüş bir işaretle saf siyah: karanlık odalar için en sakin koyu tema.',
     ember: 'Turuncu vurgulu sıcak antrasit: akşam çalışmaları için rahat bir görünüm.',
     fjord: 'Camgöbeği vurgulu derin mavi-gri: uzun çalışmalar için serin ve sakin.',
     forest: 'Nane yeşili vurgulu koyu yeşil-gri: gözü yormaz.',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': 'Küçük çizimler sıcak kâğıt üzerinde, daha sakin renklerle.',
     dark: 'StarkLLM’in 2.7’ye kadarki görünümü: mor vurgulu derin arduvaz grisi.',
     pink: 'Siyaha yakın zemin üzerinde neon pembe: canlı bir ekran için.',
-    black: 'Mavi vurgulu saf siyah: OLED ekranlarda enerji tasarrufu sağlar.',
+    black: 'Parlak mavi vurgulu saf siyah: StarkLLM’in klasik OLED teması.',
     emerald: 'Zümrüt yeşili vurgulu koyu tema: akşam çalışmaları için klasik bir görünüm.',
     amber: 'Sıcak kehribar vurgulu koyu tema: geceleri gözü yormaz.',
     nord: 'Soğuk camgöbeği vurgulu lacivert: sakin, serin bir ekran.',

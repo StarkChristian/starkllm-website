@@ -49,7 +49,7 @@ const pages = {
     sections: s(es,
       'La base de conocimiento es una carpeta de su PC (por defecto «StarkLLM Knowledge Base», dentro de Documentos) cuyos archivos StarkLLM indexa y mantiene al día.',
       'El material de consulta, como procedimientos, manuales o notas, hace falta en muchos proyectos. Sin una biblioteca compartida tendría que subir los mismos archivos a cada espacio de trabajo.',
-      'StarkLLM revisa las carpetas registradas cada 30 segundos e indexa los archivos nuevos y los modificados; «Sincronizar ahora» lo hace de inmediato. En el chat, el interruptor de la base de conocimiento decide si también se busca en estos archivos. Las fuentes que proceden de ella se marcan como «Personal KB».',
+      'StarkLLM revisa las carpetas registradas cada 30 segundos e indexa los archivos nuevos y los modificados; «Sincronizar ahora» lo hace de inmediato. En el chat, el interruptor de la base de conocimiento decide si también se busca en estos archivos. Las fuentes que proceden de ella indican el archivo de su carpeta de la base de conocimiento.',
       'Usted guarda el manual de su equipo en la carpeta. En un espacio de trabajo sobre un proyecto nuevo puede preguntar por los archivos del proyecto y por el manual en la misma pregunta.'),
   },
   'tech-workspaces': {
@@ -65,11 +65,11 @@ const pages = {
     title: 'Archivos e imágenes compatibles | StarkLLM', eyebrow: 'Archivos',
     h1: 'Archivos, escaneos e imágenes', lede: 'Documentos, escaneos, imágenes y grabaciones.',
     sections: s(es,
-      'StarkLLM lee documentos: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imágenes (PNG, JPG, WEBP, TIFF), de hasta 100 MB cada uno. Las grabaciones (MP3, M4A, WAV, OGG, FLAC, el sonido de vídeos MP4, MOV y MKV y más, hasta 500 MB) se transcriben en su PC con marcas de tiempo. Puede añadirlos con el clip o arrastrándolos a la ventana.',
+      'StarkLLM lee documentos: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imágenes (PNG, JPG, WEBP, TIFF), de hasta 100 MB cada uno. Las grabaciones (MP3, M4A, WAV, OGG, FLAC, la pista de audio de vídeos MP4, MOV y MKV y más, hasta 500 MB) se transcriben en su PC con marcas de tiempo. Puede añadirlos con el clip o arrastrándolos a la ventana.',
       'Los documentos reales suelen ser escaneos o fotos, no texto que se pueda seleccionar. Un simple extractor de texto no encuentra nada en ellos.',
       { p: 'Cada tipo tiene su propio lector:', list: [
         'Las páginas de PDF con texto se leen directamente; las páginas escaneadas pasan por OCR local (Tesseract) y, si eso encuentra muy poco, por un modelo de imágenes local.',
-        'Las imágenes las describe y les lee el texto un modelo de imágenes local. La primera imagen descarga ese modelo una sola vez (llava, unos 4,4 GB).',
+        'Las imágenes las describe y les lee el texto un modelo de imágenes local. Ese modelo se descarga una sola vez (unos 3 a 8 GB, según su PC).',
         'Las hojas de cálculo y las tablas conservan los nombres de sus columnas, de modo que los valores siguen unidos a su significado.',
       ] },
       'Usted añade la foto de una señal de aparcamiento. Más tarde pregunta «¿En qué planta está el aparcamiento de visitas?» y obtiene «Planta P2, plazas 40 a 55», con la foto como fuente.',
@@ -83,13 +83,13 @@ const pages = {
       'Un modelo local no necesita cuenta ni suscripción, sigue funcionando sin internet una vez descargado y sus documentos nunca llegan a un proveedor de modelos.',
       'StarkLLM inicia Ollama si está instalado, descarga los modelos por defecto en el primer arranque (entre 3 y 10 GB) y le permite cambiar de modelo en el centro de modelos. Los modelos que piensan, como Qwen 3, también funcionan.',
       'En un tren sin wifi, usted añade un PDF y le hace preguntas. Todo se ejecuta en el portátil.',
-      'La calidad y la velocidad de las respuestas dependen del modelo y de su hardware. Un modelo de 7B necesita unos 8 GB de RAM; los modelos más grandes responden mejor, pero necesitan más memoria, idealmente en una tarjeta gráfica.'),
+      'La calidad y la velocidad de las respuestas dependen del modelo y de su hardware. El modelo por defecto (qwen3:4b) funciona con 8 GB de RAM; los modelos más grandes responden mejor, pero necesitan más memoria, idealmente en una tarjeta gráfica.'),
   },
   'tech-privacy': {
     title: 'Privacidad | StarkLLM', eyebrow: 'Privacidad',
     h1: 'Lo que se queda en su PC', lede: 'Los documentos, el índice, los chats y los modelos se quedan en su equipo. Algunas funciones opcionales se conectan a internet, y solo cuando usted las usa.',
     sections: [
-      { h: es.what, p: 'StarkLLM ejecuta su base de datos, su índice de búsqueda y su interfaz web en su PC (en su propio motor, sin Docker desde la v2.2) y el modelo de lenguaje en Ollama, también en su PC. No tiene telemetría ni una cuenta en ningún servidor.' },
+      { h: es.what, p: 'StarkLLM ejecuta su base de datos, su índice de búsqueda y su interfaz web en su PC (en su propio motor, sin Docker desde la v2.2) y el modelo de lenguaje en Ollama, también en su PC. No tiene telemetría ni una cuenta en línea.' },
       { h: es.why, p: 'Los contratos, las historias clínicas o los datos de investigación no deberían enviarse a un servicio en la nube solo para hacerles una pregunta.' },
       { h: 'Funciones en línea opcionales', p: 'Estas se conectan a internet solo cuando usted las activa o las inicia. El chat avisa cuando una pregunta sale de su PC. Ajustes › Privacidad y red enumera cada conexión, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas.', list: [
         'Búsqueda web (interruptor en el chat): su pregunta va a DuckDuckGo; solo si no responde, a Startpage, después a Mojeek y, como último recurso, a la búsqueda pública de Wikipedia. De uno en uno.',

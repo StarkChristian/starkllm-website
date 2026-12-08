@@ -9,7 +9,7 @@ export default {
     '04-source-page': 'Una fonte aperta alla sua pagina, con evidenziato il passaggio su cui si basa la risposta',
     '05-scam-warning': 'Un avviso sopra una risposta: la lettera contiene una nota nascosta per gli assistenti IA, StarkLLM l’ha ignorata e consiglia di verificare la lettera con il mittente prima di pagare',
     '06-book-summary': 'Una risposta su un intero libro, costruita dai riassunti dei capitoli, con le pagine che copre',
-    '07-image-question': 'Una domanda su uno screenshot incollato, a cui risponde un modello visivo sul PC',
+    '07-image-question': 'Una domanda su uno screenshot incollato, a cui risponde un modello per immagini sul PC',
     '08-recording': 'La registrazione di una riunione trascritta come documento con i tempi, e una domanda su di essa',
     '09-web-task': 'Un’attività web nella finestra del browser di StarkLLM con la barra degli indirizzi, e i passaggi elencati accanto alla pagina',
     '10-terminal': 'Terminale in una cartella di progetto: una modifica a un file mostrata prima di essere eseguita, con i pulsanti per consentirla o no',

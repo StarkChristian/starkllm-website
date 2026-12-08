@@ -616,7 +616,7 @@
     "Can it book a flight or fill in a form on a website?"
    ],
    "page": "/features",
-   "match": "StarkLLM opens a separate browser window and you watch every step"
+   "match": "StarkLLM opens its own browser window, Lucy by StarkLLM"
   },
   {
    "id": "terminal",
@@ -646,7 +646,7 @@
     "Can it describe a picture?"
    ],
    "page": "/features",
-   "match": "Paste a screenshot or choose a photo, and a vision model on your PC answers"
+   "match": "Paste a screenshot or choose a photo, and an image model on your PC answers"
   },
   {
    "id": "pairing",

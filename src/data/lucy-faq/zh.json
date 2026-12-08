@@ -424,7 +424,7 @@
     "怎样确认安装文件没有被篡改？"
    ],
    "page": "/zh/download",
-   "match": "运行前如需验证文件完整性"
+   "match": "运行前如需确认文件完整且未被更改"
   },
   {
    "id": "requirements",
@@ -529,7 +529,7 @@
     "有iOS应用吗？"
    ],
    "page": "/zh/phone",
-   "match": "该应用为预览版。没有iPhone应用"
+   "match": "该应用为预览版。iPhone应用即将推出"
   },
   {
    "id": "away",
@@ -656,7 +656,7 @@
    "page": "/zh/tech-themes",
    "match": [
     "默认深色主题：涂鸦之夜",
-    "StarkLLM有十三种主题：Midnight Indigo（默认）"
+    "StarkLLM有23种主题，新安装默认使用深色的涂鸦之夜和浅色的纸张"
    ]
   },
   {
@@ -791,7 +791,7 @@
     "Web task怎么用？"
    ],
    "page": "/zh/features",
-   "match": "StarkLLM会打开一个单独的浏览器窗口，您可以看到每一步"
+   "match": "StarkLLM会打开它自己的浏览器窗口“Lucy by StarkLLM”"
   },
   {
    "id": "terminal",
@@ -802,7 +802,7 @@
     "编程帮助安全吗？"
    ],
    "page": "/zh/features",
-   "match": "它从不离开该文件夹，也从不读取密钥或.env文件"
+   "match": "它只在该文件夹内工作，不读取也不修改密码或密钥文件（例如.env）"
   },
   {
    "id": "recordings",
@@ -823,7 +823,7 @@
     "能看懂照片吗？"
    ],
    "page": "/zh/features",
-   "match": "粘贴一张截图或选择一张照片，由您电脑上的视觉模型来回答"
+   "match": "粘贴一张截图或选择一张照片，由您电脑上的图像模型来回答"
   },
   {
    "id": "keepsrunning",

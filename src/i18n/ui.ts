@@ -31,6 +31,11 @@ const wanted = (process.env.SITE_LANGS || Object.keys(allLanguages).join(',')).s
 export const languages = Object.fromEntries(Object.entries(allLanguages).filter(([l]) => wanted.includes(l))) as Record<Lang, (typeof allLanguages)[Lang]>;
 /** Languages whose text was translated with AI assistance and still needs a native-speaker review (they show a notice). */
 export const aiTranslated: Lang[] = ['es', 'fr', 'it', 'tr', 'zh', 'ja', 'ar', 'fa'];
+/** The accessible name of the top navigation (<nav aria-label>), per language. */
+export const navLabel: Record<Lang, string> = {
+  en: 'Main', zh: '主导航', es: 'Navegación principal', ar: 'التنقل الرئيسي', fr: 'Navigation principale',
+  de: 'Hauptnavigation', ja: 'メインナビゲーション', tr: 'Ana menü', fa: 'ناوبری اصلی', it: 'Navigazione principale',
+};
 /** The language tag of a site language for <html lang> and hreflang ("zh" -> "zh-Hans"). */
 export const langTag = (l: Lang): string => (allLanguages[l] as { tag?: string }).tag ?? l;
 /** Collects the per-language files src/i18n/langs/<lang>/<name>.ts (import.meta.glob result) into { <lang>: default export }.

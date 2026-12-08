@@ -60,7 +60,7 @@ export default {
   },
   offline: {
     h2: 'One switch, three levels: Connected, Offline, Confidential',
-    text: 'Since 2.8.0, a switch in the top bar of every page of the app has three levels. Connected: the internet features you turned on are allowed, and every connection is listed in Settings › Privacy & network. Offline (the "Fully offline" mode of earlier versions): nothing goes to the internet; no web search, web tasks, updates, downloads, online AI providers, tool servers or phone link. Confidential: like Offline, and StarkLLM also runs no tasks in a project folder and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. On every level your documents, the inbox and the local models keep working. The first start asks once whether to stay connected or go offline.',
+    text: 'Since 2.8.0, a switch in the top bar of every page of the app has three levels. Connected: the internet features you turned on are allowed, and every connection is listed in Settings › Privacy & network. Offline (the "Fully offline" mode of earlier versions): nothing goes to the internet; no web search, web tasks, updates, downloads, cloud models, tool servers or phone link. Confidential: like Offline, and StarkLLM also runs no tasks in a project folder and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. On every level your documents, the inbox and the local models keep working. The first start asks once whether to stay connected or go offline.',
   },
   atRest: {
     h2: 'Encryption on your PC',

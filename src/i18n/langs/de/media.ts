@@ -22,6 +22,6 @@ export default {
     'v2-web-task': { title: 'Eine Web-Aufgabe', caption: 'StarkLLM öffnet eine Website im eigenen Browserfenster, klickt sich durch und antwortet mit dem Link.' },
     'v3-terminal': { title: 'Terminal: Hilfe beim Code', caption: 'Eine Änderung wird zuerst gezeigt, läuft nach einem Ja, und „Dateiänderungen rückgängig machen“ stellt sie zurück.' },
     'v4-inbox': { title: 'Der Posteingang', caption: 'Briefe werden zu Vorgängen je Absender, mit Fristen, Beträgen und der Seite, aus der jeder Wert stammt.' },
-    'v5-privacy': { title: 'Datenschutz & Netzwerk', caption: 'Jede Verbindung steht in der Liste, und ein Schalter nimmt StarkLLM vollständig vom Netz.' },
+    'v5-privacy': { title: 'Datenschutz & Netzwerk', caption: 'Jede Verbindung steht in der Liste, und ein Schalter nimmt StarkLLM vom Netz.' },
   },
 };

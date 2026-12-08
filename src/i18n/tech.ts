@@ -70,7 +70,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       sections: s(en,
         'The Knowledge Base is a folder on your PC (by default "StarkLLM Knowledge Base" in your Documents) whose files StarkLLM indexes and keeps up to date.',
         'Reference material such as procedures, manuals or notes is needed in many projects. Without a shared library you would upload the same files into every workspace.',
-        'StarkLLM checks the registered folders every 30 seconds and indexes new and changed files; "Sync Now" does it immediately. In the chat, the Knowledge Base switch decides whether these files are searched too. Sources from it are marked "Personal KB".',
+        'StarkLLM checks the registered folders every 30 seconds and indexes new and changed files; "Sync Now" does it immediately. In the chat, the Knowledge Base switch decides whether these files are searched too. Sources from it name the file in your Knowledge Base folder.',
         'You keep your team handbook in the folder. In a workspace about a new project you can ask about the project files and the handbook in the same question.'),
     },
     'tech-workspaces': {
@@ -90,7 +90,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Real documents are often scans or photos, not text you can select. A plain text extractor finds nothing in them.',
         { p: 'Each type has its own reader:', list: [
           'PDF pages with text are read directly; scanned pages go through local OCR (Tesseract), and if that finds too little, through a local image model.',
-          'Images are described and their text read by a local image model. The first image downloads that model once (llava, about 4.4 GB).',
+          'Images are read with text recognition first; if that finds too little, a local image model describes them. That model is downloaded once (about 3 to 8 GB, depending on your PC).',
           'Spreadsheets and tables keep their column names, so values stay attached to their meaning.',
         ] },
         'You add a photo of a parking sign. Later you ask "Which level is visitor parking on?" and get "Level P2, spaces 40 to 55" with the photo as source.',
@@ -104,7 +104,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'A local model needs no account and no subscription, keeps working without internet once it is downloaded, and your documents never go to a model provider.',
         'StarkLLM starts Ollama if it is installed, downloads the default models on the first start (about 3 to 10 GB) and lets you switch models in the Model Hub. Thinking models such as Qwen 3 work too.',
         'On a train without Wi-Fi you add a PDF and ask questions about it. Everything runs on the laptop.',
-        'Answer quality and speed depend on the model and your hardware. A 7B model needs about 8 GB of RAM; larger models answer better but need more memory, ideally on a graphics card.'),
+        'Answer quality and speed depend on the model and your hardware. The default model (qwen3:4b) runs on 8 GB of RAM; larger models answer better but need more memory, ideally on a graphics card.'),
     },
     'tech-privacy': {
       title: 'Privacy | StarkLLM', eyebrow: 'Privacy',
@@ -185,8 +185,8 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Eine Suche nach „NASA Budget“ findet eine Stelle über die „Finanzierung der National Aeronautics and Space Administration“ und ebenso die Stelle, die genau „NASA“ nennt.'),
     },
     'tech-semantic-chunking': {
-      title: 'Semantisches Chunking | StarkLLM', eyebrow: 'Indexierung',
-      h1: 'Semantisches Chunking', lede: 'Dokumente werden dort geteilt, wo sich der Inhalt ändert, nicht nach einer festen Zeichenzahl.',
+      title: 'Aufteilung nach Inhalt | StarkLLM', eyebrow: 'Indexierung',
+      h1: 'Aufteilung nach Inhalt', lede: 'Dokumente werden dort geteilt, wo sich der Inhalt ändert, nicht nach einer festen Zeichenzahl.',
       sections: s(de,
         'Bevor ein Dokument durchsuchbar ist, wird es in Abschnitte („Chunks“) geteilt. Jeder Abschnitt wird mit Datei, Seite oder Abschnitt gespeichert.',
         'Ein Abschnitt, der mitten im Satz oder in einer Klausel endet, verliert seinen Sinn, und die Suche liefert dann halbe Antworten.',
@@ -201,7 +201,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       sections: s(de,
         'Die Wissensdatenbank ist ein Ordner auf Ihrem PC (standardmäßig „StarkLLM Knowledge Base“ in Ihren Dokumenten), dessen Dateien StarkLLM indexiert und aktuell hält.',
         'Nachschlagematerial wie Verfahrensanweisungen, Handbücher oder Notizen wird in vielen Projekten gebraucht. Ohne gemeinsame Bibliothek müssten Sie dieselben Dateien in jeden Arbeitsbereich laden.',
-        'StarkLLM prüft die registrierten Ordner alle 30 Sekunden und indexiert neue und geänderte Dateien; „Jetzt abgleichen“ tut es sofort. Im Chat entscheidet der Schalter für die Wissensdatenbank, ob diese Dateien mit durchsucht werden. Quellen daraus sind mit „Personal KB“ markiert.',
+        'StarkLLM prüft die registrierten Ordner alle 30 Sekunden und indexiert neue und geänderte Dateien; „Jetzt abgleichen“ tut es sofort. Im Chat entscheidet der Schalter für die Wissensdatenbank, ob diese Dateien mit durchsucht werden. Quellen daraus nennen die Datei in Ihrem Ordner der Wissensdatenbank.',
         'Ihr Team-Handbuch liegt im Ordner. In einem Arbeitsbereich zu einem neuen Projekt fragen Sie in derselben Frage nach den Projektdateien und dem Handbuch.'),
     },
     'tech-workspaces': {
@@ -221,7 +221,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Echte Dokumente sind oft Scans oder Fotos, kein markierbarer Text. Eine reine Textextraktion findet darin nichts.',
         { p: 'Jeder Typ hat seinen eigenen Leser:', list: [
           'PDF-Seiten mit Text werden direkt gelesen; gescannte Seiten gehen durch lokale Texterkennung (Tesseract) und, wenn diese zu wenig findet, durch ein lokales Bildmodell.',
-          'Bilder werden von einem lokalen Bildmodell beschrieben und ihr Text gelesen. Das erste Bild lädt dieses Modell einmalig herunter (llava, etwa 4,4 GB).',
+          'Bilder werden zuerst mit Texterkennung gelesen; findet sie zu wenig, beschreibt ein lokales Bildmodell sie. Dieses Modell wird einmalig heruntergeladen (etwa 3 bis 8 GB, je nach PC).',
           'Tabellen behalten ihre Spaltennamen, damit Werte mit ihrer Bedeutung verbunden bleiben.',
         ] },
         'Sie fügen ein Foto eines Parkschilds hinzu. Später fragen Sie „Auf welcher Ebene parken Besucher?“ und erhalten „Ebene P2, Plätze 40 bis 55“ mit dem Foto als Quelle.',
@@ -235,7 +235,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Ein lokales Modell braucht kein Konto und kein Abonnement, funktioniert nach dem Download ohne Internet, und Ihre Dokumente gehen nie an einen Modellanbieter.',
         'StarkLLM startet Ollama, wenn es installiert ist, lädt beim ersten Start die Standardmodelle (etwa 3 bis 10 GB) und lässt Sie in der Modellverwaltung das Modell wechseln. Denkende Modelle wie Qwen 3 funktionieren ebenfalls.',
         'Im Zug ohne WLAN fügen Sie ein PDF hinzu und stellen Fragen dazu. Alles läuft auf dem Laptop.',
-        'Antwortqualität und Geschwindigkeit hängen vom Modell und Ihrer Hardware ab. Ein 7B-Modell braucht etwa 8 GB RAM; größere Modelle antworten besser, brauchen aber mehr Speicher, am besten auf einer Grafikkarte.'),
+        'Antwortqualität und Geschwindigkeit hängen vom Modell und Ihrer Hardware ab. Das Standardmodell (qwen3:4b) läuft mit 8 GB RAM; größere Modelle antworten besser, brauchen aber mehr Speicher, am besten auf einer Grafikkarte.'),
     },
     'tech-privacy': {
       title: 'Datenschutz | StarkLLM', eyebrow: 'Datenschutz',
@@ -245,7 +245,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         { h: de.why, p: 'Verträge, Patientenakten oder Forschungsdaten sollten nicht an einen Clouddienst gehen, nur um eine Frage dazu zu stellen.' },
         { h: 'Optionale Online-Funktionen', p: 'Diese verbinden sich nur mit dem Internet, wenn Sie sie einschalten oder starten. Der Chat zeigt an, wenn eine Frage Ihren PC verlässt. Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf, und die Stufe „Offline“ des Privatsphäre-Schalters lehnt sie alle ab.', list: [
           'Websuche (Schalter im Chat): Ihre Frage geht an DuckDuckGo; nur wenn dort keine Antwort kommt, an Startpage, dann an Mojeek und als letzte Möglichkeit an die öffentliche Suche von Wikipedia. Immer nur eine.',
-          'Handy unterwegs (Einstellungen › Telefon, je Handy, standardmäßig aus): Der PC hält eine Verbindung zum StarkLLM-Relay (relay.starkllm.com). Zuerst wird eine direkte verschlüsselte Verbindung versucht; das Relay ist der Ersatzweg und leitet nur verschlüsselte Daten weiter; Fragen, Antworten und Dokumente bleiben vom Handy bis zum PC verschlüsselt.',
+          'Handy unterwegs (Einstellungen › Telefon, je Handy, standardmäßig aus): Der PC hält eine Verbindung zum StarkLLM-Relay (relay.starkllm.com). Zuerst wird eine direkte verschlüsselte Verbindung versucht; das Relay ist die Rückfallebene und leitet nur verschlüsselte Daten weiter; Fragen, Antworten und Dokumente bleiben vom Handy bis zum PC verschlüsselt.',
           'Web-Aufgaben (Schalter „Web-Aufgabe“ im Chat): StarkLLM öffnet die Websites der Aufgabe in einem eigenen Fenster; diese Websites erhalten Ihre IP-Adresse und das, was die Aufgabe dort eingibt.',
           'Cloud-Modellanbieter (Einstellungen, z. B. DeepSeek, OpenRouter, Groq): Ihre Frage und die gefundenen Textstellen gehen an diesen Anbieter.',
           'Import aus dem Web (Webseite, YouTube, GitHub): Die App lädt die angegebene Seite, das Transkript oder das Repository herunter.',
@@ -284,13 +284,13 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Das Spracherkennungsmodell (Whisper base, etwa 140 MB) wird bei der ersten Spracheingabe heruntergeladen, Whisper large-v3-turbo (etwa 1,6 GB) bei der ersten Aufnahme. In der Stufe „Offline“ nutzen Aufnahmen das kleinere Modell, wenn es auf dem PC ist.'),
     },
     'tech-themes': {
-      title: 'Farbthemen | StarkLLM', eyebrow: 'Darstellung',
-      shot: 'appearance', shotAlt: 'StarkLLM-Einstellungen, Darstellung: die Theme-Galerie',
-      h1: 'Farbthemen', lede: 'Dreizehn Farbthemen, dunkle und helle: von reinem Schwarz für OLED-Bildschirme bis zu Mustern.',
+      title: 'Farbschemata | StarkLLM', eyebrow: 'Darstellung',
+      shot: 'appearance', shotAlt: 'StarkLLM-Einstellungen, Darstellung: die Auswahl der Farbschemata',
+      h1: 'Farbschemata', lede: 'Dreizehn Farbschemata, dunkle und helle: von reinem Schwarz für OLED-Bildschirme bis zu Mustern.',
       sections: [
-        { h: de.what, p: 'StarkLLM hat dreizehn Themen: Mitternachtsindigo (Standard), OLED-Tiefschwarz, Flüssigglas, Cyberpunk-Rosé, Matrix-Smaragd, Vulkan im Abendrot, Arktischer Frost und Tageslicht minimal, dazu fünf Muster-Themen: Kritzel-Chat, Kritzel-Nacht, Blumenwiese, Matrix-Code und Sternennacht.' },
+        { h: de.what, p: 'StarkLLM hat dreizehn Farbschemata: Mitternachtsindigo (Standard), OLED-Tiefschwarz, Flüssigglas, Cyberpunk-Rosé, Matrix-Smaragd, Vulkan im Abendrot, Arktischer Frost und Tageslicht minimal, dazu fünf Farbschemata mit Muster: Kritzel-Chat, Kritzel-Nacht, Blumenwiese, Matrix-Code und Sternennacht.' },
         { h: de.why, p: 'Lange Sitzungen schonen die Augen, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },
-        { h: de.how, p: 'Wechseln Sie das Farbthema mit der Paletten-Schaltfläche unten in der Seitenleiste oder unter Einstellungen, Darstellung. Die Wahl wird gespeichert und sofort übernommen.' },
+        { h: de.how, p: 'Wechseln Sie das Farbschema mit der Paletten-Schaltfläche unten in der Seitenleiste oder unter Einstellungen, Darstellung. Die Wahl wird gespeichert und sofort übernommen.' },
       ],
     },
   },

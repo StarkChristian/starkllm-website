@@ -2,7 +2,7 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: '2.8 から',
+  since: '2.8の新機能',
   path: '設定 › 外観',
   strip: {
     h2: 'お好みの見た目に',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: '落ち着いたダークスレートにバイオレットと金色のロゴ：毎日使える静かなダーク。',
-    oled: '純粋な黒にスカイブルー：OLED 画面や暗い部屋に。',
+    oled: '柔らかなスカイブルーとシルバーのマークをあしらった純粋な黒：暗い部屋にいちばん穏やかなダークテーマ。',
     ember: '温かみのあるチャコールにオレンジ：夜の作業をくつろいだ雰囲気に。',
     fjord: '深いブルーグレーにシアン：涼しげで落ち着いた、長時間の作業向け。',
     forest: 'ダークグリーングレーにミント：目にやさしい配色。',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': '温かみのある紙に手描きのイラスト、より落ち着いた色で。',
     dark: 'StarkLLM 2.7 までの見た目：深いスレートにバイオレット。',
     pink: 'ほぼ黒の背景にネオンピンク：にぎやかな画面に。',
-    black: '純粋な黒に青のアクセント：OLED 画面で電力を節約。',
+    black: '鮮やかな青のアクセントをあしらった純粋な黒：StarkLLMの定番OLEDテーマ。',
     emerald: 'ダークにエメラルドグリーン：夜の作業に定番の見た目。',
     amber: 'ダークに温かなアンバー：夜も目にやさしい。',
     nord: 'ネイビーにクールなシアン：落ち着いた涼しげな画面。',

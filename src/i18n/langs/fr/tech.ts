@@ -72,7 +72,7 @@ const pages = {
       'Les vrais documents sont souvent des scans ou des photos, pas du texte que l’on peut sélectionner. Un simple extracteur de texte n’y trouve rien.',
       { p: 'Chaque type a son propre lecteur :', list: [
         'Les pages de PDF qui contiennent du texte sont lues directement ; les pages numérisées passent par une reconnaissance de texte (OCR) locale (Tesseract) et, si elle trouve trop peu de choses, par un modèle d’image local.',
-        'Les images sont décrites et leur texte est lu par un modèle d’image local. La première image télécharge ce modèle une fois (llava, environ 4,4 Go).',
+        'Les images sont décrites et leur texte est lu par un modèle d’image local. Ce modèle est téléchargé une fois (environ 3 à 8 Go, selon votre PC), seulement quand la reconnaissance de texte trouve trop peu de choses.',
         'Les feuilles de calcul et les tableaux conservent le nom de leurs colonnes, de sorte que les valeurs restent liées à leur signification.',
       ] },
       'Vous ajoutez la photo d’un panneau de parking. Plus tard, vous demandez « À quel niveau se trouve le parking visiteurs ? » et vous obtenez « Niveau P2, places 40 à 55 », avec la photo comme source.',
@@ -86,7 +86,7 @@ const pages = {
       'Un modèle local n’a besoin ni de compte ni d’abonnement, continue de fonctionner sans internet une fois téléchargé, et vos documents ne vont jamais chez un fournisseur de modèles.',
       'StarkLLM démarre Ollama s’il est installé, télécharge les modèles par défaut au premier démarrage (environ 3 à 10 Go) et vous laisse changer de modèle dans le Model Hub. Les modèles à réflexion, comme Qwen 3, fonctionnent aussi.',
       'Dans un train sans Wi-Fi, vous ajoutez un PDF et vous lui posez des questions. Tout tourne sur l’ordinateur portable.',
-      'La qualité et la vitesse des réponses dépendent du modèle et de votre matériel. Un modèle 7B demande environ 8 Go de RAM ; les modèles plus grands répondent mieux mais exigent plus de mémoire, idéalement sur une carte graphique.'),
+      'La qualité et la vitesse des réponses dépendent du modèle et de votre matériel. Le modèle par défaut (qwen3:4b) tourne avec 8 Go de RAM ; les modèles plus grands répondent mieux mais exigent plus de mémoire, idéalement sur une carte graphique.'),
   },
   'tech-privacy': {
     title: 'Confidentialité | StarkLLM', eyebrow: 'Confidentialité',
@@ -102,7 +102,7 @@ const pages = {
         'Import depuis le web (page web, YouTube, GitHub) : l’application télécharge la page, la transcription ou le dépôt que vous avez indiqué.',
         'Modèles cloud d’Ollama (noms se terminant par « :cloud ») : votre question et les passages trouvés sont envoyés aux serveurs d’Ollama.',
         'Packs de langue OCR (Paramètres › Lecture des photos et des scans) : un fichier de langue est téléchargé depuis GitHub.',
-        'Cours de marché (widget, désactivé par défaut) : récupérés sur Yahoo Finance et CoinGecko.',
+        'Cours du marché (widget, désactivé par défaut) : récupérés sur Yahoo Finance et CoinGecko.',
         'Vérification des mises à jour (demandée une fois au premier démarrage) : demande à GitHub le numéro de la version la plus récente, rien d’autre.',
       ] },
       { h: 'Téléchargements ponctuels', p: 'Les modèles d’IA (depuis Ollama), le modèle d’image (à la première image), le modèle de reconnaissance vocale Whisper base (à la première saisie vocale, environ 140 Mo) et Whisper large-v3-turbo (au premier enregistrement, environ 1,6 Go) sont téléchargés une seule fois. Aucun document, aucune question ni aucune donnée d’usage n’est envoyé avec eux. Le reclasseur de la recherche fait partie de l’application et fonctionne hors ligne.' },

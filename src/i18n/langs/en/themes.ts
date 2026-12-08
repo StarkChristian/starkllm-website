@@ -2,7 +2,7 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: 'with 2.8',
+  since: 'New in 2.8',
   path: 'Settings › Appearance',
   strip: {
     h2: 'Choose your look',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: 'Calm dark slate with violet and a gold mark: a quiet dark look for every day.',
-    oled: 'Pure black with sky blue: for OLED screens and dark rooms.',
+    oled: 'Pure black with soft sky blue and a silver mark: the calmest dark theme for dark rooms.',
     ember: 'Warm charcoal with orange: cosy for evening work.',
     fjord: 'Deep blue-grey with cyan: cool and calm for long sessions.',
     forest: 'Dark green-grey with mint: easy on the eyes.',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': 'The doodles on warm paper, in calmer colours.',
     dark: 'The look of StarkLLM up to 2.7: deep slate with violet.',
     pink: 'Neon pink on near black: for a lively screen.',
-    black: 'Pure black with blue accents: saves power on OLED screens.',
+    black: 'Pure black with bright blue accents: the classic OLED theme of StarkLLM.',
     emerald: 'Dark with emerald green: a classic look for evening work.',
     amber: 'Dark with warm amber: gentle on the eyes at night.',
     nord: 'Navy with cool cyan: a calm, cool screen.',

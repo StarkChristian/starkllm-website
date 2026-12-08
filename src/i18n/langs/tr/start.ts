@@ -2,7 +2,7 @@
 // Her ifade v2.6.0'ın RELEASE_NOTES.md dosyasına ve belgelerine göre denetlenmiştir (uygulama deposu).
 export default {
   meta: {
-    title: 'StarkLLM · Belgeleriniz için mahremiyetinizi koruyan yapay zekâ, Windows bilgisayarınızda',
+    title: 'StarkLLM · Belgeleriniz için gizliliğinizi koruyan yapay zekâ, Windows bilgisayarınızda',
     description: 'StarkLLM mektuplarınızı ve belgelerinizi kendi Windows bilgisayarınızda okur ve yanıtı bulduğu sayfayla birlikte verir. Ücretsiz ve açık kaynaklı, telemetri yok. Çevrimiçi özellikler yalnızca siz açtığınızda çalışır.',
   },
   hero: {
@@ -19,7 +19,7 @@ export default {
     items: [
       { k: 'Yerel', title: 'Bilgisayarınızda çalışır.', text: 'Belgeler, sohbetler, arama dizini ve yapay zekâ modelleri kendi diskinizde ve kendi ekran kartınızda kalır. Bir sunucuda hesap yok, telemetri yok.' },
       { k: 'Kaynaklı', title: 'Her yanıt kaynağını gösterir.', text: 'Belgelerinizle ilgili yanıtlar dosyayı ve sayfayı belirtir. Tek tıklamayla sayfa, ilgili pasaj işaretlenmiş olarak açılır; böylece harekete geçmeden önce kontrol edebilirsiniz.' },
-      { k: 'Önce sormak için tasarlandı', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir ve önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
+      { k: 'Önce sormak için tasarlandı', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir. Terminal her değişiklikten önce sorar; web görevleri önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
     ],
   },
   bento: {
@@ -28,12 +28,12 @@ export default {
     items: [
       { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'On dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
       { tag: 'Kaynaklar', title: 'Açabileceğiniz kaynaklar', text: 'Bir yanıtın altındaki kaynağa tıklayın; belge o sayfada, pasaj işaretlenmiş olarak açılır.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Güvenlik', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye çekiyle, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir kutu çıkar.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Güvenlik', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye kartıyla, kuponla veya kripto parayla, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir uyarı görünür.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Kitaplar', title: 'Bütün kitaplar', text: 'Büyük belgeler için arka planda bölüm özetleri yazılır; böylece “Sonu nasıl bitiyor?” sorusu da sayfalarıyla yanıt bulur.', shot: '06-book-summary', size: 'w2' },
-      { tag: 'Görseller', title: 'Fotoğraflar, taramalar ve ekran görüntüleri', text: 'Fotoğraflardaki ve taramalardaki metin bilgisayarınızda okunur. Bir ekran görüntüsü yapıştırın; bilgisayarınızdaki bir görme modeli yanıt verir.', shot: '07-image-question', size: 'w2' },
-      { tag: 'Kayıtlar', title: 'Toplantılar belgeye dönüşür', text: 'Kayıtlar bilgisayarınızda zaman bilgileriyle yazıya dökülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorarsınız.', shot: '08-recording', size: 'w3' },
+      { tag: 'Görseller', title: 'Fotoğraflar, taramalar ve ekran görüntüleri', text: 'Fotoğraflardaki ve taramalardaki metin bilgisayarınızda okunur. Bir ekran görüntüsü yapıştırıp sorunuzu sorun: bilgisayarınızdaki bir görsel modeli yanıt verir.', shot: '07-image-question', size: 'w2' },
+      { tag: 'Ses kayıtları', title: 'Toplantılar belgeye dönüşür', text: 'Kayıtlar bilgisayarınızda zaman damgalarıyla metne dönüştürülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorabilirsiniz.', shot: '08-recording', size: 'w3' },
       { tag: 'Web görevleri', title: 'İzleyebileceğiniz web görevleri', text: 'StarkLLM web sitelerinde kendi tarayıcı penceresinde çalışır. Her adımı görürsünüz; oturum açma ve ödemeleri size bırakmak için tasarlanmıştır.', shot: '09-web-task', size: 'w3' },
-      { tag: 'Terminal', title: 'Kod yardımı', text: 'Seçtiğiniz tek bir proje klasöründe: her değişiklik önce gösterilir, her komut onayınızdan sonra çalışır ve geri alınabilir.', shot: '10-terminal', size: 'w3' },
+      { tag: 'Terminal', title: 'Kod yardımı', text: 'Yalnızca seçtiğiniz bir proje klasöründe çalışır: her değişiklik önce gösterilir, her komut onayınızı bekler ve dosya değişiklikleri geri alınabilir.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modeller', title: 'Yan yana iki model', text: 'Aynı soruyu ikinci bir yerel modele sorun ve daha iyi yanıtı tutun.', shot: '11-compare-models', size: 'w3' },
     ],
     more: 'Tüm özellikler ve sınırları',
@@ -47,7 +47,7 @@ export default {
     lede: '“Bilgisayarınızda” başlığı altındaki her şey bilgisayarınızda olur. Diğer listedekiler yalnızca siz açtığınızda çevrimiçi olur ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
     pcTitle: 'Bilgisayarınızda',
     pcSub: '“Çevrimdışı” düzeyinde de',
-    pc: ['Belgeler, taramalar ve fotoğraflar', 'Sohbetler ve arama dizini', 'Yapay zekâ modelleri (Ollama)', 'Gelen kutusu, son tarihler ve tutarlar', 'Kayıtlar ve metinleri'],
+    pc: ['Belgeler, taramalar ve fotoğraflar', 'Sohbetler ve arama dizini', 'Yapay zekâ modelleri (Ollama)', 'Gelen kutusu, son tarihler ve tutarlar', 'Ses kayıtları ve metinleri'],
     netTitle: 'Yalnızca siz açtığınızda çevrimiçi',
     netSub: 'siz açana veya başlatana kadar kapalı',
     net: [
@@ -63,7 +63,7 @@ export default {
   phone: {
     h2: 'Telefonunuz sorar. Bilgisayarınız yanıtlar.',
     lede: 'Android için StarkLLM uygulaması sorularınızı ve mektup fotoğraflarınızı bilgisayarınıza gönderir ve yanıtları kaynaklarıyla birlikte gösterir. Belgeler ve yapay zekâ modeli bilgisayarda kalır. Android uygulaması Google Play’de test aşamasındadır. Bağlantıyı almak için e-posta adresinizi info@starkllm.com adresine gönderin.',
-    home: { title: 'Evde, doğrudan', text: 'Ev ağınız üzerinden, şifreli olarak; sertifikasını telefonun eşleştirme sırasında doğruladığı bilgisayara.' },
+    home: { title: 'Evde, doğrudan', text: 'Ev ağınız üzerinden, şifreli olarak ve yalnızca eşleştirildiği bilgisayara.' },
     away: { title: 'Evden uzakta, doğrudan veya aktarıcı üzerinden', text: 'Yalnızca izin verdiğiniz bir telefon için. Önce doğrudan bir bağlantı denenir, aktarıcı yedek yoldur. Telefondan bilgisayarınıza kadar şifreli: aktarıcı, okuyamadığı baytları yalnızca iletir.' },
     badge: 'Android · önizleme',
     more: 'Telefon uygulaması hakkında',
@@ -74,12 +74,12 @@ export default {
       { title: 'Haneler', text: 'Ailenin faturaları, ödeme hatırlatmaları ve vergi mektupları tek bir yerde; en yakın son tarih başlangıç sayfasında.' },
       { title: 'Serbest çalışanlar', text: 'Sözleşmeler, faturalar ve bildirimler: tutarlar ve tarihler, geldikleri sayfayla birlikte; hiçbir şey yüklenmez.' },
       { title: 'Öğrenciler ve araştırmacılar', text: 'Bütün kitaplar, makaleler ve ders kayıtları; sayfayı belirten yanıtlarla.' },
-      { title: 'Küçük ofisler', text: 'Bir bilgisayarda birden fazla hesap, diskte koruma ve şifreli yedekler. Hiçbir şey için bulut gerekmez.' },
+      { title: 'Küçük ofisler', text: 'Bir bilgisayarda birden fazla kullanıcı hesabı, saklanan verilerin şifrelenmesi ve şifreli yedekler. Hiçbir şey için bulut gerekmez. İlk hesap yöneticidir ve diğer hesaplarınkiler dâhil tüm belgelerin yedeğini alabilir.' },
     ],
   },
   download: {
     h2: 'Ücretsiz. Açık kaynaklı. Sizin.',
-    lede: 'İhtiyaç duyduğu her şeyi içeren tek bir yükleyici. StarkLLM Ollama’yı sizin için kurabilir, ardından yapay zekâ modellerini bir kez indirir (yaklaşık 3-10 GB).',
+    lede: 'Uygulama için tek bir yükleyici. StarkLLM ardından Ollama’yı sizin için kurabilir ve yapay zekâ modellerini bir kez indirir (yaklaşık 3-10 GB).',
     btn: 'StarkLLM {v} sürümünü indirin',
     all: 'Sağlama toplamları ve kurulum adımları',
     size: 'Yükleyici',
@@ -90,11 +90,11 @@ export default {
   faq: {
     h2: 'Sorular ve yanıtlar.',
     items: [
-      ['StarkLLM ücretsiz mi?', 'Evet. StarkLLM, Apache 2.0 lisansı altında ücretsiz ve açık kaynaklıdır; kişisel, araştırma ve ticari kullanım için. Hesap, abonelik veya ücretli bir sürüm yoktur.'],
-      ['Bilgisayarımdan dışarı bir şey çıkar mı?', 'Siz açmadıkça hayır. Web araması, web görevleri, bulut modelleri, web’den içe aktarmalar, piyasa fiyatları, telefon aktarıcısı ve güncelleme denetimi, siz açana veya başlatana kadar kapalıdır. Ayarlar › Gizlilik ve ağ her bağlantıyı listeler ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder.'],
-      ['Bilgisayarımın neye ihtiyacı var?', 'Windows 10 veya 11 (64 bit), 16 GB RAM (en az 8 GB), 15 GB boş disk alanı ve StarkLLM’in sizin için kurabileceği Ollama. 8 GB video belleğine sahip bir NVIDIA ekran kartı yanıtları çok hızlandırır; tümleşik AMD Radeon ve Intel Arc veya Iris grafik birimleri de kullanılır. Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.'],
+      ['StarkLLM ücretsiz mi?', 'Evet. StarkLLM, Apache 2.0 lisansı altında ücretsiz ve açık kaynaklıdır; kişisel, araştırma ve ticari kullanım için. Oluşturmanız gereken çevrim içi bir hesap yoktur (StarkLLM bilgisayarınızdaki yerel hesapları kullanır); abonelik veya ücretli bir sürüm de yoktur.'],
+      ['Bilgisayarımdan dışarı bir şey çıkar mı?', 'Siz açmadıkça hayır. Web araması, web görevleri, bulut modelleri, web’den içe aktarmalar, piyasa fiyatları, telefon aktarıcısı, güncelleme denetimi ve Gizlilik sayfasında listelenen diğer bağlantılar, siz açana veya başlatana kadar kapalıdır. Ayarlar › Gizlilik ve ağ her bağlantıyı listeler ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder. Terminalde izin verdiğiniz komutlar ve eklediğiniz araç sunucuları kendi programlarınız olarak çalışır ve bu listenin kapsamında değildir.'],
+      ['Bilgisayarımın neye ihtiyacı var?', 'Windows 10 veya 11 (64 bit), 16 GB RAM (en az 8 GB), 15 GB boş disk alanı ve StarkLLM’in sizin için kurabileceği Ollama. Ekran kartı isteğe bağlıdır ama şiddetle önerilir: en az 6 GB kendi belleği olan bir NVIDIA ekran kartı yanıtları çok hızlandırır; tümleşik AMD Radeon ve Intel Arc veya Iris grafik birimleri de kullanılır. Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.'],
       ['Docker gerekli mi?', 'Hayır. StarkLLM 2.2 sürümünden beri kendi motorunu yükleyicinin içinde getirir. Docker Desktop yalnızca ileri düzey kullanıcılar için bir seçenektir, o kadar.'],
-      ['Telefon uygulaması var mı?', 'Evet, Android için, önizleme olarak. Bilgisayarınızla birlikte çalışır: belgeler ve yapay zekâ modeli bilgisayarda kalır. iPhone uygulaması yoktur.'],
+      ['Telefon uygulaması var mı?', 'Evet, Android için, önizleme olarak. Bilgisayarınızla birlikte çalışır: belgeler ve yapay zekâ modeli bilgisayarda kalır. iPhone uygulaması yakında geliyor.'],
       ['Yanıtlara güvenebilir miyim?', 'Kontrol edin. Yapay zekâ modelleri küçük yerel modellerdir ve yanılabilir. Bu yüzden belgelerinizle ilgili her yanıt kaynağını belirtir ve belgelerinizde bulunmayan bir alıntı yanıtın altında işaretlenir.'],
     ],
   },

@@ -283,7 +283,7 @@
     "Le logiciel est diffusé sous quelle licence ?"
    ],
    "page": "/fr/download",
-   "match": "Sous licence Apache 2.0, gratuit pour un usage personnel, de recherche et commercial"
+   "match": "StarkLLM est gratuit et open source (Apache 2.0), pour un usage personnel, de recherche et commercial"
   },
   {
    "id": "leave",
@@ -371,7 +371,7 @@
     "Comment savoir si le fichier a été altéré ou falsifié ?"
    ],
    "page": "/fr/download",
-   "match": "Pour vérifier l’intégrité du fichier avant de l’exécuter"
+   "match": "Pour vous assurer que le fichier est complet et inchangé avant de l’exécuter"
   },
   {
    "id": "requirements",
@@ -726,7 +726,7 @@
     "Peut-il chercher un vol ou remplir un formulaire sur un site ?"
    ],
    "page": "/fr/features",
-   "match": "StarkLLM ouvre une fenêtre de navigateur distincte et vous suivez chaque étape"
+   "match": "StarkLLM ouvre sa propre fenêtre de navigateur, Lucy by StarkLLM"
   },
   {
    "id": "terminal",
@@ -736,7 +736,7 @@
     "Peut-il exécuter des commandes ou modifier des fichiers de mon projet ?"
    ],
    "page": "/fr/features",
-   "match": "Il ne quitte jamais ce dossier et ne lit jamais de clés"
+   "match": "Il ne travaille que dans ce dossier et ne lit ni ne modifie les fichiers de mots de passe ou de clés (comme .env)"
   },
   {
    "id": "recordings",
@@ -756,7 +756,7 @@
     "Peut-il décrire une image ?"
    ],
    "page": "/fr/features",
-   "match": "Collez une capture d’écran ou choisissez une photo, et un modèle de vision sur votre PC répond"
+   "match": "Collez une capture d’écran ou choisissez une photo, et un modèle d’images sur votre PC répond"
   },
   {
    "id": "pairing",

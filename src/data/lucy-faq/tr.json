@@ -187,7 +187,9 @@
   "yok",
   "yoksa",
   "yu",
-  "zaman"
+  "zaman",
+  "almak",
+  "satın"
  ],
  "suffixes": [
   "abilirsiniz",
@@ -1746,7 +1748,7 @@
     "Açık kaynaklı bir proje mi?"
    ],
    "page": "/tr/download",
-   "match": "Apache 2.0 lisanslıdır; kişisel, araştırma ve ticari kullanım için ücretsizdir"
+   "match": "StarkLLM ücretsiz ve açık kaynaklıdır (Apache 2.0); kişisel, araştırma ve ticari kullanım için"
   },
   {
    "id": "leave",
@@ -1831,7 +1833,7 @@
     "Yükleyicinin özet değerini doğrulamak istiyorum"
    ],
    "page": "/tr/download",
-   "match": "Çalıştırmadan önce dosyanın bütünlüğünü doğrulamak için"
+   "match": "Dosyanın eksiksiz ve değişmemiş olduğundan emin olmak için, çalıştırmadan önce"
   },
   {
    "id": "requirements",
@@ -2209,7 +2211,7 @@
     "Bir web sitesinde uçuş arayabilir veya form doldurabilir mi?"
    ],
    "page": "/tr/features",
-   "match": "StarkLLM ayrı bir tarayıcı penceresi açar ve her adımı izlersiniz"
+   "match": "StarkLLM, adres çubuğu ve normal bir tarayıcının denetimleri olan kendi tarayıcı penceresini, Lucy by StarkLLM’i açar"
   },
   {
    "id": "terminal",
@@ -2219,7 +2221,7 @@
     "Projemde komut çalıştırabilir veya dosya değiştirebilir mi?"
    ],
    "page": "/tr/features",
-   "match": "O klasörün dışına asla çıkmaz"
+   "match": "Yalnızca o klasörün içinde çalışır; parola veya anahtar dosyalarını (.env gibi) okumaz ve değiştirmez"
   },
   {
    "id": "recordings",
@@ -2239,7 +2241,7 @@
     "Bir resmi tarif edebilir mi?"
    ],
    "page": "/tr/features",
-   "match": "Bir ekran görüntüsü yapıştırın veya bir fotoğraf seçin; bilgisayarınızdaki bir görme modeli yanıt verir"
+   "match": "Bir ekran görüntüsü yapıştırın veya bir fotoğraf seçin; bilgisayarınızdaki bir görsel modeli yanıt verir"
   },
   {
    "id": "pairing",

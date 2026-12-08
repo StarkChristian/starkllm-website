@@ -32,7 +32,7 @@ export default {
   trust: [
     { icon: 'shield', k: 'Firmado', v: 'por «Open Source Developer Christian Stark»' },
     { icon: 'check', k: 'Apache 2.0', v: 'Gratuito y de código abierto' },
-    { icon: 'eyeoff', k: 'Sin telemetría', v: 'Sin analítica, sin cuenta' },
+    { icon: 'eyeoff', k: 'Sin telemetría', v: 'Sin analítica, sin cuenta en línea' },
     { icon: 'list', k: 'SBOM', v: 'Con cada versión' },
     { icon: 'code', k: 'En GitHub', v: 'Cada línea del código fuente' },
   ],

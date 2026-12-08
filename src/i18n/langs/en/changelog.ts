@@ -14,5 +14,5 @@ export default {
   versions: 'Versions',
   older: 'Before 2.0: the research beta',
   notesLang: '',
-  update: 'Already installed? Settings › About › "Check for updates" › "Download and install".',
+  update: 'Already installed? Settings › About StarkLLM › "Check for updates" › "Download and install".',
 };

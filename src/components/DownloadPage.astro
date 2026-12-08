@@ -57,7 +57,9 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
             <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{c.release.installer}</a>
             {RELEASE.portable && <a class="btn" href={RELEASE.portable.url}>{c.release.portable}</a>}
             <a class="btn" href={GITHUB_URL + '/releases'} target="_blank" rel="noopener"><Icon name="github" size={18} />{c.release.github}</a>
+            <span class="btn btn-soon" aria-disabled="true" title={c.terminal.macText}>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></span>
           </div>
+          <p class="small muted">{c.terminal.macH}: {c.terminal.macText}</p>
           <RequirementsBox lang={lang} />
         </div>
         <div class="stack" style="--flow:var(--space-s)">
@@ -104,6 +106,8 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
   .cmd { display: flex; gap: var(--space-2xs, 0.4rem); align-items: flex-start; direction: ltr; }
   .cmd pre { flex: 1; min-width: 0; margin: 0; text-align: left; white-space: pre; overflow-x: auto; }
   .cmd-copy { flex: none; padding: 0.35rem 0.8rem; min-height: 0; font-size: var(--step--1); }
+  .btn-soon { cursor: default; opacity: 0.85; }
+  .btn-soon .soon { margin-inline-start: 0.2rem; }
   .soon { display: inline-block; margin-inline-start: 0.4rem; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--fg-2); font-size: var(--step--1); font-weight: 500; vertical-align: middle; }
 </style>
 

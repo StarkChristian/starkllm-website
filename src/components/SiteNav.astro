@@ -2,7 +2,7 @@
 // The top bar. On narrow screens the links live in a popover (no JavaScript: popover + popovertarget).
 // The language switch offers only the languages this page exists in; pages that exist once get none.
 import Icon from './Icon.astro';
-import { languages, langsFor, localePath, dirOf, type Lang } from '../i18n/ui';
+import { languages, langsFor, localePath, dirOf, navLabel, type Lang } from '../i18n/ui';
 import { common } from '../i18n/site';
 const { lang = 'en', path = '/' } = Astro.props as { lang?: Lang; path?: string };
 const t = common[lang].nav;
@@ -18,7 +18,7 @@ const items = [
 const here = path.replace(/\.html$/, '');
 ---
 <header class="nav">
-  <nav class="wrap-wide nav-in" aria-label="Main">
+  <nav class="wrap-wide nav-in" aria-label={navLabel[lang] ?? navLabel.en}>
     <a class="brand" href={localePath(lang, '/')}><img class="brand-mark brand-mark-light" src="/assets/logo-f.svg?v=11" alt="" width="30" height="30" /><img class="brand-mark brand-mark-dark" src="/assets/logo-f-dark.svg" alt="" width="30" height="30" />StarkLLM</a>
     <div class="nav-menu" id="nav-menu" popover>
       <ul>

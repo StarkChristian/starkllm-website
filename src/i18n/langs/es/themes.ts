@@ -2,7 +2,7 @@
 // (src/i18n/themeNames.ts, from the app's frontend/src/i18n/<lang>.json); here: the texts around them and one line per
 // theme on who it suits. {n} = number of themes, {path} = the app's way to the theme list (Settings › Appearance).
 export default {
-  since: 'desde la 2.8',
+  since: 'Novedad de la 2.8',
   path: 'Ajustes › Apariencia',
   strip: {
     h2: 'Elija su estilo',
@@ -21,7 +21,7 @@ export default {
   },
   suits: {
     midnight: 'Gris pizarra oscuro y sereno con violeta y el logotipo en dorado: un aspecto oscuro y tranquilo para el día a día.',
-    oled: 'Negro puro con azul cielo: para pantallas OLED y habitaciones a oscuras.',
+    oled: 'Negro puro con azul cielo suave y una marca plateada: el tema oscuro más tranquilo para habitaciones a oscuras.',
     ember: 'Gris carbón cálido con naranja: acogedor para trabajar por la noche.',
     fjord: 'Gris azulado profundo con cian: fresco y sereno para sesiones largas.',
     forest: 'Gris verdoso oscuro con menta: descansa la vista.',
@@ -33,7 +33,7 @@ export default {
     'doodle-plus': 'Los dibujitos sobre papel cálido, en colores más tranquilos.',
     dark: 'El aspecto de StarkLLM hasta la 2.7: gris pizarra profundo con violeta.',
     pink: 'Rosa neón sobre casi negro: para una pantalla llena de vida.',
-    black: 'Negro puro con detalles en azul: ahorra energía en pantallas OLED.',
+    black: 'Negro puro con acentos de azul vivo: el clásico tema OLED de StarkLLM.',
     emerald: 'Oscuro con verde esmeralda: un aspecto clásico para trabajar por la noche.',
     amber: 'Oscuro con ámbar cálido: suave para la vista de noche.',
     nord: 'Azul marino con cian frío: una pantalla tranquila y fresca.',

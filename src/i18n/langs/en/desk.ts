@@ -37,7 +37,7 @@ export default {
   reply: { q: 'Question', a: 'Answer', src: 'Source', demoq: 'When do I have to pay?', demoa: 'By 15 December 2026. The balance is €186.40.', demosrc: 'Letter from Greyvale Water, page 1' },
   stamps: { year: '2026', received: ['Received', '27 Nov'], read: ['Read', '27 Nov'], looked: ['Looked up', '2 Dec'], away: ['Put away', '27 Nov'], way: ['On the way', '6 Dec'], filed: ['Filed', '16 Dec'] },
   paper: {
-    h2: 'You have lots of paper, and most of it is too private to upload anywhere.',
+    h2: 'You have lots of paper, and most of it is too private to upload anywhere. We have the solution.',
     p1: 'A bill, a tax notice, a doctor’s letter, forty pages of contract. Somewhere in them are dates you must not miss.',
     p2: 'AI could read all of it, but most services want your papers on their servers first.',
     p3: 'StarkLLM turns this around: the model comes to your PC, and your papers stay where they are.',
@@ -64,7 +64,7 @@ export default {
     stopped: 'The task is stopped.',
     holdsH: 'Left to you',
     holds: ['Sign-in', 'Payment', 'Robot check'],
-    limits: 'Works best with a larger AI model (14B, which needs a strong graphics card). With smaller models, tasks more often end without a result.',
+    limits: 'Works best with a local model of 14B or more, which needs a strong graphics card. Smaller models finish simple tasks, but often stop on longer ones.',
   },
   phone: { home: 'At home', away: 'Away from home', phone: 'Phone', pc: 'PC', relay: 'Relay', drawHome: 'Drawing: the phone talks to the PC over the home network, encrypted.', drawAway: 'Drawing: away from home, the encrypted connection runs directly or through the relay.' },
   privacy: {

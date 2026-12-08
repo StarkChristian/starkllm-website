@@ -15,7 +15,7 @@ export default {
     theme: 'Açık ve koyu mod arasında geçiş yapın',
   },
   footer: {
-    tagline: 'Belgeleriniz için mahremiyetinizi koruyan yapay zekâ, kendi Windows bilgisayarınızda.',
+    tagline: 'Belgeleriniz için gizliliğinizi koruyan yapay zekâ, kendi Windows bilgisayarınızda.',
     product: 'Ürün',
     learn: 'Öğrenin',
     project: 'Proje',
@@ -34,7 +34,7 @@ export default {
   trust: [
     { icon: 'shield', k: 'İmzalı', v: '“Open Source Developer Christian Stark” adına' },
     { icon: 'check', k: 'Apache 2.0', v: 'Ücretsiz ve açık kaynaklı' },
-    { icon: 'eyeoff', k: 'Telemetri yok', v: 'Analiz yok, hesap yok' },
+    { icon: 'eyeoff', k: 'Telemetri yok', v: 'Analiz yok, çevrim içi hesap yok' },
     { icon: 'list', k: 'SBOM', v: 'Her sürümle birlikte' },
     { icon: 'code', k: 'GitHub’da', v: 'Kaynak kodunun her satırı' },
   ],

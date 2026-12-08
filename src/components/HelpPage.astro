@@ -8,7 +8,7 @@ import { localePath, type Lang } from '../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
 const c = help[lang];
 const L = (c as any).labels ?? (lang === 'de'
-  ? { cause: 'Wahrscheinliche Ursache', fix: 'Was zu tun ist', jump: 'Springe zu', toc: ['Checkliste', 'Probleme', 'Hilfe holen', 'Grenzen'] }
+  ? { cause: 'Wahrscheinliche Ursache', fix: 'Was zu tun ist', jump: 'Direkt zu', toc: ['Checkliste', 'Probleme', 'Hilfe holen', 'Grenzen'] }
   : { cause: 'Likely cause', fix: 'What to do', jump: 'Jump to', toc: ['Checklist', 'Problems', 'Get help', 'Limits'] });
 // The code block belongs right after the list item that introduces it (the first one ending with ":"), otherwise after the list.
 const codeAfter = (fix: readonly string[]) => fix.findIndex((f) => /[:：]$/.test(f.trim()));

@@ -14,7 +14,7 @@ export default {
     p1: 'Au cours de l’année écoulée, votre consommation a été de 142 mètres cubes. Vos acomptes ont déjà été déduits.',
     amount: 'Il reste un solde de [[186,40 €]].',
     due: 'Merci de le régler [[avant le 15 décembre 2026]]. Des frais de rappel s’ajouteront après cette date.',
-    account: 'Compte [[0012 558 90]] à la Banque Exemple, en indiquant votre numéro client.',
+    account: 'Merci de payer sur le compte [[0012 558 90]] à la Banque Exemple, en indiquant votre numéro client.',
     object: 'Toute contestation doit nous parvenir par écrit [[avant le 24 décembre 2026]].',
     bye: 'Veuillez agréer, Madame, nos salutations distinguées.',
     sign: 'Facturation clients',
@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Question', a: 'Réponse', src: 'Source', demoq: 'Jusqu’à quand dois-je payer ?', demoa: 'Avant le 15 décembre 2026. Le solde est de 186,40 €.', demosrc: 'Courrier des Eaux de Valgris, page 1' },
   stamps: { year: '2026', received: ['Reçu', '27 nov.'], read: ['Lu', '27 nov.'], looked: ['Recherché', '2 déc.'], away: ['Rangé', '27 nov.'], way: ['En route', '6 déc.'], filed: ['Classé', '16 déc.'] },
   paper: {
-    h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit.',
+    h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit. La solution est juste ici.',
     p1: 'Une facture, un avis d’imposition, un courrier du médecin, quarante pages de contrat. Quelque part, il y a des dates à ne pas manquer.',
     p2: 'Une IA pourrait tout lire, mais la plupart des services veulent d’abord vos papiers sur leurs serveurs.',
     p3: 'StarkLLM inverse la logique : le modèle vient sur votre PC, et vos papiers restent où ils sont.',
@@ -63,7 +63,7 @@ export default {
     stopped: 'La tâche est arrêtée.',
     holdsH: 'Reste à vous',
     holds: ['Connexion', 'Paiement', 'Vérification anti-robot'],
-    limits: 'Fonctionne au mieux avec un modèle de 14B ou plus. Les modèles plus petits s’arrêtent plus souvent sans résultat.',
+    limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus, ce qui demande une carte graphique puissante. Les modèles plus petits terminent les tâches simples, mais s’arrêtent souvent sur les plus longues.',
   },
   phone: { home: 'À la maison', away: 'Hors de chez vous', phone: 'Téléphone', pc: 'PC', relay: 'Relais', drawHome: 'Schéma : le téléphone parle au PC par le réseau domestique, chiffré.', drawAway: 'Schéma : hors de chez vous, la connexion chiffrée passe directement ou par le relais.' },
   privacy: {
@@ -73,7 +73,7 @@ export default {
   check: {
     h2: 'Votre PC suffit-il ?',
     lede: 'Trois questions. Rien n’est détecté et rien n’est envoyé : la réponse vient de vos choix.',
-    how: 'Windows affiche les deux dans Paramètres › Système › Informations système.',
+    how: 'Windows affiche la version et la mémoire dans Paramètres › Système › Informations système ; l’espace libre se trouve dans Paramètres › Système › Stockage.',
     q: [
       { k: 'os', q: 'Quel Windows tourne sur votre PC ?', a: ['Windows 11', 'Windows 10', 'Un autre système', 'Je ne sais pas'] },
       { k: 'ram', q: 'De combien de mémoire (RAM) dispose-t-il ?', a: ['Moins de {min}', '{min} ou plus, moins de {good}', '{good} ou plus', 'Je ne sais pas'] },

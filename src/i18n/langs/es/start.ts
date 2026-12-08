@@ -6,7 +6,7 @@ export default {
   hero: {
     news: 'Novedad en la 2.7.0',
     newsText: 'StarkLLM ya habla diez idiomas',
-    h1: ['Pregunte a sus documentos.', 'Guárdelos en su PC.'],
+    h1: ['Pregunte sobre sus documentos.', 'Guárdelos en su PC.'],
     lede: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y también funciona sin conexión.',
     cta1: 'Descargar para Windows',
     cta2: 'Véalo en acción',
@@ -15,9 +15,9 @@ export default {
   promises: {
     h2: 'Tres promesas, cumplidas en el código.',
     items: [
-      { k: 'Local', title: 'Se ejecuta en su PC.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en ningún servidor, sin telemetría.' },
+      { k: 'Local', title: 'Se ejecuta en su PC.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en línea, sin telemetría.' },
       { k: 'Con fuentes', title: 'Cada respuesta muestra su fuente.', text: 'Las respuestas sobre sus documentos indican el archivo y la página. Un clic abre la página con el pasaje resaltado, para que pueda comprobarlo antes de actuar.' },
-      { k: 'Pensado para preguntar primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso y están pensados para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
+      { k: 'Pensado para preguntar primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso. El Terminal pregunta antes de cada cambio; las tareas web están pensadas para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
     ],
   },
   bento: {
@@ -26,12 +26,12 @@ export default {
     items: [
       { tag: 'Bandeja de entrada', title: 'Cartas leídas y archivadas', text: 'Facturas, reclamaciones de pago, notificaciones de Hacienda y contratos en diez idiomas: remitente, importes, cuentas y plazos, cada dato encontrado palabra por palabra en una página. Un expediente por remitente, el plazo más próximo primero.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fuentes', title: 'Fuentes que puede abrir', text: 'Haga clic en una fuente debajo de una respuesta y el documento se abre en esa página, con el pasaje resaltado.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Seguridad', title: 'Avisos de cartas falsas', text: 'Un recuadro rojo cuando una carta pide el pago con un vale, a través de un enlace o a una cuenta nueva, o esconde una nota para asistentes de IA.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Seguridad', title: 'Avisos de cartas falsas', text: 'Aparece un aviso rojo cuando una carta pide el pago con tarjeta regalo, vale o criptomonedas, a través de un enlace o a una cuenta nueva, o esconde una nota para asistentes de IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libros', title: 'Libros enteros', text: 'Los documentos grandes reciben resúmenes de capítulos en segundo plano, así que «¿Cómo termina?» obtiene respuesta, con las páginas.', shot: '06-book-summary', size: 'w2' },
-      { tag: 'Imágenes', title: 'Fotos, escaneos y capturas', text: 'El texto de fotos y escaneos se lee en su PC. Pegue una captura de pantalla y responde un modelo de visión en su PC.', shot: '07-image-question', size: 'w2' },
+      { tag: 'Imágenes', title: 'Fotos, escaneos y capturas', text: 'El texto de fotos y escaneos se lee en su PC. Pegue una captura de pantalla y pregunte sobre ella: responde un modelo de imágenes en su PC.', shot: '07-image-question', size: 'w2' },
       { tag: 'Grabaciones', title: 'Reuniones como documentos', text: 'Las grabaciones se transcriben con marcas de tiempo en su PC. Después puede preguntar sobre ellas como sobre cualquier documento.', shot: '08-recording', size: 'w3' },
       { tag: 'Tareas web', title: 'Tareas web que usted puede seguir', text: 'StarkLLM trabaja en sitios web en su propia ventana de navegador. Usted ve cada paso, y está pensado para dejar en sus manos los inicios de sesión y los pagos.', shot: '09-web-task', size: 'w3' },
-      { tag: 'Terminal', title: 'Ayuda con código', text: 'En una carpeta de proyecto que usted elige: cada cambio se muestra primero, cada comando se ejecuta tras su sí, y se puede deshacer.', shot: '10-terminal', size: 'w3' },
+      { tag: 'Terminal', title: 'Ayuda con código', text: 'Solo trabaja en una carpeta de proyecto que usted elige: cada cambio se muestra primero, cada comando espera su sí y los cambios de archivos se pueden deshacer.', shot: '10-terminal', size: 'w3' },
       { tag: 'Modelos', title: 'Dos modelos, uno al lado del otro', text: 'Haga la misma pregunta a un segundo modelo local y quédese con la mejor respuesta.', shot: '11-compare-models', size: 'w3' },
     ],
     more: 'Todas las funciones y sus límites',
@@ -69,10 +69,10 @@ export default {
   audience: {
     h2: 'Hecho para quien tiene papeleo.',
     items: [
-      { title: 'Hogares', text: 'Las facturas, los reclamaciones de pago y las cartas de Hacienda de la familia en un solo lugar, con el próximo plazo en la página de inicio.' },
+      { title: 'Hogares', text: 'Las facturas, las reclamaciones de pago y las cartas de Hacienda de la familia en un solo lugar, con el próximo plazo en la página de inicio.' },
       { title: 'Autónomos', text: 'Contratos, facturas y notificaciones: importes y fechas con la página de la que proceden, sin subir nada.' },
       { title: 'Estudiantes e investigadores', text: 'Libros enteros, artículos y grabaciones de clases, con respuestas que citan la página.' },
-      { title: 'Pequeñas oficinas', text: 'Varias cuentas en un PC, protección de los datos guardados y copias de seguridad cifradas. Nada necesita la nube.' },
+      { title: 'Pequeñas oficinas', text: 'Varias cuentas de usuario en un PC, cifrado de los datos guardados y copias de seguridad cifradas. Nada necesita la nube. La primera cuenta es la de administrador y puede hacer una copia de seguridad de todos los documentos, también los de otras cuentas.' },
     ],
   },
   download: {
@@ -88,11 +88,11 @@ export default {
   faq: {
     h2: 'Preguntas y respuestas.',
     items: [
-      ['¿StarkLLM es gratuito?', 'Sí. StarkLLM es gratuito y de código abierto, con licencia Apache 2.0, para uso personal, de investigación y comercial. No hay cuenta, ni suscripción, ni versión de pago.'],
-      ['¿Sale algo de mi PC?', 'No, salvo que usted lo active. La búsqueda web, las tareas web, los modelos en la nube, las importaciones desde la web, las cotizaciones de mercado, el relé del teléfono y la comprobación de actualizaciones están desactivados hasta que usted los activa o los inicia. Ajustes › Privacidad y red enumera cada conexión, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas.'],
-      ['¿Qué necesita mi PC?', 'Windows 10 u 11 (64 bits), 16 GB de RAM (8 GB como mínimo), 15 GB de espacio libre en disco y Ollama, que StarkLLM puede instalar por usted. Una tarjeta gráfica NVIDIA con 8 GB de memoria de vídeo hace que las respuestas sean mucho más rápidas; también se aprovechan los gráficos integrados AMD Radeon e Intel Arc o Iris. Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.'],
+      ['¿StarkLLM es gratuito?', 'Sí. StarkLLM es gratuito y de código abierto, con licencia Apache 2.0, para uso personal, de investigación y comercial. No hay que crear ninguna cuenta en línea (StarkLLM usa cuentas locales en su PC), ni suscripción, ni versión de pago.'],
+      ['¿Sale algo de mi PC?', 'No, salvo que usted lo active. La búsqueda web, las tareas web, los modelos en la nube, las importaciones desde la web, las cotizaciones de mercado, el relé del teléfono, la comprobación de actualizaciones y las demás conexiones de la página Privacidad están desactivados hasta que usted los activa o los inicia. Ajustes › Privacidad y red enumera cada conexión, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas. Los comandos que usted permite en el terminal y los servidores de herramientas que añade se ejecutan como sus propios programas y no están en esa lista.'],
+      ['¿Qué necesita mi PC?', 'Windows 10 u 11 (64 bits), 16 GB de RAM (8 GB como mínimo), 15 GB de espacio libre en disco y Ollama, que StarkLLM puede instalar por usted. La tarjeta gráfica es opcional, pero muy recomendable: una NVIDIA con 6 GB o más de memoria propia hace que las respuestas sean mucho más rápidas; también se aprovechan los gráficos integrados AMD Radeon e Intel Arc o Iris. Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.'],
       ['¿Necesito Docker?', 'No. Desde la versión 2.2, StarkLLM trae su propio motor dentro del instalador. Docker Desktop es una opción para usuarios avanzados, nada más.'],
-      ['¿Hay una app para el teléfono?', 'Sí, para Android, como vista previa. Trabaja junto con su PC: los documentos y el modelo de IA se quedan en el PC. No hay app para iPhone.'],
+      ['¿Hay una app para el teléfono?', 'Sí, para Android, como vista previa. Trabaja junto con su PC: los documentos y el modelo de IA se quedan en el PC. La app para iPhone llegará pronto.'],
       ['¿Puedo fiarme de las respuestas?', 'Compruébelas. Los modelos de IA son modelos locales pequeños y pueden equivocarse. Por eso cada respuesta sobre sus documentos indica su fuente, y una cita que no está en sus documentos se señala debajo de la respuesta.'],
     ],
   },

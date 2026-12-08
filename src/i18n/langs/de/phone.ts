@@ -33,14 +33,14 @@ export default {
     h2: 'Was das Relay sieht und was nicht',
     lede: 'Unterwegs treffen sich Handy und PC beim StarkLLM-Relay. Zuerst wird eine direkte Verbindung versucht, das Relay ist die Rückfallebene. Die Verschlüsselung reicht in jedem Fall vom Handy bis zu Ihrem PC, das Relay leitet also nur verschlüsselte Daten weiter.',
     cols: ['Das Relay sieht', 'Das Relay sieht nie', 'Das Relay bewahrt auf'],
-    sees: ['Für welchen PC eine Verbindung ist (eine zufällige Kennung)', 'Wann eine Verbindung entsteht', 'Wie viele Daten fließen'],
-    never: ['Ihre Fragen und Antworten', 'Ihre Dokumente und Fotos', 'Das Geräte-Token oder Ihr Konto'],
+    sees: ['Für welchen PC eine Verbindung ist (eine zufällige Kennung)', 'Wann eine Verbindung entsteht', 'Wie viele Daten fließen', 'Die IP-Adressen von Handy und PC (nur gegen Missbrauch genutzt, nicht gespeichert)'],
+    never: ['Ihre Fragen und Antworten', 'Ihre Dokumente und Fotos', 'Den Zugangsschlüssel des Handys oder Ihr Konto'],
     keeps: ['Eine zufällige Kennung je PC', 'Einen Hash des Geheimnisses des PCs', 'Keine Inhalte und keine Inhaltsprotokolle'],
   },
   limits: {
     h2: 'Gut zu wissen',
     items: [
-      'Die App ist eine Vorschau. Eine iPhone-App gibt es nicht.',
+      'Die App ist eine Vorschau. Die iPhone-App erscheint in Kürze.',
       'Der Zugriff von unterwegs funktioniert nur, solange der PC an ist, StarkLLM läuft und der Privatsphäre-Schalter auf „Verbunden“ steht.',
       'Unterwegs wird zuerst eine direkte verschlüsselte Verbindung versucht, das Relay ist die Rückfallebene. Eine direkte Verbindung hängt von den Netzen ab und ist nicht immer möglich.',
       'Eine Frage vom Handy wird auf Ihrem PC ohne Websuche und ohne Cloud-Modelle beantwortet, auch unterwegs.',

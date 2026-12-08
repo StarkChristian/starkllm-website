@@ -5,7 +5,7 @@
 export default {
   meta: {
     title: 'Gizlilik: bilgisayarınızda kalanlar | StarkLLM',
-    description: 'Bilgisayarınızdan asla çıkmayanlar, StarkLLM’in kurabileceği her bağlantı ve ne zaman kurduğu, diskte koruma, imzalı derlemeler, bir yazılım malzeme listesi ve bunların hepsini kendiniz nasıl kontrol edebileceğiniz.',
+    description: 'Bilgisayarınızdan asla çıkmayanlar, StarkLLM’in kurabileceği her bağlantı ve ne zaman kurduğu, bilgisayarınızda şifreleme, imzalı program dosyaları, bir yazılım malzeme listesi ve bunların hepsini kendiniz nasıl kontrol edebileceğiniz.',
   },
   hero: {
     eyebrow: 'Gizlilik',
@@ -14,7 +14,7 @@ export default {
   },
   stays: {
     h2: 'Bilgisayarınızdan asla çıkmayanlar',
-    lede: 'Neyi açarsanız açın, bunlar kendi diskinizde ve kendi işlemcinizde veya ekran kartınızda kalır.',
+    lede: 'Bir bulut modeli seçmediğiniz veya başka bir programı kendiniz bağlamadığınız sürece bunlar kendi diskinizde ve kendi işlemcinizde veya ekran kartınızda kalır.',
     items: [
       { icon: 'doc', title: 'Belgeleriniz', text: 'Mektuplar, sözleşmeler, kitaplar, taramalar, fotoğraflar ve kayıtlar ile bunlardan okunan metin.' },
       { icon: 'chat', title: 'Sohbetleriniz', text: 'Sorular, yanıtlar ve kaynakları; bir bulut modelini kendiniz seçmediğiniz sürece.' },
@@ -31,55 +31,55 @@ export default {
   },
   online: {
     h2: 'Neler çevrimiçi olur ve ne zaman',
-    lede: 'StarkLLM’in kurabileceği her bağlantı, Ayarlar › Gizlilik ve ağ bölümündeki gibi. Her biri siz açana veya başlatana kadar kapalıdır ya da istediğiniz bir indirme için yalnızca bir kez gerçekleşir.',
+    lede: 'StarkLLM’in kurabileceği her bağlantı, Ayarlar › Gizlilik ve ağ bölümündeki gibi. Her biri siz açana veya başlatana kadar kapalıdır; tek istisna, uygulamanın ihtiyaç duyduğu eksik bir parçadır (yapay zekâ modelleri, motor): o gerektiğinde indirilir.',
     cols: ['Bağlantı', 'Nereye gider', 'Ne zaman', 'Yeni kurulumda'],
     rows: [
       { what: 'Güncelleme denetimi', host: 'api.github.com', when: 'Başlangıçta, ilk başlatmada onay verdiyseniz', def: 'Onay verene kadar kapalı' },
       { what: 'Güncelleme indirme', host: 'github.com', when: 'Yalnızca “İndir ve kur”dan sonra', def: 'Kapalı' },
       { what: 'Yapay zekâ modelleri', host: 'registry.ollama.ai (Ollama aracılığıyla)', when: 'İlk başlatmada, eksik modeller için', def: 'Gerektiğinde' },
-      { what: 'Motor indirme', host: 'ghcr.io veya github.com; bu olmazsa: Docker Hub, pypi.org, deb.debian.org (motor bilgisayarınızda oluşturulur)', when: 'Bir başlatmada, yalnızca bu sürümün motoru henüz bilgisayarınızda yoksa', def: 'Gerektiğinde' },
-      { what: 'Arama için yeniden sıralama modeli', host: 'huggingface.co', when: 'Yalnızca Ayarlar › Belge araması bölümünde indirdikten sonra', def: 'Kapalı' },
+      { what: 'Motor indirme', host: 'github.com; Docker motoru için (ileri düzey): ghcr.io, bu olmazsa Docker Hub, pypi.org, deb.debian.org', when: 'Yalnızca bu sürümün motoru henüz bilgisayarınızda yoksa: yükleyici onu içerir, bu yüzden normalde hiç', def: 'Gerektiğinde' },
+      { what: 'Ek arama modeli (birçok dilde daha iyi sonuç sırası)', host: 'huggingface.co', when: 'Yalnızca Ayarlar › Belge araması bölümünde indirdikten sonra', def: 'Kapalı' },
       { what: 'Ollama yükleyicisi', host: 'ollama.com', when: 'Yalnızca “Ollama’yı benim için kur”dan sonra', def: 'Kapalı' },
       { what: 'Web araması', host: 'DuckDuckGo; yanıt vermezse: Startpage, Mojeek, Wikipedia', when: 'Soru başına, Web Araması düğmesi açıkken', def: 'Kapalı' },
       { what: 'Web görevleri', host: 'Yazdığınız görevin siteleri', when: 'Yalnızca başlattığınız bir web görevi için', def: 'Kapalı' },
       { what: 'Web’den içe aktarmalar', host: 'Girdiğiniz adres, YouTube, GitHub', when: 'Yalnızca “+ Web URL”, “+ YouTube Videosu” veya “+ GitHub Deposu”ndan sonra', def: 'Kapalı' },
       { what: 'Bulut model sağlayıcıları', host: 'Girdiğiniz sağlayıcı (örneğin OpenAI, DeepSeek, OpenRouter, Groq)', when: 'Böyle bir sağlayıcı seçiliyken her sohbette; sohbet bir rozet gösterir', def: 'Kapalı' },
-      { what: 'Ollama bulut modelleri', host: 'ollama.com (Ollama aracılığıyla)', when: 'Yalnızca adı “cloud” ile biten bir model seçerseniz', def: 'Kapalı' },
+      { what: 'Ollama bulut modelleri', host: 'ollama.com (Ollama aracılığıyla)', when: 'Yalnızca adı “cloud” ile biten bir model seçerseniz (örneğin “:cloud” veya “-cloud”)', def: 'Kapalı' },
       { what: 'Piyasa fiyatları', host: 'Yahoo Finance, CoinGecko', when: 'Yalnızca bileşeni açtıktan sonra', def: 'Kapalı' },
-      { what: 'E-postadan gelen mektuplar', host: 'Eklediğiniz posta hesabının IMAP sunucusu, her zaman TLS ile', when: 'Ayarlar › E-postadan gelen mektuplar bölümünde bir hesap ekledikten sonra, StarkLLM çalışırken varsayılan olarak 15 dakikada bir ve “Şimdi kontrol et” ile', def: 'Kapalı' },
+      { what: 'E-postadan gelen mektuplar', host: 'Posta sağlayıcınızın sunucusu (IMAP), her zaman şifreli (TLS)', when: 'Ayarlar › E-postadan gelen mektuplar bölümünde bir hesap ekledikten sonra, StarkLLM çalışırken varsayılan olarak 15 dakikada bir ve “Şimdi kontrol et” ile', def: 'Kapalı' },
       { what: 'Bir bağlantının kurulması', host: 'registry.npmjs.org, pypi.org, files.pythonhosted.org, github.com', when: 'Yalnızca Ayarlar › Bağlantılar bölümünde “Yükle”ye bastıktan sonra', def: 'Kapalı' },
       { what: 'Home Assistant', host: 'Ev ağınızda girdiğiniz Home Assistant adresi', when: 'Yalnızca Ayarlar › Bağlantılar bölümünde bağlantıyı ekledikten sonra', def: 'Kapalı' },
-      { what: 'Konuşma modelleri', host: 'huggingface.co', when: 'Sesli girişin veya bir kaydın ilk kullanımında', def: 'Kullanılana kadar kapalı' },
+      { what: 'Konuşma tanıma modelleri', host: 'huggingface.co', when: 'Sesli girişin veya bir kaydın ilk kullanımında', def: 'Kullanılana kadar kapalı' },
       { what: 'Metin tanıma dilleri', host: 'github.com', when: 'Yalnızca Ayarlar’da “İndir”den sonra', def: 'Kapalı' },
       { what: 'Evde telefon', host: 'Gelen bağlantı, ev ağınızdaki eşleştirilmiş bir telefondan', when: 'Telefon bağlantısını açıp bir telefon eşleştirdikten sonra', def: 'Kapalı' },
       { what: 'Evden uzakta telefon', host: 'relay.starkllm.com (telefondan bilgisayarınıza kadar şifreli)', when: 'Yalnızca evden uzakta kullanımına izin verdiğiniz telefonlar için', def: 'Kapalı' },
       { what: 'Evden uzakta telefon, doğrudan', host: 'Eşleştirilmiş telefonun kendisi (telefondan bilgisayarınıza kadar şifreli)', when: 'Yalnızca evden uzakta kullanımına izin verdiğiniz telefonlar için, “Önce doğrudan bağlantıyı dene (daha hızlı; aktarıcı yedek olarak kalır)” açık olduğu sürece', def: 'Kapalı' },
-      { what: 'Telefonlar için yönlendirici bağlantı noktası', host: 'Yalnızca ev ağınızın yönlendiricisi (UPnP / NAT-PMP)', when: 'Yalnızca “Doğrudan bağlantılar için yönlendiricide bir bağlantı noktası aç (UPnP / NAT-PMP)” seçeneğini açtıktan sonra', def: 'Kapalı' },
+      { what: 'Telefonlar için yönlendirici bağlantı noktası', host: 'Yalnızca ev ağınızın yönlendiricisi (UPnP / NAT-PMP: yönlendiricinin bir bağlantı noktasını otomatik açmasını sağlar)', when: 'Yalnızca “Doğrudan bağlantılar için yönlendiricide bir bağlantı noktası aç (UPnP / NAT-PMP)” seçeneğini açtıktan sonra', def: 'Kapalı' },
     ],
     note: 'Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır: listede yer almazlar ve neye bağlandıkları onlara kalmıştır. Ollama’nın ve Windows’un, StarkLLM’in denetlemediği kendi güncelleme denetimleri vardır.',
   },
   offline: {
     h2: 'Tek anahtar, üç düzey: Bağlı, Çevrimdışı, Gizli',
-    text: '2.8.0’dan itibaren uygulamanın her sayfasının üst çubuğundaki bir anahtarın üç düzeyi var. Bağlı: açtığınız internet özelliklerine izin verilir ve her bağlantı Ayarlar › Gizlilik ve ağ bölümünde listelenir. Çevrimdışı (önceki sürümlerdeki “Tamamen çevrimdışı” modu): internete hiçbir şey gitmez; web araması, web görevleri, güncellemeler, indirmeler, çevrimiçi yapay zekâ sağlayıcıları, araç sunucuları ve telefon bağlantısı kullanılmaz. Gizli: Çevrimdışı gibidir; ayrıca StarkLLM proje klasöründe görev çalıştırmaz ve panoya hiçbir şey kopyalamaz. Daha gizli bir düzey hemen geçerli olur; daha az gizli bir düzey önce sorar. Her düzeyde belgeleriniz, gelen kutusu ve yerel modeller çalışmaya devam eder. İlk başlatmada bir kez, bağlı mı kalmak yoksa çevrimdışına mı geçmek istediğiniz sorulur.',
+    text: '2.8.0’dan itibaren uygulamanın her sayfasının üst çubuğundaki bir anahtarın üç düzeyi var. Bağlı: açtığınız internet özelliklerine izin verilir ve her bağlantı Ayarlar › Gizlilik ve ağ bölümünde listelenir. Çevrimdışı (önceki sürümlerdeki “Tamamen çevrimdışı” modu): internete hiçbir şey gitmez; web araması, web görevleri, güncellemeler, indirmeler, bulut modelleri, araç sunucuları ve telefon bağlantısı kullanılmaz. Gizli: Çevrimdışı gibidir; ayrıca StarkLLM proje klasöründe görev çalıştırmaz ve panoya hiçbir şey kopyalamaz. Daha gizli bir düzey hemen geçerli olur; daha az gizli bir düzey önce sorar. Her düzeyde belgeleriniz, gelen kutusu ve yerel modeller çalışmaya devam eder. İlk başlatmada bir kez, bağlı mı kalmak yoksa çevrimdışına mı geçmek istediğiniz sorulur.',
   },
   atRest: {
-    h2: 'Diskte koruma',
-    lede: 'İsteğe bağlı, Ayarlar › Koruma bölümünde: kaybolan bir dizüstü bilgisayar, aynı bilgisayardaki başka bir kullanıcı veya bir bulut klasöründeki yedek için.',
+    h2: 'Bilgisayarınızda şifreleme',
+    lede: 'İsteğe bağlı (Ayarlar › Koruma). Dizüstü bilgisayarınız kaybolursa, aynı bilgisayarı başkaları da kullanıyorsa veya yedekleri bir bulut klasöründe tutuyorsanız işe yarar.',
     items: [
       { k: 'Diskte şifreli', v: 'Belgeler, sohbetler, adlar ve başlıklar diskte şifrelenir; arama dizini de kilitlenebilir. Anahtar Windows hesabınıza bağlıdır.' },
       { k: 'Başlangıç parolası', v: 'Kurtarma anahtarıyla birlikte isteğe bağlı bir parola. Parola hiçbir zaman saklanmaz.' },
-      { k: 'Şifreli yedek', v: 'İstediğiniz yerde, bir bulut klasöründe de saklayabileceğiniz tek bir yedek dosyası; parola olmadan anlamsız verilerden ibarettir. Haftalık otomatik yedekleme birkaç kopya tutar.' },
+      { k: 'Şifreli yedek', v: 'İstediğiniz yerde, bir bulut klasöründe de saklayabileceğiniz tek bir yedek dosyası; parola olmadan kimse onu okuyamaz. Haftalık otomatik yedekleme birkaç kopya tutar.' },
     ],
-    limits: 'StarkLLM açıkken sizin hesabınızla çalışan kötü amaçlı yazılımlara karşı korumaz. BitLocker yine de önerilir: programları ve modelleri de kapsar.',
+    limits: 'Bir bilgisayarda birden fazla hesap varsa ilk hesap yöneticidir ve diğer hesaplarınkiler dâhil tüm belgelerin yedeğini alabilir. StarkLLM açıkken sizin hesabınızla çalışan kötü amaçlı yazılımlara karşı korumaz. Windows sürücü şifrelemesi (BitLocker) yine de önerilir: programları ve modelleri de kapsar.',
   },
   signed: {
-    h2: 'İmzalı derlemeler',
+    h2: 'İmzalı program dosyaları',
     text: '2.1.2’den beri yükleyici, StarkLLM.exe, kaldırma programı ve motorun program dosyaları, “Open Source Developer Christian Stark” adına verilmiş bir Certum sertifikasıyla imzalanır. Yerleşik güncelleyici yalnızca bu adla imzalanmış güncellemeleri kurar.',
     link: 'Kod imzalama politikası',
   },
   sbom: {
     h2: 'Her sürüm için bir malzeme listesi',
-    text: 'GitHub’daki her sürüm, uygulama ve motor için bir yazılım malzeme listesiyle (SBOM, CycloneDX) gelir: içindeki her kütüphanenin sürümüyle birlikte listesi.',
+    text: 'GitHub’daki her sürüm, uygulama ve motor için bir yazılım malzeme listesiyle (SBOM) gelir: içindeki her kütüphanenin sürümüyle birlikte listesi.',
     link: 'GitHub’daki sürümler',
   },
   check: {
@@ -95,7 +95,7 @@ export default {
   },
   site: {
     h2: 'Peki bu web sitesi?',
-    text: 'Çerez yerleştirmez, analiz aracı kullanmaz ve başka sunuculardan yazı tipi, betik veya video yüklemez. Bu sayfalardaki asistan Lucy tarayıcınızda yanıt verir; sorularınız hiçbir yere gönderilmez.',
+    text: 'Çerez yerleştirmez, analiz aracı kullanmaz ve başka sunuculardan yazı tipi, betik veya video yüklemez. Bu sayfalardaki yardımcı Lucy (uygulamadaki web görevlerinin aynı adı taşıyan tarayıcı penceresi değil) tarayıcınızda yanıt verir; sorularınız hiçbir yere gönderilmez.',
     link: 'Bu web sitesinin gizlilik politikası',
   },
 };
