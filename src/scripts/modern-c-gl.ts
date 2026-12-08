@@ -2,8 +2,8 @@
 // Geometry: the curve of the F mark (logo-work/final.py: x = sin t + 2 sin 2t, y = cos t - 2 cos 2t, z = -sin 3t, SVG y
 // down), turned 180 degrees about x for GL's y-up axis and centred, as a tube with a perfectly round cross-section whose
 // diameter is the band width of the mark (34 at scale 48). 960 x 56 segments, smooth normals: no visible facets.
-// Material: the violets of the flat mark (#4a0fb0 deep, #8c14fc brand, #b78cff light) under a soft wrapped key
-// light, a cool fill, a lavender fresnel rim and a gentle specular highlight that slowly travels along the band.
+// Material: the golds of the app's mark (logo-gold.svg: #5c3808 deep, #cc911e gold, #ffe59e light) under a soft
+// wrapped key light, a warm fill, a pale gold fresnel rim and a gentle specular highlight that travels along the band.
 // Motion: slow sway, a slight idle "breathing" and a pointer follow with critically damped springs, all driven by
 // real elapsed time, so it is equally calm at 30, 60 or 144 frames per second. Sleeps when off screen.
 
@@ -17,7 +17,7 @@ precision highp float;
 precision mediump float;
 #endif
 varying vec3 vn;varying vec3 vp;varying float vu;uniform float t;
-const vec3 DEEP=vec3(.290,.059,.690);const vec3 BRAND=vec3(.549,.078,.988);const vec3 LITE=vec3(.718,.549,1.);
+const vec3 DEEP=vec3(.361,.220,.031);const vec3 BRAND=vec3(.800,.569,.118);const vec3 LITE=vec3(1.,.898,.620);
 void main(){
   vec3 N=normalize(vn);if(!gl_FrontFacing)N=-N;vec3 V=normalize(-vp);
   vec3 K=normalize(vec3(-.45,.75,.62));vec3 F=normalize(vec3(.75,-.35,.45));
@@ -29,7 +29,7 @@ void main(){
   float fr=pow(1.-max(dot(N,V),0.),3.);c+=LITE*fr*.42;
   float s=pow(max(dot(N,normalize(K+V)),0.),80.);
   float d=fract(vu-t*.03+.5)-.5;float sweep=exp(-d*d*60.);
-  c+=vec3(1.,.96,1.)*s*(.22+.7*sweep);
+  c+=vec3(1.,.97,.88)*s*(.34+.7*sweep);
   gl_FragColor=vec4(c,1.);
 }`;
 
