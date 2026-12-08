@@ -96,10 +96,36 @@ export function initNet() {
     const p = pc.getBoundingClientRect();
     svg.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
     svg.innerHTML = '';
+    const ob = outs.map((o) => o.getBoundingClientRect());
+    if (ob.length > 1 && Math.abs(ob[0].left - ob[1].left) < 2 && ob[1].top > ob[0].bottom - 1) {
+      // narrow screens: one column of cards; each wire leaves on the free side and runs down in its own lane to the
+      // PC box. The top card takes the outermost lane, so no wire crosses another one or a card.
+      const rtl = getComputedStyle(net).direction === 'rtl';
+      const dir = rtl ? -1 : 1;
+      const edge = (rtl ? Math.min(...ob.map((b) => b.left)) : Math.max(...ob.map((b) => b.right))) - r.left;
+      const n = ob.length, gapX = 14, lane = 18, rad = 8, y2 = p.top - r.top;
+      const seg = (d: string, cls: string) => { const e = document.createElementNS(NS, 'path'); e.setAttribute('d', d); e.setAttribute('class', cls); svg.append(e); };
+      ob.forEach((b, i) => {
+        const x1 = (rtl ? b.left : b.right) - r.left, y1 = b.top + b.height / 2 - r.top;
+        const lx = edge + dir * (gapX + (n - 1 - i) * lane);
+        const next = i + 1 < n ? ob[i + 1].top + ob[i + 1].height / 2 - r.top : y2;
+        const my = (y1 + next) / 2;
+        seg(`M${x1} ${y1}H${lx - dir * rad}Q${lx} ${y1} ${lx} ${y1 + rad}V${my}`, 'w w1');
+        seg(`M${lx} ${my}V${y2}`, 'w w2');
+        const g = document.createElementNS(NS, 'g');
+        g.setAttribute('class', 'cut');
+        g.setAttribute('transform', `translate(${lx} ${my})`);
+        g.innerHTML = '<circle r="11"/><path d="M-4-4l8 8M4-4l-8 8"/>';
+        svg.append(g);
+      });
+      return;
+    }
     outs.forEach((o, i) => {
       const b = o.getBoundingClientRect();
       const x1 = b.left + b.width / 2 - r.left, y1 = b.bottom - r.top;
-      const x2 = p.left + p.width * (0.2 + (0.6 * i) / Math.max(1, outs.length - 1)) - r.left, y2 = p.top - r.top;
+      // land in the same left-to-right order as the cards (in RTL the first card is on the right), so wires never cross
+      const k = ob.filter((q) => q.left < b.left).length;
+      const x2 = p.left + p.width * (0.2 + (0.6 * k) / Math.max(1, outs.length - 1)) - r.left, y2 = p.top - r.top;
       const my = (y1 + y2) / 2;
       // cubic from the node down to the PC, split at t = 0.5 so the cut opens in the middle
       const P = [[x1, y1], [x1, my], [x2, my], [x2, y2]];

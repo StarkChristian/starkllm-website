@@ -197,12 +197,15 @@ html[data-scheme='light'] .b-pcw { --pw-ok: #1d7a4c; --pw-no: #b8322a; }
 @media (max-width: 760px) {
   .b-seg { display: grid; width: 100%; }
   .b-seg label span { padding: 0.55rem 0.4rem; font-size: 0.85rem; gap: 0.3rem; }
-  .b-outs { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; }
-  .b-outs li { grid-column: span 2; padding: 0.7rem 0.35rem; }
-  .b-outs li:nth-child(4) { grid-column: 2 / span 2; }
+  /* one column of compact rows; the wires leave on the free side in their own lanes (modern-b.ts) */
+  .b-net { gap: 2.2rem; }
+  .b-outs { grid-template-columns: minmax(0, 1fr); gap: 0.55rem; width: calc(100% - 7.5rem); }
+  .b-outs li { grid-template-columns: auto minmax(0, 1fr); justify-items: start; align-items: center; text-align: start; column-gap: 0.7rem; padding: 0.5rem 0.75rem; border-radius: 14px; }
   .b-ov { display: none; }
-  .b-oi { width: 34px; height: 34px; }
-  .b-outs b { font-size: 0.8rem; line-height: 1.25; }
+  .b-oi { width: 32px; height: 32px; border-radius: 10px; }
+  .b-outs b { font-size: 0.88rem; line-height: 1.25; }
+  .b-wires .cut circle { r: 7px; }
+  .b-wires .cut path { stroke-width: 1.6; transform: scale(0.62); }
 }
 
 /* ---- themes ----------------------------------------------------------------------------------------------- */
