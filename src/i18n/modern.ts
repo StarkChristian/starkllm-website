@@ -30,7 +30,7 @@ const en = {
       'Offline: every line to the outside is cut. Your documents and the AI keep working.',
       'Confidential: offline, and in addition no web task, no task in a project folder and nothing copied to the clipboard.',
     ],
-    pc: 'Your PC', local: ['Documents', 'AI model', 'Search index'], clip: 'Clipboard', folder: 'Project folder',
+    pc: 'Your PC', local: ['Documents', 'AI model', 'Search index'], clip: 'Clipboard', folder: 'Project folder', flow: 'On your PC, documents go into the search index and from there to the AI model. At the Confidential level, the clipboard and the project folder are cut off from the model.',
     themesH: '23 themes. Try them on.',
     themesLede: 'The colours of the 23 app themes. Pick one and this page wears it.',
     themeNow: 'Theme',
@@ -77,7 +77,7 @@ const de: M = {
       'Offline: Jede Leitung nach außen ist gekappt. Ihre Dokumente und die KI arbeiten weiter.',
       'Vertraulich: offline und zusätzlich keine Web-Aufgabe, keine Aufgabe in einem Projektordner und nichts in der Zwischenablage.',
     ],
-    pc: 'Ihr PC', local: ['Dokumente', 'KI-Modell', 'Suchindex'], clip: 'Zwischenablage', folder: 'Projektordner',
+    pc: 'Ihr PC', local: ['Dokumente', 'KI-Modell', 'Suchindex'], clip: 'Zwischenablage', folder: 'Projektordner', flow: 'Auf Ihrem PC gehen die Dokumente in den Suchindex und von dort zum KI-Modell. In der Stufe „Vertraulich“ sind Zwischenablage und Projektordner vom Modell getrennt.',
     themesH: '23 Farbschemata. Probieren Sie sie an.',
     themesLede: 'Die Farben der 23 Farbschemata der App. Wählen Sie eines, und diese Seite trägt es.',
     themeNow: 'Farbschema',
@@ -122,7 +122,7 @@ const fa: M = {
       'آفلاین: همهٔ خطوط رو به بیرون قطع است. اسناد و هوش مصنوعی شما همچنان کار می‌کنند.',
       'محرمانه: آفلاین، و افزون بر آن نه کار وب، نه کاری در پوشهٔ پروژه و نه رونوشتی در کلیپ‌بورد.',
     ],
-    pc: 'رایانهٔ شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه',
+    pc: 'رایانهٔ شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه', flow: 'روی رایانهٔ شما، اسناد به نمایهٔ جست‌وجو می‌روند و از آنجا به مدل هوش مصنوعی. در سطح «محرمانه»، کلیپ‌بورد و پوشهٔ پروژه از مدل جدا می‌شوند.',
     themesH: '۲۳ پوسته. امتحانشان کنید.',
     themesLede: 'رنگ‌های ۲۳ پوستهٔ برنامه. یکی را برگزینید تا این صفحه هم همان را بپوشد.',
     themeNow: 'پوسته',
@@ -186,7 +186,7 @@ const fr: M = {
       'Hors ligne : toutes les lignes vers l’extérieur sont coupées. Vos documents et l’IA continuent de fonctionner.',
       'Confidentiel : hors ligne, et en plus aucune tâche web, aucune tâche dans un dossier de projet et rien dans le presse-papiers.',
     ],
-    pc: 'Votre PC', local: ['Documents', 'Modèle d’IA', 'Index de recherche'], clip: 'Presse-papiers', folder: 'Dossier de projet',
+    pc: 'Votre PC', local: ['Documents', 'Modèle d’IA', 'Index de recherche'], clip: 'Presse-papiers', folder: 'Dossier de projet', flow: 'Sur votre PC, les documents vont dans l’index de recherche, puis de là vers le modèle d’IA. Au niveau « Confidentiel », le presse-papiers et le dossier de projet sont coupés du modèle.',
     themesH: '', themesLede: '', themeNow: 'Thème', more: '',
     letters: [
       {
@@ -221,7 +221,7 @@ const es: M = {
       'Sin conexión: todas las líneas hacia fuera están cortadas. Sus documentos y la IA siguen funcionando.',
       'Confidencial: sin conexión y, además, ninguna tarea web, ninguna tarea en una carpeta de proyecto y nada en el portapapeles.',
     ],
-    pc: 'Su PC', local: ['Documentos', 'Modelo de IA', 'Índice de búsqueda'], clip: 'Portapapeles', folder: 'Carpeta de proyecto',
+    pc: 'Su PC', local: ['Documentos', 'Modelo de IA', 'Índice de búsqueda'], clip: 'Portapapeles', folder: 'Carpeta de proyecto', flow: 'En su PC, los documentos pasan al índice de búsqueda y de ahí al modelo de IA. En el nivel «Confidencial», el portapapeles y la carpeta de proyecto quedan separados del modelo.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -256,7 +256,7 @@ const it: M = {
       'Offline: ogni linea verso l’esterno è interrotta. I Suoi documenti e l’IA continuano a funzionare.',
       'Riservato: offline e, in più, nessuna attività web, nessuna attività in una cartella di progetto e niente negli appunti.',
     ],
-    pc: 'Il Suo PC', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto',
+    pc: 'Il Suo PC', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto', flow: 'Sul Suo PC i documenti vanno nell’indice di ricerca e da lì al modello di IA. Al livello «Riservato» gli appunti e la cartella di progetto sono scollegati dal modello.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -291,7 +291,7 @@ const tr: M = {
       'Çevrimdışı: dışarıya giden tüm hatlar kesik. Belgeleriniz ve yapay zekâ çalışmaya devam eder.',
       'Gizli: çevrimdışı, ayrıca web görevi yok, proje klasöründe görev yok ve panoya hiçbir şey kopyalanmaz.',
     ],
-    pc: 'Bilgisayarınız', local: ['Belgeler', 'Yapay zekâ modeli', 'Arama dizini'], clip: 'Pano', folder: 'Proje klasörü',
+    pc: 'Bilgisayarınız', local: ['Belgeler', 'Yapay zekâ modeli', 'Arama dizini'], clip: 'Pano', folder: 'Proje klasörü', flow: 'Bilgisayarınızda belgeler arama dizinine, oradan da yapay zekâ modeline gider. “Gizli” düzeyinde pano ve proje klasörü modelden ayrılır.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -326,7 +326,7 @@ const ja: M = {
       'オフライン：外部への接続はすべて切れています。文書とAIはそのまま使えます。',
       '機密：オフラインに加え、Webタスクもプロジェクトフォルダーでの作業も行わず、クリップボードにも何もコピーしません。',
     ],
-    pc: 'あなたのPC', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー',
+    pc: 'あなたのPC', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー', flow: 'あなたのPCの中で、文書は検索インデックスに入り、そこからAIモデルへ渡ります。「機密」レベルでは、クリップボードとプロジェクトフォルダーはモデルから切り離されます。',
     themesH: '', themesLede: '', themeNow: 'テーマ', more: '',
     letters: [
       {
@@ -361,7 +361,7 @@ const zh: M = {
       '离线：所有对外线路都已切断。您的文档和AI照常工作。',
       '机密：离线，并且不执行网页任务、不在项目文件夹中执行任务，也不向剪贴板复制任何内容。',
     ],
-    pc: '您的电脑', local: ['文档', 'AI模型', '搜索索引'], clip: '剪贴板', folder: '项目文件夹',
+    pc: '您的电脑', local: ['文档', 'AI模型', '搜索索引'], clip: '剪贴板', folder: '项目文件夹', flow: '在您的电脑上，文档进入搜索索引，再从那里交给AI模型。在“机密”级别下，剪贴板和项目文件夹与模型断开。',
     themesH: '', themesLede: '', themeNow: '主题', more: '',
     letters: [
       {
@@ -396,7 +396,7 @@ const ar: M = {
       'دون اتصال: كل الخطوط إلى الخارج مقطوعة. مستنداتك والذكاء الاصطناعي يواصلان العمل.',
       'سرّي: دون اتصال، وفوق ذلك لا مهام ويب ولا مهام في مجلد مشروع ولا نسخ لأي شيء إلى الحافظة.',
     ],
-    pc: 'حاسوبك', local: ['المستندات', 'نموذج الذكاء الاصطناعي', 'فهرس البحث'], clip: 'الحافظة', folder: 'مجلد المشروع',
+    pc: 'حاسوبك', local: ['المستندات', 'نموذج الذكاء الاصطناعي', 'فهرس البحث'], clip: 'الحافظة', folder: 'مجلد المشروع', flow: 'على حاسوبك تنتقل المستندات إلى فهرس البحث ومنه إلى نموذج الذكاء الاصطناعي. في المستوى «سرّي» تُفصل الحافظة ومجلد المشروع عن النموذج.',
     themesH: '', themesLede: '', themeNow: 'السمة', more: '',
     letters: [
       {

@@ -195,10 +195,12 @@ const web = feats.find((t) => t.shot === '09-web-task');
         </ul>
         <div class="b-pc">
           <p class="b-pc-h"><Icon name="pc" size={20} />{m.b.pc}</p>
-          <ul>
-            {m.b.local.map((x) => <li class="ok"><Icon name="check" size={14} />{x}</li>)}
-            <li class="lk"><Icon name="lock" size={14} />{m.b.clip}</li>
-            <li class="lk"><Icon name="lock" size={14} />{m.b.folder}</li>
+          <p class="m-sr">{m.b.flow}</p>
+          <svg class="b-pcw" aria-hidden="true" focusable="false"></svg>
+          <ul class="b-chips">
+            {m.b.local.map((x, i) => <li class="ok" data-n={['doc', 'model', 'idx'][i]}><Icon name="check" size={14} />{x}</li>)}
+            <li class="lk" data-n="clip"><Icon name="lock" size={14} />{m.b.clip}</li>
+            <li class="lk" data-n="folder"><Icon name="lock" size={14} />{m.b.folder}</li>
           </ul>
         </div>
       </div>

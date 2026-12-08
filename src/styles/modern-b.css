@@ -168,6 +168,29 @@ html.m-b[data-scheme='light'] .b-warn b, html.m-b[data-scheme='light'] .b-warn s
 .b-pc li.lk svg { display: none; }
 [data-level='2'] .b-pc li.lk { text-decoration: line-through; color: var(--m-fg3); border-color: rgba(229, 72, 77, 0.6); background: rgba(229, 72, 77, 0.1); }
 [data-level='2'] .b-pc li.lk svg { display: block; color: #ff6b6f; }
+/* chips inside the PC box with the wires between them (drawn by modern-b.ts from the chip positions) */
+.b-pc:has(.b-chips) { container-type: inline-size; }
+.b-pc ul.b-chips { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, auto); grid-template-areas: 'doc idx model' '. clip folder'; justify-content: space-between; justify-items: center; gap: 2.4rem 2.2rem; padding: 0.2rem 0.4rem 0.3rem; }
+.b-chips [data-n='doc'] { grid-area: doc; } .b-chips [data-n='idx'] { grid-area: idx; } .b-chips [data-n='model'] { grid-area: model; }
+.b-chips [data-n='clip'] { grid-area: clip; } .b-chips [data-n='folder'] { grid-area: folder; }
+.b-pc .b-chips li { white-space: nowrap; background: color-mix(in srgb, var(--t-text) 6%, var(--t-card)); }
+.b-pc ul.b-chips.stack { grid-template-columns: auto; grid-template-areas: 'doc' 'idx' 'model' 'clip' 'folder'; justify-content: center; row-gap: 1.7rem; }
+@container (max-width: 26rem) { .b-pc ul.b-chips { grid-template-columns: auto; grid-template-areas: 'doc' 'idx' 'model' 'clip' 'folder'; justify-content: center; row-gap: 1.7rem; } }
+.b-pcw { --pw-ok: var(--m-ok); --pw-no: var(--m-warn); position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+html[data-scheme='light'] .b-pcw { --pw-ok: #1d7a4c; --pw-no: #b8322a; }
+.b-pcw path { fill: none; stroke-linecap: round; transition: stroke 0.4s, opacity 0.4s; }
+.b-pcw .pw-main { stroke: var(--pw-ok); stroke-width: 2.2; }
+/* the moving light: a zero-length dash with round caps that travels along the main path */
+.b-pcw .pw-dot { stroke: color-mix(in srgb, var(--pw-ok) 30%, #fff); stroke-width: 7; stroke-dasharray: 0 100; filter: drop-shadow(0 0 4px var(--pw-ok)); display: none; }
+@media (prefers-reduced-motion: no-preference) { .b-pcw .pw-dot { display: inline; animation: pw-run 5.5s linear infinite; } }
+@keyframes pw-run { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+.b-pcw .pw-lk { stroke: color-mix(in srgb, var(--pw-ok) 55%, transparent); stroke-width: 1.6; }
+.b-pcw .pw-lock { opacity: 0; transition: opacity 0.3s 0.1s; }
+.b-pcw .pw-lock circle { fill: var(--t-card); stroke: var(--pw-no); stroke-width: 1.4; }
+.b-pcw .pw-lock path { fill: none; stroke: var(--pw-no); stroke-width: 1.5; stroke-linejoin: round; }
+.b-pcw .pw-lock rect { fill: var(--pw-no); }
+[data-level='2'] .b-pcw .pw-lk { stroke: var(--pw-no); stroke-dasharray: 4 5; }
+[data-level='2'] .b-pcw .pw-lock { opacity: 1; }
 .b-status { margin-block-start: 1.6rem; padding: 0.9rem 1.1rem; border-radius: 14px; background: color-mix(in srgb, var(--t-text) 5%, transparent); border-inline-start: 3px solid var(--t-acc); font-size: 1rem; }
 [data-level='1'] .b-status { border-color: #d97706; }
 [data-level='2'] .b-status { border-color: #b4232a; }
