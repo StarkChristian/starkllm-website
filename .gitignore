@@ -13,3 +13,4 @@ src/data/release.json
 src/assets/crops/
 .astro-cache
 .dist-*
+.wrangler/

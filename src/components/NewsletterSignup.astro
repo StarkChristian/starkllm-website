@@ -1,7 +1,8 @@
 ---
-// "Get notified about new versions": email field, button and one line of consent, posting straight to the hosted
-// sign-up endpoint of Zoho Campaigns (double opt-in; Zoho sends the confirmation mail). The site stores nothing and loads
-// no third-party script. Rendered only once src/config/newsletter.ts has the Zoho values (or with the local preview flag).
+// "Get notified about new versions": email field, button and one line of consent, posting to our own endpoint
+// /api/newsletter, which adds the address to Zoho Campaigns (double opt-in; Zoho sends the confirmation mail). The site
+// stores nothing and loads no third-party script. Rendered only while src/config/newsletter.ts switches it on (or with the
+// local preview flag).
 // Used in the footer of every page (SiteFooter.astro) and on the download page (DownloadPage.astro).
 import { NEWSLETTER, NEWSLETTER_SHOW, NEWSLETTER_FORCED } from '../config/newsletter';
 import { newsletter, newsletterPrivacyHref } from '../i18n/newsletter';
@@ -25,17 +26,14 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
       <label class="sr-only" for={`${id}-email`}>{t.label}</label>
       <input class="nl-input" id={`${id}-email`} type="email" name={NEWSLETTER.emailField} required maxlength="254"
         autocomplete="email" inputmode="email" spellcheck="false" placeholder={t.label} />
-      {NEWSLETTER.listKey && <input type="hidden" name={NEWSLETTER.listKeyField} value={NEWSLETTER.listKey} />}
-      {NEWSLETTER.languageField && <input type="hidden" name={NEWSLETTER.languageField} value={lang} />}
-      {Object.entries(NEWSLETTER.hidden).map(([k, v]) => <input type="hidden" name={k} value={v} />)}
-      {/* bots fill every field; this one has no name, so it is never sent, and a filled one stops the script */}
-      <input class="nl-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" data-nl-hp />
+      {/* bots fill every field; a filled trap stops the script, and the endpoint ignores a sign-up that carries it */}
+      <input class="nl-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" data-nl-hp />
       <button class="btn primary small" type="submit">{t.button}</button>
     </form>
     <p class="nl-status" role="status" aria-live="polite" data-nl-status></p>
     <script is:inline>
-      // Sends the address to Zoho Campaigns with fetch (the page stays put and shows "check your inbox"); if fetch fails, the
-      // ordinary form POST goes to Zoho instead. Without JavaScript the form posts by itself. Texts come from the page.
+      // Sends the address to our endpoint with fetch (the page stays put and shows "check your inbox" or an error); without
+      // JavaScript the form posts by itself and the endpoint answers with a short page. Texts come from the page.
       // Inline and only inside the block: while the sign-up is switched off, no page carries this script.
       (function () {
         var valid = function (s) { return s.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s); };
@@ -58,10 +56,10 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
             var trap = form.querySelector('[data-nl-hp]');
             if ((trap && trap.value) || form.dataset.preview || !form.getAttribute('action')) { done(); return; }
             button.disabled = true;
-            // no-cors: Zoho's answer cannot be read; a request that went through counts as sent, Zoho mails the confirmation.
-            // The referrer is only the site origin (https://www.starkllm.com/): without it, Zoho seemed to hold sign-ups as possible spam (no confirmation mail), while its own form page worked.
-            fetch(form.getAttribute('action'), { method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'strict-origin-when-cross-origin', body: new URLSearchParams(new FormData(form)) })
-              .then(done, function () { say(form.dataset.failed); HTMLFormElement.prototype.submit.call(form); })
+            fetch(form.getAttribute('action'), { method: 'POST', credentials: 'omit', headers: { 'X-NL': '1', Accept: 'application/json' }, body: new FormData(form) })
+              .then(function (r) { return r.json().catch(function () { return {}; }); })
+              .then(function (d) { if (d && d.ok) done(); else say(d && d.error === 'invalid' ? form.dataset.invalid : form.dataset.failed); },
+                    function () { say(form.dataset.failed); })
               .finally(function () { button.disabled = false; });
           });
         });
