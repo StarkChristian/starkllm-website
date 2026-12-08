@@ -19,9 +19,9 @@ if (!/^\/api\/[a-z-]+$/.test(NEWSLETTER.action)) {
 }
 
 /** True when the sign-up block is built into the pages. */
-// Paused by the owner on 8 Dec 2026 until the endpoint is tested with a real confirmation mail.
-// To switch it on, set PAUSED to false (the endpoint needs its Zoho secrets first: tools/newsletter-zoho-key.sh).
-const PAUSED = true;
+// Paused by the owner on 8 Dec 2026; switched on 9 Dec 2026 after a real confirmation mail arrived via /api/newsletter.
+// To pause it again, set PAUSED to true (the endpoint keeps working; only the form disappears from the pages).
+const PAUSED = false;
 export const NEWSLETTER_ON = !PAUSED && Boolean(NEWSLETTER.action);
 /** Local screenshot flag (PUBLIC_NEWSLETTER_FORCE=1): shows the block although the sign-up is paused. */
 export const NEWSLETTER_FORCED = !NEWSLETTER_ON && import.meta.env.PUBLIC_NEWSLETTER_FORCE === '1';
