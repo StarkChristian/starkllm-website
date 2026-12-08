@@ -5,6 +5,8 @@
 //   action:  the `action` of its <form> (for the EU data centre usually https://maillist-manage.eu/weboptin.zc)
 //   listKey: the value of the hidden list-key input (its name goes into `listKeyField`)
 //   hidden:  every other <input type="hidden" name=... value=...> of that embed code (zx, zcvers, mode, zc_formIx, ...)
+// Values from the form of the list "StarkLLM updates" (public form ids from https://zcmp.eu/UPUb, not secrets; Zoho's
+// optional LASTNAME field is left out).
 // The site sends the address straight to Zoho (plain form POST, or fetch with the form POST as fallback). It stores nothing,
 // loads no Zoho script and no tracking pixel. Zoho sends the double opt-in confirmation mail.
 //
@@ -13,9 +15,9 @@
 
 export const NEWSLETTER = {
   /** Form action URL of the Zoho Campaigns sign-up form (https only). */
-  action: '',
+  action: 'https://zcv2-zcmp.maillist-manage.eu/weboptin.zc',
   /** List key of the list "StarkLLM updates". */
-  listKey: '',
+  listKey: '1431c696918f8a33',
   /** Name of the hidden input that carries the list key in Zoho's embed code. Check it against the embed code. */
   listKeyField: 'zcld',
   /** Name of the email input in Zoho's embed code. */
@@ -24,7 +26,18 @@ export const NEWSLETTER = {
    *  (en, de, fa, ...), so the release mail can go out per language. Empty: no language is sent. */
   languageField: '',
   /** The other hidden inputs of Zoho's embed code, copied as they are: { name: value }. */
-  hidden: {} as Record<string, string>,
+  hidden: {
+    submitType: 'optinCustomView',
+    emailReportId: '',
+    formType: 'QuickForm',
+    zx: '14aeac467a',
+    zcvers: '2.0',
+    oldListIds: '',
+    mode: 'OptinCreateView',
+    zctd: '',
+    zc_trackCode: 'ZCFORMVIEW',
+    zc_formIx: '3za424bae95920e404b95ec1576760a9bce7137b7627d3d086cece5f424c106949',
+  } as Record<string, string>,
 };
 
 const allowedHosts = /(^|\.)(maillist-manage\.(eu|com|in|com\.au|jp|com\.cn|ca|sa)|zohocampaigns\.(eu|com)|campaigns\.zoho\.(eu|com|in|com\.au|jp))$/;
