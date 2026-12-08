@@ -20,6 +20,9 @@ export const NEWSLETTER = {
   listKeyField: 'zcld',
   /** Name of the email input in Zoho's embed code. */
   emailField: 'CONTACT_EMAIL',
+  /** Optional: name of a custom Zoho contact field (e.g. "Language", a hidden field in the form) that gets the page language
+   *  (en, de, fa, ...), so the release mail can go out per language. Empty: no language is sent. */
+  languageField: '',
   /** The other hidden inputs of Zoho's embed code, copied as they are: { name: value }. */
   hidden: {} as Record<string, string>,
 };
