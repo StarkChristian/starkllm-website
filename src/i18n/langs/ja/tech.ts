@@ -134,11 +134,11 @@ const pages = {
   'tech-themes': {
     title: 'テーマ | StarkLLM', eyebrow: '外観',
     shot: 'appearance', shotAlt: 'StarkLLMの設定、Appearance（外観）：テーマギャラリー（英語のインターフェース）',
-    h1: 'テーマ', lede: '有機EL画面向けの真っ黒なものから、明るいテーマ、模様のあるテーマまで、13種類のカラーテーマがあります。',
+    h1: 'テーマ', lede: 'ダークかライトか、落ち着いた雰囲気か遊び心のあるものか。ロービジョンの方向けのハイコントラストもあります。StarkLLMのテーマは全23種類。',
     sections: [
-      { h: ja.what, p: 'StarkLLMには13種類のテーマがあります：Midnight Indigo（標準）、OLED Pitch Black、Liquid Glass、Cyberpunk Rose、Matrix Emerald、Sunset Volcano、Arctic Frost、Daylight Minimal、さらに5種類の模様のテーマDoodle Chat、Doodle Night、Flower Meadow、Matrix Code、Starry Nightです。' },
+      { h: ja.what, p: 'StarkLLMのテーマは全23種類。' },
       { h: ja.why, p: 'コントラストと明るさが画面や部屋に合っていると、長時間使っても目が疲れにくくなります。' },
-      { h: ja.how, p: 'サイドバーの下にあるパレットのボタンか、「設定 › 外観」でテーマを変更します。選んだテーマは保存され、すぐに適用されます。' },
+      { h: ja.how, p: '「設定 › 外観」で選ぶとすぐに切り替わり、次回の起動時もそのまま保たれます。' },
     ],
   },
 };

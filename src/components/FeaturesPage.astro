@@ -11,7 +11,7 @@ const tt = themesText[Astro.props.lang as Lang];
 const { lang } = Astro.props as { lang: Lang };
 const c = features[lang];
 const cm = common[lang];
-// 2.8: the themes section speaks of the new set (and no longer of the palette icon); the old texts stay for 2.7
+// 2.8: the themes section speaks of the new set (the stored heading is the same 2.8 text)
 const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' && hasThemes
   ? { ...s, h2: tt.strip.h2 } : s));
 ---

@@ -136,11 +136,11 @@ const pages = {
   'tech-themes': {
     title: 'Temalar | StarkLLM', eyebrow: 'Görünüm',
     shot: 'appearance', shotAlt: 'StarkLLM ayarları, Appearance (Görünüm): tema galerisi (arayüz İngilizce)',
-    h1: 'Temalar', lede: 'Koyu ve açık temalardan yüksek kontrasta ve desenli temalara kadar 23 renk teması.',
+    h1: 'Temalar', lede: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de 23 tema var.',
     sections: [
-      { h: en.what, p: 'StarkLLM’in 23 teması vardır: koyu, açık, yüksek kontrastlı ve desenli temalar. Yeni kurulumlarda varsayılan koyu tema Karalama Gece, açık tema Kâğıt’tır; Sıvı Cam kaldırıldı ve onu kullananlar Gece Yarısı temasına geçer.' },
+      { h: en.what, p: 'StarkLLM’de 23 tema var.' },
       { h: en.why, p: 'Kontrast ve parlaklık ekranınıza ve odanıza uyduğunda uzun oturumlar gözlere daha az yük bindirir.' },
-      { h: en.how, p: 'Temayı kenar çubuğunun altındaki palet düğmesiyle veya Ayarlar › Görünüm bölümünden değiştirin. Seçim kaydedilir ve hemen uygulanır.' },
+      { h: en.how, p: 'Ayarlar › Görünüm bölümünden birini seçtiğinizde değişiklik hemen görünür ve bir sonraki açılışta da korunur.' },
     ],
   },
 };

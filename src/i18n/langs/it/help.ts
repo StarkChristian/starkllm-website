@@ -14,7 +14,7 @@ export default {
       { t: 'Docker Desktop (facoltativo, avanzato)', v: 'Non serve più dalla v2.2. Se lo preferisce, scelga "Usa Docker Desktop per il motore (avanzato)" nel menu dell\'area di notifica; StarkLLM esegue allora il suo motore in Docker Desktop, con gli stessi dati.' },
       { t: 'Dal codice sorgente (facoltativo)', v: 'Gli sviluppatori possono compilare e avviare il motore dal codice sorgente su GitHub con docker compose up --build -d.' },
     ],
-    warn: `Le versioni precedenti alla 2.2 richiedevano Docker Desktop e WSL2, e la v2.0.0 (prima del 24 ottobre 2026) non avviava proprio nulla. Installi la v${V}.`,
+    warn: `Le versioni precedenti alla 2.2 richiedevano Docker Desktop e WSL2. Installi la v${V}.`,
   },
   steps: {
     h2: 'Lista di controllo dell\'installazione, con una prova per ogni passaggio',

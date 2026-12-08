@@ -184,10 +184,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Apariencia', shot: '14-themes',
-      h2: 'Trece temas',
+      h2: 'Elija su estilo',
       lede: 'Claros y oscuros, sobrios y divertidos, o de alto contraste: de Noche de garabatos y Papel a Negro puro y Alto contraste claro, además de temas con dibujos como Garabatos y Noche estrellada.',
       points: [
-        { k: 'Cambio al instante', v: 'Haga clic en el icono de la paleta en la barra lateral y el tema cambia sin reiniciar.' },
+        { k: 'Cambio al instante', v: 'Elija uno en Ajustes › Apariencia: el cambio se ve al instante y se mantiene la próxima vez que abra la aplicación.' },
         { k: 'Diez idiomas', v: 'La interfaz habla inglés, alemán, español, francés, italiano, turco, árabe, persa, chino y japonés, de derecha a izquierda en árabe y persa. Las fechas siguen su idioma (hégira solar en persa), o el calendario que elija en Ajustes › Idioma y región › Calendario: gregoriano, hégira solar o islámico.' },
       ],
     },

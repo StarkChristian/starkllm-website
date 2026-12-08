@@ -16,7 +16,7 @@ export default {
       { t: 'Docker Desktop (isteğe bağlı, ileri düzey)', v: 'v2.2’den beri gerekmez. Tercih ederseniz tepsi menüsünde “Motor için Docker Desktop kullan (ileri düzey)” seçeneğini seçin; StarkLLM bu durumda motorunu aynı verilerle Docker Desktop’ta çalıştırır.' },
       { t: 'Kaynaktan (isteğe bağlı)', v: 'Geliştiriciler motoru GitHub’daki kaynak koddan docker compose up --build -d ile derleyip çalıştırabilir.' },
     ],
-    warn: `2.2’den önceki sürümler Docker Desktop ve WSL2 gerektiriyordu; v2.0.0 (24 Ekim 2026’dan önce) ise hiçbir şey başlatmıyordu. Lütfen v${V} sürümünü kurun.`,
+    warn: `2.2’den önceki sürümler Docker Desktop ve WSL2 gerektiriyordu. Lütfen v${V} sürümünü kurun.`,
   },
   steps: {
     h2: 'Her adımı için test içeren kurulum kontrol listesi',

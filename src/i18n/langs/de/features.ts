@@ -184,10 +184,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Darstellung', shot: '14-themes',
-      h2: 'Dreizehn Farbschemata',
+      h2: 'Wählen Sie Ihr Design',
       lede: 'Hell und dunkel, ruhig und verspielt oder mit hohem Kontrast: von Kritzel-Nacht und Papier bis Echtes Schwarz und Hoher Kontrast hell, dazu Farbschemata mit Muster wie Kritzelei und Sternennacht.',
       points: [
-        { k: 'Sofort umgeschaltet', v: 'Ein Klick auf das Paletten-Symbol in der Seitenleiste wechselt das Farbschema ohne Neustart.' },
+        { k: 'Sofort umgeschaltet', v: 'Sie wählen eines unter Einstellungen › Darstellung; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten.' },
         { k: 'Zehn Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Daten folgen Ihrer Sprache (auf Persisch im Sonnenkalender, Sonnen-Hidschri) oder dem Kalender, den Sie unter Einstellungen › Sprache › Kalender wählen: Gregorianisch, Sonnen-Hidschri oder Islamisch (Hidschri).' },
       ],
     },

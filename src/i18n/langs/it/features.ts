@@ -187,10 +187,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Aspetto', shot: '14-themes',
-      h2: 'Tredici temi',
+      h2: 'Scelga il Suo stile',
       lede: 'Chiari e scuri, sobri e giocosi, oppure ad alto contrasto: da «Scarabocchi notturni» e «Carta» a «Nero assoluto» e «Contrasto elevato chiaro», più temi con motivi come «Scarabocchi» e «Notte stellata».',
       points: [
-        { k: 'Cambio immediato', v: 'Clicchi sull’icona della tavolozza nella barra laterale e il tema cambia senza riavviare.' },
+        { k: 'Cambio immediato', v: 'Ne sceglie uno in Impostazioni › Aspetto: la modifica si vede subito e resta anche al prossimo avvio.' },
         { k: 'Dieci lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano, turco, arabo, persiano, cinese e giapponese, con un layout da destra a sinistra per arabo e persiano. Le date seguono la lingua (egira solare in persiano) o il calendario che sceglie in Impostazioni › Lingua e formati › Calendario: gregoriano, egira solare o islamico.' },
       ],
     },

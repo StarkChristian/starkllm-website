@@ -187,10 +187,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Görünüm', shot: '14-themes',
-      h2: '23 tema',
+      h2: 'Görünümünüzü seçin',
       lede: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de 23 tema var; Karalama Gece ve Kâğıt’tan Tam Siyah ve Yüksek Karşıtlık Açık’a, ayrıca Karalama ve Yıldızlı Gece gibi desenli temalar.',
       points: [
-        { k: 'Anında değişir', v: 'Kenar çubuğundaki palet simgesine tıklayın; tema yeniden başlatmadan değişir.' },
+        { k: 'Anında değişir', v: 'Ayarlar › Görünüm bölümünden birini seçtiğinizde değişiklik hemen görünür ve bir sonraki açılışta da korunur.' },
         { k: 'On dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca konuşur; Arapça ve Farsça için sağdan sola düzen vardır. Tarihler dilinize uyar (Farsçada Hicri şemsi) ya da Ayarlar › Dil ve Bölge › Takvim bölümünde seçtiğiniz takvime: Miladi, Hicri şemsi veya Hicri kameri.' },
       ],
     },

@@ -186,10 +186,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Apparence', shot: '14-themes',
-      h2: 'Treize thèmes',
+      h2: 'Choisissez votre style',
       lede: 'Clairs et sombres, sobres et ludiques, ou à contraste élevé : de Gribouillis de nuit et Papier à Noir absolu et Contraste élevé clair, plus des thèmes à motifs comme Gribouillis et Nuit étoilée.',
       points: [
-        { k: 'Changés instantanément', v: 'Cliquez sur l’icône de palette dans la barre latérale : le thème change sans redémarrage.' },
+        { k: 'Changés instantanément', v: 'Vous en choisissez un dans Paramètres › Apparence ; le changement s’applique aussitôt et reste en place au prochain démarrage.' },
         { k: 'Dix langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais, de droite à gauche pour l’arabe et le persan. Les dates suivent votre langue (hégire solaire en persan), ou le calendrier que vous choisissez dans Paramètres › Langue et région › Calendrier : grégorien, hégire solaire ou islamique.' },
       ],
     },

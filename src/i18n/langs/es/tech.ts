@@ -134,11 +134,11 @@ const pages = {
   'tech-themes': {
     title: 'Temas | StarkLLM', eyebrow: 'Apariencia',
     shot: 'appearance', shotAlt: 'Ajustes de StarkLLM, Apariencia: la galería de temas (interfaz en inglés)',
-    h1: 'Temas', lede: 'Trece temas de color, desde el negro puro para pantallas OLED hasta temas claros y temas con motivos.',
+    h1: 'Temas', lede: 'Oscuro o claro, sereno o divertido, o de alto contraste para personas con baja visión: StarkLLM tiene 23 temas.',
     sections: [
-      { h: es.what, p: 'StarkLLM tiene trece temas: Índigo medianoche (el predeterminado), Negro puro OLED, Cristal líquido, Rosa ciberpunk, Esmeralda Matrix, Volcán al atardecer, Escarcha ártica y Luz de día minimalista, más cinco temas con motivos: Chat de garabatos, Noche de garabatos, Prado de flores, Código Matrix y Noche estrellada.' },
+      { h: es.what, p: 'StarkLLM tiene 23 temas.' },
       { h: es.why, p: 'Las sesiones largas cansan menos la vista cuando el contraste y el brillo se adaptan a su pantalla y a su habitación.' },
-      { h: es.how, p: 'Cambie el tema con el botón de la paleta, al final de la barra lateral, o en Ajustes › Apariencia. La elección se guarda y se aplica de inmediato.' },
+      { h: es.how, p: 'Elija uno en Ajustes › Apariencia: el cambio se ve al instante y se mantiene la próxima vez que abra la aplicación.' },
     ],
   },
 };

@@ -187,10 +187,10 @@ export default {
     },
     {
       id: 'themes', icon: 'palette', tag: 'Appearance', shot: '14-themes',
-      h2: 'Thirteen themes',
+      h2: 'Choose your look',
       lede: 'Light and dark, calm and playful, or high contrast: from Doodle Night and Paper to True Black and High Contrast Light, plus pattern themes such as Doodle and Starry Night.',
       points: [
-        { k: 'Switched at once', v: 'Click the palette icon in the sidebar and the theme changes without a restart.' },
+        { k: 'Switched at once', v: 'You pick one in Settings › Appearance; the change shows at once and stays for the next start.' },
         { k: 'Ten languages', v: 'The interface speaks English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese, with a right-to-left layout for Arabic and Persian. Dates follow your language (Solar Hijri in Persian), or the calendar you choose in Settings › Language & Locale › Calendar: Gregorian, Solar Hijri or Islamic.' },
       ],
     },

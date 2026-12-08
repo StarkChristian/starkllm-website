@@ -13,7 +13,7 @@ export default {
       { t: 'Docker Desktop (opcional, avanzado)', v: 'Ya no hace falta desde la v2.2. Si lo prefiere, elija «Usar Docker Desktop para el motor (avanzado)» en el menú de la bandeja; StarkLLM ejecuta entonces su motor en Docker Desktop, con los mismos datos.' },
       { t: 'Desde el código fuente (opcional)', v: 'Los desarrolladores pueden compilar y ejecutar el motor desde el código fuente de GitHub con docker compose up --build -d.' },
     ],
-    warn: `Las versiones anteriores a la 2.2 necesitaban Docker Desktop y WSL2, y la v2.0.0 (anterior al 24 de octubre de 2026) no iniciaba nada en absoluto. Instale la v${V}.`,
+    warn: `Las versiones anteriores a la 2.2 necesitaban Docker Desktop y WSL2. Instale la v${V}.`,
   },
   steps: {
     h2: 'Lista de instalación con una prueba para cada paso',
@@ -98,7 +98,7 @@ export default {
       ['El primer arranque tarda mucho', 'Se descargan entre 3 y 10 GB de modelos de IA (hace falta internet); el motor viene con el instalador. Ollama se instala una vez, lo haga StarkLLM o usted.'],
       ['Las respuestas pueden ser incorrectas', 'El modelo por defecto (qwen3:4b en la mayoría de los PC) puede confundir valores parecidos, calcular mal o pasar por alto un dato. Compruebe siempre la fuente citada en las decisiones importantes.'],
       ['Preguntas en un idioma distinto al del documento', 'A menudo no se responde una pregunta en inglés sobre un documento en alemán, porque el modelo de embeddings es más fuerte en inglés. Pregunte en el idioma del documento.'],
-      ['Un modelo de imágenes se descarga una sola vez', 'Cuando una imagen o una página escaneada tiene muy poco texto legible, StarkLLM descarga una sola vez el modelo de imágenes que encaja con su PC (unos 3 a 8 GB) y deja que describa la imagen. El documento muestra «Embedding» hasta que termina.'],
+      ['Un modelo de imágenes se descarga una sola vez', 'Cuando una imagen o una página escaneada tiene muy poco texto legible, StarkLLM descarga una sola vez el modelo de imágenes que encaja con su PC (unos 3 a 8 GB) y deja que describa la imagen.'],
       ['Archivos largos sin signos de puntuación', 'Los registros y archivos similares pueden indexarse como trozos muy grandes, así que resulta difícil encontrar los valores sueltos que contienen.'],
       ['Versiones antiguas y nuevas', 'El asistente no sabe qué versión de un documento es la vigente a menos que lo diga el texto.'],
       ['No probado en todos los PC con Windows', 'No hemos podido probarlo en todos los PC con Windows; si un paso falla en su PC, avísenos en info@starkllm.com.'],
