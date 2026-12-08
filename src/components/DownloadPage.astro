@@ -6,6 +6,7 @@ import AppShot from './AppShot.astro';
 import Faq from './Faq.astro';
 import TrustBar from './TrustBar.astro';
 import PcCheck from './PcCheck.astro';
+import NewsletterSignup from './NewsletterSignup.astro';
 import RequirementsBox from './RequirementsBox.astro';
 import { download, GITHUB_URL } from '../i18n/download';
 import { localePath, languages, type Lang } from '../i18n/ui';
@@ -74,6 +75,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
     </div>
     <p class="dl-note">{lt.download.point}</p>
     <PcCheck lang={lang} />
+    <NewsletterSignup lang={lang} variant="page" />
   </div>
 </section>
 
