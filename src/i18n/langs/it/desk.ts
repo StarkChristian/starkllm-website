@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Domanda', a: 'Risposta', src: 'Fonte', demoq: 'Entro quando devo pagare?', demoa: 'Entro il 15 dicembre 2026. Il saldo è di 186,40 €.', demosrc: 'Lettera di Acque di Valgrigia, pagina 1' },
   stamps: { year: '2026', received: ['Ricevuta', '27 nov.'], read: ['Letta', '27 nov.'], looked: ['Cercata', '2 dic.'], away: ['Riposta', '27 nov.'], way: ['In viaggio', '6 dic.'], filed: ['Archiviata', '16 dic.'] },
   paper: {
-    h2: 'Ha molti documenti cartacei, e quasi tutti sono troppo privati per caricarli da qualche parte. La soluzione è proprio qui.',
+    h2: 'Ha molti documenti cartacei, e quasi tutti sono troppo privati per caricarli da qualche parte, ma la soluzione è proprio qui.',
     p1: 'Una bolletta, un avviso fiscale, la lettera del medico, quaranta pagine di contratto. Da qualche parte ci sono scadenze che non può perdere.',
     p2: 'Un’IA potrebbe leggere tutto, ma la maggior parte dei servizi vuole prima i Suoi documenti sui propri server.',
     p3: 'StarkLLM rovescia le cose: il modello viene sul Suo PC e i Suoi documenti restano dove sono.',
