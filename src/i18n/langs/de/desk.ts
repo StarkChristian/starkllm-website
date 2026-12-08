@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Frage', a: 'Antwort', src: 'Quelle', demoq: 'Bis wann muss ich zahlen?', demoa: 'Bis zum 15. Dezember 2026. Offen sind 186,40 €.', demosrc: 'Brief vom Wasserwerk Grauwerder, Seite 1' },
   stamps: { year: '2026', received: ['Eingang', '27. Nov.'], read: ['Gelesen', '27. Nov.'], looked: ['Gesucht', '2. Dez.'], away: ['Schublade', '27. Nov.'], way: ['Unterwegs', '6. Dez.'], filed: ['Abgelegt', '16. Dez.'] },
   paper: {
-    h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen. Wir haben die Lösung.',
+    h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen, doch wir haben die Lösung.',
     p1: 'Eine Rechnung, ein Steuerbescheid, ein Arztbrief, vierzig Seiten Vertrag. Irgendwo darin stehen Termine, die Sie nicht verpassen dürfen.',
     p2: 'Eine KI könnte das alles lesen, aber die meisten Dienste wollen Ihre Papiere zuerst auf ihren Servern haben.',
     p3: 'StarkLLM dreht das um: Das Modell kommt auf Ihren PC, und Ihre Papiere bleiben, wo sie sind.',

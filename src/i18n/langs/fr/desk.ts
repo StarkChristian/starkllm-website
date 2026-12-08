@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Question', a: 'Réponse', src: 'Source', demoq: 'Jusqu’à quand dois-je payer ?', demoa: 'Avant le 15 décembre 2026. Le solde est de 186,40 €.', demosrc: 'Courrier des Eaux de Valgris, page 1' },
   stamps: { year: '2026', received: ['Reçu', '27 nov.'], read: ['Lu', '27 nov.'], looked: ['Recherché', '2 déc.'], away: ['Rangé', '27 nov.'], way: ['En route', '6 déc.'], filed: ['Classé', '16 déc.'] },
   paper: {
-    h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit. La solution est juste ici.',
+    h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit, mais la solution est juste ici.',
     p1: 'Une facture, un avis d’imposition, un courrier du médecin, quarante pages de contrat. Quelque part, il y a des dates à ne pas manquer.',
     p2: 'Une IA pourrait tout lire, mais la plupart des services veulent d’abord vos papiers sur leurs serveurs.',
     p3: 'StarkLLM inverse la logique : le modèle vient sur votre PC, et vos papiers restent où ils sont.',

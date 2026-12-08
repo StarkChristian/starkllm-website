@@ -37,7 +37,7 @@ export default {
   reply: { q: 'Question', a: 'Answer', src: 'Source', demoq: 'When do I have to pay?', demoa: 'By 15 December 2026. The balance is €186.40.', demosrc: 'Letter from Greyvale Water, page 1' },
   stamps: { year: '2026', received: ['Received', '27 Nov'], read: ['Read', '27 Nov'], looked: ['Looked up', '2 Dec'], away: ['Put away', '27 Nov'], way: ['On the way', '6 Dec'], filed: ['Filed', '16 Dec'] },
   paper: {
-    h2: 'You have lots of paper, and most of it is too private to upload anywhere. We have the solution.',
+    h2: 'You have lots of paper, and most of it is too private to upload anywhere, but we have the solution.',
     p1: 'A bill, a tax notice, a doctor’s letter, forty pages of contract. Somewhere in them are dates you must not miss.',
     p2: 'AI could read all of it, but most services want your papers on their servers first.',
     p3: 'StarkLLM turns this around: the model comes to your PC, and your papers stay where they are.',

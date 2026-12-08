@@ -36,7 +36,7 @@ export default {
   reply: { q: 'Pregunta', a: 'Respuesta', src: 'Fuente', demoq: '¿Hasta cuándo tengo que pagar?', demoa: 'Hasta el 15 de diciembre de 2026. El saldo es de 186,40 €.', demosrc: 'Carta de Aguas de Valgris, página 1' },
   stamps: { year: '2026', received: ['Recibida', '27 nov.'], read: ['Leída', '27 nov.'], looked: ['Buscada', '2 dic.'], away: ['Guardada', '27 nov.'], way: ['En camino', '6 dic.'], filed: ['Archivada', '16 dic.'] },
   paper: {
-    h2: 'Tiene muchos papeles, y la mayoría son demasiado privados para subirlos a ningún sitio. La solución está aquí mismo.',
+    h2: 'Tiene muchos papeles, y la mayoría son demasiado privados para subirlos a ningún sitio, pero la solución está aquí mismo.',
     p1: 'Una factura, una notificación de Hacienda, una carta del médico, cuarenta páginas de contrato. En alguna parte hay fechas que no puede dejar pasar.',
     p2: 'Una IA podría leerlo todo, pero la mayoría de los servicios quieren primero sus papeles en sus servidores.',
     p3: 'StarkLLM le da la vuelta a esto: el modelo viene a su PC y sus papeles se quedan donde están.',
