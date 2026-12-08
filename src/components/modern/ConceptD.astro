@@ -12,7 +12,7 @@ import KnotHero from './KnotHero.astro';
 import { start, common, desk, fill } from '../../i18n/site';
 import { modern, moreQ, THEMES, themeNames } from '../../i18n/modern';
 import { localePath, languages, dirOf, type Lang } from '../../i18n/ui';
-import { phoneDrawing, stepDrawing } from '../../lib/drawings';
+import { phoneArt, stepDrawing } from '../../lib/drawings';
 import TrustBar from '../TrustBar.astro';
 import { themesText, themeFill } from '../../i18n/themes';
 import RequirementsBox from '../RequirementsBox.astro';
@@ -242,8 +242,8 @@ const web = feats.find((t) => t.shot === '09-web-task');
     <div class="m-wrap">
       <div class="b-head"><p class="m-eb">{c.phone.badge}</p><h2 id="d-phone-h" class="m-h2">{c.phone.h2}</h2><p class="m-lede">{c.phone.lede}</p></div>
       <div class="phfigs">
-        <figure class="d-tile"><div class="fig" set:html={phoneDrawing('home', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawHome })} /><figcaption><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></figcaption></figure>
-        <figure class="d-tile"><div class="fig" set:html={phoneDrawing('away', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawAway })} /><figcaption><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></figcaption></figure>
+        <figure class="d-tile"><div class="fig" set:html={phoneArt('home', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawHome })} /><figcaption><h3>{c.phone.home.title}</h3><p>{c.phone.home.text}</p></figcaption></figure>
+        <figure class="d-tile"><div class="fig" set:html={phoneArt('away', rtl, { phone: d.phone.phone, pc: d.phone.pc, relay: d.phone.relay, label: d.phone.drawAway })} /><figcaption><h3>{c.phone.away.title}</h3><p>{c.phone.away.text}</p></figcaption></figure>
       </div>
       <a class="m-more" href={L('/phone')}>{c.phone.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
     </div>

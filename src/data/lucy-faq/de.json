@@ -522,7 +522,10 @@
     "Welche Designs gibt es?"
    ],
    "page": "/de/tech-themes",
-   "match": "Dunkles Standard-Design: Kritzel-Nacht"
+   "match": [
+    "Dunkles Standard-Design: Kritzel-Nacht",
+    "StarkLLM hat dreizehn Themen: Mitternachtsindigo (Standard)"
+   ]
   },
   {
    "id": "tools",

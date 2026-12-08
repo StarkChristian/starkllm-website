@@ -617,7 +617,10 @@
     "¿Puedo cambiar los colores de la aplicación?"
    ],
    "page": "/es/tech-themes",
-   "match": "Tema oscuro predeterminado: Noche de garabatos"
+   "match": [
+    "Tema oscuro predeterminado: Noche de garabatos",
+    "StarkLLM tiene trece temas: Índigo medianoche (el predeterminado)"
+   ]
   },
   {
    "id": "tools",

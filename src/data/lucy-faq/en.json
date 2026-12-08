@@ -477,7 +477,10 @@
     "Can I change the colours of the app?"
    ],
    "page": "/tech-themes",
-   "match": "Default dark theme: Doodle Night"
+   "match": [
+    "Default dark theme: Doodle Night",
+    "StarkLLM has thirteen themes: Midnight Indigo (default)"
+   ]
   },
   {
    "id": "tools",

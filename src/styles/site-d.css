@@ -50,6 +50,25 @@ h1 { letter-spacing: var(--tracking-tight); }
 body { background: radial-gradient(70rem 36rem at 70% -8rem, var(--glow), transparent 70%) no-repeat, var(--bg); }
 [dir='rtl'] body { background: radial-gradient(70rem 36rem at 30% -8rem, var(--glow), transparent 70%) no-repeat, var(--bg); }
 
+/* ---- page background like starkagent.de (Backdrop.astro): lamp, character grid, grain; fixed, behind everything ------- */
+/* html carries the page colour too, so body paints its own background: isolate it, then the layers at z-index -1 sit
+   above that background and under all content */
+body { isolation: isolate; }
+.bg-lamp, .bg-cipher, .bg-grain { position: fixed; z-index: -1; pointer-events: none; }
+.bg-lamp {
+  top: -26rem; inset-inline-start: -18rem; width: 76rem; height: 76rem;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 13%, transparent), transparent 72%);
+}
+/* color: the accent the script tints the characters with (light-dark() and the home's app theme resolve here) */
+.bg-cipher { top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; color: var(--accent); opacity: 0; }
+.bg-cipher.on { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .bg-cipher { transition: opacity 0.8s; } }
+.bg-grain {
+  inset: 0; opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media print { .bg-lamp, .bg-cipher, .bg-grain { display: none; } }
+
 /* ---- header: glass bar, also behind the iOS status bar ------------------------------------------------------------- */
 .nav {
   background: color-mix(in srgb, var(--bg) 62%, transparent); border-bottom: 1px solid var(--line);

@@ -654,7 +654,10 @@
     "能改界面颜色吗？"
    ],
    "page": "/zh/tech-themes",
-   "match": "默认深色主题：涂鸦之夜"
+   "match": [
+    "默认深色主题：涂鸦之夜",
+    "StarkLLM有十三种主题：Midnight Indigo（默认）"
+   ]
   },
   {
    "id": "tools",

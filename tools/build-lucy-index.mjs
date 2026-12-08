@@ -132,14 +132,21 @@ export function build() {
       for (const c of chunk(pg.blocks)) chunks.push([pi, c.id || '', c.h || '', c.t]);
     }
     // FAQ: each entry names a page and a phrase that must exist on it; the answer is the passage that contains the phrase.
+    // match may be a list: the first phrase found wins (a page that depends on the release the site offers, e.g. the
+    // themes page of 2.7 and of 2.8, has one phrase per version, so Lucy always quotes what the page says).
     const faq = [], bad = [];
     for (const e of L.faq || []) {
       const pi = pages.findIndex((p) => p.u === e.page);
       if (pi < 0) { bad.push(`[${L.lang}] FAQ ${e.id}: page ${e.page} is not in the index`); continue; }
-      const want = norm(e.match);
-      const ci = chunks.findIndex((c) => c[0] === pi && norm(c[3]).includes(want));
-      if (ci < 0) { bad.push(`[${L.lang}] FAQ ${e.id}: phrase not found on ${e.page}: "${e.match}"`); continue; }
-      faq.push({ id: e.id, q: e.q, ci, m: e.match });
+      const alts = Array.isArray(e.match) ? e.match : [e.match];
+      let ci = -1, m = '';
+      for (const a of alts) {
+        const want = norm(a);
+        ci = chunks.findIndex((c) => c[0] === pi && norm(c[3]).includes(want));
+        if (ci >= 0) { m = a; break; }
+      }
+      if (ci < 0) { bad.push(`[${L.lang}] FAQ ${e.id}: phrase not found on ${e.page}: "${alts.join('" | "')}"`); continue; }
+      faq.push({ id: e.id, q: e.q, ci, m });
     }
     if (bad.length) { console.error(bad.join('\n')); process.exitCode = 1; continue; }
     const data = { lang: L.lang, pages, c: chunks, faq, stop: L.stop, suf: L.suffixes, pre: L.prefixes || [], advice: L.advice || [], legal: L.legalPages || [], links: L.links || {} };

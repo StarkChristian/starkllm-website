@@ -1,0 +1,13 @@
+---
+// Design D's page background on every page (Dec 2026, owner: "like starkagent.de, a little less transparent"): a soft
+// violet lamp in the top corner, the grid of faint characters that light up around the pointer (src/scripts/cipher-bg.ts)
+// and a fine grain. All three are fixed, behind every element, without pointer events and hidden from screen readers;
+// styles in site-d.css. Without JavaScript the lamp and the grain stay, the canvas stays empty.
+---
+<div class="bg-lamp" aria-hidden="true"></div>
+<canvas class="bg-cipher" aria-hidden="true"></canvas>
+<div class="bg-grain" aria-hidden="true"></div>
+<script>
+  import { initBackdrop } from '../scripts/cipher-bg';
+  initBackdrop();
+</script>

@@ -577,7 +577,10 @@
     "Puis-je changer les couleurs de l'application ?"
    ],
    "page": "/fr/tech-themes",
-   "match": "Thème sombre par défaut : Gribouillis de nuit"
+   "match": [
+    "Thème sombre par défaut : Gribouillis de nuit",
+    "StarkLLM propose treize thèmes : Indigo minuit (par défaut)"
+   ]
   },
   {
    "id": "tools",

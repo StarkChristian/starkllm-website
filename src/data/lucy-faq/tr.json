@@ -2060,7 +2060,10 @@
     "Gece modu var mı?"
    ],
    "page": "/tr/tech-themes",
-   "match": "Varsayılan koyu tema: Karalama Gece"
+   "match": [
+    "Varsayılan koyu tema: Karalama Gece",
+    "StarkLLM’in on üç teması vardır: Gece Yarısı Çivit (varsayılan)"
+   ]
   },
   {
    "id": "tools",

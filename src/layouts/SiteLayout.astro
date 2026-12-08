@@ -10,6 +10,7 @@ import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import LucyGuide from '../components/LucyGuide.astro';
 import Lightbox from '../components/Lightbox.astro';
+import Backdrop from '../components/Backdrop.astro';
 import { lucyProfile, lucyLangFor } from '../i18n/lucy';
 import { alternatesFor, absoluteUrl, languages, langTag, ui, SITE, dirOf, defaultLang, type Lang } from '../i18n/ui';
 import { ogPathFor } from '../lib/pagemeta';
@@ -102,6 +103,7 @@ const speculation = JSON.stringify({
   </head>
   <body>
     <a class="skip" href="#main">{ui[lang].skip}</a>
+    <Backdrop />
     <SiteNav lang={lang} path={path} />
     <main id="main"><slot /></main>
     <LucyGuide lang={lucyLangFor(path, lang)} profile={lucyKind} />

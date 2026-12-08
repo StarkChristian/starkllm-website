@@ -93,3 +93,93 @@ export function phoneDrawing(mode: 'home' | 'away', rtl: boolean, t: { phone: st
   labels.push({ x: px + pw / 2, y: H - 12, text: t.phone, size: fs }, { x: mx + mw / 2, y: H - 12, text: t.pc, size: fs });
   return svg(W, H, g, rtl, { labels, label: t.label });
 }
+
+/** Design D's phone section (owner, Dec 2026: "modern, crisp, not a small sketch"): the same story as phoneDrawing, drawn as
+ * polished illustrations: a phone and a monitor with depth, the encrypted line with a soft glow, the lock and the relay as
+ * round badges. Colours come from the page (the D tokens and the home's app theme, styled in modern-d.css .pa), so it
+ * follows dark, light and every app theme. Mirrored as a whole on right-to-left pages; labels are placed after the mirror. */
+export function phoneArt(mode: 'home' | 'away', rtl: boolean, t: { phone: string; pc: string; relay: string; label: string }): string {
+  const W = 760, H = 420, id = `pa-${mode}`;
+  const u = (n: string) => `url(#${id}-${n})`;
+  const defs = `<defs>
+<linearGradient id="${id}-dev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s-dev1"/><stop offset="1" class="s-dev2"/></linearGradient>
+<linearGradient id="${id}-scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s-scr1"/><stop offset="1" class="s-scr2"/></linearGradient>
+<linearGradient id="${id}-zone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s-zone1"/><stop offset="1" class="s-zone2"/></linearGradient>
+<linearGradient id="${id}-badge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a74bff"/><stop offset="1" stop-color="#6d0fd8"/></linearGradient>
+<linearGradient id="${id}-wire" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="660" y2="0"><stop offset="0" class="s-wire1"/><stop offset="0.5" class="s-wire2"/><stop offset="1" class="s-wire1"/></linearGradient>
+<radialGradient id="${id}-halo"><stop offset="0" class="s-halo"/><stop offset="1" class="s-halo0"/></radialGradient>
+<filter id="${id}-blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="${id}-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="12" class="s-shadow"/></filter>
+</defs>`;
+
+  // a phone: body with depth, screen with two chat bubbles, notch and side key
+  const phone = (x: number, y: number, w = 96, h = 178) => `<g filter="${u('shadow')}">
+<rect x="${x + w - 2}" y="${y + 46}" width="5" height="26" rx="2.5" class="pa-key"/>
+<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="${u('dev')}" class="pa-body"/>
+<rect x="${x + 6}" y="${y + 6}" width="${w - 12}" height="${h - 12}" rx="15" fill="${u('scr')}"/>
+<rect x="${x + w / 2 - 14}" y="${y + 12}" width="28" height="8" rx="4" class="pa-notch"/>
+<rect x="${x + 16}" y="${y + 40}" width="${w - 42}" height="20" rx="10" class="pa-bub"/>
+<rect x="${x + 26}" y="${y + 70}" width="${w - 42}" height="20" rx="10" class="pa-bubme"/>
+<rect x="${x + 16}" y="${y + 100}" width="${w - 52}" height="30" rx="10" class="pa-bub"/>
+<rect x="${x + 16}" y="${y + h - 34}" width="${w - 32}" height="16" rx="8" class="pa-input"/>
+</g>`;
+
+  // a monitor: bezel, screen with a sidebar, a page and an answer bubble, neck and foot
+  const monitor = (x: number, y: number, w: number, h: number) => {
+    const cx = x + w / 2;
+    return `<g filter="${u('shadow')}">
+<path d="M${cx - 16} ${y + h - 4}h32l7 34h-46z" fill="${u('dev')}" class="pa-body"/>
+<rect x="${cx - 52}" y="${y + h + 28}" width="104" height="10" rx="5" fill="${u('dev')}" class="pa-body"/>
+<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="${u('dev')}" class="pa-body"/>
+<rect x="${x + 8}" y="${y + 8}" width="${w - 16}" height="${h - 16}" rx="8" fill="${u('scr')}"/>
+<rect x="${x + 16}" y="${y + 18}" width="10" height="${h - 36}" rx="5" class="pa-side"/>
+<rect x="${x + 36}" y="${y + 18}" width="${w * 0.42}" height="${h - 36}" rx="6" class="pa-page"/>
+${[0, 1, 2, 3, 4].map((i) => `<rect x="${x + 44}" y="${y + 28 + i * 14}" width="${(i === 2 ? 0.2 : i === 4 ? 0.22 : 0.32) * w}" height="5" rx="2.5" class="${i === 2 ? 'pa-mark' : 'pa-line'}"/>`).join('')}
+<rect x="${x + 44 + w * 0.42}" y="${y + 26}" width="${w * 0.36}" height="18" rx="9" class="pa-bubme"/>
+<rect x="${x + 36 + w * 0.42}" y="${y + 52}" width="${w * 0.4}" height="34" rx="10" class="pa-bub"/>
+</g>`;
+  };
+  // round badge with a padlock (the connection is end-to-end encrypted)
+  const lock = (x: number, y: number, r = 22) => `<g>
+<circle cx="${x}" cy="${y}" r="${r + 7}" class="pa-ring"/>
+<circle cx="${x}" cy="${y}" r="${r}" fill="${u('badge')}" class="pa-badge"/>
+<path d="M${x - 6.5} ${y - 2}v-5a6.5 6.5 0 0 1 13 0v5" class="pa-glyph"/>
+<rect x="${x - 10}" y="${y - 2}" width="20" height="15" rx="3.5" fill="#fff"/>
+<circle cx="${x}" cy="${y + 4.5}" r="2.2" fill="#6d0fd8"/>
+</g>`;
+  // the relay: a rounded node that passes on what it cannot read (arrows in and out)
+  const relay = (x: number, y: number) => `<g filter="${u('shadow')}">
+<rect x="${x - 40}" y="${y - 40}" width="80" height="80" rx="24" fill="${u('dev')}" class="pa-body"/>
+<rect x="${x - 32}" y="${y - 32}" width="64" height="64" rx="18" class="pa-relay"/>
+<path d="M${x - 15} ${y - 7}h28m-8 -8l8 8l-8 8M${x + 15} ${y + 9}h-28m8 -8l-8 8l8 8" class="pa-arrows"/>
+</g>`;
+  // the line between phone and PC: a soft glow under a crisp gradient stroke, dots at both ends
+  const wire = (d: string, a: [number, number], b: [number, number]) =>
+    `<path d="${d}" class="pa-glow" filter="${u('blur')}"/><path d="${d}" stroke="${u('wire')}" class="pa-wire"/>` +
+    [a, b].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6" class="pa-dot"/>`).join('');
+  // the home: a roof and walls with rounded corners, filled faintly
+  const house = (x: number, y: number, w: number, h: number, roof: number) =>
+    `<path d="M${x} ${y + roof}L${x + w / 2} ${y}L${x + w} ${y + roof}V${y + h - 18}a18 18 0 0 1 -18 18H${x + 18}a18 18 0 0 1 -18 -18Z" fill="${u('zone')}" class="pa-zone"/>` +
+    `<path d="M${x + w / 2 - 22} ${y + 34}l22 -14l22 14v16h-44z" class="pa-homeicon"/>`;
+
+  let g = `<ellipse cx="${W / 2}" cy="${H / 2}" rx="${W * 0.46}" ry="${H * 0.42}" fill="${u('halo')}"/>`;
+  const labels: { x: number; y: number; text: string }[] = [];
+  if (mode === 'home') {
+    g += house(50, 18, 660, 340, 120);
+    g += wire('M238 246C310 246 360 222 452 222', [238, 246], [452, 222]);
+    g += phone(140, 158) + monitor(460, 150, 216, 140) + lock(345, 234);
+    labels.push({ x: 188, y: 402, text: t.phone }, { x: 568, y: 402, text: t.pc });
+  } else {
+    g += house(446, 54, 286, 304, 96);
+    g += `<path d="M130 166C170 40 440 30 548 176" class="pa-dash"/>`;
+    g += wire('M168 262H480', [168, 262], [480, 262]);
+    g += phone(72, 170) + monitor(490, 186, 196, 128) + relay(330, 262) + lock(226, 262, 19) + lock(424, 262, 19);
+    labels.push({ x: 330, y: 340, text: t.relay }, { x: 120, y: 402, text: t.phone }, { x: 588, y: 402, text: t.pc });
+  }
+  const fx = (v: number) => (rtl ? W - v : v);
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const text = labels.map((l) => `<text x="${fx(l.x)}" y="${l.y}" text-anchor="middle" class="pa-label">${esc(l.text)}</text>`).join('');
+  const body = rtl ? `<g transform="translate(${W} 0) scale(-1 1)">${g}</g>` : g;
+  const title = esc(t.label);
+  return `<svg class="pa" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${id}-t" focusable="false"><title id="${id}-t">${title}</title>${defs}${body}${text}</svg>`;
+}

@@ -394,7 +394,10 @@
     "色を変えられますか？"
    ],
    "page": "/ja/tech-themes",
-   "match": "標準のダークテーマ：落書きナイト"
+   "match": [
+    "標準のダークテーマ：落書きナイト",
+    "StarkLLMには13種類のテーマがあります：Midnight Indigo（標準）"
+   ]
   },
   {
    "id": "tools",

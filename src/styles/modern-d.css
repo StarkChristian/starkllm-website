@@ -102,3 +102,53 @@ html.m-d.m-d main .m-h2 { font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem); }
 .d-facts .m-pend { white-space: normal; }
 .d-dl { min-width: 0; }
 .d-dl .m-btn { white-space: normal; text-align: center; max-width: 100%; }
+
+/* ---- phone section: the polished illustrations of phoneArt (src/lib/drawings.ts), coloured by the page and app theme -- */
+.d-phone .phfigs .fig { max-width: none; margin-inline: -0.4rem; }
+svg.pa { display: block; width: 100%; height: auto; overflow: visible; }
+.pa .s-dev1 { stop-color: color-mix(in srgb, var(--t-text) 16%, var(--t-card)); }
+.pa .s-dev2 { stop-color: color-mix(in srgb, var(--t-bg) 55%, var(--t-card)); }
+.pa .s-scr1 { stop-color: color-mix(in srgb, var(--t-acc) 62%, var(--t-bg)); }
+.pa .s-scr2 { stop-color: color-mix(in srgb, var(--t-acc) 22%, var(--t-bg)); }
+.pa .s-zone1 { stop-color: color-mix(in srgb, var(--t-acc) 16%, transparent); }
+.pa .s-zone2 { stop-color: color-mix(in srgb, var(--t-acc) 3%, transparent); }
+.pa .s-wire1 { stop-color: var(--t-acc); }
+.pa .s-wire2 { stop-color: var(--t-hi); }
+.pa .s-halo { stop-color: color-mix(in srgb, var(--t-acc) 20%, transparent); }
+.pa .s-halo0 { stop-color: transparent; }
+.pa .s-shadow { flood-color: #000; flood-opacity: 0.45; }
+html[data-scheme='light'] .pa .s-shadow { flood-opacity: 0.14; }
+.pa-body { stroke: color-mix(in srgb, var(--t-text) 20%, transparent); stroke-width: 1.5; }
+.pa-key { fill: color-mix(in srgb, var(--t-text) 28%, var(--t-card)); }
+.pa-notch { fill: color-mix(in srgb, var(--t-bg) 70%, #000); }
+.pa-bub { fill: rgba(255, 255, 255, 0.22); }
+.pa-bubme { fill: rgba(255, 255, 255, 0.88); }
+.pa-input { fill: rgba(255, 255, 255, 0.1); stroke: rgba(255, 255, 255, 0.28); stroke-width: 1.2; }
+.pa-side { fill: rgba(255, 255, 255, 0.2); }
+.pa-page { fill: rgba(255, 255, 255, 0.94); }
+.pa-line { fill: #cbc4da; }
+.pa-mark { fill: var(--t-acc); }
+.pa-ring { fill: color-mix(in srgb, var(--t-acc) 24%, transparent); }
+.pa-badge { stroke: rgba(255, 255, 255, 0.4); stroke-width: 1.5; }
+.pa-glyph { fill: none; stroke: #fff; stroke-width: 3.2; stroke-linecap: round; }
+.pa-relay { fill: color-mix(in srgb, var(--t-acc) 22%, transparent); stroke: color-mix(in srgb, var(--t-acc) 55%, transparent); stroke-width: 1.5; }
+.pa-arrows { fill: none; stroke: var(--t-hi); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.pa-glow { fill: none; stroke: var(--t-acc); stroke-width: 10; opacity: 0.55; }
+.pa-wire { fill: none; stroke-width: 4; stroke-linecap: round; }
+.pa-dot { fill: var(--t-hi); stroke: var(--t-card); stroke-width: 3; }
+.pa-zone { stroke: color-mix(in srgb, var(--t-acc) 50%, transparent); stroke-width: 2; stroke-linejoin: round; }
+.pa-homeicon { fill: none; stroke: color-mix(in srgb, var(--t-hi) 75%, transparent); stroke-width: 2.5; stroke-linejoin: round; }
+.pa-dash { fill: none; stroke: color-mix(in srgb, var(--t-hi) 70%, transparent); stroke-width: 3; stroke-dasharray: 0.5 11; stroke-linecap: round; }
+.pa-label { font: 650 25px var(--m-font, system-ui); fill: var(--m-fg); }
+
+/* "Made for people with paperwork": four in a row, 2 x 2 on tablets, one column on phones */
+.d-who-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* FAQ across the full width, a little larger */
+.d-faq { grid-column: 1 / -1; padding: 1.8rem 2rem; }
+.d-faq h3 { font-size: 1.4rem; }
+.d-faq .m-qa summary { font-size: 1.15rem; padding-block: 1.05rem; }
+.d-faq .m-qa p { font-size: 1rem; max-width: 75ch; }
+/* system requirements centred beside the taller "Is your PC enough?" */
+.d-check { align-items: center; }
+@media (max-width: 1080px) { .d-who-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .d-who-grid { grid-template-columns: minmax(0, 1fr); } .d-faq { padding: 1.4rem 1.2rem; } .pa-label { font-size: 36px; } }
