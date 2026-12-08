@@ -49,7 +49,10 @@ if (NEWSLETTER.action) {
 }
 
 /** True once Zoho Campaigns is connected: the block is built into the pages. */
-export const NEWSLETTER_ON = Boolean(NEWSLETTER.action && NEWSLETTER.listKey);
+// Switched off by the owner on 8 Dec 2026 (site sign-ups got no Zoho confirmation mail; no redirect to another site wanted).
+// To switch it on again, set PAUSED to false; the Zoho values above stay as they are.
+const PAUSED = true;
+export const NEWSLETTER_ON = !PAUSED && Boolean(NEWSLETTER.action && NEWSLETTER.listKey);
 /** Local screenshot flag (PUBLIC_NEWSLETTER_FORCE=1): shows the block although Zoho is not connected yet. */
 export const NEWSLETTER_FORCED = !NEWSLETTER_ON && import.meta.env.PUBLIC_NEWSLETTER_FORCE === '1';
 export const NEWSLETTER_SHOW = NEWSLETTER_ON || NEWSLETTER_FORCED;
