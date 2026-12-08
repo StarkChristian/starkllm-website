@@ -1,0 +1,39 @@
+// Newsletter sign-up ("Get notified about new versions"): the ONE place for the Zoho Campaigns connection.
+// While `action` or `listKey` is empty the sign-up block is not rendered at all (NEWSLETTER_ON is false), so merging this
+// code changes nothing on the live site. To switch it on, fill in the values from Zoho Campaigns:
+//   Zoho Campaigns -> Contacts -> Sign-up Forms -> the form for the list "StarkLLM updates" -> Embed -> HTML code.
+//   action:  the `action` of its <form> (for the EU data centre usually https://maillist-manage.eu/weboptin.zc)
+//   listKey: the value of the hidden list-key input (its name goes into `listKeyField`)
+//   hidden:  every other <input type="hidden" name=... value=...> of that embed code (zx, zcvers, mode, zc_formIx, ...)
+// The site sends the address straight to Zoho (plain form POST, or fetch with the form POST as fallback). It stores nothing,
+// loads no Zoho script and no tracking pixel. Zoho sends the double opt-in confirmation mail.
+//
+// Local preview only: PUBLIC_NEWSLETTER_FORCE=1 npm run build shows the block with empty values (the form then sends nothing).
+// Never set that variable in the release or deploy workflow.
+
+export const NEWSLETTER = {
+  /** Form action URL of the Zoho Campaigns sign-up form (https only). */
+  action: '',
+  /** List key of the list "StarkLLM updates". */
+  listKey: '',
+  /** Name of the hidden input that carries the list key in Zoho's embed code. Check it against the embed code. */
+  listKeyField: 'zcld',
+  /** Name of the email input in Zoho's embed code. */
+  emailField: 'CONTACT_EMAIL',
+  /** The other hidden inputs of Zoho's embed code, copied as they are: { name: value }. */
+  hidden: {} as Record<string, string>,
+};
+
+const allowedHosts = /(^|\.)(maillist-manage\.(eu|com|in|com\.au|jp|com\.cn|ca|sa)|zohocampaigns\.(eu|com)|campaigns\.zoho\.(eu|com|in|com\.au|jp))$/;
+if (NEWSLETTER.action) {
+  const u = new URL(NEWSLETTER.action);
+  if (u.protocol !== 'https:' || !allowedHosts.test(u.hostname)) {
+    throw new Error(`src/config/newsletter.ts: action must be an https address of Zoho Campaigns, got ${NEWSLETTER.action}`);
+  }
+}
+
+/** True once Zoho Campaigns is connected: the block is built into the pages. */
+export const NEWSLETTER_ON = Boolean(NEWSLETTER.action && NEWSLETTER.listKey);
+/** Local screenshot flag (PUBLIC_NEWSLETTER_FORCE=1): shows the block although Zoho is not connected yet. */
+export const NEWSLETTER_FORCED = !NEWSLETTER_ON && import.meta.env.PUBLIC_NEWSLETTER_FORCE === '1';
+export const NEWSLETTER_SHOW = NEWSLETTER_ON || NEWSLETTER_FORCED;

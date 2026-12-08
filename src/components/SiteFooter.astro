@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import NewsletterSignup from './NewsletterSignup.astro';
 import { ui, localePath, type Lang } from '../i18n/ui';
 import { common } from '../i18n/site';
 import { techOrder, tech } from '../i18n/tech';
@@ -11,6 +12,7 @@ const L = (p: string) => localePath(lang, p);
 ---
 <footer class="site-foot">
   <div class="wrap-wide">
+    <NewsletterSignup lang={lang} variant="footer" />
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href={L('/')}><img class="brand-mark brand-mark-light" src="/assets/logo-f.svg?v=12" alt="" width="30" height="30" loading="lazy" /><img class="brand-mark brand-mark-dark" src="/assets/logo-f-dark.svg?v=12" alt="" width="30" height="30" loading="lazy" />StarkLLM</a>
