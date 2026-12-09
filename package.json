@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "check-links": "python3 -I tools/check_links.py --root dist",
     "test-lucy": "node tools/test-lucy.mjs --verbose",
+    "test-support": "node --test tests/support-function.test.mjs",
     "check-i18n": "python -I tools/check_i18n.py --root dist",
     "release": "node tools/fetch_release.mjs"
   },
