@@ -2,7 +2,8 @@
 // Geometry: the curve of the F mark (logo-work/final.py: x = sin t + 2 sin 2t, y = cos t - 2 cos 2t, z = -sin 3t, SVG y
 // down), turned 180 degrees about x for GL's y-up axis and centred, as a tube with a perfectly round cross-section whose
 // diameter is the band width of the mark (34 at scale 48). 960 x 56 segments, smooth normals: no visible facets.
-// Material: the golds of the app's mark (logo-gold.svg: #5c3808 deep, #cc911e gold, #ffe59e light) under a soft
+// Material (9 Dec 2026: graded to a calmer, less yellow gold, plus a soft light circulating through the band):
+// the golds of the app's mark (logo-gold.svg: #5c3808 deep, #cc911e gold, #ffe59e light) under a soft
 // wrapped key light, a warm fill, a pale gold fresnel rim and a gentle specular highlight that travels along the band.
 // Motion: slow sway, a slight idle "breathing" and a pointer follow with critically damped springs, all driven by
 // real elapsed time, so it is equally calm at 30, 60 or 144 frames per second. Sleeps when off screen.
@@ -30,7 +31,11 @@ void main(){
   float s=pow(max(dot(N,normalize(K+V)),0.),80.);
   float d=fract(vu-t*.03+.5)-.5;float sweep=exp(-d*d*60.);
   c+=vec3(1.,.97,.88)*s*(.34+.7*sweep);
-  gl_FragColor=vec4(c,1.);
+  c=clamp(c,0.,1.);float L=dot(c,vec3(.2126,.7152,.0722));c=mix(vec3(L),c,.82);
+  float L2=max(dot(c,vec3(.2126,.7152,.0722)),.001);c*=1.+.6*(L2*(3.-2.*L2)-1.);c=clamp(c*vec3(1.,.96,.92),0.,1.);
+  float e=fract(vu-t*.055+.5)-.5;float glow=exp(-e*e*18.)*smoothstep(0.,2.5,t);
+  c+=vec3(1.,.93,.80)*glow*(.22+.42*w+.8*s);
+  gl_FragColor=vec4(clamp(c,0.,1.),1.);
 }`;
 
 function knotMesh(S = 960, R = 56) {

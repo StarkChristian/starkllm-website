@@ -87,7 +87,7 @@ bdi { unicode-bidi: isolate; }
 .m-eb { font-family: var(--m-mono); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--m-v2); }
 :is(:lang(fa), :lang(ar), :lang(zh), :lang(ja)) .m-eb { font-family: var(--m-font); letter-spacing: 0.02em; font-size: 0.9rem; }
 .m-grad { background: linear-gradient(100deg, #fff 0%, var(--m-v3) 35%, var(--m-v2) 65%, #9f5bff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.m-h2 { font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem); }
+.m-h2 { font-size: clamp(1.75rem, 1.15rem + 2.1vw, 3rem); }
 .m-lede { font-size: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem); color: var(--m-fg2); max-width: 46rem; }
 .m-sec { padding-block: clamp(4.5rem, 3rem + 7vw, 9rem); position: relative; }
 .m-head { display: grid; gap: 1rem; margin-block-end: clamp(2rem, 1.5rem + 2vw, 3.5rem); }

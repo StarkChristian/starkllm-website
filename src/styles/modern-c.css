@@ -18,8 +18,8 @@ html.m-c { --m-bg: #06070d; }
   background-size: 640px 520px; }
 .c-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: clamp(1rem, 3vw, 3rem); min-height: min(76vh, 46rem); }
 .c-copy { display: grid; gap: 1.4rem; justify-items: start; }
-.c-h1 { font-size: clamp(2.5rem, 1.3rem + 4.6vw, 5.2rem); }
-:is(:lang(fa), :lang(ar)) .c-h1 { font-size: clamp(2.1rem, 1.3rem + 3.6vw, 4.2rem); }
+.c-h1 { font-size: clamp(2.15rem, 1.25rem + 3vw, 4.1rem); }
+:is(:lang(fa), :lang(ar)) .c-h1 { font-size: clamp(1.95rem, 1.2rem + 2.7vw, 3.6rem); }
 .c-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .c-meta { font-size: 0.85rem; color: var(--m-fg3); }
 .c-knot { position: relative; aspect-ratio: 1; width: 100%; max-width: 620px; justify-self: center; touch-action: pan-y; -webkit-user-select: none; user-select: none; }

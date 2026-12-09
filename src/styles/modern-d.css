@@ -98,7 +98,7 @@ html.m-b .site-foot a { color: var(--fg-2); }
 html.m-d.m-d main { font: 400 1rem/var(--m-lh) var(--m-font); }
 html.m-d.m-d main :is(h1, h2, h3) { font-weight: 650; line-height: var(--m-h-lh); letter-spacing: var(--m-track); }
 :where(html.m-d) main :is(b, strong) { font-weight: 700; color: inherit; }
-html.m-d.m-d main .m-h2 { font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem); }
+html.m-d.m-d main .m-h2 { font-size: clamp(1.75rem, 1.15rem + 2.1vw, 3rem); }
 .d-facts .m-pend { white-space: normal; }
 .d-dl { min-width: 0; }
 .d-dl .m-btn { white-space: normal; text-align: center; max-width: 100%; }
