@@ -24,7 +24,7 @@ img, video { height: auto; }
 input, button, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 p, li, dd, figcaption { text-wrap: pretty; overflow-wrap: break-word; }
-h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; hyphens: auto; font-weight: 620; letter-spacing: var(--tracking-tight); line-height: var(--lh-snug); }
+h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; hyphens: manual; font-weight: 620; letter-spacing: var(--tracking-tight); line-height: var(--lh-snug); }
 h1 { font-size: var(--step-5); line-height: var(--lh-tight); font-weight: 640; }
 h2 { font-size: var(--step-4); line-height: calc(1.06 * var(--lh-scale, 1)); }
 h3 { font-size: var(--step-1); letter-spacing: -0.015em; }

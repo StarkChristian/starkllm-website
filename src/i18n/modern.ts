@@ -55,7 +55,7 @@ const en = {
     h2: 'Your data stays on this PC, unless you turn on a feature that goes online.',
     lede: 'Letters, scans and recordings come to your PC and stay there unless you send them somewhere yourself. The AI model comes to them, not the other way round.',
     cloud: 'Somebody else’s server', blocked: 'Not uploaded', pc: 'Your PC', read: 'read',
-    logo: 'StarkLLM mark: a violet trefoil band knot',
+    logo: 'StarkLLM mark: a golden trefoil band knot',
   },
 };
 
@@ -102,7 +102,7 @@ const de: M = {
     h2: 'Ihre Daten bleiben auf diesem PC, außer Sie schalten eine Online-Funktion ein.',
     lede: 'Briefe, Scans und Aufnahmen kommen auf Ihren PC und bleiben dort, solange Sie sie nicht selbst weitergeben. Das KI-Modell kommt zu ihnen, nicht umgekehrt.',
     cloud: 'Fremder Server', blocked: 'Nicht hochgeladen', pc: 'Ihr PC', read: 'gelesen',
-    logo: 'StarkLLM-Zeichen: ein violetter Kleeblattknoten aus einem Band',
+    logo: 'StarkLLM-Zeichen: ein goldener Kleeblattknoten aus einem Band',
   },
 };
 
@@ -147,7 +147,7 @@ const fa: M = {
     h2: 'داده‌های شما روی همین رایانه می‌ماند، مگر آنکه خودتان امکانی آنلاین را روشن کنید.',
     lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانهٔ شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
     cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانهٔ شما', read: 'خوانده شد',
-    logo: `نشان ${I('StarkLLM')}: گره سه‌پر بنفش از یک نوار`,
+    logo: `نشان ${I('StarkLLM')}: گره سه‌پر طلایی از یک نوار`,
   },
 };
 
@@ -204,7 +204,7 @@ const fr: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'Logo StarkLLM : un nœud de trèfle violet formé d’un ruban' },
+  c: { ...C_EN, logo: 'Logo StarkLLM : un nœud de trèfle doré formé d’un ruban' },
 };
 const es: M = {
   preview: en.preview, concepts: en.concepts,
@@ -239,7 +239,7 @@ const es: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'Logotipo de StarkLLM: un nudo de trébol violeta hecho de una cinta' },
+  c: { ...C_EN, logo: 'Logotipo de StarkLLM: un nudo de trébol dorado hecho de una cinta' },
 };
 const it: M = {
   preview: en.preview, concepts: en.concepts,
@@ -274,7 +274,7 @@ const it: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'Marchio StarkLLM: un nodo a trifoglio viola fatto di un nastro' },
+  c: { ...C_EN, logo: 'Marchio StarkLLM: un nodo a trifoglio dorato fatto di un nastro' },
 };
 const tr: M = {
   preview: en.preview, concepts: en.concepts,
@@ -309,7 +309,7 @@ const tr: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'StarkLLM işareti: bir şeritten oluşan mor yonca düğümü' },
+  c: { ...C_EN, logo: 'StarkLLM işareti: bir şeritten oluşan altın yonca düğümü' },
 };
 const ja: M = {
   preview: en.preview, concepts: en.concepts,
@@ -344,7 +344,7 @@ const ja: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'StarkLLMのマーク：1本の帯でできた紫の三つ葉結び' },
+  c: { ...C_EN, logo: 'StarkLLMのマーク：1本の帯でできた金色の三つ葉結び' },
 };
 const zh: M = {
   preview: en.preview, concepts: en.concepts,
@@ -379,7 +379,7 @@ const zh: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: 'StarkLLM标志：一条紫色丝带打成的三叶结' },
+  c: { ...C_EN, logo: 'StarkLLM标志：一条金色丝带打成的三叶结' },
 };
 const ar: M = {
   preview: en.preview, concepts: en.concepts,
@@ -414,7 +414,7 @@ const ar: M = {
       },
     ],
   },
-  c: { ...C_EN, logo: `شعار ${I('StarkLLM')}: عقدة ثلاثية بنفسجية من شريط واحد` },
+  c: { ...C_EN, logo: `شعار ${I('StarkLLM')}: عقدة ثلاثية ذهبية من شريط واحد` },
 };
 
 const all: Record<Lang, M> = { en, de, fa, fr, es, it, tr, ja, zh, ar };
