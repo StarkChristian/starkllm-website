@@ -1,9 +1,32 @@
 ---
 // A phone with a screenshot of the StarkLLM app for Android (media name, e.g. "phone-01-chat"), or its placeholder.
+// The pictures (SiteShotsTest in the app repo) leave the top 28 dp empty, as under a status bar; this frame draws an
+// Android status bar there: clock, Wi-Fi, signal, battery and the punch-hole camera between them, mirrored in Arabic
+// and Persian as Android does. One inline SVG for all languages, sharp at any size: its units are the picture's dp
+// (the screen shows the picture at full height, 780 dp, and about 346 dp of its width).
 import AppShot from './AppShot.astro';
+import { shotFile } from '../lib/shots';
 import type { Lang } from '../i18n/ui';
 const { name, lang } = Astro.props as { name: string; lang: Lang };
+const shot = shotFile(name, lang);
+const rtl = shot?.lang === 'ar' || shot?.lang === 'fa';
+// an evening time, like the "Good evening" of the home picture; in the digits the app uses for the language
+const clock = ({ en: '6:30', ar: '١٨:٣٠', fa: '۱۸:۳۰' } as Record<string, string>)[shot?.lang ?? ''] ?? '18:30';
+const W = 346, PAD = 24;
+// left edges of the icons in the order Android shows them left to right: Wi-Fi, signal, battery (mirrored in RTL)
+const [wifi, signal, battery] = rtl ? [56.5, 36.5, PAD] : [W - PAD - 47.5, W - PAD - 27.5, W - PAD - 7.5];
 ---
 <div class="phone">
-  <div class="phone-screen"><AppShot name={name} lang={lang} frame="phone" sizes="300px" ratio="9 / 19.5" /></div>
+  <div class="phone-screen">
+    <AppShot name={name} lang={lang} frame="phone" sizes="300px" ratio="9 / 19.5" />
+    {shot && (
+      <svg class="phone-status" viewBox={`0 0 ${W} 28`} aria-hidden="true">
+        <text x={rtl ? W - PAD : PAD} y="19" text-anchor={rtl ? 'end' : 'start'}>{clock}</text>
+        <circle cx={W / 2} cy="14" r="6" class="phone-cam" />
+        <svg x={wifi} y="6.5" width="15" height="15" viewBox="0 0 24 24"><path d="M12 21 1 8.6a16 16 0 0 1 22 0Z" /></svg>
+        <svg x={signal} y="6.5" width="15" height="15" viewBox="0 0 24 24"><rect x="2" y="16" width="3.6" height="6" rx=".8" /><rect x="7.4" y="12" width="3.6" height="10" rx=".8" /><rect x="12.8" y="7" width="3.6" height="15" rx=".8" /><rect x="18.2" y="2" width="3.6" height="20" rx=".8" /></svg>
+        <svg x={battery} y="6.5" width="7.5" height="15" viewBox="0 0 12 24"><rect x="4" y="1" width="4" height="2.4" rx=".6" opacity=".4" /><rect x="1.5" y="3" width="9" height="19.5" rx="1.8" opacity=".4" /><rect x="1.5" y="6.9" width="9" height="15.6" rx="1.8" /></svg>
+      </svg>
+    )}
+  </div>
 </div>

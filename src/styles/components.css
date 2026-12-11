@@ -195,7 +195,13 @@ a.card:hover { border-color: var(--accent-line); translate: 0 -2px; box-shadow: 
 .window .shot-frame { border: 0; border-radius: 0; box-shadow: none; }
 .phone { position: relative; width: min(100%, 18.75rem); margin-inline: auto; aspect-ratio: 9 / 19.5; padding: 10px; border-radius: 44px; background: linear-gradient(160deg, oklch(30% 0.02 290), oklch(14% 0.02 290)); box-shadow: var(--shadow-3), inset 0 0 0 1.5px oklch(45% 0.02 290); }
 .phone::before { content: ''; position: absolute; top: 18px; left: 50%; translate: -50% 0; width: 22%; height: 14px; border-radius: 99px; background: oklch(8% 0.01 290); z-index: 2; }
-.phone-screen { height: 100%; overflow: hidden; border-radius: 34px; background: var(--surface); }
+.phone-screen { position: relative; height: 100%; overflow: hidden; border-radius: 34px; background: var(--surface); }
+/* The status bar of PhoneFrame: an SVG in dp over the empty top 28 dp of the picture, white on the app's dark theme,
+   with its own punch-hole camera in place of the frame's notch. */
+.phone:has(.phone-status)::before { display: none; }
+.phone-status { position: absolute; inset: 0 0 auto; width: 100%; height: auto; fill: #fff; pointer-events: none; }
+.phone-status text { font: 500 14px Roboto, system-ui, sans-serif; font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+.phone-status .phone-cam { fill: #05060a; stroke: oklch(24% 0.01 290); stroke-width: 1.5; }
 .phone-screen .shot-frame { height: 100%; border: 0; border-radius: 0; box-shadow: none; }
 .phone-screen img { height: 100%; object-fit: cover; object-position: top; }
 
