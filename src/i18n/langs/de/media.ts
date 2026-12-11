@@ -15,7 +15,8 @@ export default {
     '13-privacy-network': 'Einstellungen, Datenschutz & Netzwerk: die Liste jeder Verbindung mit Zeit, Host und Zweck und der Privatsphäre-Schalter mit seinen Stufen',
     '14-themes': 'Einstellungen, Darstellung: die Galerie der Farbschemata, ein helles und ein dunkles Farbschema',
     '15-settings-models': 'Einstellungen, Modell und Antworten: das lokale Chatmodell, ob es zu diesem PC passt, und die Einstellungen für die Antworten',
-    'phone-01-chat': 'Die StarkLLM-App für Android: eine Antwort vom PC mit Quellen-Chips',
+    'phone-01-chat': 'Die StarkLLM-App für Android: eine Frage zur Stromrechnung, vom PC beantwortet mit Betrag, Fälligkeit und Quellen-Chips',
+    'phone-02-home': 'Die StarkLLM-App für Android: die Startseite mit den nächsten Fristen, den neuesten Briefen und einer Warnung vor möglichem Betrug',
   },
   videos: {
     'v1-letter-answer': { title: 'Ein Brief, eine Frage, eine Antwort mit Quelle', caption: 'Ein Brief wird hinzugefügt. Die Antwort nennt Betrag und Datum, und ein Klick auf die Quelle öffnet die Seite.' },

@@ -16,7 +16,8 @@ export default {
     '13-privacy-network': 'Paramètres, Confidentialité et réseau : la liste de toutes les connexions avec l’heure, l’hôte et le but, et l’interrupteur de confidentialité',
     '14-themes': 'Paramètres, Apparence : la galerie des thèmes, un thème clair et un thème sombre',
     '15-settings-models': 'Paramètres, Modèle et génération : le modèle de conversation local, s’il convient à ce PC, et les réglages de génération',
-    'phone-01-chat': 'L’application StarkLLM pour Android : une réponse du PC avec ses sources (interface en allemand)',
+    'phone-01-chat': 'L’application StarkLLM pour Android : une question sur la facture d’électricité, avec la réponse du PC : montant, échéance et sources',
+    'phone-02-home': 'L’application StarkLLM pour Android : l’écran d’accueil avec les prochaines échéances, les derniers courriers et une alerte d’arnaque possible',
   },
   videos: {
     'v1-letter-answer': { title: 'Un courrier, une question, une réponse avec sa source', caption: 'Un courrier est ajouté. La réponse indique le montant et la date, et un clic sur la source ouvre la page.' },
