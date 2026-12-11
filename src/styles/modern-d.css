@@ -68,6 +68,9 @@ html.m-b .site-foot a { color: var(--fg-2); }
 .d-prom { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .d-prom .d-tile, .d-who-grid .d-tile { gap: 0.55rem; }
 .d-phone .phfigs { margin-top: 0; }
+.d-phone-row.has-shot { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 2rem 3rem; align-items: center; }
+.d-phone-shot .phone { width: min(100%, 17rem); }
+@media (max-width: 1080px) { .d-phone-row.has-shot { grid-template-columns: minmax(0, 1fr); } }
 .d-phone .phfigs figure { padding: 1.5rem; }
 .d-phone .phfigs figcaption { border-top: 1px solid var(--m-line); }
 .d-who-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; }

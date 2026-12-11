@@ -119,7 +119,7 @@ If the app has an interface in that language, add its screenshots (`tools/screen
 
 ## Media
 
-Screenshots: `src/assets/media/<lang>/<lang>-<name>.png` (PNG, at least 1920 px wide; the build makes AVIF and WebP in 640/960/1280/1920). Names: `01-home`, `02-inbox`, `03-chat-sources`, `04-source-page`, `05-scam-warning`, `06-book-summary`, `07-image-question`, `08-recording`, `09-web-task`, `10-terminal`, `11-compare-models`, `12-settings-phone`, `13-privacy-network`, `14-themes`, `15-settings-models`, and the Android app `phone-01-chat` (portrait). No videos and no film on the site until after 2.8 (owner, Dec 2026): every page shows still screenshots in the page language. Media must show the current app logo.
+Screenshots: `src/assets/media/<lang>/<lang>-<name>.png` (PNG, at least 1920 px wide; the build makes AVIF and WebP in 640/960/1280/1920). Names: `01-home`, `02-inbox`, `03-chat-sources`, `04-source-page`, `05-scam-warning`, `06-book-summary`, `07-image-question`, `08-recording`, `09-web-task`, `10-terminal`, `11-compare-models`, `12-settings-phone`, `13-privacy-network`, `14-themes`, `15-settings-models`, and the Android app `phone-01-chat` and `phone-02-home` (portrait, 1080 x 2340, from `SiteShotsTest` in the app repo: `./gradlew testDebugUnitTest --tests '*SiteShotsTest'`, output `build/outputs/screens/site-<lang>-*.png`; their top 28 dp stay empty for the status bar that `PhoneFrame.astro` draws). No videos and no film on the site until after 2.8 (owner, Dec 2026): every page shows still screenshots in the page language. Media must show the current app logo.
 
 Old addresses: `/product` (every language) and `/android` are redirect pages to `/features` and `/phone` (`redirects` in `src/i18n/pages.ts`).
 
