@@ -15,7 +15,7 @@ export default {
     '13-privacy-network': '設定のプライバシーとネットワーク：時刻、ホスト、目的付きのすべての接続の一覧と、プライバシースイッチ',
     '14-themes': '設定のAppearance（外観）：テーマギャラリー。ライトテーマとダークテーマが1つずつ表示されています',
     '15-settings-models': '設定のモデルと生成：ローカルのチャットモデル、このPCに合うかどうか、生成の設定',
-    'phone-01-chat': 'Android版StarkLLMアプリ：電気料金についての質問に、PCが金額・期限・出典つきで回答',
+    'phone-01-chat': 'Android版StarkLLMアプリ：電気料金についての質問に、PCが金額・期限・出典つきで回答し、続いて宅配便の督促状に詐欺の警告',
     'phone-02-home': 'Android版StarkLLMアプリ：次の期限、最新の郵便物、詐欺の疑いの警告が並ぶホーム画面',
   },
   videos: {

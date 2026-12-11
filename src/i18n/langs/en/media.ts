@@ -18,7 +18,7 @@ export default {
     '13-privacy-network': 'Settings, Privacy and network: the list of every connection with time, host and purpose, and the privacy switch with its levels',
     '14-themes': 'Settings, Appearance: the theme gallery, one light and one dark theme',
     '15-settings-models': 'Settings, Model and generation: the local chat model, whether it fits this PC, and the generation settings',
-    'phone-01-chat': 'The StarkLLM app for Android: a question about an electricity bill, answered by the PC with the amount, the due date and source chips',
+    'phone-01-chat': 'The StarkLLM app for Android: a question about an electricity bill, answered by the PC with the amount, the due date and source chips, then a scam warning for a parcel company reminder',
     'phone-02-home': 'The StarkLLM app for Android: the home screen with the next deadlines, the newest letters and a warning about a possible scam',
   },
   videos: {

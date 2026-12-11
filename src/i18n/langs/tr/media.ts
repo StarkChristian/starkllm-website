@@ -18,7 +18,7 @@ export default {
     '13-privacy-network': 'Ayarlar, Gizlilik ve ağ: zamanı, sunucusu ve amacıyla her bağlantının listesi ve düzeyleriyle gizlilik anahtarı',
     '14-themes': 'Ayarlar, Görünüm: tema galerisi, bir açık ve bir koyu tema',
     '15-settings-models': 'Ayarlar, Model ve Üretim: yerel sohbet modeli, bu bilgisayara uyup uymadığı ve üretim ayarları',
-    'phone-01-chat': 'Android için StarkLLM uygulaması: elektrik faturası hakkında bir soru ve bilgisayarın tutar, son ödeme tarihi ve kaynaklarla verdiği yanıt',
+    'phone-01-chat': 'Android için StarkLLM uygulaması: elektrik faturası hakkında bir soru ve bilgisayarın tutar, son ödeme tarihi ve kaynaklarla verdiği yanıt, ardından bir kargo hatırlatması için dolandırıcılık uyarısı',
     'phone-02-home': 'Android için StarkLLM uygulaması: yaklaşan son tarihler, en yeni mektuplar ve bir dolandırıcılık uyarısıyla ana ekran',
   },
   videos: {
