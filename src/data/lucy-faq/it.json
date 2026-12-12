@@ -831,6 +831,53 @@
    ],
    "page": "/it/manual",
    "match": "Dalla v2.2 no: quando Lei chiude StarkLLM o ne esce, si ferma anche il suo motore"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "C'è una visita guidata in StarkLLM?",
+    "Dove trovo l'aiuto nell'app?",
+    "C'è un centro assistenza in StarkLLM?",
+    "Come invio un suggerimento o una richiesta di assistenza?"
+   ],
+   "page": "/it/help",
+   "match": "una breve visita guidata al primo avvio",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "Che cosa succede in una chat molto lunga?",
+    "StarkLLM ricorda l'inizio di una conversazione lunga?",
+    "Che cosa mostra l'indicatore della chat?",
+    "Dove cambio la dimensione della memoria della chat?"
+   ],
+   "page": "/it/features",
+   "match": "Un riepilogo aggiornato man mano conserva i fatti iniziali",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "StarkLLM può lavorare con n8n?",
+    "Posso creare o modificare workflow di n8n dalla chat?",
+    "StarkLLM chiede prima di eliminare un workflow?",
+    "n8n è incluso in StarkLLM?"
+   ],
+   "page": "/it/features",
+   "match": "Chiede prima di attivare o eliminare un workflow e conserva un backup prima di ogni modifica",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "Con quale tema parte StarkLLM?",
+    "Che cos'è Scarabocchi notturni?",
+    "Qual è l'aspetto predefinito?"
+   ],
+   "page": "/it/features",
+   "match": "Chi non ha mai scelto un tema vede StarkLLM in Scarabocchi notturni",
+   "since": "2.8.1"
   }
  ],
  "exclude": [

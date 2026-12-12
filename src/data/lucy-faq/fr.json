@@ -781,6 +781,53 @@
    ],
    "page": "/fr/manual",
    "match": "quand vous fermez ou quittez StarkLLM, son moteur s’arrête aussi"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "Y a-t-il une visite guidée dans StarkLLM ?",
+    "Où trouver de l'aide dans l'application ?",
+    "Y a-t-il un centre d'aide dans StarkLLM ?",
+    "Comment envoyer une suggestion ou une demande d'assistance ?"
+   ],
+   "page": "/fr/help",
+   "match": "une courte visite guidée au premier démarrage",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "Que se passe-t-il dans une très longue conversation ?",
+    "StarkLLM se souvient-il du début d'une longue conversation ?",
+    "Que montre l'indicateur de la conversation ?",
+    "Où changer la taille de la mémoire de la conversation ?"
+   ],
+   "page": "/fr/features",
+   "match": "Un résumé tenu à jour garde les premiers faits",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "StarkLLM peut-il travailler avec n8n ?",
+    "Puis-je créer ou modifier des workflows n8n depuis la conversation ?",
+    "StarkLLM demande-t-il avant de supprimer un workflow ?",
+    "n8n est-il inclus dans StarkLLM ?"
+   ],
+   "page": "/fr/features",
+   "match": "Il demande avant d’activer ou de supprimer un workflow et garde une sauvegarde avant chaque modification",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "Avec quel thème StarkLLM démarre-t-il ?",
+    "Qu'est-ce que Gribouillis de nuit ?",
+    "Quelle est l'apparence par défaut ?"
+   ],
+   "page": "/fr/features",
+   "match": "Qui n’a jamais choisi de thème voit StarkLLM en Gribouillis de nuit",
+   "since": "2.8.1"
   }
  ],
  "exclude": [

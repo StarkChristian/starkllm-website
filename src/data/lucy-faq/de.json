@@ -729,6 +729,53 @@
    ],
    "page": "/de/manual",
    "match": "Wenn Sie StarkLLM schließen oder beenden, stoppt auch seine Engine"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "Gibt es in StarkLLM einen Rundgang?",
+    "Wo finde ich Hilfe in der App?",
+    "Gibt es ein Hilfe-Center in StarkLLM?",
+    "Wie schicke ich einen Vorschlag oder eine Support-Anfrage?"
+   ],
+   "page": "/de/help",
+   "match": "einen kurzen Rundgang beim ersten Start",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "Was passiert in einem sehr langen Chat?",
+    "Merkt sich StarkLLM den Anfang eines langen Gesprächs?",
+    "Was zeigt die Anzeige im Chat?",
+    "Wo ändere ich die Größe des Chat-Gedächtnisses?"
+   ],
+   "page": "/de/features",
+   "match": "Eine laufende Zusammenfassung behält frühe Fakten",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "Kann StarkLLM mit n8n arbeiten?",
+    "Kann ich n8n-Workflows aus dem Chat erstellen oder ändern?",
+    "Fragt StarkLLM, bevor es einen Workflow löscht?",
+    "Ist n8n in StarkLLM enthalten?"
+   ],
+   "page": "/de/features",
+   "match": "Bevor es einen Workflow einschaltet oder löscht, fragt es, und vor jeder Änderung legt es eine Sicherung an",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "Mit welchem Farbschema startet StarkLLM?",
+    "Was ist Kritzel-Nacht?",
+    "Welches Aussehen ist voreingestellt?"
+   ],
+   "page": "/de/features",
+   "match": "Wer nie ein Farbschema gewählt hat, sieht StarkLLM in Kritzel-Nacht",
+   "since": "2.8.1"
   }
  ],
  "exclude": [
