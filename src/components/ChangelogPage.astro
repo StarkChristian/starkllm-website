@@ -7,6 +7,7 @@ import { releases, beforeHtml } from '../data/changelog';
 import { V } from '../data/release';
 import { md } from '../data/changelog';
 import { rel280, has280 } from '../i18n/release280';
+import { released, translatedNotes } from '../i18n/release281';
 import { dirOf, type Lang } from '../i18n/ui';
 const { lang } = Astro.props as { lang: Lang };
 const c = changelog[lang];
@@ -15,9 +16,15 @@ const notesLang = lang === 'en' ? undefined : 'en';
 const notesDir = dirOf(lang) === 'rtl' ? 'ltr' : undefined;
 // 2.8.0: its notes exist in every language (release280.ts); shown only once GitHub offers 2.8.0 or newer.
 const r280 = has280 ? (rel280[lang] ?? rel280.en)! : undefined;
+// Translated entries replace the English notes: 2.8.0 from release280.ts, 2.7.1, 2.7.2 and 2.8.1 from release271/272/281.ts.
+// A version newer than the GitHub release the site offers (2.8.1 before its release) is left out.
+const own = (v: string) => (v === '2.8.0' ? r280 : translatedNotes(lang, v));
 const list = [
   ...(r280 && !releases.some((r) => r.version === '2.8.0') ? [{ id: 'v2-8-0', version: '2.8.0', title: r280.title, html: md(r280.notes), own: true }] : []),
-  ...releases.map((r) => ({ ...r, own: false })),
+  ...releases.filter((r) => released(r.version)).map((r) => {
+    const t = own(r.version);
+    return t ? { ...r, title: t.title, html: md(t.notes), own: true } : { ...r, own: false };
+  }),
 ];
 ---
 <div class="wrap">
