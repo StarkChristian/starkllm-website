@@ -1,6 +1,7 @@
 import type { Lang } from './ui';
 import { RELEASE } from '../data/release';
 import { rel270 } from './release270';
+import { rel281, has281 } from './release281';
 // StarkLLM 2.8.0: news pill, changelog entry and the three privacy levels, one file per language
 // (src/i18n/langs/<lang>/release280.ts, generated from the reviewed 2.8 texts). Nothing of it shows before the GitHub
 // release offered is 2.8.0 or newer, so an early merge is harmless.
@@ -13,8 +14,9 @@ const [maj, min] = RELEASE.version.split('.').map(Number);
 export const has280 = maj > 2 || (maj === 2 && min >= 8);
 const has270 = maj > 2 || (maj === 2 && min >= 7);
 
-/** The news pill of the newest release offered: 2.8.0 once GitHub offers it, before that 2.7.0. */
+/** The news pill of the newest release offered: 2.8.1 or 2.8.0 once GitHub offers it, before that 2.7.0. */
 export function newsPill(lang: Lang): { tag: string; pill: string; anchor: string } | undefined {
+  if (has281) { const r = rel281[lang] ?? rel281.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-1' }; }
   if (has280) { const r = rel280[lang] ?? rel280.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-0' }; }
   if (has270) { const r = rel270[lang] ?? rel270.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-7-0' }; }
   return undefined;

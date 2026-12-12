@@ -864,6 +864,53 @@
    ],
    "page": "/zh/features",
    "match": "您的问题会发送给DuckDuckGo"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "StarkLLM 有导览吗？",
+    "在应用里哪里可以找到帮助？",
+    "StarkLLM 有帮助中心吗？",
+    "怎样提交建议或支持请求？"
+   ],
+   "page": "/zh/help",
+   "match": "首次启动时的简短导览",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "很长的对话会怎样？",
+    "StarkLLM 会记住长对话的开头吗？",
+    "对话里的指示条是什么？",
+    "在哪里设置对话记忆的大小？"
+   ],
+   "page": "/zh/features",
+   "match": "持续更新的摘要会保留早先的事实",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "StarkLLM 能和 n8n 一起用吗？",
+    "可以在对话中创建或修改 n8n 工作流吗？",
+    "删除工作流之前 StarkLLM 会询问吗？",
+    "StarkLLM 包含 n8n 吗？"
+   ],
+   "page": "/zh/features",
+   "match": "启用或删除工作流之前会先询问，每次更改之前都会保存备份",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "StarkLLM 默认用哪个主题？",
+    "涂鸦之夜是什么？",
+    "默认外观是什么？"
+   ],
+   "page": "/zh/features",
+   "match": "从未选择过主题的用户会看到涂鸦之夜外观的 StarkLLM",
+   "since": "2.8.1"
   }
  ],
  "exclude": [

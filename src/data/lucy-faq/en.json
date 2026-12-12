@@ -671,6 +671,53 @@
    ],
    "page": "/manual",
    "match": "Since v2.2, no: when you close or quit StarkLLM, its engine stops too"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "Is there a guided tour in StarkLLM?",
+    "Where do I find help inside the app?",
+    "Is there a help centre in StarkLLM?",
+    "How do I send a suggestion or a support request?"
+   ],
+   "page": "/help",
+   "match": "a short guided tour at the first start",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "What happens in a very long chat?",
+    "Does StarkLLM remember the start of a long conversation?",
+    "What is the meter in the chat?",
+    "How do I change the size of the chat memory?"
+   ],
+   "page": "/features",
+   "match": "A running summary keeps early facts",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "Can StarkLLM work with n8n?",
+    "Can I create or change n8n workflows from the chat?",
+    "Does StarkLLM ask before it deletes a workflow?",
+    "Is n8n included in StarkLLM?"
+   ],
+   "page": "/features",
+   "match": "It asks before it switches a workflow on or deletes one, and keeps a backup before every change",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "Which theme does StarkLLM start with?",
+    "What is Doodle Night?",
+    "Which look is the default?"
+   ],
+   "page": "/features",
+   "match": "Everyone who never chose a theme sees StarkLLM in Doodle Night",
+   "since": "2.8.1"
   }
  ]
 }

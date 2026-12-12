@@ -7,13 +7,16 @@ import { features, common, type FeatureSection } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
 import { hasThemes } from '../data/themesGate';
 import { themesText, themeFill } from '../i18n/themes';
+import { rel281, has281 } from '../i18n/release281';
 const tt = themesText[Astro.props.lang as Lang];
 const { lang } = Astro.props as { lang: Lang };
 const c = features[lang];
 const cm = common[lang];
 // 2.8: the themes section speaks of the new set (the stored heading is the same 2.8 text)
+// 2.8.1: a few points more (long chats, document answers, n8n, Doodle Night), from src/i18n/langs/<lang>/release281.ts
+const more = has281 ? (rel281[lang] ?? rel281.en)?.features ?? {} : {};
 const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' && hasThemes
-  ? { ...s, h2: tt.strip.h2 } : s));
+  ? { ...s, h2: tt.strip.h2 } : s)).map((s) => (more[s.id] ? { ...s, points: [...s.points, ...more[s.id]!] } : s));
 ---
 <div class="wrap">
   <header class="page-hero">

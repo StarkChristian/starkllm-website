@@ -13,6 +13,14 @@ const DIST = join(ROOT, 'dist');
 const DATA = join(ROOT, 'src/data/lucy-faq');
 const OUT = join(DIST, 'assets/lucy');
 
+/** true if version a is b or newer (versions like 2.8.1) */
+const atLeast = (a, b) => {
+  const x = a.split('.').map(Number), y = b.split('.').map(Number);
+  for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) > (y[i] ?? 0);
+  return true;
+};
+const SITE_VERSION = existsSync(join(ROOT, 'src/data/release.json')) ? JSON.parse(readFileSync(join(ROOT, 'src/data/release.json'), 'utf8')).version : '0.0.0';
+
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rarr: '→', larr: '←', mdash: '—', ndash: '–', hellip: '…', laquo: '«', raquo: '»', copy: '©', times: '×' };
 const decode = (s) => s.replace(/&(#x?[0-9a-f]+|[a-z]+);/gi, (m, e) => {
   if (e[0] === '#') { const n = e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return String.fromCodePoint(n); }
@@ -136,6 +144,9 @@ export function build() {
     // themes page of 2.7 and of 2.8, has one phrase per version, so Lucy always quotes what the page says).
     const faq = [], bad = [];
     for (const e of L.faq || []) {
+      // "since": the entry quotes text that exists only from that release on (e.g. 2.8.1); until the release the site offers
+      // (src/data/release.json) is that version or newer, the entry is left out, so the build also passes before the release.
+      if (e.since && !atLeast(SITE_VERSION, e.since)) continue;
       const pi = pages.findIndex((p) => p.u === e.page);
       if (pi < 0) { bad.push(`[${L.lang}] FAQ ${e.id}: page ${e.page} is not in the index`); continue; }
       const alts = Array.isArray(e.match) ? e.match : [e.match];
