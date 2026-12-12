@@ -10,6 +10,7 @@
     "check-links": "python3 -I tools/check_links.py --root dist",
     "test-lucy": "node tools/test-lucy.mjs --verbose",
     "check-i18n": "python -I tools/check_i18n.py --root dist",
+    "check-bidi": "node tools/bidi-isolate.mjs --root dist --check",
     "release": "node tools/fetch_release.mjs"
   },
   "dependencies": {
