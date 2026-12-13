@@ -2,6 +2,7 @@
 // Şekli ../en/common.ts ile aynıdır (aynı anahtarlar, aynı liste uzunlukları).
 export default {
   nav: {
+    home: 'Ana sayfa',
     features: 'Özellikler',
     phone: 'Telefon',
     privacy: 'Gizlilik',

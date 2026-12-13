@@ -42,7 +42,7 @@ export default {
     h2: 'Lista de requisitos previos',
     lede: 'Antes de abrir StarkLLM, confirme que tiene lo siguiente:',
     items: [
-      ['Sistema operativo', 'Windows 10 u 11 (64 bits). Mac: próximamente. La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.'],
+      ['Sistema operativo', 'Windows 10 u 11 (64 bits). Mac: próximamente. La versión para Mac está en sus últimas pruebas y se publicará pronto, firmada con nuestro certificado de desarrollador de Apple.'],
       ['Software', 'Solo Ollama, para los modelos de IA. StarkLLM puede instalar la versión oficial por usted («Instalar Ollama por mí»), o puede descargarlo desde ollama.com. Desde la v2.2 ya no hacen falta Docker Desktop ni WSL2.'],
       ['Modelos y disco', 'Se descargan automáticamente en el primer arranque (entre 3 y 10 GB). Mantenga al menos 15 GB de espacio libre en disco.'],
       ['Hardware', 'Mínimo 8 GB de RAM, 16 GB recomendados. La tarjeta gráfica es opcional, pero muy recomendable: una con al menos 6 GB de memoria de vídeo acelera mucho las respuestas. Desde la v2.3, StarkLLM también permite que Ollama use la gráfica integrada AMD Radeon e Intel Arc/Iris. StarkLLM elige el modelo de IA según el PC; el manual indica cuál.'],
@@ -99,7 +99,7 @@ export default {
     safeText: `Descargue el script, léalo y después ejecútelo. Las opciones se describen en el propio script y en su página de GitHub.`,
     macH: 'macOS',
     soon: 'Próximamente',
-    macText: 'La versión para Mac se está probando y se publicará cuando Apple haya completado la firma.',
+    macText: 'La versión para Mac está en sus últimas pruebas y se publicará pronto, firmada con nuestro certificado de desarrollador de Apple.',
     copy: 'Copiar',
     copied: 'Copiado',
     docs: 'Qué comprueba el script, paso a paso (GitHub)',

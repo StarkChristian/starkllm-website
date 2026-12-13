@@ -2,6 +2,7 @@
 // Mêmes clés que ../en/common.ts.
 export default {
   nav: {
+    home: 'Accueil',
     features: 'Fonctionnalités',
     phone: 'Téléphone',
     privacy: 'Confidentialité',

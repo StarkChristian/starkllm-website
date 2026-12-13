@@ -3,6 +3,7 @@ const L = (s: string) => `⁦${s}⁩`;
 
 export default {
   nav: {
+    home: 'الرئيسية',
     features: 'الميزات',
     phone: 'الهاتف',
     privacy: 'الخصوصية',
