@@ -7,18 +7,34 @@ export default {
   "manual": {
     "nav": "New in 2.8.1",
     "h2": "New in 2.8.1",
-    "intro": "StarkLLM 2.8.1 brings help into the app, long chats that remember more and clearer answers from your documents. Everything new in 2.8.0 and earlier versions (below) is still part of the app."
+    "intro": "StarkLLM 2.8.1 brings help into the app, long chats that remember more, clearer answers from your documents and a stronger check for scam messages. Everything new in 2.8.0 and earlier versions (below) is still part of the app."
   },
   "help": "Since 2.8.1 the app has help on board: a short guided tour at the first start, a help centre (F1), Lucy, who answers questions about StarkLLM from the help on your PC, and a form for support requests and suggestions.",
   "features": {
     "documents": [
       {
         "k": "Long chats",
-        "v": "A running summary keeps early facts, and a meter shows how full the conversation is; you choose the size in Settings › Chat. A pinned message stays word for word."
+        "v": "A running summary keeps early facts, and a meter shows how full the conversation is. You choose the size in Settings › Chat. A pinned message stays word for word."
       },
       {
         "k": "Better answers from documents",
-        "v": "A small workspace is read whole; in larger ones the best passages of every document are used."
+        "v": "A small workspace is read whole. In larger ones, the best passages of every document are used."
+      },
+      {
+        "k": "Correct dates",
+        "v": "If an answer gives a wrong deadline date or weekday, StarkLLM adds a line with the correct one."
+      }
+    ],
+    "scans": [
+      {
+        "k": "Scanned letters",
+        "v": "Scanned letters and payslips are now found more reliably by search."
+      }
+    ],
+    "safety": [
+      {
+        "k": "Suspicious letters and texts",
+        "v": "When you ask \"should I pay this?\", the scam warning comes first, and the scammer's account number and payee name are not repeated. Warnings help, but they cannot catch every scam."
       }
     ],
     "tools": [
