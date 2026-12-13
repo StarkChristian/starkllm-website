@@ -2879,3 +2879,11 @@ The site's question 2 is about Smart App Control or security software blocking a
 **New:**
 
 > طرح اولیهٔ لوسی با کمک هوش مصنوعی ساخته شد؛ سپس آن را به‌صورت گرافیک برداری بازطراحی کردیم تا امکان حرکت و انیمیشن داشته باشد.
+
+## Owner answers, 13 Dec 2026 evening
+
+- E64: title is now «امکانات برنامهٔ گوشی» (phone.ts does.h2).
+- E77: owner left the place to us. The sentence is added to the «گفت‌وگوهای شما» item of the «آنچه هرگز از رایانهٔ شما بیرون نمی‌رود» list (privacy.ts stays.items[1].text), not to the headline.
+- E78: heading is now «اسناد شما به‌عنوان داده بررسی می‌شوند، نه دستور» (privacy.ts asData.h2).
+- E34: title is now «بخش‌های سند نمی‌توانند دستور بدهند» (features.ts), the same word as E78.
+- E142: owner left it to us. Question 2 stays as it is: his text repeats question 1, and the current question 2 covers a different case (an engine file blocked by Smart App Control or security software).
