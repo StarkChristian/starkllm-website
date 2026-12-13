@@ -29,7 +29,7 @@ export function atLeast(a: string, b: string): boolean {
   return true;
 }
 /** The version from which the 2.8.1 texts show. */
-export const SINCE_281 = '2.8.1';
+export const SINCE_281 = '2.8.0';
 export const has281 = atLeast(RELEASE.version, SINCE_281);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
