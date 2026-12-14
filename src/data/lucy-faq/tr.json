@@ -2266,6 +2266,53 @@
    ],
    "page": "/tr/manual",
    "match": "v2.2’den beri hayır: StarkLLM’i kapattığınızda veya ondan çıktığınızda motoru da durur"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "StarkLLM'de tanıtım turu var mı?",
+    "Uygulamada yardımı nerede bulurum?",
+    "StarkLLM'de yardım merkezi var mı?",
+    "Öneri ya da destek talebini nasıl gönderirim?"
+   ],
+   "page": "/tr/help",
+   "match": "ilk başlangıçta kısa bir tanıtım turu",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "Çok uzun bir sohbette ne olur?",
+    "StarkLLM uzun bir sohbetin başını hatırlar mı?",
+    "Sohbetteki gösterge neyi gösterir?",
+    "Sohbet belleğinin boyutunu nereden değiştiririm?"
+   ],
+   "page": "/tr/features",
+   "match": "Sürekli güncellenen bir özet baştaki bilgileri korur",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "StarkLLM n8n ile çalışabilir mi?",
+    "Sohbetten n8n iş akışı oluşturabilir ya da değiştirebilir miyim?",
+    "StarkLLM bir iş akışını silmeden önce sorar mı?",
+    "n8n StarkLLM'e dahil mi?"
+   ],
+   "page": "/tr/features",
+   "match": "Bir iş akışını etkinleştirmeden ya da silmeden önce sorar ve her değişiklikten önce yedek alır",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "StarkLLM hangi temayla açılır?",
+    "Karalama Gece nedir?",
+    "Varsayılan görünüm hangisi?"
+   ],
+   "page": "/tr/features",
+   "match": "Hiç tema seçmemiş olan herkes StarkLLM’i Karalama Gece temasıyla görür",
+   "since": "2.8.1"
   }
  ],
  "exclude": [

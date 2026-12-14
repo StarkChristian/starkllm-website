@@ -168,7 +168,9 @@ export function createEngine(data) {
     const pool = scoped ? docs.filter((d) => data.pages[d.pi].u === here) : docs;
     const ranked = pool.map((d) => ({ d, s: bm25(q, d), c: coverage(q, d) })).filter((r) => r.s > 0).sort((a, b) => b.s - a.s);
     const top = ranked[0];
-    const need = q.length >= 5 ? COVER_MIN - 0.1 : q.length === 2 ? 0.99 : COVER_MIN;   // two content words: both must be in the passage
+    // long questions may miss a word, but only if every word occurs on the site: an unknown word (买 buy in “which phone should I buy”) means the question is likely about something else
+    const allSeen = seen(q).length === q.length;
+    const need = q.length >= 5 && allSeen ? COVER_MIN - 0.1 : q.length === 2 ? 0.99 : COVER_MIN;   // two content words: both must be in the passage
     if (!top || top.s < SCORE_MIN || top.c < need) return { kind: 'none', scoped, page: scoped ? here : null };
     const out = mk(top.d, 'passage');
     out.more = ranked.slice(1, 12).filter((r) => r.s >= top.s * 0.6 && r.c >= need && data.pages[r.d.pi].u !== data.pages[top.d.pi].u).slice(0, 1).map((r) => ({ url: urlOf(r.d), title: data.pages[r.d.pi].t, heading: r.d.h }));
