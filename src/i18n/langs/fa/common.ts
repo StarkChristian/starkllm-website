@@ -2,6 +2,7 @@ const L = (s: string) => `⁦${s}⁩`;
 
 export default {
   nav: {
+    home: 'صفحهٔ اصلی',
     features: 'امکانات',
     phone: 'گوشی',
     privacy: 'حریم خصوصی',

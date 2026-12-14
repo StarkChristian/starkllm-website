@@ -3,7 +3,8 @@
 // The pictures (SiteShotsTest in the app repo) leave the top 28 dp empty, as under a status bar; this frame draws an
 // Android status bar there: clock, Wi-Fi, signal, battery and the punch-hole camera between them, mirrored in Arabic
 // and Persian as Android does. One inline SVG for all languages, sharp at any size: its units are the picture's dp
-// (the screen shows the picture at full height, 780 dp, and about 346 dp of its width).
+// (the screen shows the picture at full height, 780 dp, and about 346 dp of its width). Under the picture: the
+// Android navigation bar with its three keys, as the phone shows it below every app.
 import AppShot from './AppShot.astro';
 import { shotFile } from '../lib/shots';
 import type { Lang } from '../i18n/ui';
@@ -14,6 +15,9 @@ const rtl = shot?.lang === 'ar' || shot?.lang === 'fa';
 const clock = ({ en: '6:30', ar: '١٨:٣٠', fa: '۱۸:۳۰' } as Record<string, string>)[shot?.lang ?? ''] ?? '18:30';
 const W = 346, PAD = 24;
 // left edges of the icons in the order Android shows them left to right: Wi-Fi, signal, battery (mirrored in RTL)
+// the Android three-button navigation bar under the picture: back, home, recent apps (back on the right in RTL)
+const NAV = 40;
+const [back, recents] = rtl ? [W - 72, 72] : [72, W - 72];
 const [wifi, signal, battery] = rtl ? [56.5, 36.5, PAD] : [W - PAD - 47.5, W - PAD - 27.5, W - PAD - 7.5];
 ---
 <div class="phone">
@@ -26,6 +30,14 @@ const [wifi, signal, battery] = rtl ? [56.5, 36.5, PAD] : [W - PAD - 47.5, W - P
         <svg x={wifi} y="6.5" width="15" height="15" viewBox="0 0 24 24"><path d="M12 21 1 8.6a16 16 0 0 1 22 0Z" /></svg>
         <svg x={signal} y="6.5" width="15" height="15" viewBox="0 0 24 24"><rect x="2" y="16" width="3.6" height="6" rx=".8" /><rect x="7.4" y="12" width="3.6" height="10" rx=".8" /><rect x="12.8" y="7" width="3.6" height="15" rx=".8" /><rect x="18.2" y="2" width="3.6" height="20" rx=".8" /></svg>
         <svg x={battery} y="6.5" width="7.5" height="15" viewBox="0 0 12 24"><rect x="4" y="1" width="4" height="2.4" rx=".6" opacity=".4" /><rect x="1.5" y="3" width="9" height="19.5" rx="1.8" opacity=".4" /><rect x="1.5" y="6.9" width="9" height="15.6" rx="1.8" /></svg>
+      </svg>
+    )}
+    {shot && (
+      <svg class="phone-navbar" viewBox={`0 0 ${W} ${NAV}`} aria-hidden="true">
+        <rect width={W} height={NAV} class="phone-navbar-bg" />
+        <path d={`M${back + 8} ${NAV / 2 - 8} L${back - 6} ${NAV / 2} L${back + 8} ${NAV / 2 + 8} Z`} transform={rtl ? `rotate(180 ${back + 1} ${NAV / 2})` : undefined} />
+        <circle cx={W / 2} cy={NAV / 2} r="8" />
+        <rect x={recents - 7.5} y={NAV / 2 - 7.5} width="15" height="15" rx="2.5" />
       </svg>
     )}
   </div>

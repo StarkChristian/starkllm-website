@@ -42,7 +42,7 @@ export default {
     h2: 'Ön koşullar kontrol listesi',
     lede: 'StarkLLM’i başlatmadan önce aşağıdakilerin hepsinin hazır olduğundan emin olun:',
     items: [
-      ['İşletim sistemi', 'Windows 10 veya 11 (64 bit). Mac: yakında. Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.'],
+      ['İşletim sistemi', 'Windows 10 veya 11 (64 bit). Mac: yakında. Mac sürümü son testlerde ve yakında Apple geliştirici sertifikamızla imzalanmış olarak yayımlanacak.'],
       ['Yazılım', 'Yalnızca yapay zekâ modelleri için Ollama. StarkLLM resmî sürümü sizin için kurabilir (“Ollama’yı benim için kur”) ya da onu ollama.com adresinden indirebilirsiniz. Docker Desktop ve WSL2, v2.2’den beri gerekmez.'],
       ['Modeller ve disk', 'İlk başlatmada otomatik olarak indirilir (yaklaşık 3-10 GB). En az 15 GB boş disk alanı bırakın.'],
       ['Donanım', 'En az 8 GB RAM, 16 GB önerilir. Ekran kartı isteğe bağlıdır ama şiddetle önerilir: en az 6 GB kendi belleği olan bir kart yanıtları çok hızlandırır. v2.3’ten beri StarkLLM, Ollama’nın tümleşik AMD Radeon ve Intel Arc/Iris grafiklerini de kullanmasına izin verir. StarkLLM yapay zekâ modelini bilgisayara göre seçer; kılavuz hangisi olduğunu gösterir.'],
@@ -99,7 +99,7 @@ export default {
     safeText: `Betiği indirin, okuyun ve sonra çalıştırın. Seçenekler betiğin kendisinde ve GitHub sayfasında açıklanır.`,
     macH: 'macOS',
     soon: 'Yakında',
-    macText: 'Mac sürümü test ediliyor ve Apple imzası tamamlanınca yayımlanacak.',
+    macText: 'Mac sürümü son testlerde ve yakında Apple geliştirici sertifikamızla imzalanmış olarak yayımlanacak.',
     copy: 'Kopyala',
     copied: 'Kopyalandı',
     docs: 'Betiğin neleri doğruladığı, adım adım (GitHub)',

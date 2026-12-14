@@ -2,7 +2,7 @@
 // sind Demo-Daten mit erfundenen Namen und Nummern. [[...]] markiert den Teil einer Briefzeile, den das Leseblatt aufgreift.
 export default {
   hero: { cta2: 'So funktioniert es' },
-  dl: { mac: 'Windows 10 und 11. Mac: demnächst. Die Mac-Version wird gerade getestet und erscheint, sobald die Signierung durch Apple abgeschlossen ist.' },
+  dl: { mac: 'Windows 10 und 11. Mac: demnächst. Die Mac-Version ist in den letzten Tests und erscheint bald, signiert mit unserem Apple-Entwicklerzertifikat.' },
   letter: {
     aria: 'Beispielbrief',
     from1: 'Wasserwerk Grauwerder',
@@ -82,7 +82,7 @@ export default {
     wait: 'Beantworten Sie die Fragen, dann steht das Ergebnis hier.',
     ok: 'Ihr PC reicht. StarkLLM wählt ein Modell, das zu ihm passt.',
     slow: 'Es läuft, mit dem kleinsten Modell. Antworten dauern länger; {good} Arbeitsspeicher machen es schneller.',
-    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Mac: demnächst. Die Mac-Version wird gerade getestet und erscheint, sobald die Signierung durch Apple abgeschlossen ist.',
+    noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Mac: demnächst. Die Mac-Version ist in den letzten Tests und erscheint bald, signiert mit unserem Apple-Entwicklerzertifikat.',
     noRam: 'Mit weniger als {min} Arbeitsspeicher passen die KI-Modelle nicht.',
     noDisk: 'Machen Sie zuerst {disk} frei: App, Engine und Modelle brauchen den Platz.',
     unknown: 'Sehen Sie unter Einstellungen › System › Info nach und antworten Sie dann noch einmal.',

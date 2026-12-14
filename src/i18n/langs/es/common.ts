@@ -1,5 +1,6 @@
 export default {
   nav: {
+    home: 'Inicio',
     features: 'Funciones',
     phone: 'Teléfono',
     privacy: 'Privacidad',

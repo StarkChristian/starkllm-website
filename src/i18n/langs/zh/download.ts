@@ -42,7 +42,7 @@ export default {
     h2: '前提条件检查清单',
     lede: '启动StarkLLM之前，请确认以下各项均已具备：',
     items: [
-      ['操作系统', 'Windows 10或11（64位）。Mac：即将推出。Mac版正在测试中，Apple签名完成后即会发布。'],
+      ['操作系统', 'Windows 10或11（64位）。Mac：即将推出。Mac版正在进行最后测试，即将以我们的Apple开发者证书签名发布。'],
       ['软件', '只需要Ollama，用于运行AI模型。StarkLLM可以为您安装官方版本（“为我安装 Ollama”），您也可以从ollama.com获取。自v2.2起不再需要Docker Desktop和WSL2。'],
       ['模型与磁盘', '首次启动时自动下载（约3–10 GB）。请至少保留15 GB可用磁盘空间。'],
       ['硬件', '内存最低8 GB，推荐16 GB。显卡可选，但强烈推荐：显存至少6 GB的显卡能让回答快得多。自v2.3起，StarkLLM也允许Ollama使用AMD Radeon和Intel Arc/Iris集成显卡。StarkLLM会根据电脑选择AI模型，用户手册中列出了具体模型。'],
@@ -99,7 +99,7 @@ export default {
     safeText: `先下载脚本并阅读，然后再运行。各个选项在脚本本身及其GitHub页面中有说明。`,
     macH: 'macOS',
     soon: '即将推出',
-    macText: 'Mac版正在测试中，Apple签名完成后即会发布。',
+    macText: 'Mac版正在进行最后测试，即将以我们的Apple开发者证书签名发布。',
     copy: '复制',
     copied: '已复制',
     docs: '脚本会逐步检查哪些内容（GitHub）',

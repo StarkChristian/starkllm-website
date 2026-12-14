@@ -3,7 +3,7 @@
 // [[...]] marks the part of a letter line that the reading slip picks out (rendered as <mark>).
 export default {
   hero: { cta2: 'See how it works' },
-  dl: { mac: 'Windows 10 and 11. Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done.' },
+  dl: { mac: 'Windows 10 and 11. Mac: coming soon. The Mac version is in its final tests and will be released soon, signed with our Apple developer certificate.' },
   letter: {
     aria: 'Sample letter',
     from1: 'Greyvale Water',
@@ -83,7 +83,7 @@ export default {
     wait: 'Answer the questions and the result appears here.',
     ok: 'Your PC is enough. StarkLLM picks a model that fits it.',
     slow: 'It runs, with the smallest model. Answers take longer; {good} of memory makes it faster.',
-    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). Mac: coming soon. The Mac version is being tested and will be released once Apple’s signing is done.',
+    noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). Mac: coming soon. The Mac version is in its final tests and will be released soon, signed with our Apple developer certificate.',
     noRam: 'With less than {min} of memory the AI models do not fit.',
     noDisk: 'Free {disk} first: the app, the engine and the models need it.',
     unknown: 'Check it in Settings › System › About, then answer again.',

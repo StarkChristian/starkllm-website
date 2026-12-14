@@ -1,6 +1,7 @@
 // 2026网站所有页面共用的文字：导航、页脚、信任栏、媒体标签和结尾的行动号召。
 export default {
   nav: {
+    home: '首页',
     features: '功能',
     phone: '手机',
     privacy: '隐私',

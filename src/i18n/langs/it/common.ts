@@ -2,6 +2,7 @@
 // invito finale. Stesse chiavi di ../en/common.ts.
 export default {
   nav: {
+    home: 'Home',
     features: 'Funzioni',
     phone: 'Telefono',
     privacy: 'Privacy',

@@ -2,6 +2,7 @@
 // Every language has a file like this one (src/i18n/langs/<lang>/common.ts) with the same keys.
 export default {
   nav: {
+    home: 'Home',
     features: 'Features',
     phone: 'Phone',
     privacy: 'Privacy',

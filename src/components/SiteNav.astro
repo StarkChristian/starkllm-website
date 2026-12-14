@@ -8,6 +8,7 @@ const { lang = 'en', path = '/' } = Astro.props as { lang?: Lang; path?: string 
 const t = common[lang].nav;
 const switchTo = langsFor(path).filter((l) => l !== lang);
 const items = [
+  { href: '/', label: t.home },
   { href: '/features', label: t.features },
   { href: '/phone', label: t.phone },
   { href: '/privacy', label: t.privacy },
@@ -15,7 +16,7 @@ const items = [
   { href: '/help', label: t.help },
   { href: '/about', label: t.about },
 ];
-const here = path.replace(/\.html$/, '');
+const here = path.replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
 ---
 <header class="nav">
   <nav class="wrap-wide nav-in" aria-label={navLabel[lang] ?? navLabel.en}>

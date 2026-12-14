@@ -12,7 +12,7 @@ const GLYPHS = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 const CW = 9; // cell width, CSS px
 const CH = 16; // cell height, CSS px
 const FONT = '12px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace';
-const REACH = 300; // px around the pointer that light up
+const REACH = 240; // px around the pointer that light up
 const FALL = 146; // falloff exp(-(d / FALL) ^ POW)
 const POW = 2.2;
 const DECAY = 0.955; // glow kept per 16.7 ms after the pointer moved on (about 1.5 s to fade)
@@ -23,9 +23,9 @@ const FALLOFF = Float32Array.from({ length: REACH + 1 }, (_, d) => Math.exp(-Mat
 
 type Look = { rgb: string; base: (rare: boolean) => number; peak: number; tw: number };
 // dark: about 1.75 x starkagent.de (0.005-0.015, 7 % at 0.022-0.04 there), so the grid is faint but clearly there
-const DARK: Look = { rgb: '', base: (rare) => (rare ? 0.04 + Math.random() * 0.03 : 0.009 + Math.random() * 0.017), peak: 0.23, tw: 0.16 };
+const DARK: Look = { rgb: '', base: (rare) => (rare ? 0.04 + Math.random() * 0.03 : 0.009 + Math.random() * 0.017), peak: 0.13, tw: 0.16 };
 // light: dark violet characters; dark ink on a light page reads stronger, so lower values give the same faint grid
-const LIGHT: Look = { rgb: '', base: (rare) => (rare ? 0.035 + Math.random() * 0.025 : 0.008 + Math.random() * 0.014), peak: 0.15, tw: 0.1 };
+const LIGHT: Look = { rgb: '', base: (rare) => (rare ? 0.035 + Math.random() * 0.025 : 0.008 + Math.random() * 0.014), peak: 0.09, tw: 0.1 };
 
 const rgbOf = (s: string): [number, number, number] | null => {
   const m = s.match(/[\d.]+/g);

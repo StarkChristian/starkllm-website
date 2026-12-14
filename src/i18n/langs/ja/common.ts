@@ -1,5 +1,6 @@
 export default {
   nav: {
+    home: 'ホーム',
     features: '機能',
     phone: 'スマートフォン',
     privacy: 'プライバシー',
