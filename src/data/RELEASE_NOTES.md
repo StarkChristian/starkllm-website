@@ -1,20 +1,84 @@
 # StarkLLM Release Notes
 
+## Version 2.8.1 — Help on board, long chats that remember, clearer answers from your documents
+
+- **Help on board.** A short guided tour at the first start and a help centre in the app. Lucy answers questions about StarkLLM from the help on this PC. A form for support requests and suggestions; your messages are kept for 90 days.
+- **Long chats remember more.** A running summary keeps early facts, a meter shows how full the conversation is, and Settings → Chat lets you choose the size. A pinned message stays word for word, and a pinned document is named in every answer.
+- **Better answers from your documents.** A small workspace is read whole; in larger ones the best passages of every document are used, three times as many as before on PCs with enough memory.
+- **Correct weekdays.** StarkLLM works out the weekday of a date itself, instead of letting the AI model count.
+- **Clean answers.** The model's own reasoning no longer appears in the middle of an answer.
+- **No silent waiting.** While a model is loading, the app says so. If it does not answer within three minutes, it tries once more and then shows a clear message.
+- **More scam signs.** Common scam patterns in e-mails and text messages, such as a "blocked card" with a PIN or TAN to have ready, now get a clear warning. These warnings help but cannot catch every scam.
+- **n8n from the chat.** StarkLLM can list, explain, create, change and test your n8n workflows through n8n's own MCP access. It asks you before it switches a workflow on or deletes one, and it keeps a backup before every change. Errors are shown in the language of the app.
+- **Web tasks you can check.** A web task keeps notes of what it found, and it only reports "done" with evidence.
+- **Doodle Night** is the new default look for everyone who never chose a theme.
+- **Safer updates.** Every update error is shown, and the engine starts only when all its files are complete.
+- Many smaller fixes. A copy of your data is made before each update.
+
+Your documents, chats and search index stay as they are.
+
+**Update from 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
+
+## Version 2.8.0 — One privacy switch, safer answers, Lucy by StarkLLM
+
+- **One privacy switch.** In the top bar: **Connected**, **Offline** or **Confidential**. Confidential is offline and also starts no web task and copies nothing to the clipboard. A more private level applies at once; a less private one asks first.
+- **Safer answers about letters.** A clear warning when a letter asks for payment by gift cards, vouchers or crypto, and for common scam signs in e-mails and text messages. These warnings help but cannot catch every scam. StarkLLM says plainly when no suitable document was found, instead of guessing.
+- **Honest about today's news.** A question about current events is answered with a web search, or with a clear note that the app cannot know it. Never an invented answer.
+- **Lucy by StarkLLM.** The browser of web tasks has a name and works better with smaller AI models. You can allow a tool on this PC (for example n8n) by its exact address.
+- **Ask about a selected text.** Select text and choose "Ask about this"; the chat goes on undisturbed.
+- **Persian and Arabic.** Mixed right-to-left and left-to-right text keeps its order in typing, answers and exports.
+- **Your calendar.** Gregorian, Solar Hijri or Islamic, in Settings → Language & Locale.
+- **Easier to see.** A gold logo and icon, stronger contrast on light themes, and the message box stays inside narrow windows.
+- **More space after deleting.** Deleting a document or workspace also frees its search-index files.
+- Many smaller fixes and safety improvements. A copy of your data is made before each update.
+
+Your documents, chats and search index stay as they are.
+
+**Update from 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
+
+## Version 2.7.2 — Web tasks you can rely on more, letters read more exactly, new voices
+
+- **Web tasks.** More reliable confirmations and form handling: a step that sends, orders or changes something waits for your yes and shows what would be sent. What the last answer says about a basket and about sending is checked against the page. Data about you that you did not give (a name, an e-mail address) is not typed: you fill such a field in the window yourself. Commands and file changes of the terminal are confirmed in a dialog of the app. Safety improvements and fixes.
+- **Letters.** Dates, amounts and currencies, reference numbers (also in Chinese, Japanese, Persian and Arabic) and replaced letters are read more exactly; Solar Hijri dates are converted in code. Questions in Japanese find the letter in their own language.
+- **PDF files.** A new PDF reader. A PDF file that lost its end (a broken download) is reported as not readable instead of "ready".
+- **Reading aloud.** New voices: thorsten (German) and mike (English).
+- **A cleaner logo.** Its edge is now part of the picture, so it stays smooth on every theme and graphics card.
+- **Language lists** are ordered by the number of speakers.
+- **Deleted documents.** Their text also leaves the files of the search index.
+- **Accounts.** On a PC with more than one account, the account "local" gets a password of its own before a second account is added. With Docker: set a `SECRET_KEY` of your own in `.env`; the first account is created with a command ([docs/docker.md](docs/docker.md)).
+- Many smaller fixes and safety improvements in the app, the engine and the relay.
+
+Documents, chats and the search index stay as they are.
+
+**From 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
+
+## Version 2.7.1 — Correction for the Docker engine, a clearer logo
+
+- **Correction for people who use StarkLLM with Docker.** The Docker images contain the open library onnxruntime (search, reading aloud, speech recognition). In the images 2.0.7 to 2.0.15 and 2.1.0 to 2.7.0 this library can report about itself to its maker, Microsoft; we had not switched that off, and "Fully offline" did not stop it in 2.7.0, the version we measured. The 2.7.1 image uses onnxruntime 1.28.0: the sending part and its address are not in its files. The library's off switch is set as well. What we know, what we do not know and how to update: [docs/docker-notice-2.7.1.md](docs/docker-notice-2.7.1.md).
+- **The Windows app with its normal engine (without Docker)** gets the same library version and the same off switch. In the files of that engine in 2.7.0 we did not find the sending part or its address.
+- **A clearer logo.** On the dark themes and the start screen the logo has a thin light edge, so it stands out from the violet background.
+
+Documents, chats and the search index stay as they are.
+
+**From 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
+
 ## Version 2.7.0 — Arabic, Persian, Chinese and Japanese, a new look, and install from the terminal
 
 - **Four new app languages.** StarkLLM now speaks Arabic, Persian, Chinese and Japanese, with a full right-to-left layout for Arabic and Persian. Typing direction follows your words, and English names or numbers inside a right-to-left answer stay readable.
 - **Letters in these languages.** Due dates, amounts, senders, deadlines and objection periods are read from Arabic, Persian, Chinese and Japanese letters. Amounts written with 万 or 億 are counted correctly. In Chinese and Japanese letters, a deadline that runs from the day the letter counts as received is computed from that day, when the letter states that date. Sender names in Arabic PDFs are read better; some Arabic words can still lose a letter.
-- **Solar Hijri dates** in the Persian interface; the Gregorian date of each deadline is shown too, next to it in the inbox and the deadline list, elsewhere as a tooltip. Arabic stays Gregorian.
+- **Solar Hijri dates** in the Persian interface, and the Gregorian date of each deadline is shown too, next to it in the inbox and the deadline list, elsewhere as a tooltip. Arabic stays Gregorian.
 - **Scam warnings when you ask about them.** When you ask which letters are a scam, every letter the inbox has flagged is checked, so the red warning appears even if the search did not bring that letter up.
 - **New logo and colours.** A violet knot, a calmer loading animation, and the logo in the installer, the splash screen and the Android app.
-- **Install from the terminal** on Windows (`install.ps1`) with a checked SHA-256, and a prepared script for macOS. `SHA256SUMS` is attached to this release.
+- **Install from the terminal** on Windows (`install.ps1`) with a checked SHA-256, and a script prepared for a later macOS version (there is no Mac version yet). `SHA256SUMS` is attached to this release.
 - **Chat.** A rounder input box with one "+" for files, images and templates. A clear choice for a new chat. Comparing two answers can be turned off. Tool results are answered in the language of your question. Internal markers are removed from answers.
-- **Tools and connections.** Tools are offered for questions about your files, each tool call shown as a card that runs after "Confirm and run" (unless you allowed that reading tool for the session); removing a tool server asks first. Web tasks stop cleanly and their window closes with the main window.
+- **Tools and connections.** Tools are offered for questions about your files. A tool call is a card that runs only after "Confirm and run", unless you allowed that reading tool for the session. Removing a tool server asks first. A web task you left in another chat can be reached and stopped from any chat, and its window closes with the main window.
 - **Reply letters and the tax package** follow the right year and list what was left out.
 - **Phone.** The Android app shows Solar Hijri dates in Persian and never sends a question or an upload twice when the connection breaks.
 
 ### Known
-- For a photographed letter in Arabic, Persian, Chinese or Japanese, the date list may take the letter date for a due date (seen without the text recognition language for it, Settings → Reading photos and scans). Check the dates of such letters against the paper.
+- **Photographed letters** in Arabic, Persian, Chinese or Japanese: the date list may take the letter date for a due date (seen without the text recognition language for it, Settings: "Reading photos and scans"). Check the dates against the paper.
+
+**From 2.0.7 or later:** Settings → About → "Check for updates" → "Download and install".
 
 ## Version 2.6.1 — Clearer warnings, the right totals, readable light themes
 

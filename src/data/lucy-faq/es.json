@@ -817,6 +817,53 @@
    ],
    "page": "/es/manual",
    "match": "Desde la v2.2, no: cuando usted cierra o sale de StarkLLM, su motor también se detiene"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "¿Hay una visita guiada en StarkLLM?",
+    "¿Dónde encuentro ayuda dentro de la aplicación?",
+    "¿Hay un centro de ayuda en StarkLLM?",
+    "¿Cómo envío una sugerencia o una solicitud de soporte?"
+   ],
+   "page": "/es/help",
+   "match": "una breve visita guiada en el primer inicio",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "¿Qué pasa en una conversación muy larga?",
+    "¿StarkLLM recuerda el principio de una conversación larga?",
+    "¿Qué muestra el indicador de la conversación?",
+    "¿Dónde cambio el tamaño de la memoria de la conversación?"
+   ],
+   "page": "/es/features",
+   "match": "Un resumen que se va actualizando conserva los datos del principio",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "¿Puede StarkLLM trabajar con n8n?",
+    "¿Puedo crear o cambiar flujos de trabajo de n8n desde la conversación?",
+    "¿StarkLLM pregunta antes de eliminar un flujo de trabajo?",
+    "¿Incluye StarkLLM n8n?"
+   ],
+   "page": "/es/features",
+   "match": "Pregunta antes de activar o eliminar un flujo de trabajo y guarda una copia de seguridad antes de cada cambio",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "¿Con qué tema empieza StarkLLM?",
+    "¿Qué es Noche de garabatos?",
+    "¿Cuál es el aspecto predeterminado?"
+   ],
+   "page": "/es/features",
+   "match": "Quien nunca eligió un tema ve StarkLLM en Noche de garabatos",
+   "since": "2.8.1"
   }
  ],
  "exclude": [

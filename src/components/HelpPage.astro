@@ -4,9 +4,11 @@
 import Icon from './Icon.astro';
 import { help } from '../i18n/help';
 import { localePath, type Lang } from '../i18n/ui';
+import { rel281, has281 } from '../i18n/release281';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = help[lang];
+const inApp = has281 ? (rel281[lang] ?? rel281.en)?.help : undefined; // 2.8.1: tour, help centre, Lucy, support form
 const L = (c as any).labels ?? (lang === 'de'
   ? { cause: 'Wahrscheinliche Ursache', fix: 'Was zu tun ist', jump: 'Direkt zu', toc: ['Checkliste', 'Probleme', 'Hilfe holen', 'Grenzen'] }
   : { cause: 'Likely cause', fix: 'What to do', jump: 'Jump to', toc: ['Checklist', 'Problems', 'Get help', 'Limits'] });
@@ -21,6 +23,7 @@ const gap = colon === ':' ? ' ' : '';
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{c.hero.lede}</p>
+    {inApp && <div class="callout" style="margin-top:var(--space-m)"><p>{inApp}</p></div>}
     <nav class="toc" aria-label={L.jump}>
       <a href="#steps-h">{L.toc[0]}</a><a href="#problems-h">{L.toc[1]}</a><a href="#report-h">{L.toc[2]}</a><a href="#limits-h">{L.toc[3]}</a>
     </nav>
