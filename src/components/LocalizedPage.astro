@@ -22,7 +22,7 @@ import { help } from '../i18n/help';
 import { absoluteUrl, defaultLang, localePath, type Lang } from '../i18n/ui';
 import { metaOf } from '../lib/pagemeta';
 import { RELEASE, V, PENDING } from '../data/release';
-import { rel281, has281, rel282, has282, type Rel281 } from '../i18n/release281';
+import { rel281, has281, rel282, has282, rel283, has283, type Rel281 } from '../i18n/release281';
 import { md, releases } from '../data/changelog';
 
 const { lang, path } = Astro.props as { lang: Lang; path: string };
@@ -80,7 +80,8 @@ const addNews = (h: string, show: boolean, r: Rel281 | undefined, version: strin
     .replace(`<li><a href="#${before}">`, `<li><a href="#${id}">${r.manual.nav}</a></li>\n                <li><a href="#${before}">`)
     .replace(`<section id="${before}">`, `<section id="${id}">\n                <h2>${r.manual.h2}</h2>\n                <p>${r.manual.intro}</p>\n${notes}\n            </section>\n\n            <section id="${before}">`);
 };
-const news = (h: string) => addNews(addNews(h, has281, rel281[lang] ?? rel281.en, '2.8.1', 'new-280'), has282, rel282[lang] ?? rel282.en, '2.8.2', 'new-281');
+const news281 = (h: string) => addNews(addNews(h, has281, rel281[lang] ?? rel281.en, '2.8.1', 'new-280'), has282, rel282[lang] ?? rel282.en, '2.8.2', 'new-281');
+const news = (h: string) => addNews(news281(h), has283, rel283[lang] ?? rel283.en, '2.8.3', 'new-282');
 ---
 <SiteLayout title={title} description={description} lang={lang} path={path} htmlClass={def.kind === 'home' ? 'm-d m-b' : undefined} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
   {def.kind === 'home' && <HomeD lang={lang} />}
