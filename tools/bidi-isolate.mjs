@@ -64,8 +64,11 @@ function units(html, from, side) {
       const name = m[1].toLowerCase();
       const closing = t[1] === '/';
       if (!closing && RAW.has(name)) { // skip to the matching end tag
-        const end = html.toLowerCase().indexOf(`</${name}`, TOKEN.lastIndex);
-        const stop = end < 0 ? html.length : html.indexOf('>', end) + 1;
+        // never search in html.toLowerCase(): the Turkish "\u0130" becomes two characters there, every position after it
+        // shifts, and a page with many of them sent this loop back to its start for good (19 Dec 2026)
+        const endTag = new RegExp(`</${name}[^>]*>`, 'gi');
+        endTag.lastIndex = TOKEN.lastIndex;
+        const stop = endTag.exec(html) ? endTag.lastIndex : html.length;
         out.push({ c: BREAK, a, b: stop, ctx: inCtx() });
         TOKEN.lastIndex = stop;
         continue;
