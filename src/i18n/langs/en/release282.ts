@@ -18,7 +18,7 @@ export default {
     "web-tasks": [
       {
         "k": "Web tasks that keep to your words",
-        "v": "Only the day and time you asked for are booked, and nothing you did not give is made up. If something is missing, StarkLLM asks once and then says plainly what it could not do."
+        "v": "StarkLLM checks the day and time against your words before it books, and does not type a number or a name you did not give. If something is missing, it asks once and then says plainly what it could not do."
       }
     ],
     "tools": [
