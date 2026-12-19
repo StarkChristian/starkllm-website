@@ -7,18 +7,20 @@ import { RELEASE } from '../data/release';
 // What shows is decided by the GitHub release the build fetches (src/data/release.json, tools/fetch_release.mjs):
 // nothing of 2.8.1 appears before the latest release is 2.8.1 or newer. To show it earlier (for a preview), change
 // SINCE_281; to hide it again, raise it.
+// 2.8.2 works the same way: src/i18n/langs/<lang>/release282.ts, SINCE_282 (no help note).
 export type Point = { k: string; v: string };
 export type Notes = { title: string; notes: string };
 export type Rel281 = Partial<Notes> & {
   tag: string; pill: string;
   manual: { nav: string; h2: string; intro: string };
-  help: string;
+  help?: string;
   features: Partial<Record<string, Point[]>>;
 };
 
 const byFolder = <T>(m: Record<string, unknown>) =>
   Object.fromEntries(Object.entries(m).map(([p, v]) => [p.split('/').slice(-2)[0], v as T])) as Partial<Record<Lang, T>>;
 export const rel281 = byFolder<Rel281>(import.meta.glob('./langs/*/release281.ts', { eager: true, import: 'default' }));
+export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts', { eager: true, import: 'default' }));
 const rel272 = byFolder<Notes>(import.meta.glob('./langs/*/release272.ts', { eager: true, import: 'default' }));
 const rel271 = byFolder<Notes>(import.meta.glob('./langs/*/release271.ts', { eager: true, import: 'default' }));
 
@@ -31,11 +33,13 @@ export function atLeast(a: string, b: string): boolean {
 /** The version from which the 2.8.1 texts show. */
 export const SINCE_281 = '2.8.1';
 export const has281 = atLeast(RELEASE.version, SINCE_281);
+export const SINCE_282 = '2.8.2';
+export const has282 = atLeast(RELEASE.version, SINCE_282);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1), if there is one for this language. */
+/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1, 2.8.2), if there is one for this language. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
-  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
+  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
   return r?.title && r.notes ? { title: r.title, notes: r.notes } : undefined;
 }

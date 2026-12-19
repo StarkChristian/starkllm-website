@@ -22,7 +22,7 @@ import { help } from '../i18n/help';
 import { absoluteUrl, defaultLang, localePath, type Lang } from '../i18n/ui';
 import { metaOf } from '../lib/pagemeta';
 import { RELEASE, V, PENDING } from '../data/release';
-import { rel281, has281 } from '../i18n/release281';
+import { rel281, has281, rel282, has282, type Rel281 } from '../i18n/release281';
 import { md, releases } from '../data/changelog';
 
 const { lang, path } = Astro.props as { lang: Lang; path: string };
@@ -70,15 +70,17 @@ const manualThemes = `<p>${escH(themeFill(tth.strip.text, lang))}</p>
                 <p>${escH(themeOverview(lang))}</p>`
   + (hasThemes ? `
                 <p><a href="${localePath(lang, '/themes')}">${escH(themeFill(tth.strip.more, lang))}</a></p>` : '');
-// manual: "New in 2.8.1" (src/i18n/langs/<lang>/release281.ts) above "New in 2.8.0", only once GitHub offers 2.8.1
-const r281 = rel281[lang] ?? rel281.en;
-const new281 = (h: string) => {
-  if (!has281 || !r281) return h;
-  const notes = r281.notes ? md(r281.notes) : releases.find((r) => r.version === '2.8.1')?.html ?? '';
+// manual: "New in 2.8.1" and "New in 2.8.2" (src/i18n/langs/<lang>/release281.ts, release282.ts) above the section of the
+// version before, each only once GitHub offers that version
+const addNews = (h: string, show: boolean, r: Rel281 | undefined, version: string, before: string) => {
+  if (!show || !r) return h;
+  const notes = r.notes ? md(r.notes) : releases.find((x) => x.version === version)?.html ?? '';
+  const id = `new-${version.replaceAll('.', '')}`;
   return h
-    .replace('<li><a href="#new-280">', `<li><a href="#new-281">${r281.manual.nav}</a></li>\n                <li><a href="#new-280">`)
-    .replace('<section id="new-280">', `<section id="new-281">\n                <h2>${r281.manual.h2}</h2>\n                <p>${r281.manual.intro}</p>\n${notes}\n            </section>\n\n            <section id="new-280">`);
+    .replace(`<li><a href="#${before}">`, `<li><a href="#${id}">${r.manual.nav}</a></li>\n                <li><a href="#${before}">`)
+    .replace(`<section id="${before}">`, `<section id="${id}">\n                <h2>${r.manual.h2}</h2>\n                <p>${r.manual.intro}</p>\n${notes}\n            </section>\n\n            <section id="${before}">`);
 };
+const news = (h: string) => addNews(addNews(h, has281, rel281[lang] ?? rel281.en, '2.8.1', 'new-280'), has282, rel282[lang] ?? rel282.en, '2.8.2', 'new-281');
 ---
 <SiteLayout title={title} description={description} lang={lang} path={path} htmlClass={def.kind === 'home' ? 'm-d m-b' : undefined} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
   {def.kind === 'home' && <HomeD lang={lang} />}
@@ -92,7 +94,7 @@ const new281 = (h: string) => {
   {def.kind === 'help' && <HelpPage lang={lang} />}
   {def.kind === 'tech' && <TechPage lang={lang} slug={def.slug!} />}
   {def.kind === 'manual' && <header class="wrap-wide page-hero manual-hero"><h1>{pageMeta[lang].manual.title.replace(/\s*\|\s*StarkLLM$/, '')}</h1></header>}
-  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={new281(file('manual')).replaceAll('{{V}}', V).replace('{{THEMES}}', manualThemes).replace('{{MODELS}}', manualModelsHtml(lang)).replace('{{HARDWARE}}', manualHardwareHtml(lang))} /></div>}
+  {def.kind === 'manual' && <div class="wrap-wide prose"><LegacyBody html={news(file('manual')).replaceAll('{{V}}', V).replace('{{THEMES}}', manualThemes).replace('{{MODELS}}', manualModelsHtml(lang)).replace('{{HARDWARE}}', manualHardwareHtml(lang))} /></div>}
   {def.kind === 'contact' && <div class="wrap prose"><LegacyBody html={file('contact')} /></div>}
   {def.kind === 'legal' && (
     <div class="wrap">
