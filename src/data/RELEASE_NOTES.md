@@ -6,6 +6,7 @@
 - **Cancelling a contract in time.** When a contract states one clear end and one clear notice period, StarkLLM counts back from that end and shows the end, the period and the last day to give notice, so you can check them. When the contract leaves room for doubt, StarkLLM names no day and points to the clause in the contract. The list of deadlines no longer shows the end of a contract as the last day to give notice. Answers depend on the AI model and can still be wrong: please check an important deadline against the contract.
 - **Backup.** A backup made while documents are being read is complete: StarkLLM copies the search index while nothing is being written to it, and checks every copy. If that does not work, it says so. StarkLLM tries to repair a damaged search index at the next start. If that fails, you can still make an encrypted backup: your documents, chats and settings are in it, saved memories are not, and StarkLLM tells you so.
 - **Backups you already have.** Keep older .zip backups as private as your documents, or make a new backup with this version and delete the old ones.
+- Restoring a backup on a new PC: afterwards close StarkLLM completely and open it again. Until then it may show the sign-in page.
 
 Your documents and chats stay as they are.
 
