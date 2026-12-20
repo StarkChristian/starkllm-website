@@ -7,7 +7,7 @@ import { features, common, type FeatureSection } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
 import { hasThemes } from '../data/themesGate';
 import { themesText, themeFill } from '../i18n/themes';
-import { rel281, has281, rel282, has282, rel283, has283 } from '../i18n/release281';
+import { rel281, has281, rel282, has282, rel283, has283, rel284, has284 } from '../i18n/release281';
 const tt = themesText[Astro.props.lang as Lang];
 const { lang } = Astro.props as { lang: Lang };
 const c = features[lang];
@@ -18,9 +18,11 @@ const more = has281 ? (rel281[lang] ?? rel281.en)?.features ?? {} : {};
 // 2.8.2: web tasks, deadlines and n8n (release282.ts), after the points of 2.8.1
 // 2.8.3: connected tools in the chat (release283.ts)
 const more283 = has283 ? (rel283[lang] ?? rel283.en)?.features ?? {} : {};
+// 2.8.4: the last day to cancel a contract (release284.ts)
+const more284 = has284 ? (rel284[lang] ?? rel284.en)?.features ?? {} : {};
 const more282 = has282 ? (rel282[lang] ?? rel282.en)?.features ?? {} : {};
 const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' && hasThemes
-  ? { ...s, h2: tt.strip.h2 } : s)).map((s) => ({ ...s, points: [...s.points, ...(more[s.id] ?? []), ...(more282[s.id] ?? []), ...(more283[s.id] ?? [])] }));
+  ? { ...s, h2: tt.strip.h2 } : s)).map((s) => ({ ...s, points: [...s.points, ...(more[s.id] ?? []), ...(more282[s.id] ?? []), ...(more283[s.id] ?? []), ...(more284[s.id] ?? [])] }));
 ---
 <div class="wrap">
   <header class="page-hero">
