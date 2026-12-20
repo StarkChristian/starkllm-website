@@ -7,7 +7,7 @@ import { RELEASE } from '../data/release';
 // What shows is decided by the GitHub release the build fetches (src/data/release.json, tools/fetch_release.mjs):
 // nothing of 2.8.1 appears before the latest release is 2.8.1 or newer. To show it earlier (for a preview), change
 // SINCE_281; to hide it again, raise it.
-// 2.8.2 and 2.8.3 work the same way: src/i18n/langs/<lang>/release282.ts and release283.ts, SINCE_282 and SINCE_283 (no help note).
+// 2.8.2 to 2.8.4 work the same way: src/i18n/langs/<lang>/release282.ts to release284.ts, SINCE_282 to SINCE_284 (no help note).
 export type Point = { k: string; v: string };
 export type Notes = { title: string; notes: string };
 export type Rel281 = Partial<Notes> & {
@@ -22,6 +22,7 @@ const byFolder = <T>(m: Record<string, unknown>) =>
 export const rel281 = byFolder<Rel281>(import.meta.glob('./langs/*/release281.ts', { eager: true, import: 'default' }));
 export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts', { eager: true, import: 'default' }));
 export const rel283 = byFolder<Rel281>(import.meta.glob('./langs/*/release283.ts', { eager: true, import: 'default' }));
+export const rel284 = byFolder<Rel281>(import.meta.glob('./langs/*/release284.ts', { eager: true, import: 'default' }));
 const rel272 = byFolder<Notes>(import.meta.glob('./langs/*/release272.ts', { eager: true, import: 'default' }));
 const rel271 = byFolder<Notes>(import.meta.glob('./langs/*/release271.ts', { eager: true, import: 'default' }));
 
@@ -38,11 +39,13 @@ export const SINCE_282 = '2.8.2';
 export const has282 = atLeast(RELEASE.version, SINCE_282);
 export const SINCE_283 = '2.8.3';
 export const has283 = atLeast(RELEASE.version, SINCE_283);
+export const SINCE_284 = '2.8.4';
+export const has284 = atLeast(RELEASE.version, SINCE_284);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1, 2.8.2, 2.8.3), if there is one for this language. */
+/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1, 2.8.2, 2.8.3, 2.8.4), if there is one for this language. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
-  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
+  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
   return r?.title && r.notes ? { title: r.title, notes: r.notes } : undefined;
 }
