@@ -254,7 +254,7 @@
                 <h2>7. Présentation de l’installation</h2>
                 <p>L’installation se fait en trois étapes ; rien n’est à préparer à l’avance :</p>
                 <ol>
-                    <li>Installez <code>StarkLLM-v2.8.4-Setup.exe</code> (recommandé). Le moteur fait partie de l’installeur ; Docker Desktop et WSL2 ne sont pas nécessaires.</li>
+                    <li>Installez <code>StarkLLM-v2.8.5-Setup.exe</code> (recommandé). Le moteur fait partie de l’installeur ; Docker Desktop et WSL2 ne sont pas nécessaires.</li>
                     <li>Lancez StarkLLM. Si Ollama manque, choisissez &laquo;&nbsp;Installer Ollama pour moi&nbsp;&raquo;, ou installez-le vous-même depuis <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Au premier démarrage, l’application télécharge les modèles d’IA (environ 3 à 10 Go), affiche la progression, puis affiche StarkLLM dans sa propre fenêtre. Facultatif : récupérez vous-même les modèles dans un terminal (le modèle de conversation adapté à votre PC, voir la section 6, par exemple qwen3:4b) :
                         <div class="code-block">
@@ -269,7 +269,7 @@
 
             <section id="first-launch">
                 <h2>8. Démarrer StarkLLM</h2>
-                <p>StarkLLM v2.8.4 s’ouvre dans sa propre fenêtre, comme un programme Windows normal. Utilisez l’installeur (il n’existe plus de version portable depuis la 2.0.13). Les options de lancement :</p>
+                <p>StarkLLM v2.8.5 s’ouvre dans sa propre fenêtre, comme un programme Windows normal. Utilisez l’installeur (il n’existe plus de version portable depuis la 2.0.13). Les options de lancement :</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>Le premier démarrage :</strong> au premier démarrage, l’application de bureau démarre son moteur intégré et Ollama
@@ -279,12 +279,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Vérifier la signature de l’installeur</h4>
-                    <p>Depuis la v2.1.2, l’installeur, StarkLLM.exe et le programme de désinstallation sont signés par &laquo;&nbsp;Open Source Developer Christian Stark&nbsp;&raquo; (certificat Certum avec horodatage), afin que Windows puisse vérifier l’éditeur. Pour le vérifier : clic droit sur <code>StarkLLM-v2.8.4-Setup.exe</code>, <strong>Propriétés</strong> (Properties), onglet <strong>Signatures numériques</strong> (Digital Signatures). Le signataire doit être &laquo;&nbsp;Open Source Developer Christian Stark&nbsp;&raquo;, et <strong>Détails</strong> (Details) doit indiquer &laquo;&nbsp;Cette signature numérique est valide&nbsp;&raquo; (This digital signature is OK). Comparez aussi la somme de contrôle SHA-256 avec celle de la <a href="/fr/download">page de téléchargement</a>.</p>
+                    <p>Depuis la v2.1.2, l’installeur, StarkLLM.exe et le programme de désinstallation sont signés par &laquo;&nbsp;Open Source Developer Christian Stark&nbsp;&raquo; (certificat Certum avec horodatage), afin que Windows puisse vérifier l’éditeur. Pour le vérifier : clic droit sur <code>StarkLLM-v2.8.5-Setup.exe</code>, <strong>Propriétés</strong> (Properties), onglet <strong>Signatures numériques</strong> (Digital Signatures). Le signataire doit être &laquo;&nbsp;Open Source Developer Christian Stark&nbsp;&raquo;, et <strong>Détails</strong> (Details) doit indiquer &laquo;&nbsp;Cette signature numérique est valide&nbsp;&raquo; (This digital signature is OK). Comparez aussi la somme de contrôle SHA-256 avec celle de la <a href="/fr/download">page de téléchargement</a>.</p>
                     <p>Si SmartScreen ou Smart App Control affiche quand même un avertissement, ne continuez que si le nom et la somme de contrôle correspondent (dans SmartScreen : <strong>Informations complémentaires</strong> (More info) &rsaquo; <strong>Exécuter quand même</strong> (Run anyway)). Sinon, n’exécutez pas le fichier : téléchargez-le de nouveau et écrivez-nous à <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Ne désactivez jamais Smart App Control, SmartScreen ni d’autres réglages de sécurité pour installer StarkLLM.</p>
                 </div>
 
                 <h3>Option 1 &mdash; L’installeur Windows (recommandé)</h3>
-                <p>Exécutez <code>StarkLLM-v2.8.4-Setup.exe</code> pour installer l’application Windows native. Il crée des raccourcis sur le bureau et dans le menu Démarrer. Au lancement, l’application démarre son moteur intégré et Ollama, télécharge les modèles manquants, puis affiche StarkLLM dans sa propre fenêtre. Les données sont stockées dans <code>%APPDATA%\StarkLLM\data</code>, et le dossier de la base de connaissances est <code>Documents\StarkLLM Knowledge Base</code>. Quand vous quittez StarkLLM, le moteur s’arrête aussi.</p>
+                <p>Exécutez <code>StarkLLM-v2.8.5-Setup.exe</code> pour installer l’application Windows native. Il crée des raccourcis sur le bureau et dans le menu Démarrer. Au lancement, l’application démarre son moteur intégré et Ollama, télécharge les modèles manquants, puis affiche StarkLLM dans sa propre fenêtre. Les données sont stockées dans <code>%APPDATA%\StarkLLM\data</code>, et le dossier de la base de connaissances est <code>Documents\StarkLLM Knowledge Base</code>. Quand vous quittez StarkLLM, le moteur s’arrête aussi.</p>
 
                 <h3>Option 2 &mdash; À partir du code source avec Docker Compose (développeurs)</h3>
                 <p>Pour le développement, les environnements sans interface ou les serveurs, démarrez le moteur à partir du code source sur GitHub dans des conteneurs (nécessite Docker) :</p>

@@ -254,7 +254,7 @@
                 <h2>7. نظرة عامة على التثبيت</h2>
                 <p>يتم التثبيت في ثلاث خطوات، ولا يلزم تحضير أي شيء مسبقًا:</p>
                 <ol>
-                    <li>ثبّت <code dir="ltr">StarkLLM-v2.8.4-Setup.exe</code> (موصى به). المحرّك جزء من المُثبّت؛ ولا حاجة إلى <bdi dir="ltr">Docker Desktop</bdi> ولا WSL2.</li>
+                    <li>ثبّت <code dir="ltr">StarkLLM-v2.8.5-Setup.exe</code> (موصى به). المحرّك جزء من المُثبّت؛ ولا حاجة إلى <bdi dir="ltr">Docker Desktop</bdi> ولا WSL2.</li>
                     <li>شغّل StarkLLM. إذا لم يكن Ollama موجودًا، فاختر «ثبّت Ollama لي»، أو ثبّته بنفسك من <a href="https://ollama.com" target="_blank" rel="noopener" dir="ltr">ollama.com</a>.</li>
                     <li>عند التشغيل الأول يُنزّل التطبيق نماذج الذكاء الاصطناعي (نحو 3 إلى 10 غيغابايت)، ويعرض التقدّم، ثم يعرض StarkLLM في نافذته الخاصة. اختياريًا: يمكنك تنزيل النماذج بنفسك في الطرفية (نموذج المحادثة المناسب لحاسوبك، انظر القسم 6، مثل <bdi>qwen3:4b</bdi>):
                         <div class="code-block" dir="ltr">
@@ -269,7 +269,7 @@
 
             <section id="first-launch">
                 <h2>8. تشغيل StarkLLM</h2>
-                <p>يعمل <bdi dir="ltr">StarkLLM <bdi>v2.8.4</bdi></bdi> في نافذته الخاصة كأي برنامج Windows عادي. استخدم المُثبّت (لا توجد نسخة محمولة منذ الإصدار <bdi>2.0.13</bdi>). خيارات التشغيل:</p>
+                <p>يعمل <bdi dir="ltr">StarkLLM <bdi>v2.8.5</bdi></bdi> في نافذته الخاصة كأي برنامج Windows عادي. استخدم المُثبّت (لا توجد نسخة محمولة منذ الإصدار <bdi>2.0.13</bdi>). خيارات التشغيل:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>التشغيل الأول:</strong> عند التشغيل الأول يبدأ تطبيق سطح المكتب محرّكه المدمج وOllama
@@ -279,12 +279,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>التحقق من توقيع المُثبّت</h4>
-                    <p>منذ الإصدار <bdi>v2.1.2</bdi>، المُثبّت و<bdi dir="ltr">StarkLLM.exe</bdi> وبرنامج إلغاء التثبيت موقَّعة من «<bdi>Open Source Developer Christian Stark</bdi>» (شهادة من Certum مع ختم زمني)، حتى يتمكن Windows من التحقق من الناشر. للتحقق: انقر بزر الفأرة الأيمن على <code dir="ltr">StarkLLM-v2.8.4-Setup.exe</code>، واختر <strong>الخصائص</strong> (<bdi>Properties</bdi>)، وافتح <strong>التوقيعات الرقمية</strong> (<bdi>Digital Signatures</bdi>). يجب أن يكون الموقِّع «<bdi>Open Source Developer Christian Stark</bdi>»، وأن تعرض <strong>التفاصيل</strong> (<bdi>Details</bdi>) العبارة «هذا التوقيع الرقمي سليم» (<bdi>This digital signature is OK</bdi>). وقارن أيضًا المجموع الاختباري <bdi>SHA-256</bdi> بالقيمة المنشورة في <a href="/ar/download">صفحة التنزيل</a>.</p>
+                    <p>منذ الإصدار <bdi>v2.1.2</bdi>، المُثبّت و<bdi dir="ltr">StarkLLM.exe</bdi> وبرنامج إلغاء التثبيت موقَّعة من «<bdi>Open Source Developer Christian Stark</bdi>» (شهادة من Certum مع ختم زمني)، حتى يتمكن Windows من التحقق من الناشر. للتحقق: انقر بزر الفأرة الأيمن على <code dir="ltr">StarkLLM-v2.8.5-Setup.exe</code>، واختر <strong>الخصائص</strong> (<bdi>Properties</bdi>)، وافتح <strong>التوقيعات الرقمية</strong> (<bdi>Digital Signatures</bdi>). يجب أن يكون الموقِّع «<bdi>Open Source Developer Christian Stark</bdi>»، وأن تعرض <strong>التفاصيل</strong> (<bdi>Details</bdi>) العبارة «هذا التوقيع الرقمي سليم» (<bdi>This digital signature is OK</bdi>). وقارن أيضًا المجموع الاختباري <bdi>SHA-256</bdi> بالقيمة المنشورة في <a href="/ar/download">صفحة التنزيل</a>.</p>
                     <p>إذا ظل SmartScreen أو <bdi dir="ltr">Smart App Control</bdi> يُظهر تحذيرًا، فلا تتابع إلا إذا تطابق الاسم والمجموع الاختباري (في SmartScreen: <strong>مزيد من المعلومات</strong> (<bdi>More info</bdi>) &rsaquo; <strong>التشغيل على أي حال</strong> (<bdi>Run anyway</bdi>)). وإلا فلا تشغّل الملف: نزّله من جديد وأخبرنا على <a href="mailto:info@starkllm.com" dir="ltr">info@starkllm.com</a>. لا تعطّل أبدًا <bdi dir="ltr">Smart App Control</bdi> أو SmartScreen أو أي إعدادات أمان أخرى من أجل تثبيت StarkLLM.</p>
                 </div>
 
                 <h3>الخيار 1 &mdash; مُثبّت Windows (موصى به)</h3>
-                <p>شغّل <code dir="ltr">StarkLLM-v2.8.4-Setup.exe</code> لتثبيت تطبيق Windows الأصلي. ينشئ اختصارات على سطح المكتب وفي قائمة «ابدأ». وعند تشغيله يبدأ محرّكه المدمج وOllama، ويُنزّل النماذج الناقصة، ثم يعرض StarkLLM في نافذته الخاصة. تُخزَّن البيانات في <code dir="ltr">%APPDATA%\StarkLLM\data</code>، ومجلد قاعدة المعرفة هو <code dir="ltr">Documents\StarkLLM Knowledge Base</code>. وعندما تُنهي StarkLLM يتوقف المحرّك أيضًا.</p>
+                <p>شغّل <code dir="ltr">StarkLLM-v2.8.5-Setup.exe</code> لتثبيت تطبيق Windows الأصلي. ينشئ اختصارات على سطح المكتب وفي قائمة «ابدأ». وعند تشغيله يبدأ محرّكه المدمج وOllama، ويُنزّل النماذج الناقصة، ثم يعرض StarkLLM في نافذته الخاصة. تُخزَّن البيانات في <code dir="ltr">%APPDATA%\StarkLLM\data</code>، ومجلد قاعدة المعرفة هو <code dir="ltr">Documents\StarkLLM Knowledge Base</code>. وعندما تُنهي StarkLLM يتوقف المحرّك أيضًا.</p>
 
                 <h3>الخيار 2 &mdash; من الشيفرة المصدرية باستخدام <bdi dir="ltr">Docker Compose</bdi> (للمطوّرين)</h3>
                 <p>لبيئات التطوير أو البيئات دون واجهة أو الخوادم، شغّل المحرّك من الشيفرة المصدرية على GitHub داخل حاويات (يحتاج إلى Docker):</p>
