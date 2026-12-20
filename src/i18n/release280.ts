@@ -14,8 +14,12 @@ const [maj, min] = RELEASE.version.split('.').map(Number);
 export const has280 = maj > 2 || (maj === 2 && min >= 8);
 const has270 = maj > 2 || (maj === 2 && min >= 7);
 
+/** 2.8.5 is one repair only: no "New in ..." on the first page and the download page, for this version alone. */
+export const quiet = RELEASE.version === '2.8.5';
+
 /** The news pill of the newest release offered: 2.8.4, 2.8.3, 2.8.2, 2.8.1 or 2.8.0 once GitHub offers it, before that 2.7.0. */
 export function newsPill(lang: Lang): { tag: string; pill: string; anchor: string } | undefined {
+  if (quiet) return undefined;
   if (has284) { const r = rel284[lang] ?? rel284.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-4' }; }
   if (has283) { const r = rel283[lang] ?? rel283.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-3' }; }
   if (has282) { const r = rel282[lang] ?? rel282.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-2' }; }

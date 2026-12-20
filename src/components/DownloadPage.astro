@@ -13,7 +13,7 @@ import { localePath, languages, type Lang } from '../i18n/ui';
 import { lucy, fill } from '../i18n/lucy';
 import { RELEASE, PENDING, PENDING_TEXT } from '../data/release';
 import { rel260 } from '../i18n/release260';
-import { newsPill } from '../i18n/release280';
+import { newsPill, quiet } from '../i18n/release280';
 import { start } from '../i18n/site';
 
 const { lang } = Astro.props as { lang: Lang };
@@ -25,7 +25,7 @@ const has260 = maj > 2 || (maj === 2 && min >= 6);
 const has270 = maj > 2 || (maj === 2 && min >= 7);
 // The pill of the newest release that is offered: 2.7.0 once the release on GitHub is 2.7.0 or newer.
 const np = newsPill(lang);
-const pill = np ?? (has260 ? { ...n, anchor: '' } : undefined);
+const pill = np ?? (has260 && !quiet ? { ...n, anchor: '' } : undefined);
 // Persian pages write the version in Persian digits (۲٫۷٫۲); every other language as it is.
 const vShown = RELEASE.version;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });

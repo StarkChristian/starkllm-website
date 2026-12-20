@@ -1,0 +1,6 @@
+// StarkLLM 2.8.5 (fr): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). One repair only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.8.5 (src/i18n/release281.ts).
+export default {
+  "title": "La sauvegarde chiffrée peut de nouveau être enregistrée à la main",
+  "notes": "- **Enregistrer une sauvegarde chiffrée à la main.** Sous Windows, « Enregistrer le fichier de sauvegarde… » (Paramètres → Sauvegarde et restauration) affichait une erreur dans les versions précédentes et laissait un fichier vide. StarkLLM écrit maintenant le fichier lui-même, vérifie qu'il est complet et vous indique son nom. Si l'enregistrement échoue, par exemple parce qu'une clé USB est pleine, aucun fichier vide ou incomplet ne reste, une sauvegarde plus ancienne du même nom est conservée et vous pouvez réessayer.\n- **Vérifiez les sauvegardes que vous avez déjà.** Si vous avez enregistré à la main une sauvegarde chiffrée avec une version précédente, regardez la taille du fichier. S'il fait 0 octet, il est vide : supprimez-le et créez une nouvelle sauvegarde. « Tester un fichier de sauvegarde », sur la même page, montre si un fichier peut être restauré.\n\nRien d'autre n'a changé. Vos documents et vos conversations restent tels quels."
+};

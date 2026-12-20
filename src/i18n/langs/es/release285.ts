@@ -1,0 +1,6 @@
+// StarkLLM 2.8.5 (es): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). One repair only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.8.5 (src/i18n/release281.ts).
+export default {
+  "title": "La copia de seguridad cifrada vuelve a poder guardarse a mano",
+  "notes": "- **Guardar a mano una copia cifrada.** En Windows, «Guardar el archivo de copia de seguridad…» (Ajustes → Copia de seguridad y restauración) mostraba un error en versiones anteriores y dejaba un archivo vacío. Ahora StarkLLM escribe el archivo, comprueba que está completo y le dice su nombre. Si no se puede guardar, por ejemplo porque la memoria USB está llena, no queda ningún archivo vacío o incompleto, se conserva una copia anterior con el mismo nombre y usted puede volver a intentarlo.\n- **Revise las copias que ya tiene.** Si guardó a mano una copia cifrada con una versión anterior, mire el tamaño del archivo. Si es de 0 bytes, está vacío: elimínelo y haga una copia nueva. «Probar un archivo de copia de seguridad», en la misma página, muestra si un archivo se puede restaurar.\n\nNo ha cambiado nada más. Sus documentos y conversaciones siguen como están."
+};
