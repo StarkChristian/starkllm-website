@@ -1,0 +1,6 @@
+// StarkLLM 2.8.5 (de): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). One repair only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.8.5 (src/i18n/release281.ts).
+export default {
+  "title": "Verschlüsselte Sicherung lässt sich wieder von Hand speichern",
+  "notes": "- **Verschlüsselte Sicherung von Hand speichern.** Unter Windows zeigte „Sicherungsdatei speichern…“ (Einstellungen → Sicherung und Wiederherstellung) in früheren Versionen einen Fehler und hinterließ eine leere Datei. StarkLLM schreibt die Datei jetzt selbst, prüft, ob sie vollständig ist, und nennt Ihnen ihren Namen. Misslingt das Speichern, zum Beispiel weil ein USB-Stick voll ist, bleibt keine leere oder unvollständige Datei zurück, eine ältere Sicherung mit demselben Namen bleibt erhalten, und Sie können es noch einmal versuchen.\n- **Bitte prüfen Sie Ihre vorhandenen Sicherungen.** Wenn Sie mit einer früheren Version eine verschlüsselte Sicherung von Hand gespeichert haben, sehen Sie sich die Größe der Datei an. Hat sie 0 Byte, ist sie leer: Löschen Sie sie und erstellen Sie eine neue Sicherung. „Sicherungsdatei prüfen“ auf derselben Seite zeigt, ob sich eine Datei wiederherstellen lässt.\n\nSonst hat sich nichts geändert. Ihre Dokumente und Chats bleiben, wie sie sind."
+};

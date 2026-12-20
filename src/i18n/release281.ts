@@ -23,6 +23,7 @@ export const rel281 = byFolder<Rel281>(import.meta.glob('./langs/*/release281.ts
 export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts', { eager: true, import: 'default' }));
 export const rel283 = byFolder<Rel281>(import.meta.glob('./langs/*/release283.ts', { eager: true, import: 'default' }));
 export const rel284 = byFolder<Rel281>(import.meta.glob('./langs/*/release284.ts', { eager: true, import: 'default' }));
+const rel285 = byFolder<Notes>(import.meta.glob('./langs/*/release285.ts', { eager: true, import: 'default' }));  // one repair: only a changelog entry
 const rel272 = byFolder<Notes>(import.meta.glob('./langs/*/release272.ts', { eager: true, import: 'default' }));
 const rel271 = byFolder<Notes>(import.meta.glob('./langs/*/release271.ts', { eager: true, import: 'default' }));
 
@@ -44,8 +45,8 @@ export const has284 = atLeast(RELEASE.version, SINCE_284);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1, 2.8.2, 2.8.3, 2.8.4), if there is one for this language. */
+/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1, 2.8.2, 2.8.3, 2.8.4, 2.8.5), if there is one for this language. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
-  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
+  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
   return r?.title && r.notes ? { title: r.title, notes: r.notes } : undefined;
 }
