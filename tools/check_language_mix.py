@@ -11,6 +11,7 @@ STOP = {
  "de": "und der die das nicht sie ist mit für ein eine auf von den dem auch wenn oder ihre wird sind bei als nach über wie sich aber nur noch können".split(),
  "es": "el la los las de que y en un una para con por su es se no más como pero también cuando puede esto esta tu".split(),
  "fr": "le la les des du de et un une pour avec par sur est sont pas vous votre plus mais aussi quand peut cette ce dans que qui".split(),
+ "pt": "você não uma os as das dos com para por como também quando pode isto está seu sua são e é em ao do da no na pelo pela nas ele eles elas muito".split(),
  "it": "il lo la gli le dei del della di e un una per con su è sono non più come ma anche quando può questo questa tuo nel che".split(),
  "tr": "ve bir bu için ile de da çok daha ama gibi olarak olan en mi mı değil var yok ne nasıl veya sizin".split(),
  # Arabic and Persian: words that exist in both with another meaning (ما من هم به) are left out on purpose.
@@ -23,7 +24,7 @@ _count = {w: sum(w in l for l in STOP.values()) for w in _all}
 STOP = {k: [w for w in v if _count[w] == 1] for k, v in STOP.items()}
 ap = argparse.ArgumentParser(); ap.add_argument("--root", default="dist"); ap.add_argument("--max", type=float, default=0.025)
 a = ap.parse_args(); root = pathlib.Path(a.root)
-LANGS = {"de", "es", "fr", "it", "tr", "ar", "fa", "zh", "ja"}
+LANGS = {"de", "es", "fr", "pt", "it", "tr", "ar", "fa", "zh", "ja"}
 CJK_LANGS = {"zh", "ja"}
 HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 KANA = re.compile(r"[\u3040-\u309f\u30a0-\u30ff\u31f0-\u31ff\uff66-\uff9f]")

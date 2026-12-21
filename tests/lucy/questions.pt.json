@@ -1,0 +1,500 @@
+{
+ "questions": [
+  {
+   "q": "O que é exatamente o StarkLLM?",
+   "pages": [
+    "/pt/about",
+    "/pt/",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "É realmente grátis?",
+   "pages": [
+    "/pt/download",
+    "/pt/contact",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Preciso pagar alguma coisa?",
+   "pages": [
+    "/pt/download",
+    "/pt/contact",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Com qual licença o programa é distribuído?",
+   "pages": [
+    "/pt/download",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Meus dados são enviados para algum lugar?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/contact",
+    "/pt/download",
+    "/pt/about",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "O StarkLLM funciona sem estar conectado à internet?",
+   "pages": [
+    "/pt/tech-local-models",
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Como instalo no Windows?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/help",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "O Windows mostra um aviso quando abro o instalador, o que faço?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Por que o Windows SmartScreen bloqueia o instalador?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Como posso conferir que o arquivo do instalador não foi adulterado?",
+   "pages": [
+    "/pt/download",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Quanta memória o meu computador precisa ter?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Preciso de uma boa placa de vídeo?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/help",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Dá para usar em um Mac?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "O Docker é obrigatório?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Quanto tempo dura a primeira inicialização?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Em quais idiomas a caixa de entrada consegue ler cartas?",
+   "pages": [
+    "/pt/manual",
+    "/pt/product",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Tem interface em alemão?",
+   "pages": [
+    "/pt/manual",
+    "/pt/product",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Vai haver suporte para o espanhol?",
+   "pages": [
+    "/pt/manual",
+    "/pt/product",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Para que serve a caixa de entrada?",
+   "pages": [
+    "/pt/product",
+    "/pt/",
+    "/pt/manual",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Posso adicionar pelo telefone uma foto de uma carta?",
+   "pages": [
+    "/pt/product",
+    "/pt/manual",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Como ele detecta cartas de golpe?",
+   "pages": [
+    "/pt/product",
+    "/pt/manual",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Quais modelos de IA ele executa?",
+   "pages": [
+    "/pt/tech-local-models",
+    "/pt/manual",
+    "/pt/help",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Para que serve o Ollama?",
+   "pages": [
+    "/pt/tech-local-models",
+    "/pt/help",
+    "/pt/download",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Posso usar modelos online como o DeepSeek?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/manual",
+    "/pt/help",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Onde vejo de qual documento vem uma resposta?",
+   "pages": [
+    "/pt/tech-rag",
+    "/pt/product",
+    "/pt/manual",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "O que é a geração aumentada por recuperação?",
+   "pages": [
+    "/pt/tech-rag",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "O que é a base de conhecimento?",
+   "pages": [
+    "/pt/tech-knowledge-base",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Qual a diferença entre um espaço de trabalho e a base de conhecimento?",
+   "pages": [
+    "/pt/manual",
+    "/pt/product",
+    "/pt/tech-workspaces",
+    "/pt/tech-knowledge-base",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Quais formatos de arquivo posso enviar?",
+   "pages": [
+    "/pt/tech-multimodal",
+    "/pt/download",
+    "/pt/manual",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Posso falar com ele por voz?",
+   "pages": [
+    "/pt/tech-voice",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Quantos temas de cores existem?",
+   "pages": [
+    "/pt/tech-themes",
+    "/pt/",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "A IA executa programas no meu computador sem perguntar?",
+   "pages": [
+    "/pt/tech-local-tools",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "O que é a busca híbrida?",
+   "pages": [
+    "/pt/tech-hybrid-search"
+   ]
+  },
+  {
+   "q": "O que é a divisão semântica de textos?",
+   "pages": [
+    "/pt/tech-semantic-chunking"
+   ]
+  },
+  {
+   "q": "Como posso escrever para vocês por e-mail?",
+   "pages": [
+    "/pt/contact",
+    "/pt/about",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Quem desenvolveu este software?",
+   "pages": [
+    "/pt/about",
+    "/pt/contact"
+   ]
+  },
+  {
+   "q": "Onde encontro o código no GitHub?",
+   "pages": [
+    "/pt/about",
+    "/pt/contact",
+    "/pt/download",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Esqueci a minha senha, o que faço agora?",
+   "pages": [
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Como o desinstalo?",
+   "pages": [
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "O site usa cookies?",
+   "pages": [
+    "/pt/about",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Por que as respostas são tão lentas?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Que dados o site guarda sobre os visitantes?",
+   "pages": [
+    "/pt/about",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "O StarkLLM envia telemetria?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/download",
+    "/pt/contact",
+    "/pt/manual",
+    "/pt/about",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Quais são os requisitos do sistema?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "O que faz a verificação de atualizações?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "É de código aberto?",
+   "pages": [
+    "/pt/about",
+    "/pt/contact",
+    "/pt/download"
+   ]
+  },
+  {
+   "q": "O programa pode apagar os meus arquivos?",
+   "pages": [
+    "/pt/product",
+    "/pt/manual",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Posso usar o StarkLLM com documentos confidenciais?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/about",
+    "/pt/manual",
+    "/pt/tech-local-models",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Qual é a diferença entre o chat normal e o chat com documentos?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/tech-rag"
+   ]
+  },
+  {
+   "q": "Onde ficam os meus dados e como faço um backup?",
+   "pages": [
+    "/pt/help",
+    "/pt/tech-privacy",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "O que acontece se o Ollama não estiver em execução?",
+   "pages": [
+    "/pt/help",
+    "/pt/manual",
+    "/pt/download"
+   ]
+  },
+  {
+   "q": "Dá para exportar um chat?",
+   "pages": [
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Posso mudar o tema para o modo escuro?",
+   "pages": [
+    "/pt/tech-themes",
+    "/pt/",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "É normal o StarkLLM continuar rodando em segundo plano depois de sair?",
+   "pages": [
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Como desligo o motor do StarkLLM depois de fechar o aplicativo?",
+   "pages": [
+    "/pt/manual"
+   ]
+  }
+ ],
+ "unrelated": [
+  "Como está o tempo hoje em Lisboa?",
+  "Quem ganhou a última Copa do Mundo de futebol?",
+  "Como se faz um bolo de chocolate?",
+  "Qual é a capital da Austrália?",
+  "Escreva um poema sobre o mar",
+  "Pode me recomendar um bom filme?",
+  "Qual é o melhor celular para comprar?",
+  "Qual é a altura do monte Everest?",
+  "Conte uma piada",
+  "Como se aprende a tocar violão?",
+  "Traduza bom dia para o japonês",
+  "Quem é o presidente da França?"
+ ],
+ "advice": [
+  "É legal usar isto no meu escritório de advocacia?",
+  "Posso processar vocês se algo der errado?",
+  "Preciso de aconselhamento jurídico sobre o meu contrato"
+ ]
+}

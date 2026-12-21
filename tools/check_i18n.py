@@ -8,7 +8,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("--root", default="dist"); ap.ad
 a = ap.parse_args(); root = pathlib.Path(a.root)
 errors = []
 RTL = {"ar", "fa"}   # right-to-left languages: <html dir="rtl">; every other page dir="ltr"
-LANG_DIRS = {"de", "es", "fr", "it", "tr", "ar", "fa"}
+LANG_DIRS = {"de", "es", "fr", "pt", "it", "tr", "ar", "fa"}
 
 def url_of(file):  # dist/de/index.html -> /de/ ; dist/tech-rag.html -> /tech-rag
     rel = file.relative_to(root).as_posix()

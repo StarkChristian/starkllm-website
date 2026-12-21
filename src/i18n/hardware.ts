@@ -37,6 +37,14 @@ const texts: Record<Lang, T> = {
       ['20 Go de mémoire vidéo ou plus', 'Par exemple une RTX 3090 ou une RTX 4090 : le plus grand modèle de discussion, le meilleur pour les tâches web et le terminal.'],
       ['Disque', 'Au moins 15 Go libres. Les modèles du premier démarrage occupent environ 3 à 10 Go selon le PC ; le modèle d’images arrive quand un scan ou une image contient trop peu de texte lisible (environ 3 à 8 Go). Prévoyez 30 à 50 Go si vous voulez garder plusieurs grands modèles.'],
     ] },
+  pt: { h4: 'O que o seu PC precisa ter', p: 'A rapidez e a qualidade das respostas dependem do seu PC. Uma placa de vídeo com memória própria deixa as respostas muito mais rápidas. Na primeira abertura, o StarkLLM examina o PC e escolhe o modelo de IA adequado (seção 6).',
+    items: [
+      ['Qualquer PC', 'Windows 10 ou 11 (64 bits), pelo menos 8 GB de RAM (16 GB recomendados). Sem placa de vídeo própria, a IA roda no processador: funciona, mas as respostas demoram mais.'],
+      ['Placa de vídeo com 6 a 10 GB de memória de vídeo', 'Por exemplo, uma NVIDIA RTX 3060 de 8 GB ou uma RTX 4060: o mesmo modelo pequeno, mas com respostas muito mais rápidas.'],
+      ['11 GB de memória de vídeo ou mais', 'Por exemplo, uma RTX 3060 de 12 GB ou uma RTX 4070: um modelo de chat maior, com respostas melhores.'],
+      ['20 GB de memória de vídeo ou mais', 'Por exemplo, uma RTX 3090 ou uma RTX 4090: o maior modelo de chat, o melhor para tarefas na web e para o terminal.'],
+      ['Espaço em disco', 'Pelo menos 15 GB livres. Os modelos da primeira abertura ocupam de 3 a 10 GB, conforme o PC; o modelo de imagens vem depois, quando um documento digitalizado ou uma imagem tem pouco texto legível (de 3 a 8 GB). Reserve de 30 a 50 GB se quiser manter vários modelos grandes.'],
+    ] },
   it: { h4: 'Che cosa serve al PC', p: 'La velocità e la qualità delle risposte dipendono dal PC. Una scheda grafica con memoria propria rende le risposte molto più veloci. Al primo avvio StarkLLM esamina il PC e sceglie il modello di IA adatto (sezione 6).',
     items: [
       ['Ogni PC', 'Windows 10 o 11 (64 bit), almeno 8 GB di RAM (consigliati 16 GB). Senza una scheda grafica dedicata l’IA lavora sul processore: funziona, ma le risposte arrivano più lentamente.'],
