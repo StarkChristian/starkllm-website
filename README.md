@@ -67,7 +67,16 @@ Version, date, download link, size and SHA-256 come from the latest GitHub relea
 1. Wait until the release (e.g. v2.8.0) is **published** on GitHub: not a draft, not a pre-release, with its `-Setup.exe` asset. The download buttons link straight to that asset and are 404 before.
 2. Build: `SITE_VERSION=2.8.0 npm run build && npm run check-links`.
 3. Check the build log: `[release] v2.8.0 of <date>, StarkLLM-v2.8.0-Setup.exe, <size> bytes, sha256 <first 12>...` and `[release-check] OK: ...` with the same values as the GitHub release page.
-4. Deploy `dist/`, then purge the Cloudflare cache.
+4. Check the log line `[deploy-check] OK`. The build copies `functions/` (the `/api/newsletter` endpoint) into `dist/functions/` and writes `dist/_headers` (security headers; the CSP lists the hashes of the inline scripts the pages really have). Never copy `functions/` by hand.
+5. Deploy `dist/` as a whole (the gh-pages tree must contain `functions/api/newsletter.js` and `_headers` at its root). Before pushing gh-pages, run `npm run deploy-check -- <gh-pages checkout>`: it stops when the endpoint or the headers are missing, or when a page has an inline script the CSP would block.
+6. Purge the Cloudflare cache.
+
+### Newsletter endpoint and headers
+
+- `functions/api/newsletter.js` limits sign-ups per IPv4 address or IPv6 /64, per e-mail address (all language lists together) and in total per minute (numbers in `LIMITS`). The counters live in the worker's memory and the Cloudflare cache of one location; if a Workers KV namespace is bound as `NL_LIMITS` in the Pages project, they are also shared by all locations. Tests (fake Zoho, no network): `npm run test-newsletter`.
+- Cloudflare Turnstile is prepared and off. To switch it on: create a Turnstile widget, put its site key into the form, allow `https://challenges.cloudflare.com` in `script-src` and `frame-src` of `public/_headers`, set the secret `TURNSTILE_SECRET` and the variable `NL_TURNSTILE=on`.
+- `NL_ALLOW_PREVIEW=1` lets `*.starkllm-website.pages.dev` previews post to the endpoint; production leaves it unset.
+- A new inline `<script>` needs nothing by hand: the build adds its hash to the CSP. An inline event handler (`onclick="…"`) stops the build; use `addEventListener` in a script instead.
 
 ## Rules
 
