@@ -1,0 +1,12 @@
+# Security headers for every page and file (Cloudflare Pages reads this file from the deployed root).
+# The build (tools/make-headers.mjs) replaces the placeholder in script-src with the SHA-256 hashes of the inline scripts the
+# pages really contain, and tools/deploy-check.mjs stops the build when a page has an inline script that is not listed.
+# Cloudflare limit: one line may be at most 2,000 characters.
+# Styles: 'unsafe-inline' stays, because the pages use style="..." attributes; scripts stay strict.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-0svmGAhqCb8d8NbzwsNCm7OIaEbcrFYG1yZg6CQXYw4=' 'sha256-2BOT6IOteKNcN8WEi3GwdIFVK2hDIUT9xEd088AKYzA=' 'sha256-9aMSTUh2pMbz8+SVFUy/OScWmPE7ldlYOzArM/LcXDw=' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-FR9cb/r6deU3DSRkbQb6tA3uagSIapCavDyCk/HmpDU=' 'sha256-QRtfHrBJh1hNHiVoahi1nznQi+J9F0s8Vx4FAks7fAQ=' 'sha256-cPZM+aEb6tM3HO9wx0MXp7+5+3UMwDBKXAhhrMEEAmw=' 'sha256-eO3QA7ZY0LesH/rDmzsCE4HBEAHVDu5SZCd7EBO5nc8=' 'sha256-oZKkSqUw0Va4yJEqZmoZpvWoeBwkBrCQNxzwBLnseKE=' 'sha256-z1XdeFQqdW2pj/WZLbjv2IbEkh/M6bBWBD8rlMZ3JlU=' 'sha256-zAkiopsFRIYfxYsPS0U29SDc2mBy0IHxu9flvEmYdmE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
