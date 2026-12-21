@@ -8,12 +8,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inlineScripts } from './inline-scripts.mjs';
 
+const lf = (t) => t.replace(/\r\n?/g, '\n'); // checkouts differ only in line endings
+
 export function checkDeployDir(root, sourceFunctions = path.resolve('functions')) {
   const problems = [];
   const fn = path.join(root, 'functions', 'api', 'newsletter.js');
   if (!fs.existsSync(fn)) problems.push('functions/api/newsletter.js is missing: the sign-up form would post to nothing');
   else if (fs.existsSync(path.join(sourceFunctions, 'api', 'newsletter.js'))
-    && fs.readFileSync(fn, 'utf8') !== fs.readFileSync(path.join(sourceFunctions, 'api', 'newsletter.js'), 'utf8')) {
+    && lf(fs.readFileSync(fn, 'utf8')) !== lf(fs.readFileSync(path.join(sourceFunctions, 'api', 'newsletter.js'), 'utf8'))) {
     problems.push('functions/api/newsletter.js differs from the source branch');
   }
   const hf = path.join(root, '_headers');
