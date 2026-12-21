@@ -5,13 +5,15 @@
   "version": "3.0.0",
   "scripts": {
     "dev": "node tools/fetch_release.mjs && node tools/make_crops.mjs && astro dev",
-    "build": "node tools/fetch_release.mjs && node tools/check_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs",
+    "build": "node tools/fetch_release.mjs && node tools/check_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs && node tools/make-headers.mjs dist",
     "preview": "astro preview",
     "check-links": "python3 -I tools/check_links.py --root dist",
     "test-lucy": "node tools/test-lucy.mjs --verbose",
     "check-i18n": "python -I tools/check_i18n.py --root dist",
     "check-bidi": "node tools/bidi-isolate.mjs --root dist --check",
-    "release": "node tools/fetch_release.mjs"
+    "release": "node tools/fetch_release.mjs",
+    "deploy-check": "node tools/deploy-check.mjs",
+    "test-newsletter": "node --test tests/newsletter.test.mjs"
   },
   "dependencies": {
     "astro": "^7.4.1"
