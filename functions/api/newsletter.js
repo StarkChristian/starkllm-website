@@ -137,9 +137,13 @@ async function overLimit(request, env, email) {
   return false;
 }
 
-// Cloudflare Turnstile: prepared, OFF. Switching it on needs the owner's Turnstile widget (site key in the form, the
-// challenges.cloudflare.com script allowed in the CSP of public/_headers) and the secret TURNSTILE_SECRET; then set the
-// plain variable NL_TURNSTILE=on.
+// Cloudflare Turnstile ("are you a person" check of the sign-up form). OFF until the plain variable NL_TURNSTILE=on is set
+// in the Pages project; it then needs the secret TURNSTILE_SECRET. The form sends the token as cf-turnstile-response
+// (src/components/NewsletterSignup.astro, built in when the site has a site key). A token counts only when Cloudflare says
+// it was made on our own pages (hostname) for this form (action); each token works once and for five minutes.
+export const TURNSTILE_ACTION = 'newsletter';
+const TURNSTILE_HOSTS = /^(www\.)?starkllm\.com$/;
+const TURNSTILE_PREVIEW_HOSTS = /^([a-z0-9-]+\.)?starkllm-website\.pages\.dev$/;
 async function turnstileOk(env, form, request) {
   if (env.NL_TURNSTILE !== 'on') return true;
   if (!env.TURNSTILE_SECRET) return false;
@@ -151,7 +155,10 @@ async function turnstileOk(env, form, request) {
   try {
     const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
     const data = await r.json().catch(() => ({}));
-    return Boolean(data.success);
+    if (!r.ok || data.success !== true) return false;
+    const host = String(data.hostname || '').toLowerCase();
+    const okHost = TURNSTILE_HOSTS.test(host) || (env.NL_ALLOW_PREVIEW === '1' && TURNSTILE_PREVIEW_HOSTS.test(host));
+    return okHost && data.action === TURNSTILE_ACTION;
   } catch {
     return false;
   }
@@ -164,6 +171,8 @@ function wantsHtml(request) {
 function htmlAnswer(ok) {
   const text = ok
     ? 'Fast geschafft: Bitte bestätigen Sie die Anmeldung über den Link in der E-Mail, die wir Ihnen gerade geschickt haben. / Almost done: please confirm with the link in the e-mail we just sent you.'
+    : error === 'check'
+    ? 'Bitte bestätigen Sie, dass Sie ein Mensch sind: Schalten Sie dafür JavaScript ein und versuchen Sie es noch einmal. / Please confirm you are a person: switch on JavaScript for this and try again.'
     : 'Das hat leider nicht geklappt. Bitte versuchen Sie es später noch einmal. / Sorry, that did not work. Please try again later.';
   return new Response(
     `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width"><title>StarkLLM</title><p style="font:16px/1.5 system-ui;max-width:36em;margin:3em auto;padding:0 1em">${text}</p><p style="font:16px system-ui;max-width:36em;margin:0 auto;padding:0 1em"><a href="/">starkllm.com</a></p>`,
@@ -173,7 +182,7 @@ function htmlAnswer(ok) {
 
 export async function onRequestPost({ request, env }) {
   const html = wantsHtml(request);
-  const answer = (status, error) => (html ? htmlAnswer(!error) : json(status, error ? { ok: false, error } : { ok: true }));
+  const answer = (status, error) => (html ? htmlAnswer(!error, error) : json(status, error ? { ok: false, error } : { ok: true }));
 
   // Browsers send Origin with every POST, also from our own page; a request without it is not from the form.
   const origin = request.headers.get('origin') || '';

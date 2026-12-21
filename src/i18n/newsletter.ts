@@ -11,6 +11,8 @@ export type NewsletterText = {
   sent: string;
   invalid: string;
   failed: string;
+  /** shown when the "are you a person" check (Cloudflare Turnstile) did not pass or is waiting for a click */
+  check: string;
 };
 
 export const newsletter: Record<Lang, NewsletterText> = {
@@ -23,6 +25,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Almost done: please check your inbox and click the confirmation link.',
     invalid: 'Please enter a valid email address.',
     failed: 'That did not work. Please try again in a moment.',
+    check: 'Please confirm that you are a person and try again.',
   },
   de: {
     title: 'Über neue Versionen informiert werden',
@@ -33,6 +36,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Fast geschafft: Bitte prüfen Sie Ihr Postfach und klicken Sie auf den Bestätigungslink.',
     invalid: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
     failed: 'Das hat nicht geklappt. Bitte versuchen Sie es gleich noch einmal.',
+    check: 'Bitte bestätigen Sie, dass Sie ein Mensch sind, und versuchen Sie es noch einmal.',
   },
   es: {
     title: 'Recibe un aviso de las nuevas versiones',
@@ -43,6 +47,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Casi listo: revisa tu bandeja de entrada y pulsa el enlace de confirmación.',
     invalid: 'Introduce una dirección de correo válida.',
     failed: 'No ha funcionado. Inténtalo de nuevo en un momento.',
+    check: 'Confirma que eres una persona e inténtalo de nuevo.',
   },
   fr: {
     title: 'Être averti des nouvelles versions',
@@ -53,6 +58,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Presque terminé : consultez votre boîte de réception et cliquez sur le lien de confirmation.',
     invalid: 'Veuillez saisir une adresse e-mail valide.',
     failed: 'Cela n’a pas fonctionné. Réessayez dans un instant.',
+    check: 'Veuillez confirmer que vous êtes une personne, puis réessayez.',
   },
   it: {
     title: 'Ricevi un avviso per le nuove versioni',
@@ -63,6 +69,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Quasi fatto: controlla la posta in arrivo e fai clic sul link di conferma.',
     invalid: 'Inserisci un indirizzo email valido.',
     failed: 'Non ha funzionato. Riprova tra un momento.',
+    check: 'Conferma di essere una persona e riprova.',
   },
   tr: {
     title: 'Yeni sürümlerden haberdar olun',
@@ -73,6 +80,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'Neredeyse bitti: gelen kutunuzu kontrol edin ve onay bağlantısına tıklayın.',
     invalid: 'Lütfen geçerli bir e-posta adresi girin.',
     failed: 'Olmadı. Lütfen birazdan tekrar deneyin.',
+    check: 'Lütfen insan olduğunuzu onaylayın ve tekrar deneyin.',
   },
   fa: {
     title: 'از نسخه‌های تازه باخبر شوید',
@@ -83,6 +91,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'تقریباً تمام شد: صندوق ایمیل خود را ببینید و روی پیوند تأیید بزنید.',
     invalid: 'لطفاً یک نشانی ایمیل درست وارد کنید.',
     failed: 'انجام نشد. لطفاً کمی بعد دوباره امتحان کنید.',
+    check: 'لطفاً تأیید کنید که ربات نیستید و دوباره امتحان کنید.',
   },
   ar: {
     title: 'تلقَّ إشعارًا بالإصدارات الجديدة',
@@ -93,6 +102,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'أوشكت على الانتهاء: افحص بريدك الوارد واضغط على رابط التأكيد.',
     invalid: 'يُرجى إدخال عنوان بريد إلكتروني صالح.',
     failed: 'لم ينجح ذلك. يُرجى المحاولة مرة أخرى بعد قليل.',
+    check: 'يُرجى تأكيد أنك إنسان ثم المحاولة مرة أخرى.',
   },
   zh: {
     title: '新版本发布时通知我',
@@ -103,6 +113,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: '快完成了：请查看收件箱并点击确认链接。',
     invalid: '请输入有效的电子邮箱地址。',
     failed: '未能提交，请稍后再试。',
+    check: '请确认您是真人，然后再试一次。',
   },
   ja: {
     title: '新しいバージョンのお知らせを受け取る',
@@ -113,6 +124,7 @@ export const newsletter: Record<Lang, NewsletterText> = {
     sent: 'あと少しです：受信トレイを確認し、確認リンクをクリックしてください。',
     invalid: '有効なメールアドレスを入力してください。',
     failed: '送信できませんでした。しばらくしてからもう一度お試しください。',
+    check: 'ロボットでないことを確認してから、もう一度お試しください。',
   },
 };
 
