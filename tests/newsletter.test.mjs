@@ -186,3 +186,20 @@ test('networkOf', () => {
   assert.equal(nl.networkOf('192.0.2.1'), '192.0.2.1');
   assert.equal(nl.networkOf(''), '');
 });
+
+test('scoped component styles reach the page direction only through :global, and a typed address is left to right', async () => {
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const root = new URL('../src/', import.meta.url);
+  const files = readdirSync(root, { recursive: true }).map(String).filter((f) => f.endsWith('.astro'));
+  assert.ok(files.length > 5);
+  for (const f of files) {
+    const text = readFileSync(new URL(f.replace(/\\/g, '/'), root), 'utf8');
+    for (const m of text.matchAll(/<style(?![^>]*is:global)[^>]*>([\s\S]*?)<\/style>/g)) {
+      const css = m[1].replace(/\/\*[\s\S]*?\*\//g, '');
+      // [dir] sits on <html>, outside the component: a scoped selector never matches it
+      assert.doesNotMatch(css.replace(/:global\([^)]*\)/g, ''), /\[dir[=\]]|:dir\(/, `${f}: [dir=…] in a scoped style needs :global(…)`);
+    }
+  }
+  const nl = readFileSync(new URL('components/NewsletterSignup.astro', root), 'utf8');
+  assert.match(nl, /:global\(\[dir='rtl'\]\) \.nl-input:not\(:placeholder-shown\) \{ direction: ltr; text-align: left; \}/);
+});
