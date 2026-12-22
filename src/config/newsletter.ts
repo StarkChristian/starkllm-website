@@ -14,7 +14,7 @@ export const NEWSLETTER = {
   emailField: 'email',
   /** Cloudflare Turnstile SITE key of the widget for starkllm.com (public by design; the secret key never comes here).
    *  Empty = no widget, the form works as before. The build variable PUBLIC_TURNSTILE_SITEKEY wins over this value. */
-  turnstileSiteKey: '',
+  turnstileSiteKey: '0x4AAAAAAG7f1niyB63hthBm',
   /** Must be the same word as TURNSTILE_ACTION in functions/api/newsletter.js. */
   turnstileAction: 'newsletter',
 };
