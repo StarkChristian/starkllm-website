@@ -1,10 +1,12 @@
 ---
 // "Get notified about new versions": email field, button and one line of consent, posting to our own endpoint
 // /api/newsletter, which adds the address to Zoho Campaigns (double opt-in; Zoho sends the confirmation mail). The site
-// stores nothing and loads no third-party script. Rendered only while src/config/newsletter.ts switches it on (or with the
+// stores nothing. With a Turnstile site key (src/config/newsletter.ts) the form also carries Cloudflare's "are you a person"
+// check; its script is loaded only when the visitor goes into the email field. Without a key the page loads no third-party
+// script. Rendered only while src/config/newsletter.ts switches it on (or with the
 // local preview flag).
 // Used in the footer of every page (SiteFooter.astro) and on the download page (DownloadPage.astro).
-import { NEWSLETTER, NEWSLETTER_SHOW, NEWSLETTER_FORCED } from '../config/newsletter';
+import { NEWSLETTER, NEWSLETTER_SHOW, NEWSLETTER_FORCED, TURNSTILE_SITEKEY } from '../config/newsletter';
 import { newsletter, newsletterPrivacyHref } from '../i18n/newsletter';
 import type { Lang } from '../i18n/ui';
 
@@ -14,6 +16,9 @@ const t = newsletter[lang];
 const id = `nl-${variant}`;
 const privacyHref = newsletterPrivacyHref(lang);
 const privacyLang = lang === 'de' ? 'de' : 'en';
+// Turnstile's own language codes: ours, except Chinese (simplified)
+const checkLang = lang === 'zh' ? 'zh-CN' : lang;
+const siteKey = NEWSLETTER_FORCED ? '' : TURNSTILE_SITEKEY;
 ---
 {NEWSLETTER_SHOW && (
   <section class={`nl nl-${variant}`} aria-labelledby={`${id}-h`} id={variant === 'page' ? 'notify' : undefined} data-newsletter>
@@ -22,7 +27,8 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
       <p class="nl-consent">{t.consent} <a href={privacyHref} hreflang={privacyLang} lang={privacyLang === lang ? undefined : privacyLang}>{t.privacyLink}</a></p>
     </div>
     <form class="nl-form" method="post" action={NEWSLETTER.action || undefined} accept-charset="UTF-8"
-      data-nl-form data-preview={NEWSLETTER_FORCED ? '1' : undefined} data-sent={t.sent} data-invalid={t.invalid} data-failed={t.failed}>
+      data-nl-form data-preview={NEWSLETTER_FORCED ? '1' : undefined} data-sent={t.sent} data-invalid={t.invalid} data-failed={t.failed} data-check={siteKey ? t.check : undefined}
+      data-nl-sitekey={siteKey || undefined} data-nl-action={siteKey ? NEWSLETTER.turnstileAction : undefined}>
       <label class="sr-only" for={`${id}-email`}>{t.label}</label>
       <input class="nl-input" id={`${id}-email`} type="email" name={NEWSLETTER.emailField} required maxlength="254"
         autocomplete="email" inputmode="email" spellcheck="false" placeholder={t.label} />
@@ -31,7 +37,91 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
       <input class="nl-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" data-nl-hp />
       <button class="btn primary small" type="submit">{t.button}</button>
     </form>
+    {/* Cloudflare Turnstile draws its box here, and only when it wants a click ("interaction-only"); empty otherwise */}
+    {siteKey && <div class="nl-check" data-nl-check data-language={checkLang}></div>}
     <p class="nl-status" role="status" aria-live="polite" data-nl-status></p>
+    {siteKey && (
+      <script is:inline>
+        // Cloudflare Turnstile ("are you a person" check). Built in only when the site has a site key. Its script is loaded
+        // when the visitor goes into the email field, never on page load. If it cannot load or fails, the form is sent
+        // without a token and the endpoint decides (it answers "check" when the check is switched on there).
+        window.__nlCheck = window.__nlCheck || (function () {
+          var api = null;
+          var load = function () {
+            if (!api) {
+              api = new Promise(function (ok, no) {
+                var s = document.createElement('script');
+                s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+                s.async = true;
+                s.onload = function () { if (window.turnstile) ok(window.turnstile); else no(); };
+                s.onerror = no;
+                document.head.appendChild(s);
+              });
+            }
+            return api;
+          };
+          return function (form, box, input, say) {
+            var key = form.dataset.nlSitekey;
+            var slot = box && box.querySelector('[data-nl-check]');
+            if (!key || !slot) return null;
+            var ts = { started: false, lib: null, id: null, token: '', failed: false, asking: false, waiting: null, timer: 0 };
+            var flush = function () {
+              clearTimeout(ts.timer);
+              var f = ts.waiting; ts.waiting = null;
+              if (f) f();
+            };
+            var start = function () {
+              if (ts.started) return;
+              ts.started = true;
+              load().then(function (lib) {
+                // the site's theme: the visitor's choice, else what the block really looks like (light text = dark page)
+                var theme = document.documentElement.getAttribute('data-theme');
+                if (theme !== 'light' && theme !== 'dark') {
+                  var c = (getComputedStyle(box).color.match(/^rgba?\((\d+)[,\s]+(\d+)[,\s]+(\d+)/) || []).slice(1).map(Number);
+                  theme = c.length === 3 ? ((c[0] * 299 + c[1] * 587 + c[2] * 114) / 1000 > 128 ? 'dark' : 'light') : 'auto';
+                }
+                ts.lib = lib;
+                ts.id = lib.render(slot, {
+                  sitekey: key, action: form.dataset.nlAction, language: slot.getAttribute('data-language') || 'auto',
+                  theme: theme, appearance: 'interaction-only',
+                  size: box.clientWidth && box.clientWidth < 340 ? 'compact' : 'normal', 'response-field': false,
+                  callback: function (token) {
+                    ts.token = token; ts.failed = false; ts.asking = false; slot.classList.remove('is-open');
+                    if (ts.waiting) say('');
+                    flush();
+                  },
+                  'expired-callback': function () { ts.token = ''; },
+                  'error-callback': function () { ts.token = ''; ts.failed = true; ts.asking = false; slot.classList.remove('is-open'); flush(); return true; },
+                  'before-interactive-callback': function () { ts.asking = true; slot.classList.add('is-open'); say(form.dataset.check); },
+                });
+              }).catch(function () { ts.failed = true; flush(); });
+            };
+            input.addEventListener('focus', start);
+            input.addEventListener('input', start);
+            return {
+              // runs send() once the check has answered. While it asks for a click there is no time limit; otherwise the
+              // form goes out after 20 seconds and the endpoint decides.
+              whenReady: function (send) {
+                if (ts.token || ts.failed) { send(); return; }
+                start();
+                ts.waiting = send;
+                var tick = function () { if (ts.asking) ts.timer = setTimeout(tick, 20000); else flush(); };
+                clearTimeout(ts.timer);
+                ts.timer = setTimeout(tick, 20000);
+              },
+              fill: function (data) { if (ts.token) data.set('cf-turnstile-response', ts.token); },
+              // a token works once: fetch a new one after a try, or take the widget away after a sign-up
+              end: function (remove) {
+                ts.token = ''; ts.failed = false;
+                try {
+                  if (ts.lib && ts.id !== null) { if (remove) ts.lib.remove(ts.id); else ts.lib.reset(ts.id); }
+                } catch (e) { /* widget already gone */ }
+              },
+            };
+          };
+        })();
+      </script>
+    )}
     <script is:inline>
       // Sends the address to our endpoint with fetch (the page stays put and shows "check your inbox" or an error); without
       // JavaScript the form posts by itself and the endpoint answers with a short page. Texts come from the page.
@@ -46,7 +136,9 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
           var input = form.querySelector('input[type="email"]');
           var button = form.querySelector('button');
           var say = function (t) { if (status) status.textContent = t || ''; };
-          var done = function () { if (box) box.classList.add('is-sent'); say(form.dataset.sent); form.reset(); };
+          // the "are you a person" check, only on pages built with a site key for it (script above)
+          var check = window.__nlCheck ? window.__nlCheck(form, box, input, say) : null;
+          var done = function () { if (box) box.classList.add('is-sent'); say(form.dataset.sent); form.reset(); if (check) check.end(true); };
           form.addEventListener('submit', function (e) {
             e.preventDefault();
             var email = input.value.trim();
@@ -57,11 +149,19 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
             var trap = form.querySelector('[data-nl-hp]');
             if ((trap && trap.value) || form.dataset.preview || !form.getAttribute('action')) { done(); return; }
             button.disabled = true;
-            fetch(form.getAttribute('action'), { method: 'POST', credentials: 'omit', headers: { 'X-NL': '1', Accept: 'application/json' }, body: new FormData(form) })
-              .then(function (r) { return r.json().catch(function () { return {}; }); })
-              .then(function (d) { if (d && d.ok) done(); else say(d && d.error === 'invalid' ? form.dataset.invalid : form.dataset.failed); },
-                    function () { say(form.dataset.failed); })
-              .finally(function () { button.disabled = false; });
+            var send = function () {
+              var data = new FormData(form);
+              if (check) check.fill(data);
+              fetch(form.getAttribute('action'), { method: 'POST', credentials: 'omit', headers: { 'X-NL': '1', Accept: 'application/json' }, body: data })
+                .then(function (r) { return r.json().catch(function () { return {}; }); })
+                .then(function (d) {
+                  if (d && d.ok) { done(); return; }
+                  if (check) check.end(false);
+                  say(d && d.error === 'invalid' ? form.dataset.invalid : d && d.error === 'check' ? form.dataset.check : form.dataset.failed);
+                }, function () { if (check) check.end(false); say(form.dataset.failed); })
+                .finally(function () { button.disabled = false; });
+            };
+            if (check) check.whenReady(send); else send();
           });
         });
       })();
@@ -97,7 +197,11 @@ const privacyLang = lang === 'de' ? 'de' : 'en';
   .nl-hp { position: absolute; inset-inline-start: -9999px; width: 1px; height: 1px; opacity: 0; }
   .nl-status { grid-column: 1 / -1; margin: 0; font-size: var(--step--1); color: var(--accent); }
   .nl-status:empty { display: none; }
-  .nl.is-sent .nl-form { display: none; }
+  .nl.is-sent .nl-form, .nl.is-sent .nl-check { display: none; }
+  /* Turnstile box: under the form, at the form's side of the block (the right side; the left side on Persian and Arabic pages) */
+  .nl-check { grid-column: 1 / -1; justify-self: end; min-width: 0; max-width: 100%; line-height: 0; }
+  /* while it needs no click it takes no room (out of the grid, so no empty row), but stays in the page so the check can run */
+  .nl-check:not(.is-open) { position: absolute; width: 300px; height: 0; overflow: hidden; }
   @media (max-width: 760px) {
     .nl { grid-template-columns: 1fr; padding: var(--space-m); }
   }

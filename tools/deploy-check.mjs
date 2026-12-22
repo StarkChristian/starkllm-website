@@ -6,9 +6,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { inlineScripts } from './inline-scripts.mjs';
+import { inlineScripts, htmlFiles } from './inline-scripts.mjs';
 
 const lf = (t) => t.replace(/\r\n?/g, '\n'); // checkouts differ only in line endings
+
+export const TURNSTILE_HOST = 'https://challenges.cloudflare.com';
+/** True when a built page carries the newsletter form with a Turnstile site key (src/components/NewsletterSignup.astro). */
+export function hasTurnstile(root) {
+  return htmlFiles(root).some((f) => /\sdata-nl-sitekey="[^"]+"/.test(fs.readFileSync(f, 'utf8')));
+}
 
 export function checkDeployDir(root, sourceFunctions = path.resolve('functions')) {
   const problems = [];
@@ -28,6 +34,12 @@ export function checkDeployDir(root, sourceFunctions = path.resolve('functions')
   }
   const csp = (headers.match(/Content-Security-Policy:([^\n]*)/) || [])[1] || '';
   if (!/frame-ancestors 'none'/.test(csp)) problems.push("CSP has no frame-ancestors 'none'");
+  // Turnstile: the challenge host is allowed exactly when the pages carry the widget, for scripts and frames only
+  const widget = hasTurnstile(root);
+  const allowed = (name) => new RegExp(`(?:^|;)\\s*${name}\\s[^;]*${TURNSTILE_HOST.replace(/[.]/g, '\\.')}(?:\\s|;|$)`).test(csp);
+  if (widget && !(allowed('script-src') && allowed('frame-src'))) problems.push(`pages carry the Turnstile widget but the CSP does not allow ${TURNSTILE_HOST} in script-src and frame-src`);
+  if (!widget && csp.includes('challenges.cloudflare.com')) problems.push('the CSP allows challenges.cloudflare.com although no page carries the Turnstile widget');
+  if (csp.split('challenges.cloudflare.com').length - 1 > 2) problems.push('the CSP names challenges.cloudflare.com more often than script-src and frame-src need');
   const { hashes, handlers } = inlineScripts(root);
   for (const [h, page] of hashes) if (!csp.includes(`'${h}'`)) problems.push(`inline script on ${page} is not in the CSP (${h})`);
   for (const h of handlers.slice(0, 20)) problems.push(`inline event handler (blocked by the CSP): ${h}`);

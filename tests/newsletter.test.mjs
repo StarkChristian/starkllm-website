@@ -12,9 +12,25 @@ globalThis.caches = {
 };
 let zohoCalls = 0;
 let lastBody = '';
+const verifyCalls = [];
 globalThis.fetch = async (url, opts) => {
   if (String(url).includes('oauth')) return new Response(JSON.stringify({ access_token: 't', expires_in: 3600 }));
-  if (String(url).includes('turnstile')) return new Response(JSON.stringify({ success: false }));
+  if (String(url).includes('turnstile')) {
+    // fake siteverify: the token text says what Cloudflare would answer
+    verifyCalls.push(Object.fromEntries(new URLSearchParams(String(opts.body))));
+    const token = verifyCalls.at(-1).response;
+    const answers = {
+      good: { success: true, hostname: 'www.starkllm.com', action: 'newsletter' },
+      apex: { success: true, hostname: 'starkllm.com', action: 'newsletter' },
+      'other-site': { success: true, hostname: 'evil.example', action: 'newsletter' },
+      'look-alike': { success: true, hostname: 'www.starkllm.com.evil.example', action: 'newsletter' },
+      'other-form': { success: true, hostname: 'www.starkllm.com', action: 'login' },
+      'no-action': { success: true, hostname: 'www.starkllm.com' },
+      preview: { success: true, hostname: 'x.starkllm-website.pages.dev', action: 'newsletter' },
+      truthy: { success: 'yes', hostname: 'www.starkllm.com', action: 'newsletter' },
+    };
+    return new Response(JSON.stringify(answers[token] || { success: false, 'error-codes': ['invalid-input-response'] }));
+  }
   zohoCalls++;
   lastBody = String(opts.body);
   return new Response(JSON.stringify({ status: 'success' }));
@@ -25,7 +41,7 @@ const env = { ZOHO_CLIENT_ID: 'x', ZOHO_CLIENT_SECRET: 'x', ZOHO_REFRESH_TOKEN: 
 const LANGS = ['en', 'zh', 'es', 'ar', 'fr', 'de', 'ja', 'tr', 'fa', 'it'];
 let n = 0;
 
-beforeEach(() => { store.clear(); nl._resetMemory(); zohoCalls = 0; });
+beforeEach(() => { store.clear(); nl._resetMemory(); zohoCalls = 0; verifyCalls.length = 0; });
 
 async function send({ ip = '198.51.100.7', lang = 'en', email, origin = 'https://www.starkllm.com', headers = {}, extra = {}, e = env } = {}) {
   const fd = new FormData();
@@ -101,6 +117,56 @@ test('Turnstile is off by default and refuses when switched on without a valid t
   assert.equal(await send(), 200);
   assert.equal(await send({ e: { ...env, NL_TURNSTILE: 'on' } }), 403);
   assert.equal(await send({ e: { ...env, NL_TURNSTILE: 'on', TURNSTILE_SECRET: 's' }, extra: { 'cf-turnstile-response': 'bad' } }), 403);
+});
+
+const on = { ...env, NL_TURNSTILE: 'on', TURNSTILE_SECRET: 's3' };
+const withToken = (token, more = {}) => send({ e: on, extra: token === null ? {} : { 'cf-turnstile-response': token }, ...more });
+
+test('Turnstile on: a good token from our own pages passes and is checked with secret, token and visitor address', async () => {
+  assert.equal(await withToken('good', { ip: '203.0.113.77' }), 200);
+  assert.equal(await withToken('apex'), 200);
+  assert.equal(zohoCalls, 2);
+  assert.deepEqual(verifyCalls[0], { secret: 's3', response: 'good', remoteip: '203.0.113.77' });
+});
+
+test('Turnstile on: missing, invalid, foreign-hostname and foreign-action tokens are refused with 403 "check", nothing is sent', async () => {
+  assert.equal(await withToken(null), 403);
+  assert.equal(await withToken(''), 403);
+  assert.equal(verifyCalls.length, 0); // no token: Cloudflare is not even asked
+  for (const token of ['bad', 'other-site', 'look-alike', 'other-form', 'no-action', 'truthy', 'x'.repeat(2049)]) {
+    assert.equal(await withToken(token), 403, token.slice(0, 20));
+  }
+  assert.equal(zohoCalls, 0);
+  // the answer names the reason, so the page can show its "confirm you are a person" text
+  const fd = new FormData();
+  fd.set('email', 'reason@example.org');
+  fd.set('cf-turnstile-response', 'other-site');
+  const r = await nl.onRequestPost({ env: on, request: new Request('https://www.starkllm.com/api/newsletter', { method: 'POST', body: fd, headers: { origin: 'https://www.starkllm.com', 'x-nl': '1' } }) });
+  assert.deepEqual(await r.json(), { ok: false, error: 'check' });
+});
+
+test('Turnstile on: a preview hostname counts only with NL_ALLOW_PREVIEW=1', async () => {
+  assert.equal(await withToken('preview'), 403);
+  assert.equal(await send({ e: { ...on, NL_ALLOW_PREVIEW: '1' }, extra: { 'cf-turnstile-response': 'preview' } }), 200);
+});
+
+test('Turnstile on: a refused token uses up no sign-up budget, and the limits still hold with good tokens', async () => {
+  for (let i = 0; i < 20; i++) assert.equal(await withToken('bad', { ip: '203.0.113.60', email: 'budget@example.org' }), 403);
+  assert.equal(await withToken('good', { ip: '203.0.113.60', email: 'budget@example.org' }), 200);
+  for (let i = 1; i < nl.LIMITS.perNetwork.max; i++) assert.equal(await withToken('good', { ip: '203.0.113.60' }), 200);
+  assert.equal(await withToken('good', { ip: '203.0.113.60' }), 429);
+});
+
+test('Turnstile on: Cloudflare unreachable means refused', async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url, opts) => { if (String(url).includes('turnstile')) throw new Error('down'); return real(url, opts); };
+  try { assert.equal(await withToken('good'), 403); } finally { globalThis.fetch = real; }
+});
+
+test('the form sends the action the endpoint expects', async () => {
+  const { readFileSync } = await import('node:fs');
+  const config = readFileSync(new URL('../src/config/newsletter.ts', import.meta.url), 'utf8');
+  assert.equal((config.match(/turnstileAction: '([^']+)'/) || [])[1], nl.TURNSTILE_ACTION);
 });
 
 test('optional KV store is shared: a count written there is seen by a fresh instance', async () => {
