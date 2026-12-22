@@ -667,7 +667,7 @@
     "ウェブタスクは Mac で使えますか？"
    ],
    "page": "/ja/download",
-   "match": "Mac ではまだ使えないもの： StarkLLM 専用のブラウザーウィンドウでのウェブタスク",
+   "match": "Mac ではまだ使えないもの：StarkLLM 専用のブラウザーウィンドウでのウェブタスク",
    "since": "2.9.0",
    "mac": true
   }

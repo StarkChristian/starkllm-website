@@ -943,7 +943,7 @@
     "网页任务在 Mac 上能用吗？"
    ],
    "page": "/zh/download",
-   "match": "Mac 上暂时没有： 在 StarkLLM 自带浏览器窗口中的网页任务",
+   "match": "Mac 上暂时没有：在 StarkLLM 自带浏览器窗口中的网页任务",
    "since": "2.9.0",
    "mac": true
   }

@@ -28,14 +28,14 @@ export default {
       "运行 AI 模型的 Ollama（ollama.com）"
     ],
     "install": "在 Mac 上安装：打开 .dmg 文件，把 StarkLLM 拖到“应用程序”。应用已签名，并经过 Apple 检查。",
-    "notYet": "Mac 上暂时没有： 在 StarkLLM 自带浏览器窗口中的网页任务、终端、在对话中运行代码、会启动程序的连接、会议中录制 Mac 的声音，以及自动安装更新。有新版本时，StarkLLM 会通知您并打开下载页面。",
+    "notYet": "Mac 上暂时没有：在 StarkLLM 自带浏览器窗口中的网页任务、终端、在对话中运行代码、会启动程序的连接、会议中录制 Mac 的声音，以及自动安装更新。有新版本时，StarkLLM 会通知您并打开下载页面。",
     "size": "Mac 文件大小",
     "file": "Mac 磁盘映像",
     "verify": "在 Mac 的“终端”中验证：",
     "terminal": "在 Mac 上，请用下载页面上的 .dmg 文件安装 StarkLLM。",
     "desc": "下载适用于Windows和Mac的StarkLLM {v}：免费开源的AI助手，在您自己的电脑上根据您的文档作答。安装程序、SHA-256校验和、安装步骤和系统要求。",
     "winButton": "下载 Windows 版 v{v}（.exe）",
-    "termText": "在“终端”中输入一行命令，即可从 GitHub 下载最新版本，检查 SHA-256 校验和、Apple 签名以及 Apple 的检查结果，全部通过后才把 StarkLLM 拷贝到“应用程序”。",
+    "termText": "在“终端”中输入一行命令，即可从 GitHub 下载最新版本，检查 SHA-256 校验和、Apple 签名以及 Apple 的检查结果，全部通过后才把 StarkLLM 复制到“应用程序”。",
     "swap": [
       [
         "支持64位Windows 10和11。",
