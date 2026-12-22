@@ -186,3 +186,37 @@ test('networkOf', () => {
   assert.equal(nl.networkOf('192.0.2.1'), '192.0.2.1');
   assert.equal(nl.networkOf(''), '');
 });
+
+test('scoped component styles reach the page direction only through :global, and a typed address is left to right', async () => {
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const root = new URL('../src/', import.meta.url);
+  const files = readdirSync(root, { recursive: true }).map(String).filter((f) => f.endsWith('.astro'));
+  assert.ok(files.length > 5);
+  for (const f of files) {
+    const text = readFileSync(new URL(f.replace(/\\/g, '/'), root), 'utf8');
+    for (const m of text.matchAll(/<style(?![^>]*is:global)[^>]*>([\s\S]*?)<\/style>/g)) {
+      const css = m[1].replace(/\/\*[\s\S]*?\*\//g, '');
+      // [dir] sits on <html>, outside the component: a scoped selector never matches it
+      assert.doesNotMatch(css.replace(/:global\([^)]*\)/g, ''), /\[dir[=\]]|:dir\(/, `${f}: [dir=…] in a scoped style needs :global(…)`);
+    }
+  }
+  const nl = readFileSync(new URL('components/NewsletterSignup.astro', root), 'utf8');
+  assert.match(nl, /:global\(\[dir='rtl'\]\) \.nl-input:not\(:placeholder-shown\) \{ direction: ltr; text-align: left; \}/);
+});
+
+test('deploy check: a page built with a Cloudflare Turnstile test key is found, the real key is not', async () => {
+  const { mkdtempSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { testKeyPages } = await import('../tools/deploy-check.mjs');
+  const dir = mkdtempSync(join(tmpdir(), 'nl-key-'));
+  try {
+    const page = (key) => `<html><body><form data-nl-form data-nl-sitekey="${key}"></form></body></html>`;
+    writeFileSync(join(dir, 'index.html'), page('0x4AAAAAAG7f1niyB63hthBm'));
+    assert.equal(testKeyPages(dir).length, 0);
+    for (const key of ['1x00000000000000000000AA', '2x00000000000000000000AB', '3x00000000000000000000FF', '1x00000000000000000000BB']) {
+      writeFileSync(join(dir, 'test.html'), page(key));
+      assert.equal(testKeyPages(dir).length, 1, key);
+    }
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
