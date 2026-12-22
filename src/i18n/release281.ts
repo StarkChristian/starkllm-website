@@ -26,7 +26,11 @@ export type Mac290 = {
   size: string;       // label of the size row
   file: string;       // what the file is, after its name in the checksum list
   verify: string;     // above the Terminal command that prints the checksum
-  terminal: string;   // "Install from the terminal", macOS column
+  terminal: string;   // the manual's line under "Install from the terminal"
+  desc: string;       // description of the download page (Windows and Mac), {v} = version
+  winButton: string;  // the Windows download button while there is a Mac button next to it, {v} = version
+  termText: string;   // "Install from the terminal", macOS column: what the one line does
+  swap: [string, string][];   // "Windows 10 and 11" in the call to action and the hero line -> "Windows and Mac"
 };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;

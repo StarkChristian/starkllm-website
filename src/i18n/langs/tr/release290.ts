@@ -32,6 +32,19 @@ export default {
     "size": "Mac dosyasının boyutu",
     "file": "Mac disk görüntüsü",
     "verify": "Mac’te Terminal’de doğrulayın:",
-    "terminal": "Mac’te StarkLLM’i indirme sayfasındaki .dmg dosyasıyla kurun."
+    "terminal": "Mac’te StarkLLM’i indirme sayfasındaki .dmg dosyasıyla kurun.",
+    "desc": "Windows ve Mac için StarkLLM {v} sürümünü indirin: belgelerinizden kendi bilgisayarınızda yanıt veren ücretsiz, açık kaynaklı bir yapay zekâ asistanı. Yükleyici, SHA-256, kurulum ve gereksinimler.",
+    "winButton": "Windows için v{v} sürümünü indir (.exe)",
+    "termText": "Terminal’de tek satır, en son sürümü GitHub’dan indirir, SHA-256 sağlama toplamını, Apple imzasını ve Apple denetimini kontrol eder ve ancak ondan sonra StarkLLM’i Uygulamalar klasörüne kopyalar.",
+    "swap": [
+      [
+        "Windows 10 ve 11, 64 bit.",
+        "Windows ve Mac."
+      ],
+      [
+        "· Windows 10 ve 11 ·",
+        "· Windows ve Mac ·"
+      ]
+    ]
   }
 };

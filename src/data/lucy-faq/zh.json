@@ -911,6 +911,41 @@
    "page": "/zh/features",
    "match": "尚未选择过主题的用户，会看到",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "Mac 版需要什么？",
+    "用 StarkLLM 需要哪种 Mac？",
+    "StarkLLM 能在 Intel Mac 上运行吗？"
+   ],
+   "page": "/zh/download",
+   "match": "Apple 芯片（M1 或更新）。不支持 Intel Mac。",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Mac 上需要 Ollama 吗？",
+    "在 Mac 上还要安装什么？"
+   ],
+   "page": "/zh/download",
+   "match": "运行 AI 模型的 Ollama（ollama.com）",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "Mac 上还没有哪些功能？",
+    "Mac 版缺少什么？",
+    "网页任务在 Mac 上能用吗？"
+   ],
+   "page": "/zh/download",
+   "match": "Mac 上暂时没有： 在 StarkLLM 自带浏览器窗口中的网页任务",
+   "since": "2.9.0",
+   "mac": true
   }
  ],
  "exclude": [

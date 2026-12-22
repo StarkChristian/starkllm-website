@@ -32,7 +32,10 @@ const files = import.meta.glob('../content-html/*.main*.html', { query: '?raw', 
 const suffix = lang === defaultLang ? '' : `.${lang}`;
 const file = (name: string) => files[`../content-html/${name}.main${suffix}.html`];
 const def = pages[path];
-const { title, description } = metaOf(lang, path);
+const meta = metaOf(lang, path);
+const title = meta.title;
+// download page: with the Mac download its description names Windows and Mac (src/i18n/release290.ts)
+const description = def.kind === 'download' && hasMac ? macText(lang).desc.replaceAll('{v}', V) : meta.description;
 
 // Structured data: the app itself on home and download, the help page's questions as an FAQPage.
 const app = {

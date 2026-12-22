@@ -14,7 +14,7 @@ import { macNow } from './release290';
 
 // Built on first use, not while the modules load: the release data loads with a top-level await.
 const lazy = <T extends object>(make: () => T): T => { let v: T | undefined; return new Proxy({} as T, { get: (_, k) => (v ??= make())[k as keyof T], has: (_, k) => k in (v ??= make()), ownKeys: () => Reflect.ownKeys((v ??= make())), getOwnPropertyDescriptor: (_, k) => Reflect.getOwnPropertyDescriptor((v ??= make()), k) }); };
-export const common = lazy(() => byLang(import.meta.glob('./langs/*/common.ts', { eager: true, import: 'default' }), enCommon, 'common')) as Record<Lang, typeof enCommon>;
+export const common = lazy(() => macNow(byLang(import.meta.glob('./langs/*/common.ts', { eager: true, import: 'default' }), enCommon, 'common'))) as Record<Lang, typeof enCommon>;
 export const media = lazy(() => byLang(import.meta.glob('./langs/*/media.ts', { eager: true, import: 'default' }), enMedia, 'media')) as Record<Lang, typeof enMedia>;
 export const start = lazy(() => macNow(byLang(import.meta.glob('./langs/*/start.ts', { eager: true, import: 'default' }), enStart, 'start'))) as Record<Lang, typeof enStart>;
 export const features = lazy(() => byLang(import.meta.glob('./langs/*/features.ts', { eager: true, import: 'default' }), enFeatures, 'features')) as Record<Lang, typeof enFeatures>;
@@ -23,7 +23,7 @@ export const privacy = lazy(() => byLang(import.meta.glob('./langs/*/privacy.ts'
 export const about = lazy(() => byLang(import.meta.glob('./langs/*/about.ts', { eager: true, import: 'default' }), enAbout, 'about')) as Record<Lang, typeof enAbout>;
 export const changelog = lazy(() => byLang(import.meta.glob('./langs/*/changelog.ts', { eager: true, import: 'default' }), enChangelog, 'changelog')) as Record<Lang, typeof enChangelog>;
 
-// start and desk: "Mac: coming soon" becomes the Mac requirements once the release has a Mac download (release290.ts)
+// common, start and desk: "Mac: coming soon" becomes the Mac requirements once the release has a Mac download (release290.ts)
 export const desk = lazy(() => macNow(byLang(import.meta.glob('./langs/*/desk.ts', { eager: true, import: 'default' }), enDesk, 'desk'))) as Record<Lang, typeof enDesk>;
 
 export type FeatureSection = (typeof enFeatures.sections)[number] & { shot?: string; video?: string; limits?: string };

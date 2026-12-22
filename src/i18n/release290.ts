@@ -15,7 +15,8 @@ const deep = (v: unknown, f: (s: string) => string): unknown =>
       : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deep(x, f)]))
         : v;
 
-/** Page texts by language: once there is a Mac download, the sentence "Mac: coming soon. ..." becomes the Mac requirements. */
+/** Page texts by language: once there is a Mac download, the sentence "Mac: coming soon. ..." becomes the Mac requirements
+ * and "Windows 10 and 11" in the call to action and the hero line becomes "Windows and Mac" (`swap`). */
 export const macNow = <T extends object>(texts: T): T => (hasMac
-  ? Object.fromEntries(Object.entries(texts).map(([l, v]) => { const m = macText(l as Lang); return [l, deep(v, (s) => s.replaceAll(m.was, m.now))]; })) as T
+  ? Object.fromEntries(Object.entries(texts).map(([l, v]) => { const m = macText(l as Lang); return [l, deep(v, (s) => m.swap.reduce((t, [a, b]) => t.replaceAll(a, b), s.replaceAll(m.was, m.now)))]; })) as T
   : texts);

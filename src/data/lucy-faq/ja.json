@@ -635,6 +635,41 @@
    "page": "/ja/features",
    "match": "テーマを一度も選んでいない方には",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "Mac 版には何が必要ですか？",
+    "StarkLLM にはどの Mac が必要ですか？",
+    "StarkLLM は Intel 搭載の Mac で動きますか？"
+   ],
+   "page": "/ja/download",
+   "match": "Apple シリコン（M1 以降）。Intel 搭載の Mac には対応していません。",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Mac でも Ollama は必要ですか？",
+    "Mac にはほかに何をインストールしますか？"
+   ],
+   "page": "/ja/download",
+   "match": "AI モデルを動かす Ollama（ollama.com）",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "Mac でまだ使えないものは何ですか？",
+    "Mac 版に足りない機能は何ですか？",
+    "ウェブタスクは Mac で使えますか？"
+   ],
+   "page": "/ja/download",
+   "match": "Mac ではまだ使えないもの： StarkLLM 専用のブラウザーウィンドウでのウェブタスク",
+   "since": "2.9.0",
+   "mac": true
   }
  ]
 }

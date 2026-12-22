@@ -5,6 +5,7 @@ import Icon from './Icon.astro';
 import { help } from '../i18n/help';
 import { localePath, type Lang } from '../i18n/ui';
 import { rel281, has281 } from '../i18n/release281';
+import { hasMac, macText } from '../i18n/release290';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = help[lang];
@@ -52,6 +53,14 @@ const gap = colon === ':' ? ' ' : '';
         </li>
       ))}
     </ol>
+    {hasMac && (
+      <div class="callout plain" id="mac" style="margin-top:var(--space-m)">
+        <h3>{macText(lang).h}</h3>
+        <p>{macText(lang).now}</p>
+        <p>{macText(lang).install}</p>
+        <p class="small">{macText(lang).notYet}</p>
+      </div>
+    )}
   </div>
 </section>
 

@@ -36,6 +36,9 @@ const vShown = RELEASE.version;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 // Install from the terminal: the same commands in every language (scripts: public/install.ps1, public/install.sh).
 const TERM_WIN = 'irm https://starkllm.com/install.ps1 | iex';
+// macOS: the one line and the two-step form from the head of public/install.sh (a copy of scripts/install/install.sh of the app)
+const TERM_MAC = 'curl -fsSL https://starkllm.com/install.sh | sh';
+const TERM_MAC_SAFE = ['curl -fsSL -o install.sh https://starkllm.com/install.sh', 'less install.sh', 'sh install.sh'].join('\n');
 const TERM_WIN_SAFE = ['irm https://starkllm.com/install.ps1 -OutFile install.ps1', 'notepad install.ps1',
   '& ([scriptblock]::Create((Get-Content -Raw .\\install.ps1)))'].join('\n');
 // The walkthrough pictures of the older page, mapped to the 2026 media names (the knowledge-base and tool steps have none).
@@ -60,7 +63,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
           <h2 id="rel-h" style="font-size:var(--step-3)">{c.release.h2}</h2>
           <ul class="facts">{c.release.facts.map(([k, v], i) => (<li><span>{k}</span>{PENDING && i === 2 ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{v}</span>}</li>))}{macFile && <li><span>{mac.size}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{macSize}</span>}</li>}</ul>
           <div class="btn-row">
-            <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{c.release.installer}</a>
+            <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{macFile ? fill(mac.winButton, { v: vShown }) : c.release.installer}</a>
             {RELEASE.portable && <a class="btn" href={RELEASE.portable.url}>{c.release.portable}</a>}
             <a class="btn" href={GITHUB_URL + '/releases'} target="_blank" rel="noopener"><Icon name="github" size={18} />{c.release.github}</a>
             {!macFile && <span class="btn btn-soon" aria-disabled="true" title={c.terminal.macText}>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></span>}
@@ -107,7 +110,12 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
       </div>
       <div class="stack term-col" style="--flow:var(--space-s)">
         <h3>{c.terminal.macH} {!macFile && <span class="soon">{c.terminal.soon}</span>}</h3>
-        <p class="small">{macFile ? mac.install : c.terminal.macText}</p>
+        {!macFile && <p class="small">{c.terminal.macText}</p>}
+        {macFile && <p class="small">{mac.termText}</p>}
+        {macFile && <div class="cmd"><pre><code>{TERM_MAC}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>}
+        {macFile && <h4>{c.terminal.safeH}</h4>}
+        {macFile && <p class="small">{c.terminal.safeText}</p>}
+        {macFile && <div class="cmd"><pre><code>{TERM_MAC_SAFE}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC_SAFE} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>}
       </div>
     </div>
     <p class="sr-only" aria-live="polite" data-copy-status></p>

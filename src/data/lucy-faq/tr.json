@@ -2313,6 +2313,41 @@
    "page": "/tr/features",
    "match": "Hiç tema seçmemiş olan herkes StarkLLM’i Karalama Gece temasıyla görür",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "Mac sürümü için ne gerekiyor?",
+    "StarkLLM için hangi Mac gerekli?",
+    "StarkLLM Intel işlemcili Mac’te çalışır mı?"
+   ],
+   "page": "/tr/download",
+   "match": "Apple çipi (M1 veya daha yenisi). Intel işlemcili Mac’ler desteklenmez.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Mac’te Ollama gerekli mi?",
+    "Mac’e başka ne kurmam gerekiyor?"
+   ],
+   "page": "/tr/download",
+   "match": "Yapay zekâ modellerini çalıştıran Ollama (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "Mac’te henüz ne yok?",
+    "Mac sürümünde ne eksik?",
+    "Web görevleri Mac’te çalışıyor mu?"
+   ],
+   "page": "/tr/download",
+   "match": "Mac’te henüz yok: StarkLLM’in kendi tarayıcı penceresindeki web görevleri",
+   "since": "2.9.0",
+   "mac": true
   }
  ],
  "exclude": [

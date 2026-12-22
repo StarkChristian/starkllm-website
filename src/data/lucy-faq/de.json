@@ -776,6 +776,41 @@
    "page": "/de/features",
    "match": "Wer nie ein Farbschema gewählt hat, sieht StarkLLM in Kritzel-Nacht",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "Was braucht die Mac-Version?",
+    "Welchen Mac brauche ich für StarkLLM?",
+    "Läuft StarkLLM auf einem Intel-Mac?"
+   ],
+   "page": "/de/download",
+   "match": "Apple-Chip (M1 oder neuer). Intel-Macs werden nicht unterstützt.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Brauche ich Ollama auf dem Mac?",
+    "Was muss ich auf dem Mac noch installieren?"
+   ],
+   "page": "/de/download",
+   "match": "Ollama, das die KI-Modelle ausführt (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "Was gibt es auf dem Mac noch nicht?",
+    "Was fehlt in der Mac-Version?",
+    "Gehen Web-Aufgaben auf dem Mac?"
+   ],
+   "page": "/de/download",
+   "match": "Noch nicht auf dem Mac: Web-Aufgaben im eigenen Browserfenster von StarkLLM",
+   "since": "2.9.0",
+   "mac": true
   }
  ],
  "exclude": [

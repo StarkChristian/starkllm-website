@@ -19,6 +19,7 @@ const atLeast = (a, b) => {
   for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) > (y[i] ?? 0);
   return true;
 };
+const SITE_HAS_MAC = existsSync(join(ROOT, 'src/data/release.json')) && !!JSON.parse(readFileSync(join(ROOT, 'src/data/release.json'), 'utf8')).mac;
 const SITE_VERSION = existsSync(join(ROOT, 'src/data/release.json')) ? JSON.parse(readFileSync(join(ROOT, 'src/data/release.json'), 'utf8')).version : '0.0.0';
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rarr: '→', larr: '←', mdash: '—', ndash: '–', hellip: '…', laquo: '«', raquo: '»', copy: '©', times: '×' };
@@ -147,6 +148,8 @@ export function build() {
       // "since": the entry quotes text that exists only from that release on (e.g. 2.8.1); until the release the site offers
       // (src/data/release.json) is that version or newer, the entry is left out, so the build also passes before the release.
       if (e.since && !atLeast(SITE_VERSION, e.since)) continue;
+      // "mac": the entry quotes the Mac block of the download page, which exists only while the release has the Mac file
+      if (e.mac && !SITE_HAS_MAC) continue;
       const pi = pages.findIndex((p) => p.u === e.page);
       if (pi < 0) { bad.push(`[${L.lang}] FAQ ${e.id}: page ${e.page} is not in the index`); continue; }
       const alts = Array.isArray(e.match) ? e.match : [e.match];

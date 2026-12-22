@@ -766,6 +766,41 @@
    "page": "/ar/features",
    "match": "من لم يختر سمة من قبل يرى",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "ماذا تحتاج نسخة Mac؟",
+    "أي جهاز Mac أحتاج لتشغيل StarkLLM؟",
+    "هل يعمل StarkLLM على Mac بمعالج Intel؟"
+   ],
+   "page": "/ar/download",
+   "match": "شريحة Apple (M1 أو أحدث). أجهزة Mac بمعالجات Intel غير مدعومة.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "هل أحتاج إلى Ollama على Mac؟",
+    "ماذا يجب أن أثبّت أيضًا على Mac؟"
+   ],
+   "page": "/ar/download",
+   "match": "برنامج Ollama الذي يشغّل نماذج الذكاء الاصطناعي (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "ما الذي لا يتوفر على Mac بعد؟",
+    "ماذا ينقص نسخة Mac؟",
+    "هل تعمل مهام الويب على Mac؟"
+   ],
+   "page": "/ar/download",
+   "match": "غير متاح على Mac بعد: مهام الويب في نافذة المتصفح الخاصة بـ StarkLLM",
+   "since": "2.9.0",
+   "mac": true
   }
  ]
 }

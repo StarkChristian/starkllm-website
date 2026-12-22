@@ -297,7 +297,7 @@ const web = feats.find((t) => t.shot === '09-web-task');
         <img src="/assets/logo-f-dark.svg?v=13" width="52" height="52" alt="" loading="lazy" />
         <h3 id="d-dl-h">{c.download.h2}</h3>
         <p>{c.download.lede}</p>
-        <a class="m-btn pri" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(c.download.btn, { v: V })}</a>
+        <a class="m-btn pri" href={RELEASE.setup.url}><Icon name="download" size={18} />{fill(hasMac ? macText(lang).winButton : c.download.btn, { v: V })}</a>
         {hasMac && <a class="m-btn" href={RELEASE.mac!.url}><Icon name="download" size={18} />{fill(macText(lang).button, { v: V })}</a>}
         <a class="m-btn" href={L('/download')}>{c.download.all}</a>
         <dl class="d-facts">

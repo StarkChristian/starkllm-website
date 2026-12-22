@@ -864,6 +864,41 @@
    "page": "/es/features",
    "match": "Quien nunca eligió un tema ve StarkLLM en Noche de garabatos",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "¿Qué necesita la versión para Mac?",
+    "¿Qué Mac necesito para StarkLLM?",
+    "¿Funciona StarkLLM en un Mac con Intel?"
+   ],
+   "page": "/es/download",
+   "match": "Chip de Apple (M1 o posterior). Los Mac con Intel no son compatibles.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "¿Necesito Ollama en el Mac?",
+    "¿Qué más tengo que instalar en el Mac?"
+   ],
+   "page": "/es/download",
+   "match": "Ollama, que ejecuta los modelos de IA (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "¿Qué no está todavía en el Mac?",
+    "¿Qué le falta a la versión para Mac?",
+    "¿Funcionan las tareas web en el Mac?"
+   ],
+   "page": "/es/download",
+   "match": "Todavía no en el Mac: las tareas web en la ventana de navegador propia de StarkLLM",
+   "since": "2.9.0",
+   "mac": true
   }
  ],
  "exclude": [

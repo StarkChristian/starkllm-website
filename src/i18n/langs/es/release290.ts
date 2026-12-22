@@ -32,6 +32,19 @@ export default {
     "size": "Tamaño del archivo para Mac",
     "file": "imagen de disco para Mac",
     "verify": "Compruébelo en Terminal en el Mac:",
-    "terminal": "En el Mac, instale StarkLLM con el archivo .dmg de la página de descarga."
+    "terminal": "En el Mac, instale StarkLLM con el archivo .dmg de la página de descarga.",
+    "desc": "Descargue StarkLLM {v} para Windows y Mac: un asistente de IA gratuito y de código abierto que responde a partir de sus documentos en su propio PC. Instalador, SHA-256, instalación y requisitos.",
+    "winButton": "Descargar v{v} para Windows (.exe)",
+    "termText": "Una línea en Terminal descarga la última versión desde GitHub, comprueba su suma SHA-256, su firma de Apple y que Apple la ha revisado, y solo entonces copia StarkLLM a Aplicaciones.",
+    "swap": [
+      [
+        "Windows 10 y 11, 64 bits.",
+        "Windows y Mac."
+      ],
+      [
+        "· Windows 10 y 11 ·",
+        "· Windows y Mac ·"
+      ]
+    ]
   }
 };

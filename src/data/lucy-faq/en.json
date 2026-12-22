@@ -718,6 +718,41 @@
    "page": "/features",
    "match": "Everyone who never chose a theme sees StarkLLM in Doodle Night",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "What does the Mac version need?",
+    "Which Mac do I need for StarkLLM?",
+    "Does StarkLLM run on an Intel Mac?"
+   ],
+   "page": "/download",
+   "match": "Apple silicon (M1 or newer). Intel Macs are not supported.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Do I need Ollama on the Mac?",
+    "What else do I have to install on the Mac?"
+   ],
+   "page": "/download",
+   "match": "Ollama, which runs the AI models (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "What is not on the Mac yet?",
+    "What is missing in the Mac version?",
+    "Do web tasks work on the Mac?"
+   ],
+   "page": "/download",
+   "match": "Not on the Mac yet: web tasks in StarkLLM's own browser window",
+   "since": "2.9.0",
+   "mac": true
   }
  ]
 }

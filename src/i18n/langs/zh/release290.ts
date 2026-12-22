@@ -32,6 +32,19 @@ export default {
     "size": "Mac 文件大小",
     "file": "Mac 磁盘映像",
     "verify": "在 Mac 的“终端”中验证：",
-    "terminal": "在 Mac 上，请用下载页面上的 .dmg 文件安装 StarkLLM。"
+    "terminal": "在 Mac 上，请用下载页面上的 .dmg 文件安装 StarkLLM。",
+    "desc": "下载适用于Windows和Mac的StarkLLM {v}：免费开源的AI助手，在您自己的电脑上根据您的文档作答。安装程序、SHA-256校验和、安装步骤和系统要求。",
+    "winButton": "下载 Windows 版 v{v}（.exe）",
+    "termText": "在“终端”中输入一行命令，即可从 GitHub 下载最新版本，检查 SHA-256 校验和、Apple 签名以及 Apple 的检查结果，全部通过后才把 StarkLLM 拷贝到“应用程序”。",
+    "swap": [
+      [
+        "支持64位Windows 10和11。",
+        "支持Windows和Mac。"
+      ],
+      [
+        "· Windows 10和11 ·",
+        "· Windows和Mac ·"
+      ]
+    ]
   }
 };
