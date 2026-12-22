@@ -2,7 +2,8 @@
 //   node tools/deploy-check.mjs <folder>
 // Stops with exit code 1 when the newsletter endpoint is missing or differs from the source, when _headers is missing or
 // still has its placeholder, when a header line is longer than Cloudflare's 2,000 characters, or when a page has an inline
-// script whose hash is not in the CSP (the browser would block it) or an inline event handler.
+// script whose hash is not in the CSP (the browser would block it) or an inline event handler, or when a page was
+// built with one of Cloudflare's Turnstile test keys.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,6 +15,12 @@ export const TURNSTILE_HOST = 'https://challenges.cloudflare.com';
 /** True when a built page carries the newsletter form with a Turnstile site key (src/components/NewsletterSignup.astro). */
 export function hasTurnstile(root) {
   return htmlFiles(root).some((f) => /\sdata-nl-sitekey="[^"]+"/.test(fs.readFileSync(f, 'utf8')));
+}
+
+/** Pages built with one of Cloudflare's public test keys (1x…, 2x…, 3x…): the widget then shows a red "for testing only" line.
+ *  Fine for a local look at the markup, never for the live site, so only the command-line check below refuses it. */
+export function testKeyPages(root) {
+  return htmlFiles(root).filter((f) => /\sdata-nl-sitekey="[1-3]x0{10,}[0-9A-Za-z]*"/.test(fs.readFileSync(f, 'utf8')));
 }
 
 export function checkDeployDir(root, sourceFunctions = path.resolve('functions')) {
@@ -49,6 +56,8 @@ export function checkDeployDir(root, sourceFunctions = path.resolve('functions')
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = path.resolve(process.argv[2] || 'dist');
   const problems = checkDeployDir(root);
+  const testKey = testKeyPages(root);
+  if (testKey.length) problems.push(`${testKey.length} page(s) carry a Cloudflare Turnstile TEST site key (e.g. ${path.relative(root, testKey[0])}): build without PUBLIC_TURNSTILE_SITEKEY`);
   for (const p of problems) console.error('[deploy-check] ' + p);
   if (problems.length) process.exit(1);
   console.log('[deploy-check] OK: ' + root);
