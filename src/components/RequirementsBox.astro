@@ -4,15 +4,23 @@
 import req from '../data/requirements.json';
 import { requirements } from '../i18n/requirements';
 import type { Lang } from '../i18n/ui';
+import type { Mac290 } from '../i18n/release281';
 
-interface Props { lang: Lang; id?: string }
-const { lang, id = 'req-h' } = Astro.props;
+// mac: the same box for the Mac version (2.9.0): its own heading, system and processor rows, the same memory and disk numbers.
+interface Props { lang: Lang; id?: string; mac?: Mac290 }
+const { lang, id = 'req-h', mac } = Astro.props;
 const t = requirements[lang];
 const num = (n: number) => n.toLocaleString(t.locale);
 const gb = (n: number) => `${num(n)} ${t.unit}`;
 const fill = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => v[k] ?? `{${k}}`);
 const [a, b] = req.windows;
-const rows: [string, string][] = [
+const rows: [string, string][] = mac ? [
+  [t.os[0], fill(mac.os, { v: num(req.mac.macos) })],
+  mac.chip,
+  [t.ram[0], fill(t.ram[1], { min: gb(req.ram_gb.min), good: gb(req.ram_gb.good) })],
+  [t.disk[0], fill(t.disk[1], { n: gb(req.disk_free_gb) })],
+  mac.ollama,
+] : [
   [t.os[0], fill(t.os[1], { a: num(a), b: num(b), bits: num(req.bits) })],
   [t.ram[0], fill(t.ram[1], { min: gb(req.ram_gb.min), good: gb(req.ram_gb.good) })],
   [t.disk[0], fill(t.disk[1], { n: gb(req.disk_free_gb) })],
@@ -20,7 +28,7 @@ const rows: [string, string][] = [
 ];
 ---
 <section class="req-box" aria-labelledby={id}>
-  <h3 id={id}>{t.h}</h3>
+  <h3 id={id}>{mac ? mac.h : t.h}</h3>
   <dl>
     {rows.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
   </dl>

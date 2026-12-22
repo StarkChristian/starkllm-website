@@ -7,9 +7,11 @@
     "- ram_gb.good 16: llm_service.py, qwen3:8b (next tier) min_ram 16 GB; README 'Recommended: 16 GB+ System RAM'.",
     "- disk_free_gb 15: README 'at least 15 GB free space for the app, the engine and the model weights'.",
     "- gpu.required false: model_tiers.json has a processor tier (ram_gb 0); a graphics card only moves the PC to a faster tier.",
-    "- windows 10/11, 64-bit: README 'Windows 10 or 11 (64-bit)'."
+    "- windows 10/11, 64-bit: README 'Windows 10 or 11 (64-bit)'.",
+    "- mac.macos 15 (2.9.0, first Mac version): desktop/package.json build.mac.minimumSystemVersion 15.0; Apple silicon only (arch arm64). Memory and disk as on Windows (RELEASE_NOTES.md 2.9.0)."
   ],
   "windows": [10, 11],
+  "mac": { "macos": 15 },
   "bits": 64,
   "ram_gb": { "min": 8, "good": 16 },
   "disk_free_gb": 15,

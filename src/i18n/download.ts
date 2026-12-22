@@ -1,6 +1,7 @@
 import { byLang, type Lang } from './ui';
 // Copy for the download page, EN and DE. German is a first draft and needs a native review before launch.
 import { V, SIZE_MB, RELEASE } from '../data/release';
+import { macNow } from './release290';
 
 // Sizes come from the release itself, so they cannot go stale (2.0.11 showed the 2.0.5 sizes).
 const mb = (b: number, locale: string) => (b / 1_000_000).toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
@@ -220,4 +221,5 @@ const downloadBase = {
 } as const;
 
 // Other languages: src/i18n/langs/<lang>/download.ts (default export, same shape as the English object).
-export const download = { ...downloadBase, ...byLang(import.meta.glob('./langs/*/download.ts', { eager: true, import: 'default' }), downloadBase.en, 'download') } as unknown as Record<Lang, typeof downloadBase.en>;
+// "Mac: coming soon" in the checklist becomes the Mac requirements once the release has a Mac download (release290.ts).
+export const download = macNow({ ...downloadBase, ...byLang(import.meta.glob('./langs/*/download.ts', { eager: true, import: 'default' }), downloadBase.en, 'download') }) as unknown as Record<Lang, typeof downloadBase.en>;
