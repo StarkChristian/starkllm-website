@@ -1,0 +1,28 @@
+export default {
+  shots: {
+    '01-home': 'Página inicial do StarkLLM: os próximos prazos e datas de pagamento encontrados nas cartas, cada um com valor e página, e os documentos mais recentes',
+    '02-inbox': 'Caixa de entrada do StarkLLM: um cartão por carta com remetente, valores e prazo, e um aviso sobre cartas a conferir antes de pagar',
+    '03-chat-sources': 'Chat do StarkLLM: uma pergunta sobre uma carta é respondida com o valor e a data de vencimento, com etiquetas de fonte abaixo da resposta',
+    '04-source-page': 'Uma fonte aberta na sua página, com o trecho em que a resposta se baseou destacado',
+    '05-scam-warning': 'Um aviso acima de uma resposta: a carta contém uma nota oculta para assistentes de IA, o StarkLLM a ignorou e recomenda conferir a carta com o remetente antes de pagar',
+    '06-book-summary': 'Uma resposta sobre um livro inteiro, montada a partir de resumos de capítulos, com as páginas que ela abrange',
+    '07-image-question': 'Uma pergunta sobre uma captura de tela colada, respondida por um modelo de imagem no PC',
+    '08-recording': 'A gravação de uma reunião transcrita como documento com horários, e uma pergunta sobre ela',
+    '09-web-task': 'Uma tarefa na web na janela do navegador do StarkLLM, com a barra de endereço e os passos listados ao lado da página',
+    '10-terminal': 'Terminal em uma pasta de projeto: uma alteração em um arquivo é mostrada antes de ser feita, com botões para permitir ou não',
+    '11-compare-models': 'Comparar modelos: a mesma pergunta respondida por dois modelos locais, lado a lado',
+    '12-settings-phone': 'Configurações, Telefone: um telefone Android vinculado com a opção «Também fora de casa (pelo relé)»',
+    '13-privacy-network': 'Configurações, Privacidade e rede: a lista de todas as conexões com horário, host e finalidade, e o interruptor de privacidade com os seus níveis',
+    '14-themes': 'Configurações, Aparência: a galeria de temas, um claro e um escuro',
+    '15-settings-models': 'Configurações, Modelo e geração: o modelo de chat local, se ele cabe neste PC, e as configurações de geração',
+    'phone-01-chat': 'O aplicativo StarkLLM para Android: uma pergunta sobre uma conta de luz, respondida pelo PC com o valor, a data de vencimento e etiquetas de fonte, e depois um aviso de fraude sobre um lembrete de uma transportadora',
+    'phone-02-home': 'O aplicativo StarkLLM para Android: a tela inicial com os próximos prazos, as cartas mais recentes e um aviso sobre uma possível fraude',
+  },
+  videos: {
+    'v1-letter-answer': { title: 'Uma carta, uma pergunta, uma resposta com a sua fonte', caption: 'Uma carta é adicionada. A resposta informa o valor e a data, e um clique na fonte abre a página.' },
+    'v2-web-task': { title: 'Uma tarefa na web', caption: 'O StarkLLM abre um site na sua própria janela de navegador, navega por ele e responde com o link.' },
+    'v3-terminal': { title: 'Terminal: ajuda com código', caption: 'Uma alteração é mostrada primeiro, só é executada depois de um sim, e «Desfazer as alterações nos arquivos» a reverte.' },
+    'v4-inbox': { title: 'A caixa de entrada', caption: 'As cartas viram casos por remetente, com prazos, valores e a página de onde vem cada um.' },
+    'v5-privacy': { title: 'Privacidade e rede', caption: 'Cada conexão é listada, e um único interruptor deixa o StarkLLM sem conexão.' },
+  },
+};

@@ -25,7 +25,7 @@ export const PENDING = /^0+$/.test(RELEASE.setup.sha256) || (data as { placehold
 export const PENDING_TEXT: Record<string, string> = {
   en: 'filled in at release', de: 'wird bei der Veröffentlichung eingetragen', es: 'se indicará al publicar la versión',
   fr: 'sera indiqué à la publication', it: 'sarà indicato al rilascio', tr: 'sürüm yayımlanınca eklenecek',
-  zh: '发布时填写', ja: 'リリース時に記入されます', fa: 'هنگام انتشار درج می‌شود', ar: 'يُضاف عند الإصدار',
+  zh: '发布时填写', ja: 'リリース時に記入されます', fa: 'هنگام انتشار درج می‌شود', ar: 'يُضاف عند الإصدار', pt: 'será indicado na publicação',
 };
 // second lock, for a bare `astro build` that skips tools/check_release.mjs: placeholders only with SITE_PREVIEW=1
 if (PENDING && process.env.SITE_PREVIEW !== '1') {

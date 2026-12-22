@@ -1,0 +1,877 @@
+{
+ "lang": "pt",
+ "stop": [
+  "a",
+  "ainda",
+  "algo",
+  "alguem",
+  "algum",
+  "alguma",
+  "algumas",
+  "alguns",
+  "ali",
+  "ante",
+  "antes",
+  "ao",
+  "aonde",
+  "aos",
+  "apenas",
+  "aplicativo",
+  "apos",
+  "app",
+  "aquela",
+  "aquele",
+  "aqui",
+  "aquilo",
+  "as",
+  "assim",
+  "ate",
+  "bem",
+  "boa",
+  "bom",
+  "ca",
+  "cada",
+  "coisa",
+  "coisas",
+  "com",
+  "como",
+  "contar",
+  "conte",
+  "contra",
+  "da",
+  "das",
+  "de",
+  "dela",
+  "delas",
+  "dele",
+  "deles",
+  "depois",
+  "desde",
+  "dia",
+  "diga",
+  "digo",
+  "dizer",
+  "do",
+  "dos",
+  "durante",
+  "e",
+  "eh",
+  "ela",
+  "elas",
+  "ele",
+  "eles",
+  "em",
+  "entao",
+  "entre",
+  "era",
+  "eram",
+  "es",
+  "essa",
+  "essas",
+  "esse",
+  "esses",
+  "esta",
+  "estamos",
+  "estao",
+  "estar",
+  "estas",
+  "estava",
+  "este",
+  "estes",
+  "estive",
+  "estiver",
+  "estou",
+  "eu",
+  "exatamente",
+  "faco",
+  "favor",
+  "faz",
+  "fazem",
+  "fazemos",
+  "fazer",
+  "foi",
+  "fui",
+  "ha",
+  "haver",
+  "havia",
+  "hei",
+  "ia",
+  "ir",
+  "isso",
+  "isto",
+  "ja",
+  "la",
+  "lhe",
+  "lhes",
+  "mais",
+  "mal",
+  "mas",
+  "me",
+  "menos",
+  "mesma",
+  "mesmo",
+  "meu",
+  "meus",
+  "minha",
+  "minhas",
+  "muita",
+  "muitas",
+  "muito",
+  "muitos",
+  "na",
+  "nada",
+  "nas",
+  "nem",
+  "nenhum",
+  "nenhuma",
+  "nessa",
+  "nesse",
+  "nesta",
+  "neste",
+  "ninguem",
+  "no",
+  "noite",
+  "nos",
+  "num",
+  "numa",
+  "o",
+  "obrigada",
+  "obrigado",
+  "oi",
+  "ola",
+  "onde",
+  "os",
+  "ou",
+  "outra",
+  "outras",
+  "outro",
+  "outros",
+  "para",
+  "pela",
+  "pelas",
+  "pelo",
+  "pelos",
+  "pode",
+  "podem",
+  "podemos",
+  "poder",
+  "poderia",
+  "podia",
+  "por",
+  "porque",
+  "posso",
+  "pra",
+  "precisa",
+  "precisam",
+  "precisar",
+  "preciso",
+  "programa",
+  "quais",
+  "qual",
+  "qualquer",
+  "quando",
+  "quanta",
+  "quantas",
+  "quanto",
+  "quantos",
+  "que",
+  "quem",
+  "quer",
+  "querem",
+  "querer",
+  "quero",
+  "realmente",
+  "sao",
+  "se",
+  "seja",
+  "sejam",
+  "sem",
+  "ser",
+  "sera",
+  "seria",
+  "seu",
+  "seus",
+  "so",
+  "sobre",
+  "software",
+  "somos",
+  "sou",
+  "sua",
+  "suas",
+  "tambem",
+  "tarde",
+  "te",
+  "tem",
+  "temos",
+  "tendo",
+  "tenho",
+  "ter",
+  "teu",
+  "teve",
+  "tinha",
+  "tinham",
+  "tipo",
+  "tive",
+  "toda",
+  "todas",
+  "todo",
+  "todos",
+  "tu",
+  "tua",
+  "um",
+  "uma",
+  "umas",
+  "uns",
+  "usa",
+  "usam",
+  "usamos",
+  "usar",
+  "uso",
+  "vai",
+  "vamos",
+  "vao",
+  "veja",
+  "vejo",
+  "ver",
+  "vez",
+  "voce",
+  "voces",
+  "vos",
+  "vou"
+ ],
+ "suffixes": [
+  "amentos",
+  "imentos",
+  "acoes",
+  "icoes",
+  "ucoes",
+  "acao",
+  "icao",
+  "ucao",
+  "mente",
+  "ando",
+  "endo",
+  "indo",
+  "adores",
+  "adora",
+  "ador",
+  "aveis",
+  "avel",
+  "iveis",
+  "ivel",
+  "ados",
+  "adas",
+  "ado",
+  "ada",
+  "idos",
+  "idas",
+  "ido",
+  "ida",
+  "ares",
+  "eres",
+  "ires",
+  "ar",
+  "er",
+  "ir",
+  "es",
+  "as",
+  "os",
+  "am",
+  "em",
+  "s",
+  "a",
+  "o",
+  "e"
+ ],
+ "extraPages": [],
+ "legalPages": [
+  "/pt/legal",
+  "/privacy-policy",
+  "/impressum",
+  "/datenschutz"
+ ],
+ "advice": [
+  "aconselhamento juridico",
+  "assessoria juridica",
+  "assessoramento juridico",
+  "consultoria juridica",
+  "aconselhamento legal",
+  "assessoria legal",
+  "conselho legal",
+  "conselho juridico",
+  "e ilegal",
+  "legalmente responsavel",
+  "legalmente permitido",
+  "advogado",
+  "advogada",
+  "advocacia",
+  "processar",
+  "processar voces",
+  "processo judicial",
+  "acao judicial",
+  "tribunal"
+ ],
+ "links": {
+  "help": "/pt/help",
+  "manual": "/pt/manual",
+  "contact": "/pt/contact",
+  "issues": "https://github.com/StarkChristian/StarkLLM/issues"
+ },
+ "exclude": [
+  "/pt/changelog"
+ ],
+ "faq": [
+  {
+   "id": "what",
+   "q": [
+    "O que é o StarkLLM?",
+    "O que o StarkLLM faz?",
+    "Do que se trata isso?",
+    "Fale um pouco sobre o StarkLLM",
+    "Para que serve o StarkLLM?",
+    "Para que serve este programa?",
+    "O que posso fazer com o StarkLLM?"
+   ],
+   "page": "/pt/about",
+   "match": "O StarkLLM é um assistente de IA privado, que funciona primeiro no seu próprio computador, para Windows"
+  },
+  {
+   "id": "free",
+   "q": [
+    "O StarkLLM é grátis?",
+    "O StarkLLM custa dinheiro?",
+    "Quanto custa?",
+    "Tem assinatura ou custos escondidos?",
+    "Qual é o preço?",
+    "Vocês cobram alguma coisa pelo programa?",
+    "Preciso pagar para usar?"
+   ],
+   "page": "/pt/download",
+   "match": "O StarkLLM é gratuito? Sim."
+  },
+  {
+   "id": "license",
+   "q": [
+    "Qual licença o StarkLLM usa?",
+    "O StarkLLM é de código aberto?",
+    "Posso usar para fins comerciais?",
+    "Sob qual licença ele é distribuído?",
+    "Quais são as condições da licença?",
+    "Posso usar em uma empresa?"
+   ],
+   "page": "/pt/download",
+   "match": "O StarkLLM é gratuito e de código aberto (Apache 2.0), para uso pessoal, de pesquisa e comercial"
+  },
+  {
+   "id": "leave",
+   "q": [
+    "Os meus dados saem do meu PC?",
+    "Meus dados são enviados para algum lugar?",
+    "O StarkLLM envia telemetria?",
+    "Ele tem telemetria ou conta online?",
+    "Meus documentos ficam no meu computador?",
+    "Posso usar com documentos confidenciais?",
+    "Minhas cartas ficam só no meu computador?"
+   ],
+   "page": "/pt/tech-privacy",
+   "match": "Não tem telemetria nem conta em um servidor"
+  },
+  {
+   "id": "online",
+   "q": [
+    "Quais recursos se conectam à internet?",
+    "O que usa a internet no StarkLLM?",
+    "Quando o StarkLLM se conecta à internet?",
+    "Quais funções precisam de conexão?"
+   ],
+   "page": "/pt/tech-privacy",
+   "match": "Eles só se conectam à internet quando você os ativa ou os inicia"
+  },
+  {
+   "id": "offline",
+   "q": [
+    "Funciona sem internet?",
+    "O StarkLLM funciona offline?",
+    "Dá para usar sem conexão com a internet?",
+    "Preciso de internet para usar o modelo?"
+   ],
+   "page": "/pt/tech-local-models",
+   "match": "continua funcionando sem internet depois de baixado"
+  },
+  {
+   "id": "install",
+   "q": [
+    "Como instalo o StarkLLM?",
+    "Como faço a instalação?",
+    "Quais são os passos para instalar?",
+    "Como instalar no Windows?",
+    "Como começo a usar o StarkLLM?"
+   ],
+   "page": "/pt/download",
+   "match": "O StarkLLM traz o próprio motor; não precisa de Docker Desktop nem de WSL2"
+  },
+  {
+   "id": "smartscreen",
+   "q": [
+    "Por que o Windows me avisa?",
+    "O Windows mostra um aviso ao abrir o instalador",
+    "O que fazer com o aviso do SmartScreen?",
+    "Por que o SmartScreen bloqueia o instalador?",
+    "O instalador é seguro? O Windows desconfia dele"
+   ],
+   "page": "/pt/download",
+   "match": "Se o Windows ainda assim avisar, confira esse nome"
+  },
+  {
+   "id": "checksum",
+   "q": [
+    "Como verifico o meu download?",
+    "Como confirmo que o instalador não foi alterado?",
+    "Onde está a soma de verificação SHA-256?",
+    "Como conferir a integridade do arquivo baixado?"
+   ],
+   "page": "/pt/download",
+   "match": "Para ter certeza de que o arquivo está completo e inalterado antes de executá-lo"
+  },
+  {
+   "id": "requirements",
+   "q": [
+    "Quais são os requisitos do sistema?",
+    "De que hardware eu preciso?",
+    "Quanta memória o meu computador precisa ter?",
+    "Quanto espaço em disco é necessário?",
+    "Preciso de uma placa de vídeo?"
+   ],
+   "page": "/pt/download",
+   "match": "No mínimo 8 GB de RAM (16 GB recomendados) e 15 GB livres em disco"
+  },
+  {
+   "id": "os",
+   "q": [
+    "Quais versões do Windows são compatíveis?",
+    "Funciona no Windows 10?",
+    "Funciona no Windows 11?",
+    "Qual sistema operacional preciso ter?"
+   ],
+   "page": "/pt/download",
+   "match": "Windows 10 ou 11 (64 bits)"
+  },
+  {
+   "id": "docker",
+   "q": [
+    "Preciso do Docker?",
+    "Preciso instalar algum outro programa?",
+    "O Docker é obrigatório?",
+    "Quais programas preciso ter além do StarkLLM?"
+   ],
+   "page": "/pt/download",
+   "match": "Apenas o Ollama, para os modelos de IA. O StarkLLM pode instalar a versão oficial para você"
+  },
+  {
+   "id": "firststart",
+   "q": [
+    "Quanto tempo leva a primeira inicialização?",
+    "O que acontece na primeira vez que abro o programa?",
+    "Por que a primeira inicialização demora?",
+    "O que é baixado na primeira inicialização?"
+   ],
+   "page": "/pt/download",
+   "match": "A primeira inicialização baixa os modelos de IA que você ainda não tem"
+  },
+  {
+   "id": "languages",
+   "q": [
+    "Quais idiomas o StarkLLM aceita?",
+    "Em quais idiomas a caixa de entrada lê cartas?",
+    "O StarkLLM entende cartas em português?",
+    "Quais idiomas posso usar nas cartas?",
+    "Tem interface em alemão?",
+    "Vai haver suporte para outros idiomas, como o espanhol?"
+   ],
+   "page": "/pt/manual",
+   "match": "Cartas: a caixa de entrada entende cartas em inglês, alemão, francês, espanhol, italiano, turco, árabe, persa, chinês e japonês"
+  },
+  {
+   "id": "inbox",
+   "q": [
+    "O que é a caixa de entrada?",
+    "Para que serve a caixa de entrada?",
+    "Como o StarkLLM trata as minhas cartas?",
+    "Como adiciono uma carta?"
+   ],
+   "page": "/pt/features",
+   "match": "Adicione uma carta como PDF, digitalização ou foto do seu telefone"
+  },
+  {
+   "id": "phone",
+   "q": [
+    "Posso usar no meu telefone?",
+    "Existe um aplicativo para o telefone?",
+    "Tem versão para Android?",
+    "O aplicativo móvel já está disponível?",
+    "Posso usar o StarkLLM no telefone?"
+   ],
+   "page": "/pt/phone",
+   "match": "O aplicativo StarkLLM para Android trabalha junto com o seu PC"
+  },
+  {
+   "id": "getapp",
+   "q": [
+    "Como consigo o aplicativo para Android?",
+    "Onde baixo o aplicativo do telefone?",
+    "O aplicativo está no Google Play?",
+    "Como instalo o app no meu telefone Android?"
+   ],
+   "page": "/pt/phone",
+   "match": "O aplicativo Android está no Google Play em fase de teste"
+  },
+  {
+   "id": "scam",
+   "q": [
+    "Ele me avisa de cartas fraudulentas?",
+    "O StarkLLM reconhece golpes?",
+    "Como detecta uma carta de fraude?",
+    "O que acontece se uma carta pede pagamento suspeito?",
+    "Como o programa me protege de cartas enganosas?"
+   ],
+   "page": "/pt/features",
+   "match": "Uma caixa vermelha aparece acima da resposta se uma carta pede pagamento"
+  },
+  {
+   "id": "models",
+   "q": [
+    "Quais modelos de IA posso usar?",
+    "Quais modelos o StarkLLM executa?",
+    "O que é o Ollama?",
+    "Para que serve o Ollama?",
+    "Posso escolher outro modelo de IA?"
+   ],
+   "page": "/pt/tech-local-models",
+   "match": "O Ollama é um programa gratuito que executa modelos de linguagem abertos"
+  },
+  {
+   "id": "cloudmodels",
+   "q": [
+    "Posso usar o ChatGPT ou outros modelos na nuvem?",
+    "Dá para usar modelos online como o DeepSeek?",
+    "Posso conectar um provedor de IA na nuvem?",
+    "O StarkLLM funciona com OpenRouter ou Groq?"
+   ],
+   "page": "/pt/tech-privacy",
+   "match": "Provedores de modelos na nuvem (Configurações, por exemplo DeepSeek, OpenRouter, Groq)"
+  },
+  {
+   "id": "sources",
+   "q": [
+    "Mostra de onde vêm as respostas?",
+    "Onde vejo de qual documento veio a resposta?",
+    "O StarkLLM indica as fontes?",
+    "Como sei em que página ele encontrou isso?"
+   ],
+   "page": "/pt/tech-rag",
+   "match": "Cada resposta lista as fontes, com o nome do arquivo e a página ou a seção"
+  },
+  {
+   "id": "rag",
+   "q": [
+    "O que é RAG?",
+    "O que é a geração aumentada por recuperação?",
+    "Como o StarkLLM usa os meus documentos nas respostas?",
+    "Como funciona o RAG?",
+    "Dá para conversar com os meus PDFs?"
+   ],
+   "page": "/pt/tech-rag",
+   "match": "A geração aumentada por recuperação (RAG, na sigla em inglês) significa que o modelo primeiro recebe os trechos"
+  },
+  {
+   "id": "kb",
+   "q": [
+    "O que é a base de conhecimento?",
+    "Como funciona a base de conhecimento?",
+    "Como adiciono uma pasta com documentos?",
+    "Onde ficam os arquivos da base de conhecimento?"
+   ],
+   "page": "/pt/tech-knowledge-base",
+   "match": "A base de conhecimento é uma pasta do seu PC"
+  },
+  {
+   "id": "formats",
+   "q": [
+    "Quais tipos de arquivo o StarkLLM lê?",
+    "Quais formatos de arquivo posso enviar?",
+    "Ele lê arquivos do Word e do Excel?",
+    "Posso carregar um PDF?",
+    "Posso pedir a ele que leia uma foto de um documento?"
+   ],
+   "page": "/pt/tech-multimodal",
+   "match": "O StarkLLM lê documentos: PDF, Word (DOCX)"
+  },
+  {
+   "id": "voice",
+   "q": [
+    "Aceita entrada de voz?",
+    "Posso falar com o StarkLLM?",
+    "Ele reconhece a minha voz?",
+    "Como funciona o reconhecimento de voz?"
+   ],
+   "page": "/pt/tech-voice",
+   "match": "O StarkLLM usa o Whisper para o reconhecimento de voz e vozes do Piper"
+  },
+  {
+   "id": "themes",
+   "q": [
+    "Quantos temas existem?",
+    "Quais temas de cores há?",
+    "Existe tema escuro?",
+    "Posso mudar para o modo escuro?"
+   ],
+   "page": "/pt/tech-themes",
+   "match": "Tema escuro padrão: Noite de rabiscos"
+  },
+  {
+   "id": "tools",
+   "q": [
+    "O que são as ferramentas locais?",
+    "A IA executa programas no meu computador sem perguntar?",
+    "Como funcionam as ferramentas?",
+    "A IA pode fazer algo no meu PC sem a minha permissão?"
+   ],
+   "page": "/pt/tech-local-tools",
+   "match": "Cada chamada de ferramenta para em um cartão no chat"
+  },
+  {
+   "id": "contact",
+   "q": [
+    "Como posso entrar em contato com vocês?",
+    "Qual é o e-mail de contato?",
+    "Como escrevo para vocês?",
+    "Onde envio uma mensagem para o suporte?",
+    "Em quanto tempo vocês respondem?",
+    "Como faço para falar com o criador do programa?",
+    "Onde relato um problema ou uma sugestão?"
+   ],
+   "page": "/pt/contact",
+   "match": "E-mail: info@starkllm.com. Resposta geralmente em 24 a 48 horas"
+  },
+  {
+   "id": "creator",
+   "q": [
+    "Quem criou o StarkLLM?",
+    "Quem desenvolveu este software?",
+    "Quem é o responsável pelo StarkLLM?",
+    "Qual é o endereço de vocês?",
+    "De quem é este site?"
+   ],
+   "page": "/pt/about",
+   "match": "Christian Stark. Maxstr. 14, 52070 Aachen, Alemanha"
+  },
+  {
+   "id": "source",
+   "q": [
+    "Onde está o código-fonte?",
+    "O código-fonte é público?",
+    "Onde encontro o código no GitHub?",
+    "Posso ver o código do StarkLLM?"
+   ],
+   "page": "/pt/about",
+   "match": "O StarkLLM é de código aberto, sob a licença Apache 2.0"
+  },
+  {
+   "id": "otherapps",
+   "q": [
+    "Outros programas podem usar o StarkLLM?",
+    "Dá para usar o StarkLLM no VS Code ou no Cursor?",
+    "Posso conectar outros aplicativos ao StarkLLM?",
+    "O StarkLLM funciona com MCP?"
+   ],
+   "page": "/pt/manual",
+   "match": "você pode permitir que programas deste PC usem o StarkLLM"
+  },
+  {
+   "id": "password",
+   "q": [
+    "Esqueci a minha senha",
+    "Como recupero a minha senha?",
+    "Perdi a senha, o que faço?",
+    "Como redefinir a senha?"
+   ],
+   "page": "/pt/help",
+   "match": "O StarkLLM ainda não tem redefinição de senha"
+  },
+  {
+   "id": "uninstall",
+   "q": [
+    "Como desinstalo o StarkLLM?",
+    "Como removo o programa do computador?",
+    "Como apago o StarkLLM?",
+    "Como desinstalar?",
+    "Como tiro o StarkLLM do meu computador?"
+   ],
+   "page": "/pt/help",
+   "match": "Remover o programa: Configurações do Windows > Aplicativos > StarkLLM"
+  },
+  {
+   "id": "analytics",
+   "q": [
+    "Este site me rastreia?",
+    "O site usa cookies?",
+    "Que dados o site guarda dos visitantes?",
+    "O site tem análise de acessos?",
+    "Há algum rastreador neste site?",
+    "A página rastreia os visitantes?"
+   ],
+   "page": "/pt/privacy",
+   "match": "Ele não define cookies, não usa análise de acessos e não carrega fontes"
+  },
+  {
+   "id": "slow",
+   "q": [
+    "Por que as respostas são lentas?",
+    "Por que o StarkLLM demora para responder?",
+    "Como deixo as respostas mais rápidas?",
+    "As respostas estão muito lentas, o que posso fazer?"
+   ],
+   "page": "/pt/download",
+   "match": "Por que as respostas podem ser lentas?"
+  },
+  {
+   "id": "update",
+   "q": [
+    "O que faz a verificação de atualizações?",
+    "Como o StarkLLM verifica novas versões?",
+    "O StarkLLM se atualiza sozinho?",
+    "O que é enviado ao verificar atualizações?"
+   ],
+   "page": "/pt/tech-privacy",
+   "match": "Verificação de atualizações (perguntada uma vez na primeira inicialização)"
+  },
+  {
+   "id": "delete",
+   "q": [
+    "O StarkLLM pode apagar ou alterar os meus arquivos?",
+    "O programa pode excluir os meus arquivos?",
+    "Ele muda o nome dos meus arquivos?",
+    "Meus arquivos estão seguros com o StarkLLM?",
+    "O programa pode apagar os meus arquivos?",
+    "A IA consegue mexer nos meus arquivos por conta própria?"
+   ],
+   "page": "/pt/features",
+   "match": "Ele nunca renomeia, move nem apaga os seus arquivos"
+  },
+  {
+   "id": "webtasks",
+   "q": [
+    "O que faz a tarefa na web?",
+    "Como funciona a tarefa na web?",
+    "O StarkLLM consegue navegar em sites por mim?",
+    "O StarkLLM abre um navegador?"
+   ],
+   "page": "/pt/features",
+   "match": "O StarkLLM abre a sua própria janela de navegador, Lucy by StarkLLM"
+  },
+  {
+   "id": "terminal",
+   "q": [
+    "O que faz o Terminal?",
+    "Como funciona o Terminal no StarkLLM?",
+    "O StarkLLM executa comandos do PowerShell?",
+    "O que é a pasta de projeto?"
+   ],
+   "page": "/pt/features",
+   "match": "Ele trabalha apenas dentro dessa pasta e não lê nem altera arquivos de senhas ou chaves"
+  },
+  {
+   "id": "recordings",
+   "q": [
+    "O StarkLLM transcreve uma gravação?",
+    "Dá para transcrever reuniões e aulas?",
+    "Posso transcrever uma nota de voz?",
+    "O StarkLLM converte áudio em texto?"
+   ],
+   "page": "/pt/features",
+   "match": "Reuniões, aulas e notas de voz são transcritas no seu PC com os horários"
+  },
+  {
+   "id": "images",
+   "q": [
+    "Posso fazer perguntas sobre uma imagem?",
+    "O StarkLLM entende fotos e capturas de tela?",
+    "Como pergunto sobre uma foto?",
+    "Ele analisa imagens?"
+   ],
+   "page": "/pt/features",
+   "match": "Cole uma captura de tela ou escolha uma foto, e um modelo de imagem no seu PC responde"
+  },
+  {
+   "id": "pairing",
+   "q": [
+    "Como conecto o meu telefone?",
+    "Como vinculo o telefone ao PC?",
+    "Como faço o pareamento com o QR code?",
+    "Onde está o código QR para o telefone?"
+   ],
+   "page": "/pt/phone",
+   "match": "No PC, abra Configurações › Telefone e ative a conexão com o telefone"
+  },
+  {
+   "id": "keepsrunning",
+   "q": [
+    "O StarkLLM continua funcionando depois de fechar?",
+    "Ele continua rodando em segundo plano depois que saio?",
+    "Como desligo o motor do StarkLLM?",
+    "O motor do StarkLLM continua ativo depois de fechar o aplicativo?"
+   ],
+   "page": "/pt/manual",
+   "match": "Desde a v2.2, não: quando você fecha ou encerra o StarkLLM, o motor dele também é encerrado"
+  },
+  {
+   "id": "tour281",
+   "q": [
+    "Existe um tour guiado no StarkLLM?",
+    "O StarkLLM tem um tutorial?",
+    "Onde está a central de ajuda do aplicativo?",
+    "Tem algum guia para iniciantes?"
+   ],
+   "page": "/pt/help",
+   "match": "um breve tour guiado na primeira inicialização",
+   "since": "2.8.1"
+  },
+  {
+   "id": "longchats281",
+   "q": [
+    "O que acontece em uma conversa muito longa?",
+    "O StarkLLM esquece o começo de um chat longo?",
+    "Como ele lida com chats longos?",
+    "Chats longos perdem informações?"
+   ],
+   "page": "/pt/features",
+   "match": "Um resumo atualizado continuamente guarda os fatos do início",
+   "since": "2.8.1"
+  },
+  {
+   "id": "n8nchat281",
+   "q": [
+    "O StarkLLM funciona com o n8n?",
+    "Dá para criar fluxos de trabalho do n8n pelo chat?",
+    "O StarkLLM altera os meus fluxos do n8n?",
+    "Posso conectar o n8n?",
+    "O StarkLLM inclui o n8n?"
+   ],
+   "page": "/pt/features",
+   "match": "Ele pergunta antes de ativar ou excluir um fluxo de trabalho e guarda uma cópia de segurança antes de cada alteração",
+   "since": "2.8.1"
+  },
+  {
+   "id": "doodlenight281",
+   "q": [
+    "Com qual tema o StarkLLM começa?",
+    "Qual é o tema padrão?",
+    "Qual é a aparência inicial do programa?",
+    "O que é a Noite de rabiscos?"
+   ],
+   "page": "/pt/features",
+   "match": "Quem nunca escolheu um tema vê o StarkLLM em Noite de rabiscos",
+   "since": "2.8.1"
+  }
+ ]
+}
