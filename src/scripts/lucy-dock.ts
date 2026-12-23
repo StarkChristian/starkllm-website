@@ -1,6 +1,9 @@
 // Lucy's dock: she stands in the bottom-right corner of every page. Small and always loaded; the chat panel loads on first use.
 // Home page: she starts in the hero (slot) and walks down to the corner while the visitor scrolls (linked to the scroll position).
 // She keeps off the footer and moves aside when links, buttons or fields would be under her. No words here: see src/i18n/lucy.ts.
+// Phones and small tablets (under 768 px, "calm"): she stands still in the corner (CSS, with the iPhone safe area) and never
+// moves while the visitor scrolls: no following the footer, no stepping aside, no tucking, no idle bobbing. On the first page
+// of a visit she shows herself once, a little bigger and waving, then shrinks into the corner (not with reduced motion).
 import { root, reduce, setHidden, readData } from './lucy-common';
 
 const dock = document.querySelector<HTMLElement>('[data-lucy-dock]');
@@ -17,6 +20,8 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   const ASPECT = 1050 / 1080, M = 16;
   const BLOCK = 'a,button,input,select,textarea,summary,label,[role=button],[role=link]';
   const narrow = () => innerWidth < 600;
+  const calm = () => innerWidth < 768;
+  let intro = false;
   const TUCK = 10;   // px of her visible when she tucks into the page margin (narrower than the page padding)
   // right-to-left pages (ar, fa): her corner is the bottom-left one, and she steps aside to the right
   const home = document.documentElement.dir === 'rtl' ? -1 : 1;
@@ -40,6 +45,18 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
   function frame() {
     raf = 0;
     const w = size();
+    dock.classList.toggle('lucy-calm', calm());
+    if (calm()) {
+      // the corner comes from CSS (fixed, safe area): nothing here depends on the scroll position
+      dock.style.width = w + 'px';
+      dock.style.transform = '';
+      dock.classList.remove('lucy-tucked');
+      side = home; lift = 0; tuck = false; p = 1;
+      setState(intro ? 'wave' : 'idle');
+      if (chip) chip.style.bottom = '';
+      if (open) chat?.place();
+      return;
+    }
     let pos = docked(w);
     p = 1;
     const hero0 = !!slot && !reduce && innerWidth >= 1040 && !!slot.offsetParent;   // narrow screens: she is docked from the start
@@ -100,7 +117,7 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
     return true;
   }
   function settle() {
-    if (open || p < 1 || document.hidden) return;
+    if (open || p < 1 || document.hidden || calm()) return;
     if (narrow()) readLines();
     const options: [number, number][] = [[home, 0], [home, 80], [home, 160], [-home, 0], [-home, 80], [-home, 160], [home, 240], [-home, 240]];
     const pick = options.find(([s, l]) => free(s, l));
@@ -116,6 +133,16 @@ function init(dock: HTMLElement, btn: HTMLButtonElement) {
 
   addEventListener('scroll', () => { schedule(); later(); }, { passive: true });
   addEventListener('resize', () => { schedule(); later(); });
+  // phones: the one short appearance per visit (sessionStorage; blocked storage just means she appears on every page)
+  let seen = false;
+  try { seen = sessionStorage.getItem('lucy-intro') === '1'; sessionStorage.setItem('lucy-intro', '1'); } catch { /* storage blocked */ }
+  if (calm() && !reduce && !seen && root.getAttribute('data-lucy') !== 'off') {
+    intro = true;
+    dock.classList.add('lucy-intro');
+    const end = () => { if (!intro) return; intro = false; dock.classList.remove('lucy-intro'); schedule(); };
+    dock.addEventListener('animationend', (e) => { if (e.target === dock) end(); });
+    setTimeout(end, 3200);   // in case the animation never runs (hidden tab)
+  }
   root.classList.add('lucy-js');
   frame();
   setTimeout(settle, 500);
