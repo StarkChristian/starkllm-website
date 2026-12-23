@@ -20,7 +20,7 @@ export function metaOf(lang: Lang, path: string): PageMeta {
   const def = pages[path];
   switch (def?.kind) {
     case 'home': return macMeta(lang, start[lang].meta);   // Windows PC -> Windows PC or Mac with the Mac download (release290.ts)
-    case 'features': return macMeta(lang, features[lang].meta, false);
+    case 'features': return macMeta(lang, features[lang].meta, false, true);   // + "web tasks and the terminal: not on the Mac yet"
     case 'phone': return phone[lang].meta;
     case 'privacy': return privacy[lang].meta;
     case 'changelog': return changelog[lang].meta;

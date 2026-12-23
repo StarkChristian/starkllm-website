@@ -24,11 +24,13 @@ export const macNow = <T extends object>(texts: T): T => (hasMac
 /** Title and description of the home page and description of the features page: "on your Windows PC" names the Mac too
  * once there is a Mac download (`metaSwap`). Without it the texts stay exactly as they are. The build stops if a text
  * no longer has the words to replace, so a later edit cannot drop the Mac unnoticed. */
-export const macMeta = <M extends { title: string; description?: string }>(lang: Lang, meta: M, title = true): M => {
+export const macMeta = <M extends { title: string; description?: string }>(lang: Lang, meta: M, title = true, notOnMac = false): M => {
   const [a, b] = macText(lang).metaSwap;
   const put = (s: string) => {
     if (!s.includes(a)) throw new Error(`[release290] ${lang}: "${a}" is not in "${s}" (metaSwap in src/i18n/langs/${lang}/release290.ts)`);
     return hasMac ? s.replaceAll(a, b) : s;
   };
-  return { ...meta, ...(title ? { title: put(meta.title) } : {}), ...(meta.description === undefined ? {} : { description: put(meta.description) }) };
+  // The features page lists web tasks and the terminal, which the Mac does not have yet: say so (`featuresNote`).
+  const desc = (s: string) => (hasMac && notOnMac ? put(s) + (/[。！？]$/.test(put(s)) ? '' : ' ') + macText(lang).featuresNote : put(s));   // no space after a CJK full stop
+  return { ...meta, ...(title ? { title: put(meta.title) } : {}), ...(meta.description === undefined ? {} : { description: desc(meta.description) }) };
 };

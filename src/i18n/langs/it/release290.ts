@@ -46,6 +46,7 @@ export default {
         "· Windows e Mac ·"
       ]
     ],
+    "featuresNote": "Le attività web e il terminale non sono ancora sul Mac.",
     "metaSwap": [
       "PC Windows",
       "PC Windows o sul Suo Mac"

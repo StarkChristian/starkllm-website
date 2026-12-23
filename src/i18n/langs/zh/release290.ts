@@ -46,6 +46,7 @@ export default {
         "· Windows和Mac ·"
       ]
     ],
+    "featuresNote": "网页任务和终端暂时还不能在 Mac 上使用。",
     "metaSwap": [
       "Windows电脑上",
       "Windows电脑或Mac上"

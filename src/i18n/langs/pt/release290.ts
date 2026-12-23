@@ -46,6 +46,7 @@ export default {
         "· Windows e Mac ·"
       ]
     ],
+    "featuresNote": "Tarefas web e o terminal ainda não estão no Mac.",
     "metaSwap": [
       "PC com Windows",
       "PC com Windows ou no seu Mac"

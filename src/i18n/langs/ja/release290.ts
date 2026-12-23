@@ -46,6 +46,7 @@ export default {
         "· WindowsとMac ·"
       ]
     ],
+    "featuresNote": "ウェブタスクとターミナルは、Mac ではまだ使えません。",
     "metaSwap": [
       "Windows PC上",
       "Windows PCやMac上"

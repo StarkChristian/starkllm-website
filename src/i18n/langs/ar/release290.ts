@@ -46,6 +46,7 @@ export default {
         "· Windows وMac ·"
       ]
     ],
+    "featuresNote": "مهام الويب والطرفية غير متاحة على Mac بعد.",
     "metaSwap": [
       "بنظام Windows",
       "بنظام Windows أو على جهاز Mac"

@@ -46,6 +46,7 @@ export default {
         "· Windows ve Mac ·"
       ]
     ],
+    "featuresNote": "Web görevleri ve terminal Mac’te henüz yok.",
     "metaSwap": [
       "Windows bilgisayarınızda",
       "Windows bilgisayarınızda veya Mac’inizde"
