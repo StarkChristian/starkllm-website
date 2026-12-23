@@ -32,6 +32,7 @@ export type Mac290 = {
   termText: string;   // "Install from the terminal", macOS column: what the one line does
   swap: [string, string][];   // "Windows 10 and 11" in the call to action and the hero line -> "Windows and Mac"
   metaSwap: [string, string]; // "Windows PC" in the home page's title and description and the features page's description -> Windows PC or Mac
+  featuresNote: string;       // added to the features page's description with the Mac download: what it lists that is not on the Mac yet
 };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;
@@ -51,6 +52,9 @@ export const rel290 = byFolder<Rel281>(import.meta.glob('./langs/*/release290.ts
 const rel285 = byFolder<Notes>(import.meta.glob('./langs/*/release285.ts', { eager: true, import: 'default' }));  // one repair: only a changelog entry
 const rel272 = byFolder<Notes>(import.meta.glob('./langs/*/release272.ts', { eager: true, import: 'default' }));
 const rel271 = byFolder<Notes>(import.meta.glob('./langs/*/release271.ts', { eager: true, import: 'default' }));
+// 2.0.0 to 2.7.0: short entries in simple words per language (src/i18n/langs/<lang>/changelogOld.ts, by version).
+// English has none: it shows the full release notes. These versions are all published, so no SINCE_ switch.
+const relOld = byFolder<Record<string, Notes>>(import.meta.glob('./langs/*/changelogOld.ts', { eager: true, import: 'default' }));
 
 /** true if version a is b or newer (versions like 2.8.1) */
 export function atLeast(a: string, b: string): boolean {
@@ -72,9 +76,11 @@ export const has290 = atLeast(RELEASE.version, SINCE_290);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0), if there is one for this language.
+/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0), if there is one for this language.
  * 2.9.0 has one in English too: the site shows a shorter text than the app's release notes. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
   const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
-  return r?.title && r.notes ? { title: r.title, notes: r.notes } : undefined;
+  if (r?.title && r.notes) return { title: r.title, notes: r.notes };
+  const o = relOld[lang]?.[version];
+  return o?.title && o.notes ? { title: o.title, notes: o.notes } : undefined;
 }
