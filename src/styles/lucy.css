@@ -189,6 +189,20 @@ html[data-lucy="off"] .lucy-say[data-keep] .lucy-bubble::after { display: none; 
 .lucy-chip { display: none; position: fixed; inset-inline-end: 16px; bottom: 16px; z-index: 55; padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--c-line); background: var(--c-surface-2); color: var(--c-fg); font: 600 .85rem var(--font-body); cursor: pointer; }
 html[data-lucy="off"] .lucy-chip { display: block; }
 .lucy-chip:hover { border-color: var(--c-violet-soft); }
+/* Phones and small tablets: the script sets .lucy-calm under 768 px. She stands still in the bottom corner (bottom-left on
+   right-to-left pages), above the iPhone home bar, and does not move or animate while the visitor scrolls. */
+.lucy-dock.lucy-calm { top: auto; left: auto; right: calc(12px + env(safe-area-inset-right)); bottom: calc(12px + env(safe-area-inset-bottom)); transform: none; transform-origin: 100% 100%; will-change: auto; transition: none; }
+[dir='rtl'] .lucy-dock.lucy-calm { right: auto; left: calc(12px + env(safe-area-inset-left)); transform-origin: 0 100%; }
+.lucy-calm:not(.lucy-intro) .lucy, .lucy-calm:not(.lucy-intro) .lucy * { animation: none !important; }
+/* the one appearance per visit: fades in a little bigger and waves, then shrinks into the corner and stays */
+.lucy-dock.lucy-calm.lucy-intro { animation: lucy-intro 2.8s ease-in-out both; }
+@keyframes lucy-intro { 0% { opacity: 0; transform: translateY(24px) scale(1.6); } 15% { opacity: 1; transform: translateY(0) scale(1.6); } 72% { transform: scale(1.6); } 100% { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .lucy-dock.lucy-calm.lucy-intro { animation: none; } }
+@media (max-width: 767px) {
+  .lucy-chip { bottom: calc(16px + env(safe-area-inset-bottom)); }
+  /* room under the last footer line, so no link has to stay under her */
+  html.lucy-js:not([data-lucy="off"]) .site-foot { padding-bottom: calc(var(--space-l) + 76px + env(safe-area-inset-bottom)); }
+}
 .lucy-slot { aspect-ratio: 1080 / 1050; }
 @media (max-width: 1039px) { .lucy-hero .lucy-slot { display: none; } .lucy-hero .lucy-bubble::after { display: none; } }
 @media (prefers-reduced-motion: reduce) {
