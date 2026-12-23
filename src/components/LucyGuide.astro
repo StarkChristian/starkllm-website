@@ -10,10 +10,14 @@ interface Props { lang?: Lang; profile: LucyProfile | null }
 const { lang = 'en', profile } = Astro.props;
 const t = lucy[lang];
 const steps = profile ? t.tours[profile] : [];
+// "Lucy online" (docs/lucy-online.md) is built in only with PUBLIC_LUCY_ONLINE=on, and never on the legal pages.
+// Without it the page carries none of its texts and the chat never contacts a server.
+const online = import.meta.env.PUBLIC_LUCY_ONLINE === 'on' && profile !== null;
+const { online: onlineTexts, ...chatTexts } = t.chat;
 const data = {
   lang,
   idx: `/assets/lucy/index-${lang}.json`,
-  chat: t.chat,
+  chat: online ? { ...chatTexts, note: onlineTexts.note, online: onlineTexts } : chatTexts,
   labels: { next: t.next, finish: t.finish, stop: t.stop, hide: t.hide, step: t.step },
   steps,
   hide: t.hide,

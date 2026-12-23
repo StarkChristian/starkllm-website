@@ -80,6 +80,16 @@ const lucyBase = {
       you: 'You',
       lucy: 'Lucy',
       clear: 'Clear conversation',
+      // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+      online: {
+        ask: 'Ask Lucy online',
+        notice: 'Your question will be sent to an AI service (Anthropic). Please do not enter personal data.',
+        ok: 'Send my question',
+        wait: 'Lucy is asking online…',
+        label: 'Answer written by AI. It can be wrong; please check it on the help page.',
+        fail: 'The online answer is not available right now.',
+        note: 'Lucy is an automated assistant, not a person. Her answers are quotes from the pages of this website, and your questions stay in your browser. Only if you choose "Ask Lucy online" is that one question sent to an AI service. This is not legal or financial advice.',
+      },
       hrefs: { help: '/help', manual: '/manual', contact: '/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/privacy-policy', imprint: '/impressum' },
       links: { help: 'Help & Troubleshooting', manual: 'Manual', issues: 'GitHub issues', contact: 'Contact', privacy: 'Privacy policy', imprint: 'Imprint (Impressum)' },
     },
@@ -187,6 +197,16 @@ const lucyBase = {
       you: 'Sie',
       lucy: 'Lucy',
       clear: 'Gespräch löschen',
+      // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+      online: {
+        ask: 'Lucy online fragen',
+        notice: 'Ihre Frage wird an einen KI-Dienst (Anthropic) gesendet. Bitte geben Sie keine persönlichen Daten ein.',
+        ok: 'Meine Frage senden',
+        wait: 'Lucy fragt online nach …',
+        label: 'Von KI geschriebene Antwort. Sie kann falsch sein; bitte prüfen Sie sie auf der Hilfeseite.',
+        fail: 'Die Online-Antwort ist im Moment nicht verfügbar.',
+        note: 'Lucy ist eine automatische Assistentin, keine Person. Ihre Antworten sind Zitate von den Seiten dieser Website, und Ihre Fragen bleiben in Ihrem Browser. Nur wenn Sie „Lucy online fragen“ wählen, wird diese eine Frage an einen KI-Dienst gesendet. Das ist keine Rechts- oder Finanzberatung.',
+      },
       hrefs: { help: '/de/help', manual: '/de/manual', contact: '/de/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/datenschutz', imprint: '/impressum' },
       links: { help: 'Hilfe und Problemlösung', manual: 'Handbuch', issues: 'GitHub-Issues', contact: 'Kontakt', privacy: 'Datenschutzerklärung', imprint: 'Impressum' },
     },

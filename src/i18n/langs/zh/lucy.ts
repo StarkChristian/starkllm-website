@@ -53,6 +53,16 @@ export default {
     you: '您',
     lucy: 'Lucy',
     clear: '清除对话',
+    // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+    online: {
+      ask: '在线问Lucy',
+      notice: '您的问题将被发送到一个人工智能服务（Anthropic）。请不要输入个人信息。',
+      ok: '发送我的问题',
+      wait: 'Lucy正在在线查询……',
+      label: '此回答由人工智能生成，可能有错误；请在帮助页面核对。',
+      fail: '在线回答暂时无法使用。',
+      note: 'Lucy是一个自动助手，不是真人。她的回答引用自本网站的页面，您的问题留在您的浏览器中。只有当您选择“在线问Lucy”时，那一个问题才会被发送到人工智能服务。这不是法律或财务建议。',
+    },
     hrefs: { help: '/zh/help', manual: '/zh/manual', contact: '/zh/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/privacy-policy', imprint: '/impressum' },
     links: { help: '帮助与故障排除', manual: '用户手册', issues: 'GitHub Issues', contact: '联系我们', privacy: '隐私政策（英文译本）', imprint: '法律声明（Impressum，德文）' },
   },

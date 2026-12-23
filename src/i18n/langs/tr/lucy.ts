@@ -54,6 +54,16 @@ export default {
     you: 'Siz',
     lucy: 'Lucy',
     clear: 'Konuşmayı temizle',
+    // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+    online: {
+      ask: 'Lucy’ye çevrimiçi sorun',
+      notice: 'Sorunuz bir yapay zekâ hizmetine (Anthropic) gönderilecek. Lütfen kişisel veri yazmayın.',
+      ok: 'Sorumu gönder',
+      wait: 'Lucy çevrimiçi soruyor…',
+      label: 'Yapay zekânın yazdığı yanıt. Yanlış olabilir; lütfen yardım sayfasından kontrol edin.',
+      fail: 'Çevrimiçi yanıt şu anda kullanılamıyor.',
+      note: 'Lucy bir kişi değil, otomatik bir asistandır. Yanıtları bu web sitesinin sayfalarından alıntılardır ve sorularınız tarayıcınızda kalır. Yalnızca “Lucy’ye çevrimiçi sorun” seçeneğini seçerseniz o tek soru bir yapay zekâ hizmetine gönderilir. Bu, hukuki veya mali tavsiye değildir.',
+    },
     hrefs: { help: '/tr/help', manual: '/tr/manual', contact: '/tr/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/privacy-policy', imprint: '/impressum' },
     links: { help: 'Yardım ve sorun giderme', manual: 'Kılavuz', issues: 'GitHub issues', contact: 'İletişim', privacy: 'Gizlilik politikası (İngilizce çeviri)', imprint: 'Impressum (Almanca)' },
   },

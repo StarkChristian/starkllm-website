@@ -53,6 +53,16 @@ export default {
     you: 'Usted',
     lucy: 'Lucy',
     clear: 'Borrar la conversación',
+    // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+    online: {
+      ask: 'Preguntar a Lucy en línea',
+      notice: 'Su pregunta se enviará a un servicio de IA (Anthropic). Por favor, no escriba datos personales.',
+      ok: 'Enviar mi pregunta',
+      wait: 'Lucy está preguntando en línea…',
+      label: 'Respuesta escrita por IA. Puede ser incorrecta; compruébela en la página de ayuda.',
+      fail: 'La respuesta en línea no está disponible en este momento.',
+      note: 'Lucy es una asistente automática, no una persona. Sus respuestas son citas de las páginas de este sitio web, y las preguntas de usted se quedan en su navegador. Solo si elige «Preguntar a Lucy en línea» se envía esa pregunta a un servicio de IA. Esto no es asesoramiento jurídico ni financiero.',
+    },
     hrefs: { help: '/es/help', manual: '/es/manual', contact: '/es/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/privacy-policy', imprint: '/impressum' },
     links: { help: 'Ayuda y solución de problemas', manual: 'Manual', issues: 'Incidencias en GitHub', contact: 'Contacto', privacy: 'Política de privacidad (traducción al inglés)', imprint: 'Impressum (en alemán)' },
   },

@@ -55,6 +55,16 @@ export default {
     you: 'شما',
     lucy: 'لوسی',
     clear: 'پاک کردن گفت‌وگو',
+    // "Lucy online" (docs/lucy-online.md): shown only when the search in the browser found nothing and the site is built with it
+    online: {
+      ask: 'از لوسی آنلاین بپرسید',
+      notice: 'پرسش شما به یک سرویس هوش مصنوعی (Anthropic) فرستاده می‌شود. لطفاً اطلاعات شخصی وارد نکنید.',
+      ok: 'پرسشم را بفرست',
+      wait: 'لوسی دارد آنلاین می‌پرسد…',
+      label: 'این پاسخ را هوش مصنوعی نوشته است. ممکن است نادرست باشد؛ لطفاً آن را در صفحهٔ راهنما بررسی کنید.',
+      fail: 'پاسخ آنلاین در حال حاضر در دسترس نیست.',
+      note: 'لوسی یک دستیار خودکار است، نه یک انسان. پاسخ‌هایش نقل‌قول‌هایی از صفحه‌های این وب‌سایت‌اند و پرسش‌های شما در مرورگرتان می‌مانند. فقط اگر «از لوسی آنلاین بپرسید» را انتخاب کنید، همان یک پرسش به یک سرویس هوش مصنوعی فرستاده می‌شود. این مشاورهٔ حقوقی یا مالی نیست.',
+    },
     hrefs: { help: '/fa/help', manual: '/fa/manual', contact: '/fa/contact', issues: 'https://github.com/StarkChristian/StarkLLM/issues', privacy: '/privacy-policy', imprint: '/impressum' },
     links: { help: 'رفع اشکال', manual: 'راهنمای کاربر', issues: 'گزارش مشکل در GitHub', contact: 'تماس', privacy: 'سیاست حریم خصوصی (ترجمهٔ غیررسمی به انگلیسی)', imprint: `${L('Impressum')} (به آلمانی)` },
   },

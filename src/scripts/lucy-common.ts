@@ -13,6 +13,8 @@ export type Chat = {
   suggestions: string[]; suggestionsLabel: string; loading: string; loadError: string; source: string; also: string;
   none: string; noneLinks: string; scoped: string; advice: string; you: string; lucy: string; clear: string;
   hrefs: Record<string, string>; links: Record<string, string>;
+  /** only when the site is built with "Lucy online" (docs/lucy-online.md) */
+  online?: { ask: string; notice: string; ok: string; wait: string; label: string; fail: string; note: string };
 };
 export type Data = { lang: string; idx: string; chat: Chat; labels: Record<string, string>; steps: { sel: string; text: string }[]; hide: string; tour: string };
 
