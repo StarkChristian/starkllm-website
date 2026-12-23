@@ -6,7 +6,7 @@
 #
 #   irm https://starkllm.com/install.ps1 -OutFile install.ps1
 #   notepad install.ps1
-#   & ([scriptblock]::Create((Get-Content -Raw .\install.ps1))) -NoRun    # options: -Version 2.7.0 -NoRun -Quiet
+#   & ([scriptblock]::Create((Get-Content -Raw .\install.ps1))) -NoRun    # options: -Version 2.6.1 -NoRun -Quiet
 #
 # What it does: asks the GitHub API (no token) for the latest stable release of StarkChristian/StarkLLM (or -Version),
 # downloads StarkLLM-v<version>-Setup.exe over HTTPS, checks its SHA-256 against the published checksum (SHA256SUMS of
@@ -19,7 +19,7 @@
 #          -NoRun            download and verify only; prints where the checked installer is
 #          -Quiet            print only errors and the result
 # With "irm ... | iex" options cannot be passed; use the environment instead:
-#          $env:STARKLLM_VERSION = '2.7.0'; $env:STARKLLM_NORUN = '1'; $env:STARKLLM_QUIET = '1'
+#          $env:STARKLLM_VERSION = '2.6.1'; $env:STARKLLM_NORUN = '1'; $env:STARKLLM_QUIET = '1'
 #
 # Source and tests: https://github.com/StarkChristian/StarkLLM/tree/main/scripts/install (docs/install-terminal.md).
 # This file is kept ASCII-only on purpose: Windows PowerShell 5.1 reads files without a byte-order mark as ANSI.
@@ -51,6 +51,13 @@ function Install-StarkLLM {
     function Say([string]$text) { if (-not $Quiet) { Write-Host $text } }
     function Ok([string]$text) { if (-not $Quiet) { Write-Host "  [ok] $text" -ForegroundColor Green } }
     function Fail([string]$text) { throw [System.InvalidOperationException]::new($text) }
+    # the CN of a certificate name, whole and unquoted: 'CN="A, B", O=X' -> 'A, B'. Two CNs are not accepted.
+    function CommonName([string]$dn) {
+        $m = @([regex]::Matches($dn, '(?:^|,)\s*([A-Za-z][A-Za-z0-9.]*)=("(?:[^"]|"")*"|[^,]*)') | Where-Object { $_.Groups[1].Value -eq 'CN' })
+        if ($m.Count -ne 1) { return '' }
+        $v = $m[0].Groups[2].Value
+        if ($v.StartsWith('"')) { $v.Substring(1, $v.Length - 2).Replace('""', '"') } else { $v.Trim() }
+    }
     function GetText([string]$u) {
         $c = Invoke-RestMethod -Uri $u -UserAgent $ua -UseBasicParsing
         if ($c -is [byte[]]) { [Text.Encoding]::UTF8.GetString($c) } else { [string]$c }
@@ -74,7 +81,7 @@ function Install-StarkLLM {
     if ($Version) {
         $Version = $Version.Trim().TrimStart('v', 'V')
         if ($Version -notmatch '^\d+\.\d+\.\d+$') {
-            Fail (T "-Version must look like 2.7.0 (got '$Version')." "-Version muss wie 2.7.0 aussehen (angegeben: '$Version').")
+            Fail (T "-Version must look like 2.6.1 (got '$Version')." "-Version muss wie 2.6.1 aussehen (angegeben: '$Version').")
         }
         $api = "https://api.github.com/repos/$repo/releases/tags/v$Version"
     } else {
@@ -176,14 +183,14 @@ function Install-StarkLLM {
     $issuer = if ($sig.SignerCertificate) { $sig.SignerCertificate.Issuer } else { '' }
     $badSig = $null
     if ($sig.Status -ne 'Valid') { $badSig = "$($sig.Status): $($sig.StatusMessage)" }
-    elseif ($subject -notmatch 'CN="?[^,"]*Christian Stark') { $badSig = (T 'unexpected signer ' 'unerwarteter Unterzeichner ') + $subject }
-    elseif ($issuer -notmatch 'Certum') { $badSig = (T 'unexpected certificate issuer ' 'unerwarteter Zertifikataussteller ') + $issuer }
+    elseif ((CommonName $subject) -cne 'Open Source Developer Christian Stark') { $badSig = (T 'unexpected signer ' 'unerwarteter Unterzeichner ') + $subject }
+    elseif ((CommonName $issuer) -cnotmatch '^Certum Code Signing \d{4} CA$') { $badSig = (T 'unexpected certificate issuer ' 'unerwarteter Zertifikataussteller ') + $issuer }
     if ($badSig) {
         Remove-Item -LiteralPath $file -Force -ErrorAction SilentlyContinue
         Fail ((T "The signature of $name is not the expected one, so it was deleted and NOT run: " "Die Signatur von $name ist nicht die erwartete; die Datei wurde gel\u00f6scht und NICHT ausgef\u00fchrt: ") + $badSig)
     }
-    $cn = if ($subject -match 'CN="?([^,"]+)') { $Matches[1] } else { $subject }
-    $ca = if ($issuer -match 'CN="?([^,"]+)') { $Matches[1] } else { $issuer }
+    $cn = CommonName $subject
+    $ca = CommonName $issuer
     $stamp = if ($sig.TimeStamperCertificate) { T ', time-stamped' ', mit Zeitstempel' } else { '' }
     Ok ((T 'Signature valid: ' 'Signatur g\u00fcltig: ') + "$cn ($ca$stamp)")
 
@@ -223,7 +230,7 @@ function Install-StarkLLM {
     Write-Host (T "Start it from the Start menu, or run: & '$exe'" "Starten \u00fcber das Startmen\u00fc oder mit: & '$exe'")
 }
 
-# Run. As a file (.\install.ps1 -Version 2.7.0) a failure sets exit code 1; with "irm | iex" or a script block it only
+# Run. As a file (.\install.ps1 -Version 2.6.1) a failure sets exit code 1; with "irm | iex" or a script block it only
 # prints the error, so the PowerShell window the user typed into stays open.
 try {
     Install-StarkLLM @args
