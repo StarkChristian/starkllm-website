@@ -45,6 +45,10 @@ export default {
         "· Windows 10 and 11 ·",
         "· Windows and Mac ·"
       ]
+    ],
+    "metaSwap": [
+      "Windows PC",
+      "Windows PC or Mac"
     ]
   }
 };

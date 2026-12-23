@@ -31,6 +31,7 @@ export type Mac290 = {
   winButton: string;  // the Windows download button while there is a Mac button next to it, {v} = version
   termText: string;   // "Install from the terminal", macOS column: what the one line does
   swap: [string, string][];   // "Windows 10 and 11" in the call to action and the hero line -> "Windows and Mac"
+  metaSwap: [string, string]; // "Windows PC" in the home page's title and description and the features page's description -> Windows PC or Mac
 };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;

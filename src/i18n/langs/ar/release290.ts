@@ -45,6 +45,10 @@ export default {
         "· Windows 10 و11 ·",
         "· Windows وMac ·"
       ]
+    ],
+    "metaSwap": [
+      "بنظام Windows",
+      "بنظام Windows أو على جهاز Mac"
     ]
   }
 };

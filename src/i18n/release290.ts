@@ -20,3 +20,15 @@ const deep = (v: unknown, f: (s: string) => string): unknown =>
 export const macNow = <T extends object>(texts: T): T => (hasMac
   ? Object.fromEntries(Object.entries(texts).map(([l, v]) => { const m = macText(l as Lang); return [l, deep(v, (s) => m.swap.reduce((t, [a, b]) => t.replaceAll(a, b), s.replaceAll(m.was, m.now)))]; })) as T
   : texts);
+
+/** Title and description of the home page and description of the features page: "on your Windows PC" names the Mac too
+ * once there is a Mac download (`metaSwap`). Without it the texts stay exactly as they are. The build stops if a text
+ * no longer has the words to replace, so a later edit cannot drop the Mac unnoticed. */
+export const macMeta = <M extends { title: string; description?: string }>(lang: Lang, meta: M, title = true): M => {
+  const [a, b] = macText(lang).metaSwap;
+  const put = (s: string) => {
+    if (!s.includes(a)) throw new Error(`[release290] ${lang}: "${a}" is not in "${s}" (metaSwap in src/i18n/langs/${lang}/release290.ts)`);
+    return hasMac ? s.replaceAll(a, b) : s;
+  };
+  return { ...meta, ...(title ? { title: put(meta.title) } : {}), ...(meta.description === undefined ? {} : { description: put(meta.description) }) };
+};

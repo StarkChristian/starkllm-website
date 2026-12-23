@@ -45,6 +45,10 @@ export default {
         "· Windows 10および11 ·",
         "· WindowsとMac ·"
       ]
+    ],
+    "metaSwap": [
+      "Windows PC上",
+      "Windows PCやMac上"
     ]
   }
 };

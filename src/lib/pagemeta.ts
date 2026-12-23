@@ -8,6 +8,7 @@ import { download } from '../i18n/download';
 import { help } from '../i18n/help';
 import { tech } from '../i18n/tech';
 import { themesText, themeFill } from '../i18n/themes';
+import { macMeta } from '../i18n/release290';
 
 const heads = import.meta.glob('../content-html/*.head*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const headOf = (name: string, lang: Lang) => heads[`../content-html/${name}.head${lang === 'en' ? '' : `.${lang}`}.html`];
@@ -18,8 +19,8 @@ export type PageMeta = { title: string; description?: string };
 export function metaOf(lang: Lang, path: string): PageMeta {
   const def = pages[path];
   switch (def?.kind) {
-    case 'home': return start[lang].meta;
-    case 'features': return features[lang].meta;
+    case 'home': return macMeta(lang, start[lang].meta);   // Windows PC -> Windows PC or Mac with the Mac download (release290.ts)
+    case 'features': return macMeta(lang, features[lang].meta, false);
     case 'phone': return phone[lang].meta;
     case 'privacy': return privacy[lang].meta;
     case 'changelog': return changelog[lang].meta;
