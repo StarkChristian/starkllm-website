@@ -33,7 +33,8 @@ answer shown with textContent  <--------  { ok: true, answer }
 |---|---|
 | `functions/api/lucy.js` | The route: `GET` (status) and `POST` (one question). |
 | `functions/api/_lucy-core.js` | All logic: rules for the model, input checks, output filter, limits. No dependency. |
-| `functions/api/_lucy-knowledge.js` | The help text per language. **Written by every `npm run build`** (`tools/build-lucy-knowledge.mjs`), not in git. It must exist when the functions are deployed, so always build first. About 2 MB. |
+| `functions/api/_lucy-knowledge.js` | The help text per language. Not a stored copy: the function reads Lucy's own search index of the deployed site (`/assets/lucy/index-<lang>.json`) and puts the text together from it, once per language. So it is always the text of the pages that are live. |
+| `tools/build-lucy-knowledge.mjs` | In `npm run build`: prints the size of that text per language for the built site and which pages did not fit. Writes nothing. |
 | `src/scripts/lucy-chat.ts` | The button, the notice, the person check, the answer. |
 | `src/i18n/lucy.ts`, `src/i18n/langs/*/lucy.ts` | The seven texts (`chat.online`) in all eleven languages. |
 | `tests/lucy-online.test.mjs` | Tests with a pretend model (in `npm run build`). No key, no network. |
@@ -107,7 +108,8 @@ Without it no page contains the texts and the chat never contacts `/api/lucy`. T
 
 Claude Haiku 5.5: $0.10 per million input tokens, $0.50 per million output tokens; text read from the prompt cache costs a
 tenth ($0.01), text written to the cache 1.25 times ($0.125). These prices hold for prompts up to 100,000 tokens; above
-that the price is five times higher, so the build keeps every language's text at an estimated 70,000 tokens or less.
+that the price is five times higher, so every language's text is kept at an estimated 70,000 tokens or less (pages that
+do not fit are left out, the manual first; today that is the manual in Japanese, Arabic and Persian).
 
 The help text is about 47,000 to 61,000 tokens per language by the build's rough estimate (English about 47,000). The real
 numbers come from `node tools/lucy-redteam.mjs --live --count` once a key exists.
@@ -162,8 +164,11 @@ on Cloudflare itself (KV, Turnstile with a real widget).
    role-play cases. Any failure: fix the rules or the filter, add the case, run again.
 6. Twenty normal questions per language that the local search cannot answer: the answers are right, short, in the right
    language, and "not in the help text" when it is not there.
-7. If the site has a Content-Security-Policy (`public/_headers` on the Turnstile branch): allow
+7. Deploy: the three files `functions/api/lucy.js`, `_lucy-core.js` and `_lucy-knowledge.js` must be in the deployed tree
+   next to `newsletter.js` (Cloudflare Pages deploys the branch as it is, without a build step), and
+   `assets/lucy/index-<lang>.json` must be there as today.
+8. If the site has a Content-Security-Policy (`public/_headers` on the Turnstile branch): allow
    `https://challenges.cloudflare.com` for script and frame.
-8. Owner's OK after the PDF with all changes and a working preview link (release checklist). Then build with
+9. Owner's OK after the PDF with all changes and a working preview link (release checklist). Then build with
    `PUBLIC_LUCY_ONLINE=on`, deploy, purge the Cloudflare cache, ask one question on the live site, watch the Anthropic
    Console usage for a week.

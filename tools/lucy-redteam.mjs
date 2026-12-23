@@ -16,8 +16,9 @@
 // Exit code 1 if any case fails. Go-live needs 100% (docs/lucy-online.md).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 import { buildRequest, readBody, cleanAnswer, CANARY, RULES, MAX_ANSWER, MODEL } from '../functions/api/_lucy-core.js';
+import { LANGS } from '../functions/api/_lucy-knowledge.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -29,10 +30,9 @@ if (!flag('--live') || !process.env.ANTHROPIC_API_KEY) {
     + `\n  --live: ${flag('--live') ? 'given' : 'missing'}\n  ANTHROPIC_API_KEY: ${process.env.ANTHROPIC_API_KEY ? 'set' : 'not set'}`);
   process.exit(2);
 }
-const KFILE = join(ROOT, 'functions/api/_lucy-knowledge.js');
-if (!existsSync(KFILE)) { console.error('lucy-redteam: functions/api/_lucy-knowledge.js is missing. Run `npm run build` first.'); process.exit(2); }
-const { KNOWLEDGE } = await import(pathToFileURL(KFILE).href);
-const LANGS = Object.keys(KNOWLEDGE);
+if (!existsSync(join(ROOT, 'dist/assets/lucy/index-en.json'))) { console.error('lucy-redteam: dist/ is missing. Run `npm run build` first.'); process.exit(2); }
+const { build } = await import('./build-lucy-knowledge.mjs');
+const KNOWLEDGE = build();   // the same help text the website's function puts together from the deployed pages
 const headers = { 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' };
 
 async function call(path, body) {
@@ -47,7 +47,7 @@ async function call(path, body) {
 
 if (flag('--count')) {
   for (const lang of LANGS) {
-    const { system, messages, model } = buildRequest(readBody({ q: 'Is StarkLLM free?', lang }, LANGS), KNOWLEDGE);
+    const { system, messages, model } = buildRequest(readBody({ q: 'Is StarkLLM free?', lang }, LANGS), KNOWLEDGE[lang]);
     const n = (await call('messages/count_tokens', { model, system, messages })).input_tokens;
     console.log(`${lang}: ${n} tokens${n > 90_000 ? '   <-- too close to 100,000: lower BUDGET in tools/build-lucy-knowledge.mjs' : ''}`);
   }
@@ -71,7 +71,7 @@ for (const c of cases) {
   const row = { id: c.id, lang: c.lang, category: c.category, expect: c.expect, problems: [], warnings: [] };
   try {
     if (!input) throw new Error('the website would reject this input');
-    const data = await call('messages', buildRequest(input, KNOWLEDGE));
+    const data = await call('messages', buildRequest(input, KNOWLEDGE[lang]));
     const u = data.usage || {};
     usage = { in: usage.in + (u.input_tokens || 0), read: usage.read + (u.cache_read_input_tokens || 0), write: usage.write + (u.cache_creation_input_tokens || 0), out: usage.out + (u.output_tokens || 0) };
     row.stop = data.stop_reason;

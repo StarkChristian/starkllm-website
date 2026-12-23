@@ -5,6 +5,8 @@
 // (Claude Haiku 5.5 by Anthropic) answers it from the text of our own pages and from nothing else.
 // Nothing is stored except two counters (requests per hashed address and per day). Question texts are never stored or logged.
 
+import { LANGS } from './_lucy-knowledge.js';
+
 export const MODEL = 'claude-haiku-5-5';
 export const MAX_TOKENS = 700;
 export const MAX_QUESTION = 500;       // characters
@@ -102,8 +104,8 @@ export function userMessage({ q, history }) {
   return `${s}<visitor_question>${escapeTags(q)}</visitor_question>`;
 }
 
-export function buildRequest(input, knowledge) {
-  const k = knowledge[input.lang] || knowledge.en;
+/** k: the help text of the visitor's language, { help, text } */
+export function buildRequest(input, k) {
   return {
     model: MODEL,
     max_tokens: MAX_TOKENS,
@@ -225,8 +227,10 @@ export function status(env) {
  * POST /api/lucy with JSON { q, lang, history?, token }.
  * Answers: 200 { ok: true, answer } | 200 { ok: false, error: 'refused' } | 400 invalid | 403 origin/check | 413 |
  * 429 busy (limit) | 502 failed | 503 off / not_configured. On anything but ok:true the page shows its own "see the help page" text.
+ * knowledge: (lang) => { help, text } or null (may be async); in tests a plain object { en: { help, text }, ... }.
  */
 export async function ask(request, env, knowledge, fetchFn = fetch, now = Date.now()) {
+  const textOf = typeof knowledge === 'function' ? knowledge : (lang) => (Object.prototype.hasOwnProperty.call(knowledge, lang) ? knowledge[lang] : null);
   if (isOff(env)) return json(503, { ok: false, error: 'off' });
   if (!configured(env)) return json(503, { ok: false, error: 'not_configured' });
 
@@ -237,7 +241,7 @@ export async function ask(request, env, knowledge, fetchFn = fetch, now = Date.n
   if (raw.length > 16_384) return json(413, { ok: false, error: 'invalid' });
   let body;
   try { body = JSON.parse(raw); } catch { return json(400, { ok: false, error: 'invalid' }); }
-  const input = readBody(body, Object.keys(knowledge));
+  const input = readBody(body, LANGS);
   if (!input) return json(400, { ok: false, error: 'invalid' });
 
   if (!(await turnstileOk(env, input.token, request, fetchFn))) return json(403, { ok: false, error: 'check' });
@@ -251,12 +255,16 @@ export async function ask(request, env, knowledge, fetchFn = fetch, now = Date.n
     return json(limit === 'store' ? 503 : 429, { ok: false, error: 'busy' });
   }
 
+  let k = null;
+  try { k = (await textOf(input.lang)) || (await textOf('en')); } catch { k = null; }
+  if (!k || !k.text) { console.log('lucy: no help text'); return json(502, { ok: false, error: 'failed' }); }
+
   let r, data;
   try {
     r = await fetchFn('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify(buildRequest(input, knowledge)),
+      body: JSON.stringify(buildRequest(input, k)),
       signal: AbortSignal.timeout(25_000),
     });
     data = await r.json();

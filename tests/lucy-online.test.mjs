@@ -7,6 +7,8 @@ import {
   ask, status, readBody, userMessage, buildRequest, cleanAnswer, cleanInput, overLimit,
   MODEL, MAX_QUESTION, MAX_ANSWER, MAX_TURNS, PER_IP_PER_10_MIN, CANARY, RULES, TURNSTILE_ACTION,
 } from '../functions/api/_lucy-core.js';
+import { knowledgeFor, loadKnowledge, estimateTokens, LANGS, BUDGET } from '../functions/api/_lucy-knowledge.js';
+import * as route from '../functions/api/lucy.js';
 
 const KNOWLEDGE = {
   en: { help: 'https://www.starkllm.com/help', text: '# Help (https://www.starkllm.com/help)\nStarkLLM is free.' },
@@ -118,8 +120,66 @@ test('request to the model: fixed model, low effort, no sampling settings, no to
   assert.ok(sent.messages[0].content.endsWith('<visitor_question>Is StarkLLM free?</visitor_question>'));
   assert.ok(!call.init.body.includes('test-key-not-real'));
   // the system prompt is the same for every question in one language (cache), and holds nothing of the visitor
-  const again = buildRequest(readBody({ q: 'Something else', lang: 'de' }, ['en', 'de']), KNOWLEDGE);
+  const again = buildRequest(readBody({ q: 'Something else', lang: 'de' }, ['en', 'de']), KNOWLEDGE.de);
   assert.deepEqual(again.system, sent.system);
+});
+
+// ---------------------------------------------------------------- the help text
+
+const INDEX = (lang, prefix) => ({
+  lang,
+  pages: [{ u: `${prefix}/impressum`, t: 'Imprint' }, { u: `${prefix}/manual`, t: 'Manual' }, { u: `${prefix}/help`, t: 'Help' }, { u: `${prefix}/download`, t: 'Download' }],
+  c: [[0, '', 'Imprint', 'Legal text that must stay out.'], [1, 'm', 'Start', 'Manual text.'], [2, 'a', 'Help', 'Start here.'], [2, 'b', 'Limits', 'It is free.'], [3, '', 'Download', 'Get it here.']],
+});
+
+test('help text: built from Lucy\'s index, most useful pages first, legal pages left out, big pages dropped at the budget', () => {
+  const en = knowledgeFor(INDEX('en', ''));
+  assert.equal(en.help, 'https://www.starkllm.com/help');
+  assert.equal(en.text, '# Help (https://www.starkllm.com/help)\nStart here.\n## Limits\nIt is free.\n\n# Download (https://www.starkllm.com/download)\nGet it here.\n\n# Manual (https://www.starkllm.com/manual)\n## Start\nManual text.');
+  assert.ok(!en.text.includes('Legal text'));
+  const fa = knowledgeFor(INDEX('fa', '/fa'));
+  assert.equal(fa.help, 'https://www.starkllm.com/fa/help');
+  assert.ok(fa.text.startsWith('# Help (https://www.starkllm.com/fa/help)'));
+  const big = INDEX('en', ''); big.c[1][3] = 'x'.repeat(BUDGET * 4);
+  const cut = knowledgeFor(big);
+  assert.deepEqual(cut.left, ['/manual']); assert.ok(cut.est <= BUDGET && !cut.text.includes('xxxx'));
+  assert.ok(estimateTokens('\u65e5\u672c\u8a9e') > estimateTokens('abc'));
+  assert.equal(LANGS.length, 11);
+});
+
+test('help text: read from the site\'s own files once per language; a failure is not remembered; an unknown language reads nothing', async () => {
+  let calls = 0, ok = false;
+  const e = { ASSETS: { fetch: async (url) => { calls++; assert.equal(String(url), 'https://www.starkllm.com/assets/lucy/index-it.json'); return ok ? new Response(JSON.stringify(INDEX('it', '/it'))) : new Response('no', { status: 404 }); } } };
+  const req = new Request('https://www.starkllm.com/api/lucy');
+  assert.equal(await loadKnowledge('it', e, req), null);
+  ok = true;
+  const k = await loadKnowledge('it', e, req);
+  assert.deepEqual(Object.keys(k), ['help', 'text']); assert.equal(k.help, 'https://www.starkllm.com/it/help');
+  await loadKnowledge('it', e, req);
+  assert.equal(calls, 2);
+  assert.equal(await loadKnowledge('../../secret', e, req), null); assert.equal(await loadKnowledge('xx', e, req), null);
+  assert.equal(calls, 2);
+});
+
+test('the route itself: POST answers from the deployed index, GET tells the state, other methods 405; without help text nothing is sent', async () => {
+  const old = globalThis.fetch;
+  const f = net();
+  globalThis.fetch = f;
+  try {
+    const assets = { fetch: async (url) => (String(url).endsWith('index-pt.json') || String(url).endsWith('index-en.json') ? new Response(JSON.stringify(INDEX('pt', '/pt'))) : new Response('no', { status: 404 })) };
+    let r = await route.onRequestPost({ request: post({ ...good, lang: 'pt' }), env: env({ ASSETS: assets }) });
+    assert.equal(r.status, 200); assert.deepEqual(await r.json(), { ok: true, answer: 'StarkLLM is free.' });
+    assert.ok(JSON.parse(f.api()[0].init.body).system[1].text.includes('help_page="https://www.starkllm.com/pt/help"'));
+    assert.equal((await route.onRequestGet({ env: {} }).json()).online, false);
+    assert.equal(route.onRequest().status, 405);
+    // a language whose text cannot be read falls back to English; when that is missing too, the model is not called
+    r = await route.onRequestPost({ request: post({ ...good, lang: 'tr' }), env: env({ ASSETS: assets }) });
+    assert.equal(r.status, 200); assert.equal(f.api().length, 2);
+    r = await ask(post(good), env(), () => null, f);
+    assert.equal(r.status, 502); assert.equal(f.api().length, 2);
+    r = await ask(post(good), env(), async () => { throw new Error('assets down'); }, f);
+    assert.equal(r.status, 502); assert.equal(f.api().length, 2);
+  } finally { globalThis.fetch = old; }
 });
 
 // ---------------------------------------------------------------- output
