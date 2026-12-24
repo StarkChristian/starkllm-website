@@ -12,7 +12,18 @@ export const NEWSLETTER = {
   action: '/api/newsletter',
   /** Name of the email field the endpoint reads. */
   emailField: 'email',
+  /** Cloudflare Turnstile SITE key of the widget for starkllm.com (public by design; the secret key never comes here).
+   *  Empty = no widget, the form works as before. The build variable PUBLIC_TURNSTILE_SITEKEY wins over this value. */
+  turnstileSiteKey: '0x4AAAAAAG7f1niyB63hthBm',
+  /** Must be the same word as TURNSTILE_ACTION in functions/api/newsletter.js. */
+  turnstileAction: 'newsletter',
 };
+
+/** Site key the pages are built with; '' = the form carries no Turnstile widget and loads nothing from Cloudflare's challenge host. */
+export const TURNSTILE_SITEKEY = String(import.meta.env.PUBLIC_TURNSTILE_SITEKEY || NEWSLETTER.turnstileSiteKey || '').trim();
+if (TURNSTILE_SITEKEY && !/^[0-9A-Za-z_-]{16,64}$/.test(TURNSTILE_SITEKEY)) {
+  throw new Error('src/config/newsletter.ts: the Turnstile site key does not look like one (letters, digits, _ and - only)');
+}
 
 if (!/^\/api\/[a-z-]+$/.test(NEWSLETTER.action)) {
   throw new Error(`src/config/newsletter.ts: action must be a same-origin /api/ path, got ${NEWSLETTER.action}`);

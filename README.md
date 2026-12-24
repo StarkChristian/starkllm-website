@@ -67,7 +67,34 @@ Version, date, download link, size and SHA-256 come from the latest GitHub relea
 1. Wait until the release (e.g. v2.8.0) is **published** on GitHub: not a draft, not a pre-release, with its `-Setup.exe` asset. The download buttons link straight to that asset and are 404 before.
 2. Build: `SITE_VERSION=2.8.0 npm run build && npm run check-links`.
 3. Check the build log: `[release] v2.8.0 of <date>, StarkLLM-v2.8.0-Setup.exe, <size> bytes, sha256 <first 12>...` and `[release-check] OK: ...` with the same values as the GitHub release page.
-4. Deploy `dist/`, then purge the Cloudflare cache.
+4. Check the log line `[deploy-check] OK`. The build copies `functions/` (the `/api/newsletter` endpoint) into `dist/functions/` and writes `dist/_headers` (security headers; the CSP lists the hashes of the inline scripts the pages really have). Never copy `functions/` by hand.
+5. Deploy `dist/` as a whole (the gh-pages tree must contain `functions/api/newsletter.js` and `_headers` at its root). Before pushing gh-pages, run `npm run deploy-check -- <gh-pages checkout>`: it stops when the endpoint or the headers are missing, or when a page has an inline script the CSP would block.
+6. Purge the Cloudflare cache.
+
+### Newsletter endpoint and headers
+
+- `functions/api/newsletter.js` limits sign-ups per IPv4 address or IPv6 /64, per e-mail address (all language lists together) and in total per minute (numbers in `LIMITS`). The counters live in the worker's memory and the Cloudflare cache of one location; if a Workers KV namespace is bound as `NL_LIMITS` in the Pages project, they are also shared by all locations. Tests (fake Zoho, no network): `npm run test-newsletter`.
+- Cloudflare Turnstile ("are you a person" check of the sign-up form): see the next section.
+- `NL_ALLOW_PREVIEW=1` lets `*.starkllm-website.pages.dev` previews post to the endpoint; production leaves it unset.
+- A new inline `<script>` needs nothing by hand: the build adds its hash to the CSP. An inline event handler (`onclick="…"`) stops the build; use `addEventListener` in a script instead.
+
+### Cloudflare Turnstile for the sign-up form
+
+What the code does: with a site key, every sign-up form carries the Turnstile widget (`src/components/NewsletterSignup.astro`). Its script is loaded from `https://challenges.cloudflare.com` only when the visitor goes into the email field, in the page's language and theme, and it shows a box only when Cloudflare wants a click. The build then allows that one host in `script-src` and `frame-src` of the CSP and adds one paragraph to the newsletter section of the privacy pages. Without a site key nothing of this is built: no widget, no extra host, no paragraph. The endpoint checks the token only while `NL_TURNSTILE=on`: it must come from `starkllm.com` or `www.starkllm.com` and carry the action `newsletter`; otherwise the answer is 403 `check` and the page asks the visitor to confirm and try again. The sign-up limits stay as they are.
+
+Steps for the owner, in this order:
+
+1. Cloudflare dashboard → **Turnstile** → **Add widget**. Name: e.g. `StarkLLM newsletter`. Hostnames: `starkllm.com` and `www.starkllm.com`. Widget mode: **Managed**. Create.
+2. Cloudflare shows two keys. Give the **site key** to the coordinator (it is public and ends up in the pages): it goes into `turnstileSiteKey` in `src/config/newsletter.ts`, or into the build variable `PUBLIC_TURNSTILE_SITEKEY`. Keep the **secret key** to yourself.
+3. The site is built and deployed with the site key (normal deploy, steps above). From now on the form sends a token; the endpoint does not ask for it yet, so nothing can break.
+4. Cloudflare dashboard → **Workers & Pages** → `starkllm-website` → **Settings** → **Variables and Secrets** (Production):
+   - add `TURNSTILE_SECRET`, type **Secret** (encrypted), value = the secret key. Type it in yourself; never put it into a chat, a file or git.
+   - add `NL_TURNSTILE`, type **Text**, value `on`.
+   Save and redeploy the project (variables apply to a new deployment). Do this only after step 3 is live: with `NL_TURNSTILE=on` and pages without the widget, every sign-up is refused.
+5. Test: sign up on the live site with an address of your own; the confirmation mail must arrive. To switch the check off again, delete `NL_TURNSTILE` (or set it to `off`) and redeploy.
+6. Optional, a second wall in front of the endpoint: **Security** → **WAF** → **Rate limiting rules** → Create rule: URI path equals `/api/newsletter` and request method equals `POST`; e.g. 5 requests per 10 seconds per IP → Block for 10 minutes. The free plan has one such rule (and may offer only some of these periods; take the nearest).
+
+Previews on `*.starkllm-website.pages.dev` pass the check only if that hostname is also added to the widget and `NL_ALLOW_PREVIEW=1` is set. Local test of the markup with Cloudflare's public dummy key: `PUBLIC_TURNSTILE_SITEKEY=1x00000000000000000000AA npm run build`.
 
 ## Rules
 
