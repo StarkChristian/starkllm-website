@@ -50,6 +50,7 @@ export default {
     "metaSwap": [
       "Windows电脑上",
       "Windows电脑或Mac上"
-    ]
+    ],
+    "faqQ": "有Mac版吗？"
   }
 };

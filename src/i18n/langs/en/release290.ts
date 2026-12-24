@@ -50,6 +50,7 @@ export default {
     "metaSwap": [
       "Windows PC",
       "Windows PC or Mac"
-    ]
+    ],
+    "faqQ": "Is there a version for Mac?"
   }
 };

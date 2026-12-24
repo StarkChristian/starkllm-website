@@ -50,6 +50,7 @@ export default {
     "metaSwap": [
       "Windows bilgisayarınızda",
       "Windows bilgisayarınızda veya Mac’inizde"
-    ]
+    ],
+    "faqQ": "Mac için bir sürüm var mı?"
   }
 };

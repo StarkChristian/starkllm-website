@@ -50,6 +50,13 @@ export default {
     "metaSwap": [
       "Windows PC上",
       "Windows PCやMac上"
+    ],
+    "faqQ": "Mac版はありますか？",
+    "saySwap": [
+      [
+        "Windows PCで",
+        "Windows PCやMacで"
+      ]
     ]
   }
 };

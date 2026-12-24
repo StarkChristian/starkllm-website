@@ -50,6 +50,7 @@ export default {
     "metaSwap": [
       "بنظام Windows",
       "بنظام Windows أو على جهاز Mac"
-    ]
+    ],
+    "faqQ": "هل يوجد إصدار لجهاز Mac؟"
   }
 };

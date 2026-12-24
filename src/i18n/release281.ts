@@ -33,6 +33,8 @@ export type Mac290 = {
   swap: [string, string][];   // "Windows 10 and 11" in the call to action and the hero line -> "Windows and Mac"
   metaSwap: [string, string]; // "Windows PC" in the home page's title and description and the features page's description -> Windows PC or Mac
   featuresNote: string;       // added to the features page's description with the Mac download: what it lists that is not on the Mac yet
+  faqQ: string;               // home page question "Is there a version for Mac?" (answer: now + install + notYet, macFaq)
+  saySwap?: [string, string][]; // more "Windows PC" -> "Windows PC or Mac" pairs for texts that word it unlike metaSwap (macSay)
 };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;
