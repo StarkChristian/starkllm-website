@@ -51,6 +51,5 @@ export default {
       'يتطلب Android 10 أو أحدث. لا يحتوي التطبيق على أي أدوات تحليل ولا خدمة للإبلاغ عن الأعطال، ولا يستخدم خدمات Google في الخلفية (خدمات Google Play).',
     ],
   },
-  play: { h2: 'الحصول على تطبيق Android', text: `تطبيق Android متاح على Google Play في مرحلة اختبار. أرسل عنوان بريدك الإلكتروني إلى ${L('info@starkllm.com')} لتحصل على الرابط.` },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

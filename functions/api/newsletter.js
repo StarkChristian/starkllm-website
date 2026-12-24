@@ -22,11 +22,11 @@ const LIST_KEYS = {
   it: '3zfc8bb08c5ae74bf54a0112c753af52cf266e0e3c5e6454824644e3365b80fc93',
 };
 // Production origins only. Branch previews on *.pages.dev are accepted only with the plain variable NL_ALLOW_PREVIEW=1.
-const ALLOWED_ORIGIN = /^https:\/\/(www\.)?starkllm\.com$/;
-const PREVIEW_ORIGIN = /^https:\/\/([a-z0-9-]+\.)?starkllm-website\.pages\.dev$/;
+export const ALLOWED_ORIGIN = /^https:\/\/(www\.)?starkllm\.com$/;
+export const PREVIEW_ORIGIN = /^https:\/\/([a-z0-9-]+\.)?starkllm-website\.pages\.dev$/;
 // Plain ASCII addresses only: no "%" (Zoho decodes contactinfo once more), no quotes, no backslash, no control characters.
 // An internationalised domain can be typed in its xn-- form.
-const EMAIL = /^[A-Za-z0-9._+-]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*\.[A-Za-z]{2,63}$/;
+export const EMAIL = /^[A-Za-z0-9._+-]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*\.[A-Za-z]{2,63}$/;
 
 // Sign-up limits. A real visitor signs up once; these numbers are far above that and far below what a flood needs.
 export const LIMITS = {
@@ -37,14 +37,14 @@ export const LIMITS = {
 
 let cachedToken = null; // { value, expires } per isolate
 
-function json(status, body) {
+export function json(status, body) {
   return new Response(JSON.stringify(body), {
     status,
     headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' },
   });
 }
 
-async function accessToken(env, dc) {
+export async function accessToken(env, dc) {
   const now = Date.now();
   if (cachedToken && cachedToken.expires > now + 60_000) return cachedToken.value;
   const body = new URLSearchParams({
@@ -118,17 +118,18 @@ async function writeCount(env, url, kvKey, count, windowMs) {
 }
 
 // Checks all limits first and counts only when every one has room, so a blocked try does not use up another budget.
-async function overLimit(request, env, email) {
+// scope keeps the counters of each form apart (the tester sign-up, functions/api/testers.js, counts as 'tt').
+export async function overLimit(request, env, email, scope = 'nl', limits = LIMITS) {
   const now = Date.now();
   const net = networkOf(request.headers.get('cf-connecting-ip'));
-  const checks = [['global', 'all', LIMITS.global], ['addr', email.toLowerCase(), LIMITS.perAddress]];
-  if (net) checks.push(['net', net, LIMITS.perNetwork]);
+  const checks = [['global', 'all', limits.global], ['addr', email.toLowerCase(), limits.perAddress]];
+  if (net) checks.push(['net', net, limits.perNetwork]);
   const rows = [];
   for (const [kind, id, limit] of checks) {
     const slot = Math.floor(now / limit.windowMs);
-    const key = await hashKey(`nl-${kind}:${id}`);
-    const url = `https://rate.invalid/nl/${kind}/${key}/${slot}`;
-    const kvKey = `nl:${kind}:${key}:${slot}`;
+    const key = await hashKey(`${scope}-${kind}:${id}`);
+    const url = `https://rate.invalid/${scope}/${kind}/${key}/${slot}`;
+    const kvKey = `${scope}:${kind}:${key}:${slot}`;
     const count = await readCount(env, url, kvKey);
     if (count >= limit.max) return true;
     rows.push([url, kvKey, count, limit.windowMs]);
@@ -144,7 +145,7 @@ async function overLimit(request, env, email) {
 export const TURNSTILE_ACTION = 'newsletter';
 const TURNSTILE_HOSTS = /^(www\.)?starkllm\.com$/;
 const TURNSTILE_PREVIEW_HOSTS = /^([a-z0-9-]+\.)?starkllm-website\.pages\.dev$/;
-async function turnstileOk(env, form, request) {
+export async function turnstileOk(env, form, request, action = TURNSTILE_ACTION) {
   if (env.NL_TURNSTILE !== 'on') return true;
   if (!env.TURNSTILE_SECRET) return false;
   const token = String(form.get('cf-turnstile-response') || '');
@@ -158,17 +159,17 @@ async function turnstileOk(env, form, request) {
     if (!r.ok || data.success !== true) return false;
     const host = String(data.hostname || '').toLowerCase();
     const okHost = TURNSTILE_HOSTS.test(host) || (env.NL_ALLOW_PREVIEW === '1' && TURNSTILE_PREVIEW_HOSTS.test(host));
-    return okHost && data.action === TURNSTILE_ACTION;
+    return okHost && data.action === action;
   } catch {
     return false;
   }
 }
 
-function wantsHtml(request) {
+export function wantsHtml(request) {
   return !request.headers.get('x-nl') && (request.headers.get('accept') || '').includes('text/html');
 }
 
-function htmlAnswer(ok) {
+function htmlAnswer(ok, error) {
   const text = ok
     ? 'Fast geschafft: Bitte bestätigen Sie die Anmeldung über den Link in der E-Mail, die wir Ihnen gerade geschickt haben. / Almost done: please confirm with the link in the e-mail we just sent you.'
     : error === 'check'

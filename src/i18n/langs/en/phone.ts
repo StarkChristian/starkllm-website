@@ -49,6 +49,5 @@ export default {
       'Android 10 or newer. The app has no analytics and no crash reporting service, and it does not use Google’s background services (Google Play services).',
     ],
   },
-  play: { h2: 'Getting the Android app', text: 'The Android app is on Google Play in a test phase. Send your e-mail address to info@starkllm.com to get the link.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

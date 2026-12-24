@@ -378,7 +378,7 @@
     "Is the app on Google Play?"
    ],
    "page": "/phone",
-   "match": "The Android app is on Google Play in a test phase"
+   "match": "Leave your email address and we send you an invitation to test the app"
   },
   {
    "id": "scam",

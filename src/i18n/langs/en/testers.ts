@@ -1,0 +1,43 @@
+// Phone page, section "Get the Android app" (src/components/AndroidGet.astro): the app file (APK) from the GitHub release,
+// how to install it from outside Google Play, and the tester sign-up (functions/api/testers.js). English is the reference.
+// {v} = version of the app file, {size} = its size.
+export default {
+  apk: {
+    h2: 'Get the Android app',
+    lede: 'Download the app file (APK) directly from us. It is the same app, signed by us.',
+    button: 'Download for Android {v}',
+    size: 'Size',
+    needs: 'Android 10 or newer',
+    file: 'app file',
+    verify: 'To be sure the file is ours, compare its SHA‑256 checksum with this one:',
+    play: 'Also on Google Play',
+    soon: 'The app file comes with one of the next versions. Until then, you can sign up below to test the app.',
+    outsideH: 'Installing from outside Google Play',
+    outside: [
+      'Open the downloaded file on your phone, for example from the notification or the Downloads folder.',
+      'Android asks whether your browser or file app may install apps. Allow it for this one time.',
+      'Tap "Install". Afterwards you can switch that permission off again in the settings.',
+    ],
+    updates: 'An app installed from the file does not update itself through Google Play: when there is a new version, download the new file here and install it over the old one. Your pairing with the PC stays.',
+  },
+  testers: {
+    h2: 'Test new versions first',
+    lede: 'Leave your email address and we send you an invitation to test the app: on Android through Google Play, and later on the iPhone through Apple TestFlight.',
+    label: 'Email address',
+    which: 'Which phone?',
+    android: 'Android',
+    iphone: 'iPhone (later)',
+    both: 'Both',
+    hint: 'For Android, please use the address of the Google account on your phone; for the iPhone, the address of your Apple Account.',
+    consent: 'Yes, you may use my email address to send me invitations to test StarkLLM. It is used for nothing else, and I can have it removed at any time by writing to info@starkllm.com.',
+    confirm: 'You confirm by email first.',
+    privacyLink: 'Privacy policy',
+    button: 'Sign me up',
+    sent: 'Almost done: please check your inbox and click the confirmation link.',
+    invalid: 'Please enter a valid email address.',
+    needConsent: 'Please tick the box first, so we may write to you.',
+    failed: 'That did not work. Please try again in a moment.',
+    check: 'Please confirm that you are a person and try again.',
+    closed: 'The sign-up is not open yet. Please try again later.',
+  },
+};

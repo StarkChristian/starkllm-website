@@ -47,6 +47,5 @@ export default {
       'Android 10 oder neuer. Die App hat keine Analyse und keinen Absturzbericht-Dienst und nutzt nicht die Hintergrunddienste von Google (Google-Play-Dienste).',
     ],
   },
-  play: { h2: 'So erhalten Sie die Android-App', text: 'Die Android-App ist bei Google Play in einer Testphase. Senden Sie Ihre E-Mail-Adresse an info@starkllm.com, dann erhalten Sie den Link.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

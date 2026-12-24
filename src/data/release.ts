@@ -10,7 +10,8 @@ export const REPO_URL = `https://github.com/${REPO}`;
 type Asset = { name: string; url: string; size: number; sha256: string };
 // portable is null from 2.0.13 on: the Portable exe is no longer built (roadmap 2026-11-09).
 // mac: the disk image for Apple silicon (StarkLLM-v<version>-mac-arm64.dmg), from 2.9.0 on; missing or null = no Mac download shown.
-export type Release = { version: string; published: string; setup: Asset; portable: Asset | null; mac?: Asset | null };
+// android: the signed app file (StarkLLM-v<version>-android.apk); missing or null = the phone page shows no APK download.
+export type Release = { version: string; published: string; setup: Asset; portable: Asset | null; mac?: Asset | null; android?: Asset | null };
 
 const r = data as Release;
 if (!r?.version || !r.published || !r.setup?.url || !r.setup.size || !r.setup.sha256) {

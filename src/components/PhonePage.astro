@@ -5,6 +5,7 @@ import Icon from './Icon.astro';
 import AppShot from './AppShot.astro';
 import PhoneFrame from './PhoneFrame.astro';
 import CtaBand from './CtaBand.astro';
+import AndroidGet from './AndroidGet.astro';
 import { phone, start, desk } from '../i18n/site';
 import { phoneDrawing } from '../lib/drawings';
 import { dirOf } from '../i18n/ui';
@@ -84,10 +85,11 @@ const icons = ['key', 'home', 'relay', 'eyeoff', 'offline', 'lock'];
   </div>
 </section>
 
+<AndroidGet lang={lang} />
+
 <section class="section" aria-labelledby="limits-h">
-  <div class="wrap grid-2" style="align-items:start">
+  <div class="wrap">
     <div><h2 id="limits-h" style="font-size:var(--step-3);margin-bottom:var(--space-m)">{c.limits.h2}</h2><ul class="check-list">{c.limits.items.map((x) => <li>{x}</li>)}</ul></div>
-    <div class="callout"><h2>{c.play.h2}</h2><p>{c.play.text}</p></div>
   </div>
 </section>
 <CtaBand lang={lang} />

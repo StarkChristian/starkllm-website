@@ -6,6 +6,7 @@ import enMedia from './langs/en/media';
 import enStart from './langs/en/start';
 import enFeatures from './langs/en/features';
 import enPhone from './langs/en/phone';
+import enTesters from './langs/en/testers';
 import enPrivacy from './langs/en/privacy';
 import enAbout from './langs/en/about';
 import enChangelog from './langs/en/changelog';
@@ -21,6 +22,7 @@ export const media = lazy(() => byLang(import.meta.glob('./langs/*/media.ts', { 
 export const start = lazy(() => macFaq(macNow(byLang(import.meta.glob('./langs/*/start.ts', { eager: true, import: 'default' }), enStart, 'start')))) as Record<Lang, typeof enStart>;   // + "Is there a version for Mac?"
 export const features = lazy(() => byLang(import.meta.glob('./langs/*/features.ts', { eager: true, import: 'default' }), enFeatures, 'features')) as Record<Lang, typeof enFeatures>;
 export const phone = lazy(() => byLang(import.meta.glob('./langs/*/phone.ts', { eager: true, import: 'default' }), enPhone, 'phone')) as Record<Lang, typeof enPhone>;
+export const testers = lazy(() => byLang(import.meta.glob('./langs/*/testers.ts', { eager: true, import: 'default' }), enTesters, 'testers')) as Record<Lang, typeof enTesters>;   // phone page: APK + tester sign-up
 export const privacy = lazy(() => byLang(import.meta.glob('./langs/*/privacy.ts', { eager: true, import: 'default' }), enPrivacy, 'privacy')) as Record<Lang, typeof enPrivacy>;
 export const about = lazy(() => byLang(import.meta.glob('./langs/*/about.ts', { eager: true, import: 'default' }), enAbout, 'about')) as Record<Lang, typeof enAbout>;
 export const changelog = lazy(() => byLang(import.meta.glob('./langs/*/changelog.ts', { eager: true, import: 'default' }), enChangelog, 'changelog')) as Record<Lang, typeof enChangelog>;

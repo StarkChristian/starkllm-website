@@ -1,6 +1,6 @@
 // Checks a folder that is about to go live (dist/ after the build, or the gh-pages checkout before the push):
 //   node tools/deploy-check.mjs <folder>
-// Stops with exit code 1 when the newsletter endpoint is missing or differs from the source, when _headers is missing or
+// Stops with exit code 1 when the newsletter or tester endpoint is missing or differs from the source, when _headers is missing or
 // still has its placeholder, when a header line is longer than Cloudflare's 2,000 characters, or when a page has an inline
 // script whose hash is not in the CSP (the browser would block it) or an inline event handler, or when a page was
 // built with one of Cloudflare's Turnstile test keys.
@@ -25,11 +25,15 @@ export function testKeyPages(root) {
 
 export function checkDeployDir(root, sourceFunctions = path.resolve('functions')) {
   const problems = [];
-  const fn = path.join(root, 'functions', 'api', 'newsletter.js');
-  if (!fs.existsSync(fn)) problems.push('functions/api/newsletter.js is missing: the sign-up form would post to nothing');
-  else if (fs.existsSync(path.join(sourceFunctions, 'api', 'newsletter.js'))
-    && lf(fs.readFileSync(fn, 'utf8')) !== lf(fs.readFileSync(path.join(sourceFunctions, 'api', 'newsletter.js'), 'utf8'))) {
-    problems.push('functions/api/newsletter.js differs from the source branch');
+  // the newsletter endpoint, and the tester sign-up endpoint once the source has it (it imports the newsletter's code)
+  for (const name of ['newsletter.js', 'testers.js']) {
+    const fn = path.join(root, 'functions', 'api', name);
+    const src = path.join(sourceFunctions, 'api', name);
+    if (name !== 'newsletter.js' && !fs.existsSync(src)) continue;
+    if (!fs.existsSync(fn)) problems.push(`functions/api/${name} is missing: the sign-up form would post to nothing`);
+    else if (fs.existsSync(src) && lf(fs.readFileSync(fn, 'utf8')) !== lf(fs.readFileSync(src, 'utf8'))) {
+      problems.push(`functions/api/${name} differs from the source branch`);
+    }
   }
   const hf = path.join(root, '_headers');
   if (!fs.existsSync(hf)) return [...problems, '_headers is missing'];
