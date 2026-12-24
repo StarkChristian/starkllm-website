@@ -25,7 +25,6 @@
 - **Backup.** A workspace that you open while a backup runs no longer spoils the backup.
 - **Long chats.** An answer that went round in circles and was stopped is no longer copied into later answers.
 - **Your own models.** A model you made yourself with Ollama never becomes the chat model by itself. You can still choose it in the Model Hub.
-- **The Android app in Portuguese** too.
 - **Coming soon: install with winget and Homebrew.** After the release, StarkLLM can also be installed from the terminal: with winget on Windows and with Homebrew on the Mac.
 - Many smaller fixes.
 
@@ -33,9 +32,17 @@
 
 - **You need:** a Mac with Apple silicon (M1 or newer), macOS 15 or newer, 8 GB of memory (16 GB or more is better), 15 GB of free space, and [Ollama](https://ollama.com), which runs the AI models. Intel Macs are not supported.
 - **Install:** open the .dmg file and drag StarkLLM to Applications. The app is signed and checked by Apple.
-- **Macs with less than 20 GB of memory** get the small AI models at the first start, like a PC without a graphics card. The answers are a little weaker, but enough memory stays free for everything else.
+- **Macs with less than 20 GB of memory:** a new installation gets the smaller AI model.
 - **The Keychain.** The app opens without waiting when macOS asks about the Keychain. If you say no, StarkLLM tells you that it cannot open or save passwords and keys until you allow it.
 - **Not on the Mac yet:** web tasks in StarkLLM's own browser window, the terminal, connections that start a program, recording the sound of the Mac in a meeting, and installing updates by itself. StarkLLM tells you about a new version and opens the download page.
+
+### The Android app
+
+- **Portuguese.** The Android app speaks Portuguese too.
+- **Tablets.** In a wide window the list of chats and the open chat are side by side. In Persian and Arabic the list is on the right.
+- **Language.** Changing the language changes the whole app at once. The language can be chosen before the phone is paired with the PC.
+- **What you typed stays** when you turn the tablet, and when Android closed the app in the background.
+- **A new chat page and start page.** The app says honestly whether the PC can be reached, and it opens without it too.
 
 Answers depend on the AI model and can still be wrong: please check an important date or amount against the letter.
 

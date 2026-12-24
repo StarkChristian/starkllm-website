@@ -946,6 +946,67 @@
    "match": "Mac 上暂时没有：在 StarkLLM 自带浏览器窗口中的网页任务",
    "since": "2.9.0",
    "mac": true
+  },
+  {
+   "id": "pt290",
+   "q": [
+    "StarkLLM 支持葡萄牙语吗？",
+    "应用有葡萄牙语版本吗？"
+   ],
+   "page": "/zh/manual",
+   "match": "葡萄牙语。 应用、帮助和安装程序现在支持葡萄牙语。这是第",
+   "since": "2.9.0"
+  },
+  {
+   "id": "tables290",
+   "q": [
+    "StarkLLM 能读取 PDF 中的表格吗？",
+    "可以把 PDF 中的表格保存为 Excel 吗？"
+   ],
+   "page": "/zh/manual",
+   "match": "PDF 中的表格。 PDF 中带线条的表格可以按表格查看",
+   "since": "2.9.0"
+  },
+  {
+   "id": "ownmodel290",
+   "q": [
+    "我自己制作的模型会成为聊天模型吗？",
+    "我自己的 Ollama 模型会怎样？"
+   ],
+   "page": "/zh/manual",
+   "match": "您自己的模型。 您用 Ollama 自己制作的模型，永远",
+   "since": "2.9.0"
+  },
+  {
+   "id": "winget290",
+   "q": [
+    "可以用 winget 或 Homebrew 安装 StarkLLM 吗？",
+    "可以在终端中安装 StarkLLM 吗？"
+   ],
+   "page": "/zh/manual",
+   "match": "即将推出：用 winget 和 Homebrew 安装。",
+   "since": "2.9.0"
+  },
+  {
+   "id": "macsmall290",
+   "q": [
+    "8 GB 或 16 GB 内存的 Mac 会使用哪个模型？",
+    "我的 Mac 会使用较小的模型吗？"
+   ],
+   "page": "/zh/manual",
+   "match": "内存少于 20 GB 的 Mac 在全新安装时会使用较小",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "android290",
+   "q": [
+    "Android 应用有哪些新功能？",
+    "Android 应用能在平板电脑上使用吗？"
+   ],
+   "page": "/zh/manual",
+   "match": "平板电脑。 在宽窗口中，对话列表和打开的对话并排显示。在",
+   "since": "2.9.0"
   }
  ],
  "exclude": [

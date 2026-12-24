@@ -899,6 +899,67 @@
    "match": "Todavía no en el Mac: las tareas web en la ventana de navegador propia de StarkLLM",
    "since": "2.9.0",
    "mac": true
+  },
+  {
+   "id": "pt290",
+   "q": [
+    "¿StarkLLM está en portugués?",
+    "¿La app habla portugués?"
+   ],
+   "page": "/es/manual",
+   "match": "Portugués. La aplicación, su ayuda y el instalador hablan ahora portugués. Es el undécimo",
+   "since": "2.9.0"
+  },
+  {
+   "id": "tables290",
+   "q": [
+    "¿Puede StarkLLM leer tablas en PDF?",
+    "¿Puedo guardar una tabla de un PDF como Excel?"
+   ],
+   "page": "/es/manual",
+   "match": "Tablas en los PDF. Una tabla con líneas en un PDF se puede ver como tabla y guardar como",
+   "since": "2.9.0"
+  },
+  {
+   "id": "ownmodel290",
+   "q": [
+    "¿Un modelo que creé yo se convierte en el modelo de chat?",
+    "¿Qué pasa con mi propio modelo de Ollama?"
+   ],
+   "page": "/es/manual",
+   "match": "Sus propios modelos. Un modelo que usted creó con Ollama nunca se convierte por sí solo",
+   "since": "2.9.0"
+  },
+  {
+   "id": "winget290",
+   "q": [
+    "¿Puedo instalar StarkLLM con winget o Homebrew?",
+    "¿Puedo instalar StarkLLM desde el terminal?"
+   ],
+   "page": "/es/manual",
+   "match": "Pronto: instalar con winget y Homebrew. Tras la publicación, StarkLLM también se podrá",
+   "since": "2.9.0"
+  },
+  {
+   "id": "macsmall290",
+   "q": [
+    "¿Qué modelo de IA recibe un Mac con 8 o 16 GB?",
+    "¿Mi Mac recibe un modelo más pequeño?"
+   ],
+   "page": "/es/manual",
+   "match": "Los Mac con menos de 20 GB de memoria reciben el modelo de IA más pequeño en una",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "android290",
+   "q": [
+    "¿Qué hay de nuevo en la app de Android?",
+    "¿La app de Android funciona en tabletas?"
+   ],
+   "page": "/es/manual",
+   "match": "Tabletas. En una ventana ancha, la lista de chats y el chat abierto aparecen uno al lado",
+   "since": "2.9.0"
   }
  ],
  "exclude": [
