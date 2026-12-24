@@ -199,13 +199,13 @@ html :is(.lucy-bubble, .lucy-pop) { background: var(--surface); border-color: va
 /* =====================================================================================================================
    Home
    ===================================================================================================================== */
-.f-h1 { font-size: clamp(2.55rem, 1.35rem + 5.4vw, 6rem); font-weight: 780; line-height: calc(1 * var(--lh-scale, 1)); letter-spacing: -0.045em; color: #fff; max-width: 15ch; }
+.f-h1 { font-size: clamp(2.5rem, 1.4rem + 4.4vw, 5rem); font-weight: 780; line-height: calc(1 * var(--lh-scale, 1)); letter-spacing: -0.045em; color: #fff; max-width: 15ch; }
 .f-h1 span { display: block; }
 /* the second sentence is underlined with the gold marker */
 .f-h1 .hl { display: inline; background: linear-gradient(transparent 68%, rgb(246 188 69 / 0.95) 68% 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; padding-inline: 0.06em; margin-inline: -0.06em; }
-:root:is(:lang(ar), :lang(fa)) .f-h1 { letter-spacing: 0; line-height: 1.35; font-weight: 800; font-size: clamp(2.3rem, 1.3rem + 4.4vw, 5rem); }
+:root:is(:lang(ar), :lang(fa)) .f-h1 { letter-spacing: 0; line-height: 1.35; font-weight: 800; font-size: clamp(2.2rem, 1.3rem + 3.6vw, 4.2rem); }
 :root:is(:lang(ar), :lang(fa)) .f-h1 .hl { background: linear-gradient(transparent 74%, rgb(246 188 69 / 0.95) 74% 90%, transparent 90%); }
-:root:is(:lang(zh), :lang(ja)) .f-h1 { letter-spacing: 0; line-height: 1.25; font-size: clamp(2.2rem, 1.3rem + 3.8vw, 4.6rem); max-width: none; }
+:root:is(:lang(zh), :lang(ja)) .f-h1 { letter-spacing: 0; line-height: 1.25; font-size: clamp(2.1rem, 1.3rem + 3.2vw, 4rem); max-width: none; }
 .f-h2 { font-size: clamp(2rem, 1.3rem + 3vw, 4rem); font-weight: 760; line-height: calc(1.05 * var(--lh-scale, 1)); max-width: 20ch; }
 :root:is(:lang(zh), :lang(ja)) .f-h2 { font-size: clamp(1.8rem, 1.3rem + 2vw, 3rem); line-height: 1.3; max-width: none; }
 :root:is(:lang(ar), :lang(fa)) .f-h2 { line-height: 1.4; font-size: clamp(1.9rem, 1.3rem + 2.5vw, 3.4rem); }
@@ -220,18 +220,18 @@ html :is(.lucy-bubble, .lucy-pop) { background: var(--surface); border-color: va
 .f-more { margin-block-start: var(--space-l); max-inline-size: none; }
 
 /* hero */
-.f-hero { margin: 0.4rem clamp(0.4rem, 1.2vw, 1.25rem) 0; border-radius: var(--r-2xl); padding-block: clamp(2.4rem, 5vw, 5rem) 0; }
-.f-hero-in { display: grid; gap: clamp(2rem, 4vw, 3.5rem); }
+.f-hero { margin: 0.4rem clamp(0.4rem, 1.2vw, 1.25rem) 0; border-radius: var(--r-2xl); padding-block: clamp(1.8rem, 3.2vw, 3.2rem) 0; }
+.f-hero-in { display: grid; gap: clamp(1.8rem, 2.8vw, 2.6rem); }
 .f-hero-copy { display: grid; justify-items: center; text-align: center; gap: 0; }
-.f-hero-copy .f-h1 { margin-inline: auto; max-width: 16ch; }
+.f-hero-copy .f-h1 { margin-inline: auto; max-width: 26ch; }
 :root:is(:lang(zh), :lang(ja)) .f-hero-copy .f-h1 { max-width: none; }
-.f-pill { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; margin-block-end: 1.6rem; padding-block: 0.3rem; padding-inline: 0.35rem 0.9rem; border-radius: 999px; background: rgb(255 255 255 / 0.08); border: 1px solid rgb(255 255 255 / 0.22); color: #E7E9FA; font-size: var(--step--1); text-decoration: none; text-align: start; }
+.f-pill { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; margin-block-end: 1.2rem; padding-block: 0.3rem; padding-inline: 0.35rem 0.9rem; border-radius: 999px; background: rgb(255 255 255 / 0.08); border: 1px solid rgb(255 255 255 / 0.22); color: #E7E9FA; font-size: var(--step--1); text-decoration: none; text-align: start; }
 .f-pill b { flex: none; padding: 0.2em 0.7em; border-radius: 999px; background: var(--gold); color: var(--on-gold); font-weight: 680; }
 .f-pill .ico { flex: none; }
 .f-pill:hover { border-color: var(--gold); }
-.f-lede { margin-block-start: 1.6rem; max-width: 40em; font-size: var(--step-1); line-height: calc(1.5 * var(--lh-scale, 1)); color: #D5D8EE; text-wrap: balance; }
-.f-acts { margin-block-start: 2rem; justify-content: center; gap: 0.8rem; }
-.f-meta { margin-block-start: 1.1rem; font-size: var(--step--1); color: #AEB3D4; max-inline-size: none; }
+.f-lede { margin-block-start: 1.2rem; max-width: 40em; font-size: var(--step-1); line-height: calc(1.5 * var(--lh-scale, 1)); color: #D5D8EE; text-wrap: balance; }
+.f-acts { margin-block-start: 1.5rem; justify-content: center; gap: 0.8rem; }
+.f-meta { margin-block-start: 0.9rem; font-size: var(--step--1); color: #AEB3D4; max-inline-size: none; }
 .f-stage { position: relative; width: min(100%, 68rem); margin-inline: auto; padding-inline: clamp(0rem, 4vw, 3rem); margin-block-end: calc(-1 * clamp(2rem, 6vw, 5rem)); }
 .f-win .window { border-radius: clamp(12px, 1.6vw, 20px); border: 1px solid rgb(255 255 255 / 0.2); box-shadow: 0 50px 100px -30px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(0 0 0 / 0.4), 0 0 120px -20px rgb(122 60 255 / 0.55); }
 .f-win .shot-frame { border-radius: 0; }
@@ -240,7 +240,8 @@ html :is(.lucy-bubble, .lucy-pop) { background: var(--surface); border-color: va
 .f-stage-lucy { position: absolute; inset-inline-start: clamp(-0.5rem, -1vw, 0rem); inset-block-end: -4%; width: clamp(5rem, 13%, 9.5rem); }
 .f-stage-lucy .lucy { width: 100%; height: auto; }
 @media (prefers-reduced-motion: no-preference) {
-  @keyframes f-rise { from { opacity: 0; translate: 0 26px; } }
+  /* only a move, never hidden: the pictures are there even if an animation does not run */
+  @keyframes f-rise { from { translate: 0 34px; } }
   /* the words are there at once; only the pictures rise in */
   .f-win { animation: f-rise 0.8s 0.05s var(--ease-out) both; }
   .f-stage-phone { animation: f-rise 0.8s 0.25s var(--ease-out) both; }
@@ -392,6 +393,7 @@ html :is(.lucy-bubble, .lucy-pop) { background: var(--surface); border-color: va
 @media (max-width: 640px) {
   .f-hero .btn.big { width: 100%; }
   .f-stage-phone { inset-block-end: -10%; width: 24%; }
-  .f-stage-lucy { width: 17%; inset-block-end: -9%; }
+  /* on a phone Lucy is already in her corner (the dock): one Lucy is enough */
+  .f-stage-lucy { display: none; }
 }
 @media print { .f-sky { display: none; } .night { background: #fff; color: #000; color-scheme: light; } }

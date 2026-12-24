@@ -16,6 +16,7 @@ npm run check-i18n     # build first; checks <html lang>, canonical, hreflang, l
 |---|---|
 | `src/layouts/SiteLayout.astro` | The page shell: nav, footer, fonts, design tokens, canonical, hreflang, Open Graph (one image per page, `src/pages/og/`), JSON-LD, speculation rules, theme toggle. |
 | `src/styles/{tokens,base,components}.css` | The 2026 design system: OKLCH colours with `light-dark()`, type scale, spacing, components. No framework. |
+| `src/styles/fable.css`, `src/components/HomeF.astro` | Trial redesign "Daylight" (branch `design/fable-redesign`, Dec 2026): the style layer loaded last by `SiteLayout` and the home page. Night stages (`.night`) only set `color-scheme: dark`, so every `light-dark()` token inside takes its dark value. The home of design D (`HomeD.astro`, `site-d.css`) is still in the tree and no longer used by the pages. |
 | `src/i18n/langs/<lang>/{common,media,start,features,phone,privacy,about,changelog}.ts` | Texts of the 2026 pages, one file per language and page, loaded by `src/i18n/site.ts`. es/fr/it/tr: see `docs/translating-2026.md`. |
 | `src/components/AppShot.astro` | App screenshots by media name, with a placeholder until the file exists (see "Media"). |
 | `src/data/RELEASE_NOTES.md`, `src/data/changelog.ts` | The app's release notes, parsed at build time into `/changelog`. Copy the new file over it for a new release. |
