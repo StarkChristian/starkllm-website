@@ -5,12 +5,11 @@ import '../styles/base.css';
 import '../styles/components.css';
 import '../styles/cjk.css';
 import '../styles/desk.css';
-import '../styles/site-d.css';
+import '../styles/fable.css';
 import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import LucyGuide from '../components/LucyGuide.astro';
 import Lightbox from '../components/Lightbox.astro';
-import Backdrop from '../components/Backdrop.astro';
 import { lucyProfile, lucyLangFor } from '../i18n/lucy';
 import { alternatesFor, absoluteUrl, languages, langTag, ui, SITE, dirOf, defaultLang, type Lang } from '../i18n/ui';
 import { ogPathFor } from '../lib/pagemeta';
@@ -72,7 +71,7 @@ const speculation = JSON.stringify({
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     {langTargets && <script is:inline data-lang-targets={langTargets} set:html={langScript} />}
     <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#07090F" />
+    <meta name="theme-color" content="#0B0F2E" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
@@ -106,7 +105,6 @@ const speculation = JSON.stringify({
   </head>
   <body>
     <a class="skip" href="#main">{ui[lang].skip}</a>
-    <Backdrop />
     <SiteNav lang={lang} path={path} />
     <main id="main"><slot /></main>
     <LucyGuide lang={lucyLangFor(path, lang)} profile={lucyKind} />
@@ -121,7 +119,7 @@ const speculation = JSON.stringify({
         var b = e.target.closest && e.target.closest('[data-theme-toggle]');
         if (!b) return;
         var d = document.documentElement, cur = d.getAttribute('data-theme');
-        var dark = cur ? cur === 'dark' : true; // design D: dark unless light was picked
+        var dark = cur ? cur === 'dark' : !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches); // without a choice the page follows the system
         var next = dark ? 'light' : 'dark';
         d.setAttribute('data-theme', next);
         try { localStorage.setItem('theme', next); } catch (err) {}
