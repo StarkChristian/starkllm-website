@@ -21,6 +21,8 @@
 - **The tour** no longer comes back after "Skip".
 - **Persian and Arabic.** Switches, the name of a backup file and the starter cards follow the language.
 - **A locked app.** The installed app checks at its start that its own program files are unchanged, and it has no developer tools. With this come more security improvements.
+- **Is this letter fake?** A question whether a letter is phishing or fake gets the scam check in every language.
+- **Backup.** A workspace that you open while a backup runs no longer spoils the backup.
 - **Long chats.** An answer that went round in circles and was stopped is no longer copied into later answers.
 - **Your own models.** A model you made yourself with Ollama never becomes the chat model by itself. You can still choose it in the Model Hub.
 - **The Android app in Portuguese** too.
