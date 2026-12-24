@@ -12,7 +12,7 @@ const t: ModelsText = {
   cols: ['Se vuole …', 'Modello', 'Download', 'Al Suo PC serve'],
   rows: {
     letters: { want: 'Lettere, bollette e scadenze su un normale portatile', needs: '8 GB di memoria. Non serve una scheda grafica.', note: 'StarkLLM lo sceglie sulla maggior parte dei portatili. Va bene per importi, date e risposte brevi.' },
-    long: { want: 'Documenti lunghi e contratti, risposte più accurate', needs: 'Una scheda grafica con 11 GB di memoria video, oppure un Mac con 16 GB di memoria.', note: 'StarkLLM lo sceglie su PC come questi. Le sue risposte sono più accurate di quelle del modello piccolo.' },
+    long: { want: 'Documenti lunghi e contratti, risposte più accurate', needs: 'Una scheda grafica con 11 GB di memoria video, oppure un Mac con 24 GB di memoria.', note: 'StarkLLM lo sceglie su PC come questi. Le sue risposte sono più accurate di quelle del modello piccolo.' },
     best: { want: 'Le risposte più accurate, le attività web e il terminale', needs: 'Una scheda grafica con 20 GB di memoria video, oppure un Mac con 32 GB di memoria.', note: 'StarkLLM lo sceglie su PC come questi. Le attività web e il terminale funzionano meglio con un modello di questa dimensione o più grande.' },
     photos: { want: 'Foto e scansioni di lettere', needs: 'Piccolo: 8 GB di memoria. Medio: 11 GB di memoria video. Grande: 20 GB di memoria video.', note: 'Un modello per le immagini legge la foto, poi risponde il modello di chat. StarkLLM lo scarica la prima volta che aggiunge una foto o una scansione.' },
     small: { want: 'Un PC vecchio o piccolo', needs: 'Almeno 4 GB di memoria, meglio 8 GB.', note: 'Il modello più piccolo e veloce. Sbaglia di più con i documenti: controlli le sue risposte.' },

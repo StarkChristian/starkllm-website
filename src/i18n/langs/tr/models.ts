@@ -12,7 +12,7 @@ const t: ModelsText = {
   cols: ['İstediğiniz şey …', 'Model', 'İndirme', 'Bilgisayarınızın ihtiyacı'],
   rows: {
     letters: { want: 'Sıradan bir dizüstü bilgisayarda mektuplar, faturalar ve son tarihler', needs: '8 GB bellek. Ekran kartı gerekmez.', note: 'StarkLLM onu çoğu dizüstü bilgisayarda seçer. Tutarlar, tarihler ve kısa yanıtlar için iyidir.' },
-    long: { want: 'Uzun belgeler ve sözleşmeler, daha özenli yanıtlar', needs: '11 GB video belleği olan bir ekran kartı veya 16 GB belleği olan bir Mac.', note: 'StarkLLM onu bu tür bilgisayarlarda seçer. Yanıtları küçük modelinkinden daha özenlidir.' },
+    long: { want: 'Uzun belgeler ve sözleşmeler, daha özenli yanıtlar', needs: '11 GB video belleği olan bir ekran kartı veya 24 GB belleği olan bir Mac.', note: 'StarkLLM onu bu tür bilgisayarlarda seçer. Yanıtları küçük modelinkinden daha özenlidir.' },
     best: { want: 'En özenli yanıtlar, web görevleri ve terminal', needs: '20 GB video belleği olan bir ekran kartı veya 32 GB belleği olan bir Mac.', note: 'StarkLLM onu bu tür bilgisayarlarda seçer. Web görevleri ve terminal, bu boyutta veya daha büyük bir modelle en iyi çalışır.' },
     photos: { want: 'Mektupların fotoğrafları ve taramaları', needs: 'Küçük: 8 GB bellek. Orta: 11 GB video belleği. Büyük: 20 GB video belleği.', note: 'Bir görsel modeli fotoğrafı okur; sonra sohbet modeli yanıt verir. StarkLLM onu, ilk kez fotoğraf veya tarama eklediğinizde indirir.' },
     small: { want: 'Eski veya küçük bir bilgisayar', needs: 'En az 4 GB bellek, 8 GB daha iyidir.', note: 'En küçük ve en hızlı model. Belgelerde daha çok hata yapar: yanıtlarını kontrol edin.' },

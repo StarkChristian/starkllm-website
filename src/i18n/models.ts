@@ -7,7 +7,7 @@ import type { Lang } from './ui';
 
 /** One row per use: the model names (from the app's list), the download size and what the computer needs. */
 export const ROWS = [
-  { id: 'letters', models: ['qwen3:4b'], size: '2.5 GB' },
+  { id: 'letters', models: ['qwen3:4b-instruct', 'gemma3:4b'], size: '2.5 / 3.3 GB' },   // gemma3:4b for fa, tr, ar, pt, ja (text_by_language)
   { id: 'long', models: ['qwen3:8b'], size: '5.2 GB' },
   { id: 'best', models: ['qwen3:14b'], size: '9.3 GB' },
   { id: 'photos', models: ['gemma3:4b', 'qwen2.5vl:7b', 'gemma3:12b'], size: '3.3 / 6.0 / 8.1 GB' },
@@ -45,7 +45,7 @@ const en: ModelsText = {
   cols: ['If you want …', 'Model', 'Download', 'Your computer needs'],
   rows: {
     letters: { want: 'Letters, bills and deadlines on an ordinary laptop', needs: '8 GB of memory. No graphics card needed.', note: 'StarkLLM chooses it on most laptops. Good for amounts, dates and short answers.' },
-    long: { want: 'Long documents and contracts, more careful answers', needs: 'A graphics card with 11 GB of video memory, or a Mac with 16 GB of memory.', note: 'StarkLLM chooses it on computers like these. Its answers are more careful than those of the small model.' },
+    long: { want: 'Long documents and contracts, more careful answers', needs: 'A graphics card with 11 GB of video memory, or a Mac with 24 GB of memory.', note: 'StarkLLM chooses it on computers like these. Its answers are more careful than those of the small model.' },
     best: { want: 'The most careful answers, web tasks and the terminal', needs: 'A graphics card with 20 GB of video memory, or a Mac with 32 GB of memory.', note: 'StarkLLM chooses it on computers like these. Web tasks and the terminal work best with a model of this size or larger.' },
     photos: { want: 'Photos and scans of letters', needs: 'Small: 8 GB of memory. Medium: 11 GB of video memory. Large: 20 GB of video memory.', note: 'An image model reads the photo; the chat model then answers. StarkLLM downloads it the first time you add a photo or scan.' },
     small: { want: 'An old or small computer', needs: '4 GB of memory at least, 8 GB is better.', note: 'The smallest and fastest model. It makes more mistakes with documents: check its answers.' },
@@ -79,7 +79,7 @@ const de: ModelsText = {
   cols: ['Wenn Sie …', 'Modell', 'Download', 'Ihr Computer braucht'],
   rows: {
     letters: { want: 'Briefe, Rechnungen und Fristen auf einem normalen Laptop', needs: '8 GB Arbeitsspeicher. Keine Grafikkarte nötig.', note: 'StarkLLM wählt es auf den meisten Laptops. Gut für Beträge, Daten und kurze Antworten.' },
-    long: { want: 'Lange Dokumente und Verträge, sorgfältigere Antworten', needs: 'Eine Grafikkarte mit 11 GB Grafikspeicher oder ein Mac mit 16 GB Arbeitsspeicher.', note: 'StarkLLM wählt es auf solchen Computern. Seine Antworten sind sorgfältiger als die des kleinen Modells.' },
+    long: { want: 'Lange Dokumente und Verträge, sorgfältigere Antworten', needs: 'Eine Grafikkarte mit 11 GB Grafikspeicher oder ein Mac mit 24 GB Arbeitsspeicher.', note: 'StarkLLM wählt es auf solchen Computern. Seine Antworten sind sorgfältiger als die des kleinen Modells.' },
     best: { want: 'Die sorgfältigsten Antworten, Web-Aufgaben und das Terminal', needs: 'Eine Grafikkarte mit 20 GB Grafikspeicher oder ein Mac mit 32 GB Arbeitsspeicher.', note: 'StarkLLM wählt es auf solchen Computern. Web-Aufgaben und das Terminal funktionieren am besten mit einem Modell dieser Größe oder größer.' },
     photos: { want: 'Fotos und Scans von Briefen', needs: 'Klein: 8 GB Arbeitsspeicher. Mittel: 11 GB Grafikspeicher. Groß: 20 GB Grafikspeicher.', note: 'Ein Bildmodell liest das Foto, dann antwortet das Chatmodell. StarkLLM lädt es, wenn Sie zum ersten Mal ein Foto oder einen Scan hinzufügen.' },
     small: { want: 'Ein älterer oder kleiner Computer', needs: 'Mindestens 4 GB Arbeitsspeicher, besser 8 GB.', note: 'Das kleinste und schnellste Modell. Bei Dokumenten macht es mehr Fehler: Prüfen Sie seine Antworten.' },
