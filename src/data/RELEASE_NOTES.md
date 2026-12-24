@@ -25,6 +25,7 @@
 - **Backup.** A workspace that you open while a backup runs no longer spoils the backup.
 - **Long chats.** An answer that went round in circles and was stopped is no longer copied into later answers.
 - **Your own models.** A model you made yourself with Ollama never becomes the chat model by itself. You can still choose it in the Model Hub.
+- **A badge at the top** shows whether StarkLLM is connected, offline or confidential.
 - **Coming soon: install with winget and Homebrew.** After the release, StarkLLM can also be installed from the terminal: with winget on Windows and with Homebrew on the Mac.
 - Many smaller fixes.
 
