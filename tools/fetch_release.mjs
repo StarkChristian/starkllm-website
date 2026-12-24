@@ -52,8 +52,10 @@ const pick = (suffix, optional = false) => {
 };
 
 // The Mac disk image (Apple silicon) exists from 2.9.0 on; a release without it shows no Mac download.
-const out = { version, published, setup: pick('-Setup.exe'), portable: pick('-Portable.exe', true), mac: pick('-mac-arm64.dmg', true), fetched: new Date().toISOString() };
+// The Android app file (StarkLLM-v<version>-android.apk, signed) is optional too; without it the phone page shows no APK.
+const out = { version, published, setup: pick('-Setup.exe'), portable: pick('-Portable.exe', true), mac: pick('-mac-arm64.dmg', true), android: pick('-android.apk', true), fetched: new Date().toISOString() };
 mkdirSync(new URL('.', OUT), { recursive: true });
 writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n');
 console.log(`[release] v${out.version} of ${out.published}, ${out.setup.name}, ${out.setup.size} bytes, sha256 ${out.setup.sha256.slice(0, 12)}...`);
+console.log(out.android ? `[release] Android: ${out.android.name}, ${out.android.size} bytes, sha256 ${out.android.sha256.slice(0, 12)}...` : '[release] Android: no *-android.apk in this release, the phone page offers the tester sign-up only.');
 console.log(out.mac ? `[release] Mac: ${out.mac.name}, ${out.mac.size} bytes, sha256 ${out.mac.sha256.slice(0, 12)}...` : '[release] Mac: no *-mac-arm64.dmg in this release, the site offers no Mac download.');

@@ -47,6 +47,5 @@ export default {
       'Android 10 ou mais recente. O aplicativo não tem análise de uso nem serviço de relatório de falhas, e não usa os serviços em segundo plano do Google (Google Play Services).',
     ],
   },
-  play: { h2: 'Como obter o aplicativo Android', text: 'O aplicativo Android está no Google Play em fase de teste. Envie o seu endereço de e-mail para info@starkllm.com para receber o link.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

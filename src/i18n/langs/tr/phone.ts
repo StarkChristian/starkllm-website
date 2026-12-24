@@ -49,6 +49,5 @@ export default {
       'Android 10 veya daha yenisi. Uygulamada analiz aracı ve çökme raporlama hizmeti yoktur; Google’ın arka plan hizmetlerini (Google Play hizmetleri) da kullanmaz.',
     ],
   },
-  play: { h2: 'Android uygulamasını edinme', text: 'Android uygulaması Google Play’de test aşamasındadır. Bağlantıyı almak için e-posta adresinizi info@starkllm.com adresine gönderin.' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

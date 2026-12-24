@@ -47,6 +47,5 @@ export default {
       'Android 10以降が必要です。アプリにはアクセス解析もクラッシュ報告サービスもなく、Googleのバックグラウンドサービス（Google Playサービス）も使いません。',
     ],
   },
-  play: { h2: 'Androidアプリの入手方法', text: 'AndroidアプリはGoogle Playでテスト段階にあります。メールアドレスをinfo@starkllm.comまでお送りいただくと、リンクをお送りします。' },
   shots: { pc: '12-settings-phone', phone: 'phone-01-chat' },
 };

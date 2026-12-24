@@ -5,7 +5,8 @@
 // check; its script is loaded only when the visitor goes into the email field. Without a key the page loads no third-party
 // script. Rendered only while src/config/newsletter.ts switches it on (or with the
 // local preview flag).
-// Used in the footer of every page (SiteFooter.astro) and on the download page (DownloadPage.astro).
+// Used in the footer of every page (SiteFooter.astro) and on the download page (DownloadPage.astro). Its scripts also send
+// the tester sign-up of the phone page (AndroidGet.astro), which carries the same data-nl-* attributes.
 import { NEWSLETTER, NEWSLETTER_SHOW, NEWSLETTER_FORCED, TURNSTILE_SITEKEY } from '../config/newsletter';
 import { newsletter, newsletterPrivacyHref } from '../i18n/newsletter';
 import type { Lang } from '../i18n/ui';
@@ -157,7 +158,9 @@ const siteKey = NEWSLETTER_FORCED ? '' : TURNSTILE_SITEKEY;
                 .then(function (d) {
                   if (d && d.ok) { done(); return; }
                   if (check) check.end(false);
-                  say(d && d.error === 'invalid' ? form.dataset.invalid : d && d.error === 'check' ? form.dataset.check : form.dataset.failed);
+                  // consent and closed: the tester sign-up on the phone page (AndroidGet.astro) uses this script too
+                  var e = d && d.error;
+                  say(e === 'invalid' ? form.dataset.invalid : e === 'check' ? form.dataset.check : e === 'consent' && form.dataset.consent ? form.dataset.consent : e === 'closed' && form.dataset.closed ? form.dataset.closed : form.dataset.failed);
                 }, function () { if (check) check.end(false); say(form.dataset.failed); })
                 .finally(function () { button.disabled = false; });
             };

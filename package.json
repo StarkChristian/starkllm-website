@@ -14,7 +14,8 @@
     "check-bidi": "node tools/bidi-isolate.mjs --root dist --check",
     "release": "node tools/fetch_release.mjs",
     "deploy-check": "node tools/deploy-check.mjs",
-    "test-newsletter": "node --test tests/newsletter.test.mjs"
+    "test-newsletter": "node --test tests/newsletter.test.mjs",
+    "test-testers": "node --test tests/testers.test.mjs"
   },
   "dependencies": {
     "astro": "^7.4.1"
