@@ -33,7 +33,7 @@ export default {
     "file": "Mac 用ディスクイメージ",
     "verify": "Mac の「ターミナル」で確認：",
     "terminal": "Mac では、ダウンロードページの .dmg ファイルで StarkLLM をインストールしてください。",
-    "desc": "Windows・Mac用StarkLLM {v}のダウンロード：お使いのPC上で、あなたの文書をもとに答える無料・オープンソースのAIアシスタントです。インストーラー、SHA-256、セットアップ、動作要件。",
+    "desc": "Windows・Mac用StarkLLM {v}のダウンロード：お使いのコンピューター上で、あなたの文書をもとに答える無料・オープンソースのAIアシスタントです。インストーラー、SHA-256、セットアップ、動作要件。",
     "winButton": "Windows 版 v{v} をダウンロード（.exe）",
     "termText": "「ターミナル」で 1 行を実行すると、GitHub から最新のリリースをダウンロードし、SHA-256 チェックサム、Apple の署名、Apple による確認を調べたうえで、StarkLLM を「アプリケーション」にコピーします。",
     "swap": [

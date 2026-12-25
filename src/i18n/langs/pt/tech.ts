@@ -44,10 +44,10 @@ const pages = {
   },
   'tech-knowledge-base': {
     title: 'Base de conhecimento | StarkLLM', eyebrow: 'Biblioteca',
-    h1: 'Base de conhecimento', lede: 'Uma pasta do seu PC na qual qualquer chat pode pesquisar.',
+    h1: 'Base de conhecimento', lede: 'Uma pasta do seu computador na qual qualquer chat pode pesquisar.',
     shot: 'kb', shotAlt: 'A base de conhecimento do StarkLLM com uma pasta indexada (interface em inglês)',
     sections: s(pt,
-      'A base de conhecimento é uma pasta do seu PC (por padrão, «StarkLLM Knowledge Base», dentro de Documentos) cujos arquivos o StarkLLM indexa e mantém atualizados.',
+      'A base de conhecimento é uma pasta do seu computador (por padrão, «StarkLLM Knowledge Base», dentro de Documentos) cujos arquivos o StarkLLM indexa e mantém atualizados.',
       'Material de consulta, como procedimentos, manuais ou anotações, é necessário em muitos projetos. Sem uma biblioteca compartilhada, você teria de enviar os mesmos arquivos para cada espaço de trabalho.',
       'O StarkLLM verifica as pastas registradas a cada 30 segundos e indexa os arquivos novos e alterados; «Sincronizar agora» faz isso na hora. No chat, o botão da base de conhecimento decide se esses arquivos também são pesquisados. As fontes vindas dela citam o arquivo na sua pasta da base de conhecimento.',
       'Você guarda o manual da sua equipe na pasta. Em um espaço de trabalho sobre um projeto novo, você pode perguntar sobre os arquivos do projeto e sobre o manual na mesma pergunta.'),
@@ -65,11 +65,11 @@ const pages = {
     title: 'Arquivos e imagens compatíveis | StarkLLM', eyebrow: 'Arquivos',
     h1: 'Arquivos, digitalizações e imagens', lede: 'Documentos, digitalizações, imagens e gravações.',
     sections: s(pt,
-      'O StarkLLM lê documentos: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imagens (PNG, JPG, WEBP, TIFF), de até 100 MB cada. As gravações (MP3, M4A, WAV, OGG, FLAC, a trilha de áudio de vídeos MP4, MOV e MKV e mais, de até 500 MB) são transcritas no seu PC, com os horários. Você as adiciona com o clipe de papel ou arrastando-as para a janela.',
+      'O StarkLLM lê documentos: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imagens (PNG, JPG, WEBP, TIFF), de até 100 MB cada. As gravações (MP3, M4A, WAV, OGG, FLAC, a trilha de áudio de vídeos MP4, MOV e MKV e mais, de até 500 MB) são transcritas no seu computador, com os horários. Você as adiciona com o clipe de papel ou arrastando-as para a janela.',
       'Documentos reais costumam ser digitalizações ou fotos, não texto que dá para selecionar. Um simples extrator de texto não encontra nada neles.',
       { p: 'Cada tipo tem o seu próprio leitor:', list: [
         'As páginas de PDF com texto são lidas diretamente; as páginas digitalizadas passam por OCR local (Tesseract) e, se isso encontrar pouco, por um modelo de imagens local.',
-        'As imagens são lidas primeiro com reconhecimento de texto; se isso encontrar pouco, um modelo de imagens local as descreve. Esse modelo é baixado uma única vez (cerca de 3 a 8 GB, dependendo do seu PC).',
+        'As imagens são lidas primeiro com reconhecimento de texto; se isso encontrar pouco, um modelo de imagens local as descreve. Esse modelo é baixado uma única vez (cerca de 3 a 8 GB, dependendo do seu computador).',
         'As planilhas e tabelas mantêm os nomes das colunas, de modo que os valores continuam ligados ao seu significado.',
       ] },
       'Você adiciona a foto de uma placa de estacionamento. Mais tarde, pergunta «Em que andar fica o estacionamento de visitantes?» e recebe «Andar P2, vagas 40 a 55», com a foto como fonte.',
@@ -77,7 +77,7 @@ const pages = {
   },
   'tech-local-models': {
     title: 'Modelos locais com o Ollama | StarkLLM', eyebrow: 'Modelos',
-    h1: 'Modelos locais com o Ollama', lede: 'O modelo de linguagem roda no seu PC, com o seu hardware.',
+    h1: 'Modelos locais com o Ollama', lede: 'O modelo de linguagem roda no seu computador, com o seu hardware.',
     sections: s(pt,
       'O Ollama é um programa gratuito que executa modelos de linguagem abertos, como Qwen, Llama ou Mistral, na sua CPU ou placa de vídeo. O StarkLLM o usa para o chat, a busca e as imagens.',
       'Um modelo local não precisa de conta nem de assinatura, continua funcionando sem internet depois de baixado, e os seus documentos nunca vão para um provedor de modelos.',
@@ -87,13 +87,13 @@ const pages = {
   },
   'tech-privacy': {
     title: 'Privacidade | StarkLLM', eyebrow: 'Privacidade',
-    h1: 'O que fica no seu PC', lede: 'Documentos, índice, chats e modelos ficam no seu computador. Alguns recursos opcionais se conectam à internet, e apenas quando você os usa.',
+    h1: 'O que fica no seu computador', lede: 'Documentos, índice, chats e modelos ficam no seu computador. Alguns recursos opcionais se conectam à internet, e apenas quando você os usa.',
     sections: [
-      { h: pt.what, p: 'O StarkLLM executa o banco de dados, o índice de busca e a interface web no seu PC (em um motor próprio, sem Docker desde a v2.2) e o modelo de linguagem no Ollama, também no seu PC. Não tem telemetria nem conta em um servidor.' },
+      { h: pt.what, p: 'O StarkLLM executa o banco de dados, o índice de busca e a interface web no seu computador (em um motor próprio, sem Docker desde a v2.2) e o modelo de linguagem no Ollama, também no seu computador. Não tem telemetria nem conta em um servidor.' },
       { h: pt.why, p: 'Contratos, prontuários ou dados de pesquisa não devem ser enviados a um serviço na nuvem só para fazer uma pergunta sobre eles.' },
-      { h: 'Recursos online opcionais', p: 'Eles só se conectam à internet quando você os ativa ou os inicia. O chat avisa quando uma pergunta sai do seu PC. Configurações › Privacidade e rede lista cada conexão, e o nível «Sem conexão» do botão de privacidade recusa todas elas.', list: [
+      { h: 'Recursos online opcionais', p: 'Eles só se conectam à internet quando você os ativa ou os inicia. O chat avisa quando uma pergunta sai do seu computador. Configurações › Privacidade e rede lista cada conexão, e o nível «Sem conexão» do botão de privacidade recusa todas elas.', list: [
         'Busca na web (botão no chat): a sua pergunta vai para o DuckDuckGo; só se ele não responder, para o Startpage, depois para o Mojeek e, como último recurso, para a busca pública da Wikipédia. Um de cada vez.',
-        'Telefone fora de casa (Configurações › Telefone, por telefone, desativado por padrão): o PC mantém uma conexão com o relay do StarkLLM (relay.starkllm.com). Primeiro tenta-se uma conexão direta e criptografada; o relay é o plano B e só repassa bytes criptografados. Perguntas, respostas e documentos ficam criptografados do telefone até o PC nos dois casos.',
+        'Telefone fora de casa (Configurações › Telefone, por telefone, desativado por padrão): o computador mantém uma conexão com o relay do StarkLLM (relay.starkllm.com). Primeiro tenta-se uma conexão direta e criptografada; o relay é o plano B e só repassa bytes criptografados. Perguntas, respostas e documentos ficam criptografados do telefone até o computador nos dois casos.',
         'Tarefas na web (botão «Tarefa na web» no chat): o StarkLLM abre os sites da tarefa em uma janela própria; esses sites recebem o seu endereço IP e o que a tarefa digita neles.',
         'Provedores de modelos na nuvem (Configurações, por exemplo DeepSeek, OpenRouter, Groq): a sua pergunta e os trechos encontrados vão para esse provedor.',
         'Importação da web (página da web, YouTube, GitHub): o app baixa a página, a transcrição ou o repositório que você informou.',
@@ -122,14 +122,14 @@ const pages = {
   },
   'tech-voice': {
     title: 'Entrada e saída de voz | StarkLLM', eyebrow: 'Voz',
-    h1: 'Entrada e saída de voz', lede: 'Pergunte falando e ouça a resposta, tudo processado no seu PC.',
+    h1: 'Entrada e saída de voz', lede: 'Pergunte falando e ouça a resposta, tudo processado no seu computador.',
     shot: 'settings', shotAlt: 'Configurações do StarkLLM (interface em inglês)',
     sections: s(pt,
       'O reconhecimento de voz transforma a sua pergunta em texto; a síntese de voz lê a resposta em voz alta.',
       'Falar é mais rápido do que digitar quando a pergunta é longa, e ouvir ajuda quando as suas mãos ou os seus olhos estão ocupados.',
-      'O StarkLLM usa o Whisper para o reconhecimento de voz e vozes do Piper para inglês e alemão, ambos executados localmente. O áudio não é enviado a nenhum serviço. As gravações que você adiciona a um espaço de trabalho (reuniões, aulas, notas de voz) são transcritas neste PC, com os horários, pelo Whisper large-v3-turbo; depois você pergunta sobre elas como sobre qualquer documento.',
+      'O StarkLLM usa o Whisper para o reconhecimento de voz e vozes do Piper para inglês e alemão, ambos executados localmente. O áudio não é enviado a nenhum serviço. As gravações que você adiciona a um espaço de trabalho (reuniões, aulas, notas de voz) são transcritas neste computador, com os horários, pelo Whisper large-v3-turbo; depois você pergunta sobre elas como sobre qualquer documento.',
       'Enquanto lê um documento em papel, você clica no microfone, faz a pergunta e ouve a resposta.',
-      'O modelo de reconhecimento de voz (Whisper base, cerca de 140 MB) é baixado na primeira entrada de voz, e o Whisper large-v3-turbo (cerca de 1,6 GB) na primeira gravação. No nível «Sem conexão», as gravações usam o modelo menor se ele estiver no PC.'),
+      'O modelo de reconhecimento de voz (Whisper base, cerca de 140 MB) é baixado na primeira entrada de voz, e o Whisper large-v3-turbo (cerca de 1,6 GB) na primeira gravação. No nível «Sem conexão», as gravações usam o modelo menor se ele estiver no computador.'),
   },
   'tech-themes': {
     title: 'Temas | StarkLLM', eyebrow: 'Aparência',

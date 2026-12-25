@@ -1,7 +1,7 @@
 export default {
   meta: {
-    title: 'Datenschutz: was auf Ihrem PC bleibt | StarkLLM',
-    description: 'Was Ihren PC nie verlässt, jede Verbindung, die StarkLLM herstellen kann, und wann, Verschlüsselung der gespeicherten Daten, signierte Programmdateien, eine Stückliste der Software und wie Sie alles selbst prüfen.',
+    title: 'Datenschutz: was auf Ihrem Computer bleibt | StarkLLM',
+    description: 'Was Ihren Computer nie verlässt, jede Verbindung, die StarkLLM herstellen kann, und wann, Verschlüsselung der gespeicherten Daten, signierte Programmdateien, eine Stückliste der Software und wie Sie alles selbst prüfen.',
   },
   hero: {
     eyebrow: 'Datenschutz',
@@ -9,14 +9,14 @@ export default {
     lede: 'StarkLLM ist so gebaut, dass Ihre Dokumente keine Cloud brauchen. Was online geht, entscheiden Sie, Sie sehen jede Verbindung, und Sie müssen sich nicht auf unser Wort verlassen.',
   },
   stays: {
-    h2: 'Was Ihren PC nie verlässt',
+    h2: 'Was Ihren Computer nie verlässt',
     lede: 'Das bleibt auf Ihrer eigenen Festplatte und Ihrem eigenen Prozessor oder Ihrer Grafikkarte, außer Sie wählen selbst ein Cloud-Modell oder verbinden ein anderes Programm.',
     items: [
       { icon: 'doc', title: 'Ihre Dokumente', text: 'Briefe, Verträge, Bücher, Scans, Fotos und Aufnahmen und der daraus gelesene Text.' },
       { icon: 'chat', title: 'Ihre Chats', text: 'Fragen, Antworten und ihre Quellen, solange Sie nicht selbst ein Cloud-Modell wählen.' },
       { icon: 'search', title: 'Der Suchindex', text: 'Die Textstellen und Vektoren jedes Dokuments und die Zusammenfassungen großer Dokumente.' },
-      { icon: 'pc', title: 'Die KI-Modelle', text: 'Sie laufen über Ollama auf Ihrem PC. Nach dem ersten Download arbeitet StarkLLM ohne Internet.' },
-      { icon: 'inbox', title: 'Posteingang und Fristen', text: 'Absender, Beträge, Konten und Termine findet ein Regelwerk auf Ihrem PC.' },
+      { icon: 'pc', title: 'Die KI-Modelle', text: 'Sie laufen über Ollama auf Ihrem Computer. Nach dem ersten Download arbeitet StarkLLM ohne Internet.' },
+      { icon: 'inbox', title: 'Posteingang und Fristen', text: 'Absender, Beträge, Konten und Termine findet ein Regelwerk auf Ihrem Computer.' },
       { icon: 'eyeoff', title: 'Nichts über Sie', text: 'Keine Telemetrie, keine Absturzberichte, keine Nutzungsstatistik, keine Werbung, kein Konto auf einem Server.' },
     ],
   },
@@ -33,7 +33,7 @@ export default {
       { what: 'Update-Prüfung', host: 'api.github.com', when: 'Beim Start, wenn Sie beim ersten Start zugestimmt haben', def: 'Aus, bis Sie zustimmen' },
       { what: 'Update-Download', host: 'github.com', when: 'Nur nach „Herunterladen und installieren“', def: 'Aus' },
       { what: 'KI-Modelle', host: 'registry.ollama.ai (über Ollama)', when: 'Erster Start, für fehlende Modelle', def: 'Bei Bedarf' },
-      { what: 'Download der Engine', host: 'github.com; für die Docker-Engine (für Fortgeschrittene): ghcr.io und, wenn das scheitert, Docker Hub, pypi.org, deb.debian.org', when: 'Nur wenn die Engine dieser Version nicht auf Ihrem PC ist: Der Installer enthält sie, also normalerweise nie', def: 'Bei Bedarf' },
+      { what: 'Download der Engine', host: 'github.com; für die Docker-Engine (für Fortgeschrittene): ghcr.io und, wenn das scheitert, Docker Hub, pypi.org, deb.debian.org', when: 'Nur wenn die Engine dieser Version nicht auf Ihrem Computer ist: Der Installer enthält sie, also normalerweise nie', def: 'Bei Bedarf' },
       { what: 'Zusätzliches Suchmodell (bessere Reihenfolge der Treffer in vielen Sprachen)', host: 'huggingface.co', when: 'Nur nachdem Sie es unter Einstellungen › Dokumentensuche heruntergeladen haben', def: 'Aus' },
       { what: 'Ollama-Installer', host: 'ollama.com', when: 'Nur nach „Ollama für mich installieren“', def: 'Aus' },
       { what: 'Websuche', host: 'DuckDuckGo; antwortet es nicht: Startpage, Mojeek, Wikipedia', when: 'Je Frage, mit eingeschalteter Websuche', def: 'Aus' },
@@ -48,9 +48,9 @@ export default {
       { what: 'Spracherkennungsmodelle', host: 'huggingface.co', when: 'Erste Nutzung der Spracheingabe oder einer Aufnahme', def: 'Aus bis zur Nutzung' },
       { what: 'Sprachen der Texterkennung', host: 'github.com', when: 'Nur nach „Herunterladen“ in den Einstellungen', def: 'Aus' },
       { what: 'Handy zu Hause', host: 'Eingehend, von einem gekoppelten Handy in Ihrem Heimnetz', when: 'Nachdem Sie die Handy-Verbindung eingeschaltet und ein Handy gekoppelt haben', def: 'Aus' },
-      { what: 'Handy unterwegs', host: 'relay.starkllm.com (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben', def: 'Aus' },
-      { what: 'Handy unterwegs, direkt', host: 'Das gekoppelte Handy selbst (verschlüsselt vom Handy bis zu Ihrem PC)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben, solange „Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)“ an ist', def: 'Aus' },
-      { what: 'Direkten Weg finden (STUN)', host: 'stun.cloudflare.com, der öffentliche STUN-Dienst von Cloudflare: er sieht nur die öffentliche IP-Adresse und den Port Ihres PCs und des Handys, keine Inhalte', when: 'Nur während eine direkte Verbindung von außerhalb Ihres Heimnetzes aufgebaut wird (siehe die Zeile darüber)', def: 'Aus' },
+      { what: 'Handy unterwegs', host: 'relay.starkllm.com (verschlüsselt vom Handy bis zu Ihrem Computer)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben', def: 'Aus' },
+      { what: 'Handy unterwegs, direkt', host: 'Das gekoppelte Handy selbst (verschlüsselt vom Handy bis zu Ihrem Computer)', when: 'Nur für Handys, die Sie für unterwegs freigegeben haben, solange „Zuerst eine direkte Verbindung versuchen (schneller; das Relay bleibt die Rückfallebene)“ an ist', def: 'Aus' },
+      { what: 'Direkten Weg finden (STUN)', host: 'stun.cloudflare.com, der öffentliche STUN-Dienst von Cloudflare: er sieht nur die öffentliche IP-Adresse und den Port Ihres Computers und des Handys, keine Inhalte', when: 'Nur während eine direkte Verbindung von außerhalb Ihres Heimnetzes aufgebaut wird (siehe die Zeile darüber)', def: 'Aus' },
       { what: 'Router-Port für Handys', host: 'Nur der Router Ihres Heimnetzes (UPnP / NAT-PMP: der Router öffnet einen Port selbst)', when: 'Nur nachdem Sie „Einen Port am Router für direkte Verbindungen öffnen (UPnP / NAT-PMP)“ eingeschaltet haben', def: 'Aus' },
     ],
     note: 'Befehle, die Sie im Terminal erlauben, und Werkzeug-Server, die Sie hinzufügen, laufen als Ihre eigenen Programme: Sie stehen nicht in der Liste, und womit sie sich verbinden, entscheiden sie selbst. Ollama und Windows haben eigene Update-Prüfungen, die StarkLLM nicht steuert.',
@@ -60,14 +60,14 @@ export default {
     text: 'Seit 2.8.0 hat ein Schalter in der oberen Leiste jeder Seite der App drei Stufen. Verbunden: Die Internetfunktionen, die Sie eingeschaltet haben, sind erlaubt, und jede Verbindung steht unter Einstellungen › Datenschutz & Netzwerk. Offline (der Modus „Vollständig offline“ früherer Versionen): Nichts geht ins Internet; keine Websuche, keine Web-Aufgaben, keine Updates und Downloads, keine Cloud-Modelle, keine Werkzeug-Server und keine Verbindung zum Handy. Vertraulich: wie Offline, und StarkLLM führt außerdem keine Aufgaben in einem Projektordner aus und kopiert nichts in die Zwischenablage. Eine privatere Stufe gilt sofort; eine weniger private fragt zuerst. Auf jeder Stufe arbeiten Ihre Dokumente, der Posteingang und die lokalen Modelle weiter. Der erste Start fragt einmal, ob StarkLLM verbunden bleiben oder offline gehen soll.',
   },
   atRest: {
-    h2: 'Verschlüsselung auf Ihrem PC',
-    lede: 'Optional, unter Einstellungen › Schutz: für ein verlorenes Notebook, einen anderen Benutzer am selben PC oder eine Sicherung in einem Cloud-Ordner.',
+    h2: 'Verschlüsselung auf Ihrem Computer',
+    lede: 'Optional, unter Einstellungen › Schutz: für ein verlorenes Notebook, einen anderen Benutzer am selben Computer oder eine Sicherung in einem Cloud-Ordner.',
     items: [
       { k: 'Verschlüsselt auf der Festplatte', v: 'Dokumente, Chats, Namen und Titel werden auf der Festplatte verschlüsselt, und auch der Suchindex lässt sich sperren. Der Schlüssel ist an Ihr Windows-Konto gebunden.' },
       { k: 'Passphrase beim Start', v: 'Eine optionale Passphrase mit Wiederherstellungsschlüssel. Die Passphrase wird nie gespeichert.' },
       { k: 'Verschlüsselte Sicherung', v: 'Eine Sicherungsdatei, die Sie überall aufbewahren können, auch in einem Cloud-Ordner; ohne Passphrase kann sie niemand lesen. Eine automatische wöchentliche Sicherung bewahrt mehrere Kopien auf.' },
     ],
-    limits: 'Bei mehreren Konten auf einem PC ist das erste Konto der Administrator und kann alle Dokumente sichern, auch die anderer Konten. Die Verschlüsselung schützt nicht vor Schadsoftware, die als Sie läuft, während StarkLLM geöffnet ist. Die Windows-Laufwerksverschlüsselung (BitLocker) bleibt empfohlen: Sie schützt auch die Programme und die Modelle.',
+    limits: 'Bei mehreren Konten auf einem Computer ist das erste Konto der Administrator und kann alle Dokumente sichern, auch die anderer Konten. Die Verschlüsselung schützt nicht vor Schadsoftware, die als Sie läuft, während StarkLLM geöffnet ist. Die Windows-Laufwerksverschlüsselung (BitLocker) bleibt empfohlen: Sie schützt auch die Programme und die Modelle.',
   },
   signed: {
     h2: 'Signierte Programmdateien',

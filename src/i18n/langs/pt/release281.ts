@@ -11,7 +11,7 @@ export default {
     "h2": "Novidades da 2.8.1",
     "intro": "O StarkLLM 2.8.1 traz a ajuda para dentro do aplicativo, chats longos que lembram mais, respostas mais claras dos seus documentos e uma verificação melhor das mensagens fraudulentas. Tudo o que é novo na 2.8.0 e em versões anteriores (mais abaixo) continua fazendo parte do aplicativo."
   },
-  "help": "Desde a 2.8.1, o aplicativo traz a sua própria ajuda: um breve tour guiado na primeira inicialização, uma central de ajuda (F1), a Lucy, que responde perguntas sobre o StarkLLM com base na ajuda que está no seu PC, e um formulário para pedidos de suporte e sugestões.",
+  "help": "Desde a 2.8.1, o aplicativo traz a sua própria ajuda: um breve tour guiado na primeira inicialização, uma central de ajuda (F1), a Lucy, que responde perguntas sobre o StarkLLM com base na ajuda que está no seu computador, e um formulário para pedidos de suporte e sugestões.",
   "features": {
     "documents": [
       {

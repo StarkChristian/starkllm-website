@@ -9,7 +9,7 @@ export default {
   hero: {
     eyebrow: 'Features',
     h1: 'Everything it does, and where it stops.',
-    lede: 'Each feature runs on your PC unless its section says otherwise. Every section also says what it cannot do.',
+    lede: 'Each feature runs on your computer unless its section says otherwise. Every section also says what it cannot do.',
   },
   sections: [
     {
@@ -38,7 +38,7 @@ export default {
     {
       id: 'inbox', icon: 'inbox', tag: 'Inbox · Deadlines', shot: '02-inbox',
       h2: 'Every letter, read and filed',
-      lede: 'Add a letter as a PDF, a scan or a photo from your phone. StarkLLM reads it on your PC and suggests what to do next. It never renames, moves or deletes your files.',
+      lede: 'Add a letter as a PDF, a scan or a photo from your phone. StarkLLM reads it on your computer and suggests what to do next. It never renames, moves or deletes your files.',
       points: [
         { k: 'What it reads', v: 'The kind of letter (bill, reminder, tax notice, contract, fine and more), sender, date, reference numbers, amounts, bank accounts and deadlines.' },
         { k: 'Every value has a source', v: 'Each value is found word for word on a page. Click it and the letter opens at that page with the line marked.' },
@@ -69,16 +69,16 @@ export default {
         { k: 'Gentle on your laptop', v: 'One document at a time. It rests after every step, waits while a laptop runs on battery, takes a break when an NVIDIA graphics card gets hot and pauses while you chat. The document list shows the progress.' },
         { k: 'E-books and slides', v: 'EPUB e-books are read chapter by chapter and PowerPoint files slide by slide; citations name the chapter or the slide.' },
       ],
-      limits: 'A long book takes a while to summarize on a small PC. If you turned on encryption (Settings › Protection), the summaries are encrypted like the document.',
+      limits: 'A long book takes a while to summarize on a small computer. If you turned on encryption (Settings › Protection), the summaries are encrypted like the document.',
     },
     {
       id: 'scans', icon: 'scan', tag: 'Photos and scans',
-      h2: 'Photos and scans, read on your PC',
+      h2: 'Photos and scans, read on your computer',
       lede: 'Text recognition (OCR) turns a photo of a letter or a scanned page into text you can search and cite like any other document.',
       points: [
         { k: 'Built in', v: 'Text recognition for the ten languages of the app (English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese) is included. Pages are turned upright if needed.' },
         { k: 'More languages', v: 'Add other text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
-        { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your PC reads it, and the photo is deleted on the phone after sending.' },
+        { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your computer reads it, and the photo is deleted on the phone after sending.' },
       ],
       limits: 'Handwriting and blurred photos are read poorly. Check amounts and dates in a photographed letter against the paper.',
     },
@@ -87,7 +87,7 @@ export default {
       h2: 'Ask about an image',
       lede: 'When a screenshot or chart is turned into text, its layout is lost. So you can also ask about the image itself.',
       points: [
-        { k: 'An image model on your PC', v: 'Paste a screenshot or choose a photo, and an image model on your PC answers.' },
+        { k: 'An image model on your computer', v: 'Paste a screenshot or choose a photo, and an image model on your computer answers.' },
         { k: 'Nothing kept', v: 'The image is made smaller, its hidden data (place, camera) is removed, and it is not stored.' },
       ],
       limits: 'Needs an AI model that can read images. If none is installed, StarkLLM tells you which one to install in the model list (for example qwen2.5vl:7b, about 6 GB). Small image models describe an image roughly and can misread numbers.',
@@ -95,12 +95,12 @@ export default {
     {
       id: 'recordings', icon: 'audio', tag: 'Recordings', shot: '08-recording',
       h2: 'Recordings become documents',
-      lede: 'Meetings, lectures and voice memos are written down on your PC with times, then you ask about them like about any document.',
+      lede: 'Meetings, lectures and voice memos are written down on your computer with times, then you ask about them like about any document.',
       points: [
         { k: 'A large speech-recognition model', v: 'Whisper (large-v3-turbo) writes the text, in the background, with progress.' },
         { k: 'Formats', v: 'MP3, M4A, WAV, OGG, FLAC, the audio track of MP4, MOV and MKV videos and more, up to 500 MB.' },
       ],
-      limits: 'The speech model is downloaded once, at the first recording (about 1.6 GB). At the Offline level, the smaller dictation model is used if it is on the PC.',
+      limits: 'The speech model is downloaded once, at the first recording (about 1.6 GB). At the Offline level, the smaller dictation model is used if it is on the computer.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Web search',
@@ -108,7 +108,7 @@ export default {
       lede: 'Some questions need today\'s web. Turn on "Web Search" for a question and StarkLLM adds search results to the answer.',
       points: [
         { k: 'One engine at a time', v: 'Your question goes to DuckDuckGo. Only if it gives no answer does StarkLLM ask Startpage, then Mojeek, and Wikipedia\'s public search as the last resort.' },
-        { k: 'Numbers from the results only', v: 'Answers from the web are built to use only the numbers in the results, and the chat shows when a question leaves your PC.' },
+        { k: 'Numbers from the results only', v: 'Answers from the web are built to use only the numbers in the results, and the chat shows when a question leaves your computer.' },
       ],
       limits: 'The search engine receives your question. Web search is never used for questions from the phone, and it is off at the Offline level of the privacy switch.',
     },
@@ -123,7 +123,7 @@ export default {
         { k: 'Some steps are meant for you', v: 'StarkLLM is built to leave sign-ins, payments and "are you a robot" checks to you. "Take over" lets you work in the window and hand it back.' },
         { k: 'Again tomorrow', v: 'Save the page to the workspace, keep the task for later or repeat it daily or weekly. A repeated task only looks, and a notification tells you when the answer changed.' },
       ],
-      limits: 'Works best with a local model of 14B or more (for example qwen3:14b). Smaller models finish simple tasks, but often stop on longer ones. Pages of your home network are not opened, unless you allow a program on this PC by its exact address (Settings › Privacy & network).',
+      limits: 'Works best with a local model of 14B or more (for example qwen3:14b). Smaller models finish simple tasks, but often stop on longer ones. Pages of your home network are not opened, unless you allow a program on this computer by its exact address (Settings › Privacy & network).',
     },
     {
       id: 'terminal', icon: 'terminal', tag: 'Terminal', shot: '10-terminal', video: 'v3-terminal',
@@ -142,7 +142,7 @@ export default {
       lede: '"Compare models" asks a second local model the same question. You keep the better answer.',
       points: [
         { k: 'One after the other', v: 'The two models answer one after the other, so only one is in the graphics memory at a time.' },
-        { k: 'Find your model', v: 'See which model answers best on your PC and in your language before you switch.' },
+        { k: 'Find your model', v: 'See which model answers best on your computer and in your language before you switch.' },
       ],
     },
     {
@@ -160,18 +160,18 @@ export default {
       lede: 'The model can ask to look something up. A tool runs after you confirm it, unless you allowed a reading tool for the session.',
       points: [
         { k: 'Every call stops at a card', v: 'Before every tool call a card appears in the chat. Check what the tool will do, change it, run it or cancel. A reading tool can be allowed without asking until StarkLLM is closed; tools that change, run, send or delete something ask every time.' },
-        { k: 'Your own tool servers', v: 'Add tool servers that run on your PC in Settings › Local Tools (MCP is a common standard for connecting AI tools). Every tool is off until you turn it on.' },
-        { k: 'Other programs (off by default)', v: 'Editors such as VS Code, MCP-capable assistants and your own scripts can search your documents through an MCP server or an OpenAI-compatible API: only on this PC, only with a key you create, and they cannot change or delete anything. What such a program reads leaves StarkLLM: a cloud assistant sends it to its company.' },
-        { k: 'Ready-made connections', v: 'Settings › Connections connects StarkLLM to programs on your PC, such as Obsidian, Zotero, Home Assistant, Blender, Git, Word and Excel. Each connection is off until you install and turn it on.' },
+        { k: 'Your own tool servers', v: 'Add tool servers that run on your computer in Settings › Local Tools (MCP is a common standard for connecting AI tools). Every tool is off until you turn it on.' },
+        { k: 'Other programs (off by default)', v: 'Editors such as VS Code, MCP-capable assistants and your own scripts can search your documents through an MCP server or an OpenAI-compatible API: only on this computer, only with a key you create, and they cannot change or delete anything. What such a program reads leaves StarkLLM: a cloud assistant sends it to its company.' },
+        { k: 'Ready-made connections', v: 'Settings › Connections connects StarkLLM to programs on your computer, such as Obsidian, Zotero, Home Assistant, Blender, Git, Word and Excel. Each connection is off until you install and turn it on.' },
       ],
       limits: 'A tool server you add runs with your rights; what it connects to by itself is not controlled by StarkLLM.',
     },
     {
       id: 'voice', icon: 'mic', tag: 'Voice',
       h2: 'Speak your question, hear the answer',
-      lede: 'StarkLLM uses Whisper for speech recognition and Piper voices for reading aloud, both on your PC.',
+      lede: 'StarkLLM uses Whisper for speech recognition and Piper voices for reading aloud, both on your computer.',
       points: [
-        { k: 'Dictation', v: 'Click the microphone and speak; the text lands in the question field. On the phone, hold the button and the PC writes it down.' },
+        { k: 'Dictation', v: 'Click the microphone and speak; the text lands in the question field. On the phone, hold the button and the computer writes it down.' },
         { k: 'Read aloud', v: 'Answers can be read aloud with Piper voices in English and German.' },
       ],
       limits: 'The dictation model is downloaded once, the first time you use voice input (about 140 MB).',
@@ -179,10 +179,10 @@ export default {
     {
       id: 'workspaces', icon: 'folder', tag: 'Workspaces · Knowledge Base',
       h2: 'Separate projects, one shared library',
-      lede: 'A workspace holds the documents and chats of one project. The Knowledge Base is a folder on your PC that every chat can use.',
+      lede: 'A workspace holds the documents and chats of one project. The Knowledge Base is a folder on your computer that every chat can use.',
       points: [
         { k: 'Workspaces', v: 'Each workspace has its own index, so a question about one case does not pick up passages from another one.' },
-        { k: 'The Knowledge Base', v: 'Choose a folder on your PC. StarkLLM reads the supported files in it and checks every 30 seconds for new or changed files.' },
+        { k: 'The Knowledge Base', v: 'Choose a folder on your computer. StarkLLM reads the supported files in it and checks every 30 seconds for new or changed files.' },
       ],
     },
     {
@@ -195,5 +195,5 @@ export default {
       ],
     },
   ],
-  phone: { h2: 'And from your phone', text: 'The StarkLLM app for Android asks your PC from the sofa or, if you allow it, from anywhere.', link: 'The phone app' },
+  phone: { h2: 'And from your phone', text: 'The StarkLLM app for Android asks your computer from the sofa or, if you allow it, from anywhere.', link: 'The phone app' },
 };

@@ -39,7 +39,7 @@ export default {
     h2: 'Ha molti documenti cartacei, e quasi tutti sono troppo privati per caricarli da qualche parte, ma la soluzione è proprio qui.',
     p1: 'Una bolletta, un avviso fiscale, la lettera del medico, quaranta pagine di contratto. Da qualche parte ci sono scadenze che non può perdere.',
     p2: 'Un’IA potrebbe leggere tutto, ma la maggior parte dei servizi vuole prima i Suoi documenti sui propri server.',
-    p3: 'StarkLLM rovescia le cose: il modello viene sul Suo PC e i Suoi documenti restano dove sono.',
+    p3: 'StarkLLM rovescia le cose: il modello viene sul Suo computer e i Suoi documenti restano dove sono.',
     envelopes: ['Bolletta', 'Avviso fiscale', 'Lettera del medico', 'Contratto, 40 pagine'],
   },
   how: {
@@ -47,8 +47,8 @@ export default {
     lede: 'Quattro passaggi, e alla fine una pagina che può controllare.',
     steps: [
       { t: 'Aggiungere', p: 'Trascini un PDF, un file Word, una scansione, una foto o una registrazione. Una cartella dello scanner o della posta può portare le lettere da sola.' },
-      { t: 'Leggere', p: 'Il testo viene letto sul Suo PC. Regole fisse cercano mittente, importi, conti e scadenze e ricordano la pagina di ogni valore.' },
-      { t: 'Chiedere', p: 'Chieda con parole Sue. StarkLLM cerca per parole e per significato, e un modello sul Suo PC scrive la risposta.' },
+      { t: 'Leggere', p: 'Il testo viene letto sul Suo computer. Regole fisse cercano mittente, importi, conti e scadenze e ricordano la pagina di ogni valore.' },
+      { t: 'Chiedere', p: 'Chieda con parole Sue. StarkLLM cerca per parole e per significato, e un modello sul Suo computer scrive la risposta.' },
       { t: 'Controllare', p: 'Le fonti stanno sotto la risposta. Con un clic si apre il documento a quella pagina, con il passaggio evidenziato.' },
     ],
   },
@@ -65,13 +65,13 @@ export default {
     holds: ['Accesso', 'Pagamento', 'Controllo anti-robot'],
     limits: 'Funziona meglio con un modello locale da 14B o più, che richiede una scheda grafica potente. I modelli più piccoli portano a termine le attività semplici, ma spesso si fermano in quelle più lunghe.',
   },
-  phone: { home: 'A casa', away: 'Fuori casa', phone: 'Telefono', pc: 'PC', relay: 'Relay', drawHome: 'Disegno: il telefono parla con il PC attraverso la rete di casa, cifrato.', drawAway: 'Disegno: fuori casa, la connessione cifrata passa direttamente o tramite il relay.' },
+  phone: { home: 'A casa', away: 'Fuori casa', phone: 'Telefono', pc: 'Computer', relay: 'Relay', drawHome: 'Disegno: il telefono parla con il computer attraverso la rete di casa, cifrato.', drawAway: 'Disegno: fuori casa, la connessione cifrata passa direttamente o tramite il relay.' },
   privacy: {
     switchH: 'Un interruttore, tre livelli',
     switchNote: 'Un livello più privato vale subito; uno meno privato chiede prima.',
   },
   check: {
-    h2: 'Il Suo PC basta?',
+    h2: 'Il Suo computer basta?',
     lede: 'Tre domande. Non viene rilevato nulla e non viene inviato nulla: il risultato nasce dalle Sue scelte.',
     how: 'Windows mostra la versione e la memoria in Impostazioni › Sistema › Informazioni; lo spazio libero è in Impostazioni › Sistema › Archiviazione.',
     q: [
@@ -80,7 +80,7 @@ export default {
       { k: 'disk', q: 'Ci sono {disk} liberi sul disco?', a: ['Sì', 'No', 'Non lo so'] },
     ],
     wait: 'Risponda alle domande e il risultato comparirà qui.',
-    ok: 'Il Suo PC basta. StarkLLM sceglie un modello adatto.',
+    ok: 'Il Suo computer basta. StarkLLM sceglie un modello adatto.',
     slow: 'Funziona, con il modello più piccolo. Le risposte richiedono più tempo; con {good} di memoria è più veloce.',
     noOs: 'StarkLLM richiede Windows 10 o 11 (64 bit). Mac: in arrivo. La versione per Mac è nell’ultima fase di test e uscirà presto, firmata con il nostro certificato sviluppatore Apple.',
     noRam: 'Con meno di {min} di memoria i modelli di IA non ci stanno.',

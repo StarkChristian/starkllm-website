@@ -9,7 +9,7 @@ export default {
     "h2": "New in 2.8.1",
     "intro": "StarkLLM 2.8.1 brings help into the app, long chats that remember more, clearer answers from your documents and a stronger check for scam messages. Everything new in 2.8.0 and earlier versions (below) is still part of the app."
   },
-  "help": "Since 2.8.1 the app has help on board: a short guided tour at the first start, a help centre (F1), Lucy, who answers questions about StarkLLM from the help on your PC, and a form for support requests and suggestions.",
+  "help": "Since 2.8.1 the app has help on board: a short guided tour at the first start, a help centre (F1), Lucy, who answers questions about StarkLLM from the help on your computer, and a form for support requests and suggestions.",
   "features": {
     "documents": [
       {

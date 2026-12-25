@@ -8,7 +8,7 @@ export default {
   hero: {
     eyebrow: 'Fonctionnalités',
     h1: 'Tout ce qu’il fait, et où il s’arrête.',
-    lede: 'Chaque fonction tourne sur votre PC, sauf si sa section indique le contraire. Chaque section dit aussi ce qu’elle ne sait pas faire.',
+    lede: 'Chaque fonction tourne sur votre ordinateur, sauf si sa section indique le contraire. Chaque section dit aussi ce qu’elle ne sait pas faire.',
   },
   sections: [
     {
@@ -37,7 +37,7 @@ export default {
     {
       id: 'inbox', icon: 'inbox', tag: 'Boîte de réception · Échéances', shot: '02-inbox',
       h2: 'Chaque courrier, lu et classé',
-      lede: 'Ajoutez un courrier sous forme de PDF, de scan ou de photo prise avec votre téléphone. StarkLLM le lit sur votre PC et vous propose la suite à donner. Il ne renomme, ne déplace et ne supprime jamais vos fichiers.',
+      lede: 'Ajoutez un courrier sous forme de PDF, de scan ou de photo prise avec votre téléphone. StarkLLM le lit sur votre ordinateur et vous propose la suite à donner. Il ne renomme, ne déplace et ne supprime jamais vos fichiers.',
       points: [
         { k: 'Ce qu’il lit', v: 'Le type de courrier (facture, rappel, avis d’imposition, contrat, amende et autres), l’expéditeur, la date, les références, les montants, les comptes bancaires et les échéances.' },
         { k: 'Chaque valeur a sa source', v: 'Chaque valeur est trouvée mot pour mot sur une page. Cliquez dessus : le courrier s’ouvre à cette page, avec la ligne mise en évidence.' },
@@ -68,16 +68,16 @@ export default {
         { k: 'Doux avec votre portable', v: 'Un document à la fois. Il fait une pause après chaque étape, attend quand un portable fonctionne sur batterie, s’interrompt quand une carte graphique NVIDIA chauffe et se met en pause pendant que vous discutez. La liste des documents montre la progression.' },
         { k: 'Livres numériques et diapositives', v: 'Les livres EPUB sont lus chapitre par chapitre et les fichiers PowerPoint diapositive par diapositive ; les citations indiquent le chapitre ou la diapositive.' },
       ],
-      limits: 'Sur un petit PC, résumer un long livre prend du temps. Si vous avez activé le chiffrement (Paramètres › Protection), les résumés sont chiffrés comme le document.',
+      limits: 'Sur un petit ordinateur, résumer un long livre prend du temps. Si vous avez activé le chiffrement (Paramètres › Protection), les résumés sont chiffrés comme le document.',
     },
     {
       id: 'scans', icon: 'scan', tag: 'Photos et scans',
-      h2: 'Photos et scans, lus sur votre PC',
+      h2: 'Photos et scans, lus sur votre ordinateur',
       lede: 'La reconnaissance de texte (OCR) transforme la photo d’un courrier ou une page scannée en texte que vous pouvez rechercher et citer comme n’importe quel autre document.',
       points: [
         { k: 'Intégré', v: 'La reconnaissance de texte pour les dix langues de l’application (anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais) est incluse. Les pages sont redressées si nécessaire.' },
         { k: 'D’autres langues', v: 'Ajoutez d’autres langues de reconnaissance de texte dans Paramètres › Lecture des photos et des scans ; chacune est un petit fichier, téléchargé une seule fois.' },
-        { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre PC le lit, et la photo est supprimée du téléphone après l’envoi.' },
+        { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre ordinateur le lit, et la photo est supprimée du téléphone après l’envoi.' },
       ],
       limits: 'L’écriture manuscrite et les photos floues sont mal lues. Vérifiez les montants et les dates d’un courrier photographié sur le papier.',
     },
@@ -86,7 +86,7 @@ export default {
       h2: 'Des questions sur une image',
       lede: 'Quand une capture d’écran ou un graphique est converti en texte, sa mise en page est perdue. Vous pouvez donc aussi interroger l’image elle-même.',
       points: [
-        { k: 'Un modèle d’images sur votre PC', v: 'Collez une capture d’écran ou choisissez une photo, et un modèle d’images sur votre PC répond.' },
+        { k: 'Un modèle d’images sur votre ordinateur', v: 'Collez une capture d’écran ou choisissez une photo, et un modèle d’images sur votre ordinateur répond.' },
         { k: 'Rien n’est conservé', v: 'L’image est réduite, ses données cachées (lieu, appareil photo) sont supprimées, et elle n’est pas enregistrée.' },
       ],
       limits: 'Nécessite un modèle d’IA capable de lire les images. Si aucun n’est installé, StarkLLM indique lequel installer dans la liste des modèles (par exemple qwen2.5vl:7b, environ 6 Go). Les petits modèles d’images décrivent une image de façon approximative et peuvent mal lire les chiffres.',
@@ -94,12 +94,12 @@ export default {
     {
       id: 'recordings', icon: 'audio', tag: 'Enregistrements', shot: '08-recording',
       h2: 'Les enregistrements deviennent des documents',
-      lede: 'Réunions, cours et mémos vocaux sont transcrits sur votre PC avec les horodatages, puis vous les interrogez comme n’importe quel document.',
+      lede: 'Réunions, cours et mémos vocaux sont transcrits sur votre ordinateur avec les horodatages, puis vous les interrogez comme n’importe quel document.',
       points: [
         { k: 'Un grand modèle de reconnaissance vocale', v: 'Whisper (large-v3-turbo) écrit le texte, en arrière-plan, avec la progression.' },
         { k: 'Formats', v: 'MP3, M4A, WAV, OGG, FLAC, la piste son des vidéos MP4, MOV et MKV, et d’autres encore, jusqu’à 500 Mo.' },
       ],
-      limits: 'Le modèle vocal est téléchargé une seule fois, au premier enregistrement (environ 1,6 Go). Au niveau « Hors ligne », c’est le modèle de dictée, plus petit, qui est utilisé s’il se trouve sur le PC.',
+      limits: 'Le modèle vocal est téléchargé une seule fois, au premier enregistrement (environ 1,6 Go). Au niveau « Hors ligne », c’est le modèle de dictée, plus petit, qui est utilisé s’il se trouve sur l’ordinateur.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Recherche web',
@@ -107,7 +107,7 @@ export default {
       lede: 'Certaines questions ont besoin du web d’aujourd’hui. Activez « Recherche web » pour une question, et StarkLLM ajoute des résultats de recherche à la réponse.',
       points: [
         { k: 'Un moteur à la fois', v: 'Votre question part vers DuckDuckGo. Ce n’est que s’il ne donne aucune réponse que StarkLLM interroge Startpage, puis Mojeek, et en dernier recours la recherche publique de Wikipedia.' },
-        { k: 'Uniquement les chiffres des résultats', v: 'Les réponses tirées du web sont conçues pour n’utiliser que les chiffres présents dans les résultats, et la conversation indique quand une question quitte votre PC.' },
+        { k: 'Uniquement les chiffres des résultats', v: 'Les réponses tirées du web sont conçues pour n’utiliser que les chiffres présents dans les résultats, et la conversation indique quand une question quitte votre ordinateur.' },
       ],
       limits: 'Le moteur de recherche reçoit votre question. La recherche web n’est jamais utilisée pour les questions posées depuis le téléphone, et elle est désactivée au niveau « Hors ligne ».',
     },
@@ -122,7 +122,7 @@ export default {
         { k: 'Certaines étapes vous reviennent', v: 'StarkLLM est conçu pour vous laisser les connexions, les paiements et les vérifications « Êtes-vous un robot ? ». « Reprendre la main » vous permet de travailler vous-même dans la fenêtre, puis de la lui rendre.' },
         { k: 'Encore demain', v: 'Enregistrez la page dans l’espace de travail, gardez la tâche pour plus tard ou répétez-la chaque jour ou chaque semaine. Une tâche répétée ne fait que regarder, et une notification vous prévient quand la réponse a changé.' },
       ],
-      limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus (par exemple qwen3:14b) ; les modèles plus petits terminent les tâches simples, mais s’arrêtent souvent sur les plus longues. Les pages de votre réseau domestique ne sont pas ouvertes, sauf si vous autorisez un programme de ce PC par son adresse exacte (Paramètres › Confidentialité et réseau).',
+      limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus (par exemple qwen3:14b) ; les modèles plus petits terminent les tâches simples, mais s’arrêtent souvent sur les plus longues. Les pages de votre réseau domestique ne sont pas ouvertes, sauf si vous autorisez un programme de cet ordinateur par son adresse exacte (Paramètres › Confidentialité et réseau).',
     },
     {
       id: 'terminal', icon: 'terminal', tag: 'Terminal', shot: '10-terminal', video: 'v3-terminal',
@@ -141,7 +141,7 @@ export default {
       lede: '« Comparer des modèles » pose la même question à un second modèle local. Vous gardez la meilleure réponse.',
       points: [
         { k: 'L’un après l’autre', v: 'Les deux modèles répondent l’un après l’autre, pour qu’un seul occupe la mémoire graphique à la fois.' },
-        { k: 'Trouvez votre modèle', v: 'Voyez quel modèle répond le mieux sur votre PC et dans votre langue avant de changer.' },
+        { k: 'Trouvez votre modèle', v: 'Voyez quel modèle répond le mieux sur votre ordinateur et dans votre langue avant de changer.' },
       ],
     },
     {
@@ -159,18 +159,18 @@ export default {
       lede: 'Le modèle peut demander à consulter quelque chose. Un outil s’exécute après votre confirmation, sauf si vous avez autorisé un outil de lecture pour la session.',
       points: [
         { k: 'Chaque appel s’arrête sur une carte', v: 'Avant chaque appel d’outil, une carte apparaît dans la conversation. Vérifiez ce que l’outil va faire, modifiez-le, exécutez-le ou annulez. Un outil de lecture peut être autorisé sans demander jusqu’à la fermeture de StarkLLM ; les outils qui modifient, exécutent, envoient ou suppriment quelque chose demandent à chaque fois.' },
-        { k: 'Vos propres serveurs d’outils', v: 'Dans Paramètres › Outils locaux, ajoutez des serveurs d’outils qui tournent sur votre PC (MCP est un standard courant pour relier des outils d’IA). Chaque outil reste désactivé jusqu’à ce que vous l’activiez.' },
-        { k: 'D’autres programmes (désactivé par défaut)', v: 'Des éditeurs comme VS Code, des assistants compatibles MCP et vos propres scripts peuvent chercher dans vos documents via un serveur MCP ou une API compatible OpenAI : uniquement sur ce PC, uniquement avec une clé que vous créez, et sans pouvoir rien modifier ni supprimer. Ce qu’un tel programme lit quitte StarkLLM : un assistant cloud l’envoie à son entreprise.' },
-        { k: 'Connexions prêtes à l’emploi', v: 'Paramètres › Connexions relie StarkLLM à des programmes de votre PC, comme Obsidian, Zotero, Home Assistant, Blender, Git, Word et Excel. Chaque connexion reste désactivée jusqu’à ce que vous l’installiez et l’activiez.' },
+        { k: 'Vos propres serveurs d’outils', v: 'Dans Paramètres › Outils locaux, ajoutez des serveurs d’outils qui tournent sur votre ordinateur (MCP est un standard courant pour relier des outils d’IA). Chaque outil reste désactivé jusqu’à ce que vous l’activiez.' },
+        { k: 'D’autres programmes (désactivé par défaut)', v: 'Des éditeurs comme VS Code, des assistants compatibles MCP et vos propres scripts peuvent chercher dans vos documents via un serveur MCP ou une API compatible OpenAI : uniquement sur cet ordinateur, uniquement avec une clé que vous créez, et sans pouvoir rien modifier ni supprimer. Ce qu’un tel programme lit quitte StarkLLM : un assistant cloud l’envoie à son entreprise.' },
+        { k: 'Connexions prêtes à l’emploi', v: 'Paramètres › Connexions relie StarkLLM à des programmes de votre ordinateur, comme Obsidian, Zotero, Home Assistant, Blender, Git, Word et Excel. Chaque connexion reste désactivée jusqu’à ce que vous l’installiez et l’activiez.' },
       ],
       limits: 'Un serveur d’outils que vous ajoutez s’exécute avec vos droits ; ce à quoi il se connecte de lui-même n’est pas contrôlé par StarkLLM.',
     },
     {
       id: 'voice', icon: 'mic', tag: 'Voix',
       h2: 'Dites votre question, écoutez la réponse',
-      lede: 'StarkLLM utilise Whisper pour la reconnaissance vocale et les voix Piper pour la lecture à voix haute, les deux sur votre PC.',
+      lede: 'StarkLLM utilise Whisper pour la reconnaissance vocale et les voix Piper pour la lecture à voix haute, les deux sur votre ordinateur.',
       points: [
-        { k: 'Dictée', v: 'Cliquez sur le micro et parlez ; le texte arrive dans le champ de la question. Sur le téléphone, maintenez le bouton et le PC écrit le texte.' },
+        { k: 'Dictée', v: 'Cliquez sur le micro et parlez ; le texte arrive dans le champ de la question. Sur le téléphone, maintenez le bouton et l’ordinateur écrit le texte.' },
         { k: 'Lecture à voix haute', v: 'Les réponses peuvent être lues à voix haute avec des voix Piper en anglais et en allemand.' },
       ],
       limits: 'Le modèle de dictée est téléchargé une seule fois, la première fois que vous utilisez la saisie vocale (environ 140 Mo).',
@@ -178,10 +178,10 @@ export default {
     {
       id: 'workspaces', icon: 'folder', tag: 'Espaces de travail · Base de connaissances',
       h2: 'Des projets séparés, une bibliothèque commune',
-      lede: 'Un espace de travail regroupe les documents et les conversations d’un projet. La base de connaissances est un dossier de votre PC que chaque conversation peut utiliser.',
+      lede: 'Un espace de travail regroupe les documents et les conversations d’un projet. La base de connaissances est un dossier de votre ordinateur que chaque conversation peut utiliser.',
       points: [
         { k: 'Espaces de travail', v: 'Chaque espace de travail a son propre index : une question sur une affaire ne ramène pas de passages d’une autre.' },
-        { k: 'La base de connaissances', v: 'Choisissez un dossier de votre PC. StarkLLM lit les fichiers pris en charge qu’il contient et vérifie toutes les 30 secondes s’il y en a de nouveaux ou de modifiés.' },
+        { k: 'La base de connaissances', v: 'Choisissez un dossier de votre ordinateur. StarkLLM lit les fichiers pris en charge qu’il contient et vérifie toutes les 30 secondes s’il y en a de nouveaux ou de modifiés.' },
       ],
     },
     {
@@ -194,5 +194,5 @@ export default {
       ],
     },
   ],
-  phone: { h2: 'Et depuis votre téléphone', text: 'L’application StarkLLM pour Android interroge votre PC depuis le canapé ou, si vous l’autorisez, de n’importe où.', link: 'L’application pour téléphone' },
+  phone: { h2: 'Et depuis votre téléphone', text: 'L’application StarkLLM pour Android interroge votre ordinateur depuis le canapé ou, si vous l’autorisez, de n’importe où.', link: 'L’application pour téléphone' },
 };

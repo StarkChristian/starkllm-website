@@ -39,7 +39,7 @@ export default {
     h2: 'Sie haben viel Papier, und das meiste davon ist zu privat, um es irgendwo hochzuladen, doch wir haben die Lösung.',
     p1: 'Eine Rechnung, ein Steuerbescheid, ein Arztbrief, vierzig Seiten Vertrag. Irgendwo darin stehen Termine, die Sie nicht verpassen dürfen.',
     p2: 'Eine KI könnte das alles lesen, aber die meisten Dienste wollen Ihre Papiere zuerst auf ihren Servern haben.',
-    p3: 'StarkLLM dreht das um: Das Modell kommt auf Ihren PC, und Ihre Papiere bleiben, wo sie sind.',
+    p3: 'StarkLLM dreht das um: Das Modell kommt auf Ihren Computer, und Ihre Papiere bleiben, wo sie sind.',
     envelopes: ['Rechnung', 'Steuerbescheid', 'Arztbrief', 'Vertrag, 40 Seiten'],
   },
   how: {
@@ -47,8 +47,8 @@ export default {
     lede: 'Vier Schritte, und am Ende eine Seite, die Sie prüfen können.',
     steps: [
       { t: 'Hinzufügen', p: 'Ziehen Sie eine PDF-Datei, eine Word-Datei, einen Scan, ein Foto oder eine Aufnahme hinein. Briefe können auch automatisch aus einem Scanner-Ordner oder einem E-Mail-Postfach kommen.' },
-      { t: 'Lesen', p: 'Der Text wird auf Ihrem PC gelesen. Feste Regeln suchen Absender, Beträge, Konten und Termine und merken sich zu jedem Wert die Seite.' },
-      { t: 'Fragen', p: 'Fragen Sie in Ihren eigenen Worten. StarkLLM sucht nach Wörtern und nach Bedeutung, und ein Modell auf Ihrem PC schreibt die Antwort.' },
+      { t: 'Lesen', p: 'Der Text wird auf Ihrem Computer gelesen. Feste Regeln suchen Absender, Beträge, Konten und Termine und merken sich zu jedem Wert die Seite.' },
+      { t: 'Fragen', p: 'Fragen Sie in Ihren eigenen Worten. StarkLLM sucht nach Wörtern und nach Bedeutung, und ein Modell auf Ihrem Computer schreibt die Antwort.' },
       { t: 'Prüfen', p: 'Die Quellen stehen unter der Antwort. Ein Klick öffnet das Dokument auf dieser Seite mit markierter Stelle.' },
     ],
   },
@@ -65,13 +65,13 @@ export default {
     holds: ['Anmeldung', 'Zahlung', 'Roboter-Prüfung'],
     limits: 'Am besten mit einem lokalen Modell ab 14B, das eine starke Grafikkarte braucht. Kleinere Modelle schaffen einfache Aufgaben, brechen bei längeren aber oft ab.',
   },
-  phone: { home: 'Zu Hause', away: 'Unterwegs', phone: 'Handy', pc: 'PC', relay: 'Relay', drawHome: 'Zeichnung: Das Handy spricht über das Heimnetz verschlüsselt mit dem PC.', drawAway: 'Zeichnung: Unterwegs läuft die verschlüsselte Verbindung direkt oder über das Relay.' },
+  phone: { home: 'Zu Hause', away: 'Unterwegs', phone: 'Handy', pc: 'Computer', relay: 'Relay', drawHome: 'Zeichnung: Das Handy spricht über das Heimnetz verschlüsselt mit dem Computer.', drawAway: 'Zeichnung: Unterwegs läuft die verschlüsselte Verbindung direkt oder über das Relay.' },
   privacy: {
     switchH: 'Ein Schalter, drei Stufen',
     switchNote: 'Eine privatere Stufe gilt sofort; eine weniger private fragt vorher.',
   },
   check: {
-    h2: 'Reicht Ihr PC?',
+    h2: 'Reicht Ihr Computer?',
     lede: 'Drei Fragen. Nichts wird ausgelesen und nichts gesendet: Das Ergebnis kommt aus Ihren Antworten.',
     how: 'Windows-Version und Arbeitsspeicher zeigt Windows unter Einstellungen › System › Info, den freien Speicher unter Einstellungen › System › Speicher.',
     q: [
@@ -80,7 +80,7 @@ export default {
       { k: 'disk', q: 'Sind {disk} Speicherplatz frei?', a: ['Ja', 'Nein', 'Weiß ich nicht'] },
     ],
     wait: 'Beantworten Sie die Fragen, dann steht das Ergebnis hier.',
-    ok: 'Ihr PC reicht. StarkLLM wählt ein Modell, das zu ihm passt.',
+    ok: 'Ihr Computer reicht. StarkLLM wählt ein Modell, das zu ihm passt.',
     slow: 'Es läuft, mit dem kleinsten Modell. Antworten dauern länger; {good} Arbeitsspeicher machen es schneller.',
     noOs: 'StarkLLM braucht Windows 10 oder 11 (64 Bit). Mac: demnächst. Die Mac-Version ist in den letzten Tests und erscheint bald, signiert mit unserem Apple-Entwicklerzertifikat.',
     noRam: 'Mit weniger als {min} Arbeitsspeicher passen die KI-Modelle nicht.',

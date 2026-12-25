@@ -11,8 +11,8 @@ export default {
   what: {
     h2: 'O que é o StarkLLM',
     p: [
-      'O StarkLLM é um assistente de IA privado, que funciona primeiro no seu próprio computador, para Windows. Ele lê as suas cartas e os seus documentos no seu PC, responde indicando a página em que encontrou a resposta, faz tarefas por você em sites e em uma pasta de projeto, e foi criado para perguntar antes das etapas importantes.',
-      'Todos os fluxos principais rodam na sua máquina: os documentos, o índice de busca e os modelos de IA. Nada sai do seu PC, a menos que você ative um recurso online opcional, e Configurações › Privacidade e rede lista todas as conexões.',
+      'O StarkLLM é um assistente de IA privado, que funciona primeiro no seu próprio computador, para Windows. Ele lê as suas cartas e os seus documentos no seu computador, responde indicando a página em que encontrou a resposta, faz tarefas por você em sites e em uma pasta de projeto, e foi criado para perguntar antes das etapas importantes.',
+      'Todos os fluxos principais rodam na sua máquina: os documentos, o índice de busca e os modelos de IA. Nada sai do seu computador, a menos que você ative um recurso online opcional, e Configurações › Privacidade e rede lista todas as conexões.',
     ],
   },
   why: {
@@ -41,7 +41,7 @@ export default {
     h2: 'O que vem a seguir',
     lede: 'Planos para 2026 e 2027, não promessas. Cada etapa só é lançada depois de testada.',
     items: [
-      { when: 'Desde a 2.7.0', title: 'Uma linha direta com o seu telefone', text: 'Telefone e PC tentam primeiro uma conexão direta, com o relé como alternativa. Isso depende das redes e nem sempre é possível. A criptografia continua de ponta a ponta nos dois casos.' },
+      { when: 'Desde a 2.7.0', title: 'Uma linha direta com o seu telefone', text: 'Telefone e computador tentam primeiro uma conexão direta, com o relé como alternativa. Isso depende das redes e nem sempre é possível. A criptografia continua de ponta a ponta nos dois casos.' },
       { when: 'A seguir', title: 'O aplicativo Android no Google Play', text: 'Do teste fechado ao lançamento público.' },
       { when: 'Mais adiante', title: 'Um ambiente isolado próprio para código', text: '«Executar» em blocos de código Python volta a funcionar sem Docker, dentro de um ambiente isolado do próprio StarkLLM.' },
       { when: 'Contínuo', title: 'Preparado para novos golpes', text: 'Fraudes e ataques a assistentes de IA mudam o tempo todo. Acompanhamos os novos métodos e ampliamos aos poucos as verificações do StarkLLM. Antes de cada versão ser lançada, nós a testamos com uma coleção crescente de ataques de exemplo. Planejado para o futuro: verificar arquivos em busca de conteúdo ativo, como código embutido, e comparar QR codes de pagamento com a carta impressa. Os planos podem mudar; as notas de versão descrevem o que uma versão realmente contém.' },

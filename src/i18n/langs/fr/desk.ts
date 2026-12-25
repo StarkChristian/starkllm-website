@@ -39,7 +39,7 @@ export default {
     h2: 'Vous avez beaucoup de papiers, et la plupart sont trop privés pour être téléversés où que ce soit, mais la solution est juste ici.',
     p1: 'Une facture, un avis d’imposition, un courrier du médecin, quarante pages de contrat. Quelque part, il y a des dates à ne pas manquer.',
     p2: 'Une IA pourrait tout lire, mais la plupart des services veulent d’abord vos papiers sur leurs serveurs.',
-    p3: 'StarkLLM inverse la logique : le modèle vient sur votre PC, et vos papiers restent où ils sont.',
+    p3: 'StarkLLM inverse la logique : le modèle vient sur votre ordinateur, et vos papiers restent où ils sont.',
     envelopes: ['Facture', 'Avis d’imposition', 'Courrier du médecin', 'Contrat, 40 pages'],
   },
   how: {
@@ -47,8 +47,8 @@ export default {
     lede: 'Quatre étapes, et à la fin une page que vous pouvez vérifier.',
     steps: [
       { t: 'Ajouter', p: 'Déposez un PDF, un fichier Word, un scan, une photo ou un enregistrement. Un dossier du scanner ou de la messagerie peut aussi amener les courriers tout seul.' },
-      { t: 'Lire', p: 'Le texte est lu sur votre PC. Des règles fixes cherchent l’expéditeur, les montants, les comptes et les dates, et gardent la page de chaque valeur.' },
-      { t: 'Demander', p: 'Posez votre question avec vos propres mots. StarkLLM cherche par mots et par sens, et un modèle sur votre PC écrit la réponse.' },
+      { t: 'Lire', p: 'Le texte est lu sur votre ordinateur. Des règles fixes cherchent l’expéditeur, les montants, les comptes et les dates, et gardent la page de chaque valeur.' },
+      { t: 'Demander', p: 'Posez votre question avec vos propres mots. StarkLLM cherche par mots et par sens, et un modèle sur votre ordinateur écrit la réponse.' },
       { t: 'Vérifier', p: 'Les sources figurent sous la réponse. Un clic ouvre le document à cette page, avec le passage mis en évidence.' },
     ],
   },
@@ -65,13 +65,13 @@ export default {
     holds: ['Connexion', 'Paiement', 'Vérification anti-robot'],
     limits: 'Fonctionne au mieux avec un modèle local de 14B ou plus, ce qui demande une carte graphique puissante. Les modèles plus petits terminent les tâches simples, mais s’arrêtent souvent sur les plus longues.',
   },
-  phone: { home: 'À la maison', away: 'Hors de chez vous', phone: 'Téléphone', pc: 'PC', relay: 'Relais', drawHome: 'Schéma : le téléphone parle au PC par le réseau domestique, chiffré.', drawAway: 'Schéma : hors de chez vous, la connexion chiffrée passe directement ou par le relais.' },
+  phone: { home: 'À la maison', away: 'Hors de chez vous', phone: 'Téléphone', pc: 'Ordinateur', relay: 'Relais', drawHome: 'Schéma : le téléphone parle à l’ordinateur par le réseau domestique, chiffré.', drawAway: 'Schéma : hors de chez vous, la connexion chiffrée passe directement ou par le relais.' },
   privacy: {
     switchH: 'Un interrupteur, trois niveaux',
     switchNote: 'Un niveau plus privé s’applique tout de suite ; un niveau moins privé demande d’abord.',
   },
   check: {
-    h2: 'Votre PC suffit-il ?',
+    h2: 'Votre ordinateur suffit-il ?',
     lede: 'Trois questions. Rien n’est détecté et rien n’est envoyé : la réponse vient de vos choix.',
     how: 'Windows affiche la version et la mémoire dans Paramètres › Système › Informations système ; l’espace libre se trouve dans Paramètres › Système › Stockage.',
     q: [
@@ -80,7 +80,7 @@ export default {
       { k: 'disk', q: '{disk} d’espace disque sont-ils libres ?', a: ['Oui', 'Non', 'Je ne sais pas'] },
     ],
     wait: 'Répondez aux questions et le résultat s’affichera ici.',
-    ok: 'Votre PC suffit. StarkLLM choisit un modèle qui lui convient.',
+    ok: 'Votre ordinateur suffit. StarkLLM choisit un modèle qui lui convient.',
     slow: 'Ça fonctionne, avec le plus petit modèle. Les réponses sont plus lentes ; avec {good} de mémoire, ce sera plus rapide.',
     noOs: 'StarkLLM a besoin de Windows 10 ou 11 (64 bits). Mac : bientôt disponible. La version Mac est en dernière phase de test et sortira bientôt, signée avec notre certificat de développeur Apple.',
     noRam: 'Avec moins de {min} de mémoire, les modèles d’IA ne tiennent pas.',
