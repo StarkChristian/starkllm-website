@@ -24,6 +24,8 @@
 - **Is this letter fake?** A question whether a letter is phishing or fake gets the scam check in every language.
 - **Backup.** A workspace that you open while a backup runs no longer spoils the backup.
 - **Long chats.** An answer that went round in circles and was stopped is no longer copied into later answers.
+- **Uncensored models.** The Model Hub has a closed section of its own for models whose refusals were removed by other people. Each card names the maker, the licence and our own test. They are never chosen by themselves: you open the section and decide. They are not made by StarkLLM, and you are responsible for what you do with their answers. They are offered for PCs with a graphics card of 8 GB or more.
+- **Cloud models.** A model that runs on Ollama’s servers has a “Cloud” mark, and its answers say which model wrote them.
 - **Your own models.** A model you made yourself with Ollama never becomes the chat model by itself. You can still choose it in the Model Hub.
 - **A badge at the top** shows whether StarkLLM is connected, offline or confidential.
 - **Coming soon: install with winget and Homebrew.** After the release, StarkLLM can also be installed from the terminal: with winget on Windows and with Homebrew on the Mac.
