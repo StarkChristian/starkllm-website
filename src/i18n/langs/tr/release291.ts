@@ -1,0 +1,6 @@
+// StarkLLM 2.9.1 (tr): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). One change only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.9.1 (src/i18n/release281.ts).
+export default {
+  "title": "Web görevlerinde ödeme her zaman sizin adımınızdır",
+  "notes": "- **Ödeme, satın alma ve para transferi.** Bir web görevinde StarkLLM artık ödeme yapan, satın alan veya para gönderen bir düğmeye basmayı önermez, bir evetten sonra bile. Görev bu adımdan önce durur ve yanıtı size hangi adımın kaldığını söyler. Kart bilgisi isteyen bir formun her düğmesi için de aynısı geçerlidir. Rezervasyon, gönderme ve silme eskisi gibi önce size sorar.\n\nBaşka bir değişiklik yok. Belgeleriniz ve sohbetleriniz olduğu gibi kalır."
+};

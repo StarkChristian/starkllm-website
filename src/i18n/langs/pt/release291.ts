@@ -1,0 +1,6 @@
+// StarkLLM 2.9.1 (pt): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). One change only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.9.1 (src/i18n/release281.ts).
+export default {
+  "title": "Nas tarefas na web, pagar é sempre um passo seu",
+  "notes": "- **Pagamentos, compras e transferências de dinheiro.** Numa tarefa na web, o StarkLLM não oferece mais apertar um botão que paga, compra ou movimenta dinheiro, nem depois de um sim. A tarefa para antes, e a resposta diz qual passo fica para você. O mesmo vale para qualquer botão de um formulário que pede um cartão. Reservar, enviar e excluir continuam perguntando antes, como até agora.\n\nNada mais mudou. Seus documentos e conversas permanecem como estão."
+};
