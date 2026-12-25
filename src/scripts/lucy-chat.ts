@@ -1,10 +1,13 @@
 // Lucy's chat panel. Loaded the first time someone asks for it. The answers come from the site's own pages (search index
 // built at build time) and are found in the browser: no server, no cloud, nothing is sent anywhere.
+// One exception, and only on a site built with it (PUBLIC_LUCY_ONLINE=on, see docs/lucy-online.md): when the search finds
+// nothing, the visitor may press "Ask Lucy online". After a notice, that one question goes to /api/lucy, where an AI
+// service answers it from the text of our own pages. The answer is marked as written by AI and shown as plain text.
 import { createEngine } from './lucy-engine.js';
 import { setHidden, type Data } from './lucy-common';
 
 type Ctx = { data: Data; btn: HTMLButtonElement; onState: (open: boolean) => void };
-type Rec = { r: 'u' | 'l'; t?: string; k?: string; text?: string; url?: string; title?: string; heading?: string; more?: { url: string; title: string; heading: string }[]; page?: string };
+type Rec = { r: 'u' | 'l'; t?: string; k?: string; text?: string; q?: string; url?: string; title?: string; heading?: string; more?: { url: string; title: string; heading: string }[]; page?: string };
 
 const SKEY = 'lucy-chat';
 let panel: HTMLElement | null = null, sugg!: HTMLElement, log!: HTMLElement, input!: HTMLInputElement, ctx!: Ctx;
@@ -44,6 +47,13 @@ function draw(m: Rec) {
       box.appendChild(el('p', '', C.scoped));
       const ul = el('ul', 'lucy-links'); const li = el('li'); li.appendChild(link(location.pathname, document.title.replace(/\s*\|\s*StarkLLM$/, ''))); ul.appendChild(li); box.appendChild(ul);
       box.appendChild(links(['contact']));
+    } else if (m.k === 'ai' && C.online) {
+      // an online answer: marked as written by AI, shown as plain text (textContent), never as HTML
+      box.appendChild(el('p', 'lucy-src', C.online.label));
+      for (const part of (m.text || '').split(/\n{2,}/)) { const p = el('p', '', part); p.dir = 'auto'; p.style.whiteSpace = 'pre-line'; box.appendChild(p); }
+      box.appendChild(links(['help', 'manual', 'contact']));
+    } else if (m.k === 'aifail' && C.online) {
+      box.appendChild(el('p', '', C.online.fail)); box.appendChild(el('p', '', C.noneLinks)); box.appendChild(links(['help', 'manual', 'issues', 'contact']));
     } else if (m.k === 'error') {
       box.appendChild(el('p', '', C.loadError)); box.appendChild(links(['help', 'manual', 'issues', 'contact']));
     } else {
@@ -73,7 +83,80 @@ async function ask(q: string) {
   const a = engine.answer(q, { page: normPath() });
   if (a.kind === 'faq' || a.kind === 'passage') add({ r: 'l', k: a.kind, text: a.text, url: a.url, title: a.title, heading: a.heading, more: a.more });
   else if (a.kind === 'advice') add({ r: 'l', k: 'advice' });
-  else add({ r: 'l', k: a.scoped ? 'scoped' : 'none' });
+  else { add({ r: 'l', k: a.scoped ? 'scoped' : 'none' }); if (!a.scoped) offerOnline(q); }
+}
+
+// ---- "Ask Lucy online": only after the local search found nothing, and only when the visitor presses the button ----
+const API = '/api/lucy';
+const OKEY = 'lucy-online-ok';
+let onlineCfg: Promise<{ online?: boolean; sitekey?: string } | null> | null = null;
+let tsLoad: Promise<any> | null = null;
+const agreed = () => { try { return sessionStorage.getItem(OKEY) === '1'; } catch { return false; } };
+
+function offerOnline(q: string) {
+  const O = ctx.data.chat.online;
+  if (!O) return;
+  const box = el('div', 'lucy-msg lucy-msg-l');
+  const b = el('button', 'lucy-btn', O.ask); b.type = 'button';
+  b.addEventListener('click', () => {
+    if (agreed()) { box.remove(); askOnline(q); return; }
+    // the first time: say where the question goes, and send it only after a second click
+    box.textContent = '';
+    box.appendChild(el('p', 'lucy-src', O.notice));
+    const ok = el('button', 'lucy-btn primary', O.ok); ok.type = 'button';
+    ok.addEventListener('click', () => { try { sessionStorage.setItem(OKEY, '1'); } catch { /* asked again next time */ } box.remove(); askOnline(q); });
+    box.appendChild(ok);
+    ok.focus();
+    log.scrollTop = log.scrollHeight;
+  });
+  box.appendChild(b);
+  log.appendChild(box);
+  log.scrollTop = log.scrollHeight;
+}
+
+/** Cloudflare's "are you a person" check. Its script is loaded only now, after the visitor agreed to ask online. */
+function personCheck(sitekey: string, slot: HTMLElement): Promise<string> {
+  if (!tsLoad) tsLoad = new Promise((ok, no) => {
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; s.async = true;
+    s.onload = () => ((window as any).turnstile ? ok((window as any).turnstile) : no(new Error('check')));
+    s.onerror = () => { tsLoad = null; no(new Error('check')); };
+    document.head.appendChild(s);
+  });
+  return tsLoad.then((ts) => new Promise<string>((ok, no) => {
+    const t = setTimeout(() => no(new Error('check')), 60_000);
+    ts.render(slot, {
+      sitekey, action: 'lucy', appearance: 'interaction-only', language: ctx.data.lang === 'zh' ? 'zh-cn' : ctx.data.lang,
+      callback: (token: string) => { clearTimeout(t); ok(token); },
+      'error-callback': () => { clearTimeout(t); no(new Error('check')); },
+    });
+  }));
+}
+
+async function askOnline(q: string) {
+  const O = ctx.data.chat.online!;
+  const wait = el('p', 'lucy-wait', O.wait);
+  const k = el('span', 'knot-load'); k.setAttribute('aria-hidden', 'true'); wait.prepend(k);
+  const slot = el('div');
+  log.append(wait, slot);
+  log.scrollTop = log.scrollHeight;
+  let answer = '';
+  try {
+    // first ask (without sending anything) whether the online answer is switched on at all
+    if (!onlineCfg) onlineCfg = fetch(API, { headers: { accept: 'application/json' } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const cfg = await onlineCfg;
+    if (!cfg) onlineCfg = null;
+    if (cfg && cfg.online && cfg.sitekey) {
+      const token = await personCheck(cfg.sitekey, slot);
+      // the server keeps nothing: the last online questions and answers of this conversation go along, at most three
+      const history = msgs.filter((m) => m.k === 'ai' && m.q && m.text).slice(-3).map((m) => ({ q: m.q, a: m.text }));
+      const r = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q, lang: ctx.data.lang, history, token }) });
+      const d = await r.json();
+      if (r.ok && d && d.ok === true && typeof d.answer === 'string') answer = d.answer;
+    }
+  } catch { /* any failure: the local "not available" answer below */ }
+  wait.remove(); slot.remove();
+  add(answer ? { r: 'l', k: 'ai', text: answer, q } : { r: 'l', k: 'aifail' });
 }
 
 function build() {
