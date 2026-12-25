@@ -119,10 +119,10 @@ const fa: M = {
     switchLede: 'کلید را بزنید و قطع اتصالات را ببینید.',
     states: [
       'متصل: امکانات آنلاین کار می‌کنند، هر کدام فقط وقتی که خودتان روشنش کنید یا آغازش کنید.',
-      'آفلاین: همهٔ اتصال‌ها به بیرون بسته است، ولی همه‌چیز روی رایانهٔ شما مثل قبل کار می‌کند: اسناد، جست‌وجو و مدل هوش مصنوعی.',
+      'آفلاین: همهٔ اتصال‌ها به بیرون بسته است، ولی همه‌چیز روی رایانه شما مثل قبل کار می‌کند: اسناد، جست‌وجو و مدل هوش مصنوعی.',
       'محرمانه: همهٔ محدودیت‌های آفلاین، به‌اضافهٔ این‌که کار وب انجام نمی‌شود و مدل به کلیپ‌بورد و پوشهٔ پروژه دسترسی ندارد.',
     ],
-    pc: 'رایانهٔ شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه', flow: 'روی رایانهٔ شما، اسناد به نمایهٔ جست‌وجو می‌روند و از آنجا به مدل هوش مصنوعی. در سطح «محرمانه»، کلیپ‌بورد و پوشهٔ پروژه از مدل جدا می‌شوند.',
+    pc: 'رایانه شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه', flow: 'روی رایانه شما، اسناد به نمایهٔ جست‌وجو می‌روند و از آنجا به مدل هوش مصنوعی. در سطح «محرمانه»، کلیپ‌بورد و پوشهٔ پروژه از مدل جدا می‌شوند.',
     themesH: '۲۳ پوسته. امتحانشان کنید.',
     themesLede: 'رنگ‌های ۲۳ پوستهٔ برنامه. یکی را برگزینید تا این صفحه هم همان را بپوشد.',
     themeNow: 'پوسته',
@@ -145,8 +145,8 @@ const fa: M = {
   },
   c: {
     h2: 'داده‌های شما روی همین رایانه می‌ماند، مگر آنکه خودتان امکانی آنلاین را روشن کنید.',
-    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانهٔ شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
-    cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانهٔ شما', read: 'خوانده شد',
+    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانه شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
+    cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانه شما', read: 'خوانده شد',
     logo: `نشان ${I('StarkLLM')}: گره سه‌پر طلایی از یک نوار`,
   },
 };
@@ -157,7 +157,7 @@ const S = I('StarkLLM');
 const LEDE: Record<Lang, string> = {
   en: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
   de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
-  fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانهٔ خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
+  fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانه خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
   ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ خطاباتك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
   pt: 'O StarkLLM é um assistente de IA que roda no seu próprio PC: ele lê as suas cartas e documentos, responde às suas perguntas indicando a página de origem e funciona sem internet depois que o modelo de IA é baixado.',
   es: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
