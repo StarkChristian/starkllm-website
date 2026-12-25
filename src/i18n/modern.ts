@@ -165,7 +165,7 @@ const LEDE: Record<Lang, string> = {
   it: 'StarkLLM è un assistente IA che funziona sul Suo computer: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
   tr: 'StarkLLM, kendi bilgisayarınızda çalışan bir yapay zekâ asistanıdır: mektuplarınızı ve belgelerinizi okur, sorularınızı kaynak sayfasıyla yanıtlar ve yapay zekâ modeli indirildikten sonra internetsiz de çalışır.',
   zh: 'StarkLLM是一款在您自己的电脑上运行的AI助手：它阅读您的信件和文档，回答问题时注明出处页码；下载AI模型后，无需联网即可使用。',
-  ja: 'StarkLLMは、あなた自身のコンピューターで動くAIアシスタントです。手紙や文書を読み、質問には出典のページを添えて答えます。AIモデルをダウンロードすれば、インターネットなしでも動きます。',
+  ja: 'StarkLLMは、あなた自身のパソコンで動くAIアシスタントです。手紙や文書を読み、質問には出典のページを添えて答えます。AIモデルをダウンロードすれば、インターネットなしでも動きます。',
 };
 export const heroLede = (lang: Lang): string => LEDE[lang] ?? LEDE.en;
 
@@ -350,7 +350,7 @@ const tr: M = {
 const ja: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'もう一度再生',
-  a: { local: 'このコンピューター上', added: '手紙を追加しました', reading: '1ページ目を読んでいます', ask: '文書について質問する', win: 'デモ：StarkLLMがサンプルの手紙を読み、出典を添えて答えます' },
+  a: { local: 'このパソコン上', added: '手紙を追加しました', reading: '1ページ目を読んでいます', ask: '文書について質問する', win: 'デモ：StarkLLMがサンプルの手紙を読み、出典を添えて答えます' },
   b: {
     h2: 'ここで試してみてください。',
     lede: '架空の名前を使ったサンプルの手紙が3通あります。1通を選び、StarkLLMが何を見つけるかをご覧ください。すべてこのページ内で動きます。AIは使わず、何も送信されません。',
@@ -362,7 +362,7 @@ const ja: M = {
       'オフライン：外部への接続はすべて切れています。文書とAIはそのまま使えます。',
       '機密：オフラインに加え、Webタスクもプロジェクトフォルダーでの作業も行わず、クリップボードにも何もコピーしません。',
     ],
-    pc: 'あなたのコンピューター', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー', flow: 'あなたのコンピューターの中で、文書は検索インデックスに入り、そこからAIモデルへ渡ります。「機密」レベルでは、クリップボードとプロジェクトフォルダーはモデルから切り離されます。',
+    pc: 'あなたのパソコン', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー', flow: 'あなたのパソコンの中で、文書は検索インデックスに入り、そこからAIモデルへ渡ります。「機密」レベルでは、クリップボードとプロジェクトフォルダーはモデルから切り離されます。',
     themesH: '', themesLede: '', themeNow: 'テーマ', more: '',
     letters: [
       {
