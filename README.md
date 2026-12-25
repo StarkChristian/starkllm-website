@@ -134,7 +134,7 @@ Rules the build checks (`npm run check-i18n`): every page has one canonical URL 
 
 ### Adding a language
 
-Example: Portuguese (`pt`). Nothing in the English or German files changes; everything for a language is in its own files, and the build fails with the list of missing keys if a file does not have every key (and the same list lengths) as the English one.
+Example: Portuguese (`pt`, added Dec 2026; the pt files are the worked example). Nothing in the English or German files changes; everything for a language is in its own files, and the build fails with the list of missing keys if a file does not have every key (and the same list lengths) as the English one.
 
 1. `src/i18n/ui.ts`: add `pt: { name: 'Português', locale: 'pt_PT' }` to `allLanguages`, add `pt` to `localizedPaths` (`[...translated, '/legal']`) and to `aiTranslated` (so it shows the AI notice and the English screenshots).
 2. Create `src/i18n/langs/pt/`: the 2026 page texts `common.ts`, `media.ts`, `start.ts`, `features.ts`, `phone.ts`, `privacy.ts`, `about.ts`, `changelog.ts` (shaped like `src/i18n/langs/en/`), and `ui.ts`, `download.ts`, `help.ts`, `tech.ts` (`{ labels, pages }`), `shots.ts` (alt texts), `pages.ts` (titles and the legal-notice text), `lucy.ts`, each a default export shaped like the `en` object of the file of the same name in `src/i18n/`. Add the language's sections to `src/i18n/release250.ts` and `release260.ts`.
@@ -153,3 +153,6 @@ Old addresses: `/product` (every language) and `/android` are redirect pages to 
 ## Screenshots (older, 2.x)
 
 `tools/screenshots/README.md` explains how the screenshots are made (invented demo data only). `tools/make_shots.py` turns them into the optimised WebP files.
+
+
+First-visit redirect test: `npm run check-first-visit` (after a build) runs the script of `dist/index.html` with fake browsers (pt, pt-BR, pt-PT and every other language). Portuguese has no newsletter list yet: `functions/api/newsletter.js` sends pt sign-ups to the English list until a pt list key is added to `LIST_KEYS`.

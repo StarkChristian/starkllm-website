@@ -49,6 +49,16 @@ export const newsletter: Record<Lang, NewsletterText> = {
     failed: 'No ha funcionado. Inténtalo de nuevo en un momento.',
     check: 'Confirma que eres una persona e inténtalo de nuevo.',
   },
+  pt: {
+    title: 'Receba um aviso sobre as novas versões',
+    label: 'E-mail',
+    button: 'Avisar-me',
+    consent: 'Só avisos de novas versões. Primeiro você confirma por e-mail e pode cancelar o recebimento em cada mensagem.',
+    privacyLink: 'Política de privacidade (em inglês)',
+    sent: 'Quase pronto: veja sua caixa de entrada e clique no link de confirmação.',
+    invalid: 'Digite um endereço de e-mail válido.',
+    failed: 'Não deu certo. Tente novamente daqui a pouco.',
+  },
   fr: {
     title: 'Être averti des nouvelles versions',
     label: 'Adresse e-mail',

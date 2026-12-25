@@ -9,7 +9,8 @@ export const REPO_URL = `https://github.com/${REPO}`;
 
 type Asset = { name: string; url: string; size: number; sha256: string };
 // portable is null from 2.0.13 on: the Portable exe is no longer built (roadmap 2026-11-09).
-export type Release = { version: string; published: string; setup: Asset; portable: Asset | null };
+// mac: the disk image for Apple silicon (StarkLLM-v<version>-mac-arm64.dmg), from 2.9.0 on; missing or null = no Mac download shown.
+export type Release = { version: string; published: string; setup: Asset; portable: Asset | null; mac?: Asset | null };
 
 const r = data as Release;
 if (!r?.version || !r.published || !r.setup?.url || !r.setup.size || !r.setup.sha256) {
@@ -25,7 +26,7 @@ export const PENDING = /^0+$/.test(RELEASE.setup.sha256) || (data as { placehold
 export const PENDING_TEXT: Record<string, string> = {
   en: 'filled in at release', de: 'wird bei der Veröffentlichung eingetragen', es: 'se indicará al publicar la versión',
   fr: 'sera indiqué à la publication', it: 'sarà indicato al rilascio', tr: 'sürüm yayımlanınca eklenecek',
-  zh: '发布时填写', ja: 'リリース時に記入されます', fa: 'هنگام انتشار درج می‌شود', ar: 'يُضاف عند الإصدار',
+  zh: '发布时填写', ja: 'リリース時に記入されます', fa: 'هنگام انتشار درج می‌شود', ar: 'يُضاف عند الإصدار', pt: 'será indicado na publicação',
 };
 // second lock, for a bare `astro build` that skips tools/check_release.mjs: placeholders only with SITE_PREVIEW=1
 if (PENDING && process.env.SITE_PREVIEW !== '1') {

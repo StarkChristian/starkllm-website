@@ -2,7 +2,7 @@
 // Runs in `npm run build` after tools/fetch_release.mjs. It stops the build when
 //   - the SHA-256 is not 64 hex characters, or is all zeros, or the file is marked "placeholder" (hand-written),
 //   - the release v<version> is not public (missing, draft or pre-release),
-//   - the installer's name, size or SHA-256 differ from that release's asset,
+//   - the installer's name, size or SHA-256 differ from that release's asset (the same for the Mac disk image, if listed),
 //   - SITE_VERSION is set (e.g. SITE_VERSION=2.8.0 for the 2.8 go-live) and the version is another one.
 // A private preview with a hand-written release.json is built with `npx astro build` alone and never deployed.
 import { readFileSync } from 'node:fs';
@@ -50,4 +50,12 @@ if (a.size !== setup.size) fail(`size ${setup.size} differs from the asset (${a.
 const real = a.digest?.startsWith('sha256:') ? a.digest.slice(7) : '';
 if (real !== sha) fail(`SHA-256 ${sha.slice(0, 12)}… differs from the asset (${real.slice(0, 12) || 'none'}…).`);
 if (String(j.published_at ?? '').slice(0, 10) !== rel.published) fail(`date ${rel.published} differs from the release (${j.published_at}).`);
+if (rel.mac) {
+  const m = (j.assets ?? []).find((x) => x.name === rel.mac.name);
+  if (!m) fail(`the release v${rel.version} has no asset ${rel.mac.name}.`);
+  if (m.size !== rel.mac.size) fail(`Mac: size ${rel.mac.size} differs from the asset (${m.size} bytes).`);
+  const macSha = m.digest?.startsWith('sha256:') ? m.digest.slice(7) : '';
+  if (!/^[0-9a-f]{64}$/.test(String(rel.mac.sha256 ?? '')) || macSha !== rel.mac.sha256) fail(`Mac: SHA-256 differs from the asset ${rel.mac.name}.`);
+  console.log(`[release-check] OK: Mac ${rel.mac.name}, ${rel.mac.size} bytes, sha256 ${macSha.slice(0, 12)}…`);
+}
 console.log(`[release-check] OK: v${rel.version} of ${rel.published}, ${setup.name}, ${setup.size} bytes, sha256 ${sha.slice(0, 12)}…`);

@@ -51,7 +51,9 @@ const pick = (suffix, optional = false) => {
   return { name: a.name, url: a.browser_download_url, size: a.size, sha256: sha };
 };
 
-const out = { version, published, setup: pick('-Setup.exe'), portable: pick('-Portable.exe', true), fetched: new Date().toISOString() };
+// The Mac disk image (Apple silicon) exists from 2.9.0 on; a release without it shows no Mac download.
+const out = { version, published, setup: pick('-Setup.exe'), portable: pick('-Portable.exe', true), mac: pick('-mac-arm64.dmg', true), fetched: new Date().toISOString() };
 mkdirSync(new URL('.', OUT), { recursive: true });
 writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n');
 console.log(`[release] v${out.version} of ${out.published}, ${out.setup.name}, ${out.setup.size} bytes, sha256 ${out.setup.sha256.slice(0, 12)}...`);
+console.log(out.mac ? `[release] Mac: ${out.mac.name}, ${out.mac.size} bytes, sha256 ${out.mac.sha256.slice(0, 12)}...` : '[release] Mac: no *-mac-arm64.dmg in this release, the site offers no Mac download.');

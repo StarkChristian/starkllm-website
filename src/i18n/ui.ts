@@ -10,7 +10,7 @@ export const SITE = 'https://www.starkllm.com';
 // by the total number of speakers, first and second language together, largest first. Millions of speakers from Ethnologue 2026,
 // "What are the top 200 most spoken languages?" (ethnologue.com/insights/ethnologue200), as tabled in Wikipedia, "List of languages
 // by total number of speakers" (read 2 Dec 2026): English 1,493; Mandarin Chinese 1,183; Spanish 561; Modern Standard Arabic 335;
-// French 334; Standard German 133; Japanese 126; Turkish 94; Iranian Persian 82; Italian 66. Arabic is Modern Standard Arabic, the
+// French 334; Portuguese 264 (added Dec 2026, between French and German); Standard German 133; Japanese 126; Turkish 94; Iranian Persian 82; Italian 66. Arabic is Modern Standard Arabic, the
 // Arabic the site is written in: that list has no entry for the macrolanguage and counts each spoken variety on its own.
 // The app uses the same order (frontend/src/i18n/locales.js of the app repo).
 const allLanguages = {
@@ -19,6 +19,7 @@ const allLanguages = {
   es: { name: 'Español', locale: 'es_ES' },
   ar: { name: 'العربية', locale: 'ar_AR', dir: 'rtl' },
   fr: { name: 'Français', locale: 'fr_FR' },
+  pt: { name: 'Português', locale: 'pt_PT' },
   de: { name: 'Deutsch', locale: 'de_DE' },
   ja: { name: '日本語', locale: 'ja_JP' },
   tr: { name: 'Türkçe', locale: 'tr_TR' },
@@ -30,11 +31,11 @@ export type Lang = keyof typeof allLanguages;
 const wanted = (process.env.SITE_LANGS || Object.keys(allLanguages).join(',')).split(',').map((l) => l.trim());
 export const languages = Object.fromEntries(Object.entries(allLanguages).filter(([l]) => wanted.includes(l))) as Record<Lang, (typeof allLanguages)[Lang]>;
 /** Languages whose text was translated with AI assistance and still needs a native-speaker review (they show a notice). */
-export const aiTranslated: Lang[] = ['es', 'fr', 'it', 'tr', 'zh', 'ja', 'ar', 'fa'];
+export const aiTranslated: Lang[] = ['es', 'fr', 'it', 'tr', 'zh', 'ja', 'ar', 'fa', 'pt'];
 /** The accessible name of the top navigation (<nav aria-label>), per language. */
 export const navLabel: Record<Lang, string> = {
   en: 'Main', zh: '主导航', es: 'Navegación principal', ar: 'التنقل الرئيسي', fr: 'Navigation principale',
-  de: 'Hauptnavigation', ja: 'メインナビゲーション', tr: 'Ana menü', fa: 'ناوبری اصلی', it: 'Navigazione principale',
+  de: 'Hauptnavigation', ja: 'メインナビゲーション', tr: 'Ana menü', fa: 'ناوبری اصلی', it: 'Navigazione principale', pt: 'Navegação principal',
 };
 /** The language tag of a site language for <html lang> and hreflang ("zh" -> "zh-Hans"). */
 export const langTag = (l: Lang): string => (allLanguages[l] as { tag?: string }).tag ?? l;
@@ -128,7 +129,7 @@ const translated = ['/', '/features', '/phone', '/privacy', '/changelog', '/down
   '/tech-local-models', '/tech-privacy', '/tech-local-tools', '/tech-voice', '/tech-themes', ...(hasThemes ? ['/themes'] : [])];
 /** Pages that exist in each language. A new language may start with fewer pages: missing ones fall back to the default language. */
 // The legal texts are not translated into the new languages: they get a short notice page (/legal) that links to the English courtesy translation and the German originals.
-export const localizedPaths: Record<Lang, string[]> = { en: translated, de: translated, es: [...translated, '/legal'], fr: [...translated, '/legal'], it: [...translated, '/legal'], tr: [...translated, '/legal'], ar: [...translated, '/legal'], fa: [...translated, '/legal'], zh: [...translated, '/legal'], ja: [...translated, '/legal'] };
+export const localizedPaths: Record<Lang, string[]> = { en: translated, de: translated, es: [...translated, '/legal'], fr: [...translated, '/legal'], it: [...translated, '/legal'], tr: [...translated, '/legal'], ar: [...translated, '/legal'], fa: [...translated, '/legal'], zh: [...translated, '/legal'], ja: [...translated, '/legal'], pt: [...translated, '/legal'] };
 
 /** Pages that exist once, in one language (German legal texts, the English manual). They get no hreflang tags and no language switcher. */
 export const singlePages = ['/impressum', '/datenschutz', '/privacy-policy', '/code-signing'];

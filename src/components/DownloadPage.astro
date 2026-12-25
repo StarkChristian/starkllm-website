@@ -15,6 +15,7 @@ import { RELEASE, PENDING, PENDING_TEXT } from '../data/release';
 import { rel260 } from '../i18n/release260';
 import { newsPill, quiet } from '../i18n/release280';
 import { start } from '../i18n/site';
+import { hasMac, macText } from '../i18n/release290';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = download[lang];
@@ -24,6 +25,10 @@ const [maj, min] = RELEASE.version.split('.').map(Number);
 const has260 = maj > 2 || (maj === 2 && min >= 6);
 const has270 = maj > 2 || (maj === 2 && min >= 7);
 // The pill of the newest release that is offered: 2.7.0 once the release on GitHub is 2.7.0 or newer.
+// 2.9.0: the first Mac version (Apple silicon). Shown only when the release has the disk image (src/i18n/release290.ts).
+const mac = macText(lang);
+const macFile = hasMac ? RELEASE.mac! : undefined;
+const macSize = macFile ? `${(macFile.size / 1_000_000).toLocaleString(languages[lang].locale.replace('_', '-'), { minimumFractionDigits: 1, maximumFractionDigits: 1 })} MB` : '';
 const np = newsPill(lang);
 const pill = np ?? (has260 && !quiet ? { ...n, anchor: '' } : undefined);
 // Persian pages write the version in Persian digits (۲٫۷٫۲); every other language as it is.
@@ -31,6 +36,9 @@ const vShown = RELEASE.version;
 const published = new Date(RELEASE.published + 'T12:00:00Z').toLocaleDateString(languages[lang].locale.replace('_', '-'), { dateStyle: 'long', timeZone: 'UTC' });
 // Install from the terminal: the same commands in every language (scripts: public/install.ps1, public/install.sh).
 const TERM_WIN = 'irm https://starkllm.com/install.ps1 | iex';
+// macOS: the one line and the two-step form from the head of public/install.sh (a copy of scripts/install/install.sh of the app)
+const TERM_MAC = 'curl -fsSL https://starkllm.com/install.sh | sh';
+const TERM_MAC_SAFE = ['curl -fsSL -o install.sh https://starkllm.com/install.sh', 'less install.sh', 'sh install.sh'].join('\n');
 const TERM_WIN_SAFE = ['irm https://starkllm.com/install.ps1 -OutFile install.ps1', 'notepad install.ps1',
   '& ([scriptblock]::Create((Get-Content -Raw .\\install.ps1)))'].join('\n');
 // The walkthrough pictures of the older page, mapped to the 2026 media names (the knowledge-base and tool steps have none).
@@ -42,7 +50,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{start[lang].hero.lede}</p>
-    <p class="lede lede-2">{c.hero.lede}</p>
+    <p class="lede lede-2">{macFile ? mac.lede : c.hero.lede}</p>
     <p class="small muted">{PENDING ? fill(lt.download.news, { v: vShown }) : `${fill(lt.download.news, { v: vShown })} ${fill(lt.download.newsDate, { d: published })}`}</p>
   </header>
 </div>
@@ -53,15 +61,19 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
       <div class="dl-band-in" style="align-items:start">
         <div class="stack" style="--flow:var(--space-m)">
           <h2 id="rel-h" style="font-size:var(--step-3)">{c.release.h2}</h2>
-          <ul class="facts">{c.release.facts.map(([k, v], i) => (<li><span>{k}</span>{PENDING && i === 2 ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{v}</span>}</li>))}</ul>
+          <ul class="facts">{c.release.facts.map(([k, v], i) => (<li><span>{k}</span>{PENDING && i === 2 ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{v}</span>}</li>))}{macFile && <li><span>{mac.size}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <span>{macSize}</span>}</li>}</ul>
           <div class="btn-row">
-            <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{c.release.installer}</a>
+            <a class="btn primary" href={RELEASE.setup.url}><Icon name="download" size={18} />{macFile ? fill(mac.winButton, { v: vShown }) : c.release.installer}</a>
             {RELEASE.portable && <a class="btn" href={RELEASE.portable.url}>{c.release.portable}</a>}
             <a class="btn" href={GITHUB_URL + '/releases'} target="_blank" rel="noopener"><Icon name="github" size={18} />{c.release.github}</a>
-            <span class="btn btn-soon" aria-disabled="true" title={c.terminal.macText}>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></span>
+            {!macFile && <span class="btn btn-soon" aria-disabled="true" title={c.terminal.macText}>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></span>}
           </div>
-          <p class="small muted">{c.terminal.macH}: {c.terminal.macText}</p>
+          {macFile && <div class="btn-row"><a class="btn primary" href={macFile.url} data-mac-download><Icon name="download" size={18} />{fill(mac.button, { v: vShown })}</a></div>}
+          {!macFile && <p class="small muted">{c.terminal.macH}: {c.terminal.macText}</p>}
           <RequirementsBox lang={lang} />
+          {macFile && <RequirementsBox lang={lang} id="req-mac-h" mac={mac} />}
+          {macFile && <p class="small" id="mac">{mac.install}</p>}
+          {macFile && <p class="small muted">{mac.notYet}</p>}
         </div>
         <div class="stack" style="--flow:var(--space-s)">
           <h3>{c.release.shaH}</h3>
@@ -69,7 +81,10 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
           <div class="sha"><span>{c.release.setupLabel}</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <code>{RELEASE.setup.sha256}</code>}</div>
           {RELEASE.portable && <div class="sha"><span>{c.release.portableLabel}</span><code>{RELEASE.portable.sha256}</code></div>}
           <p class="small">{c.release.verify}</p>
-          <code style="display:block;padding:.6rem .8rem;border-radius:var(--r-sm);background:oklch(22% 0.03 292);border:1px solid oklch(32% 0.04 295);font-size:var(--step--2);overflow-wrap:anywhere">Get-FileHash -Algorithm SHA256 {RELEASE.setup.name}</code>
+          <code dir="ltr" style="display:block;padding:.6rem .8rem;border-radius:var(--r-sm);background:oklch(22% 0.03 292);border:1px solid oklch(32% 0.04 295);font-size:var(--step--2);overflow-wrap:anywhere">Get-FileHash -Algorithm SHA256 {RELEASE.setup.name}</code>
+          {macFile && <div class="sha"><span><bdi dir="ltr">{macFile.name}</bdi> ({mac.file})</span>{PENDING ? <span class="pending">{PENDING_TEXT[lang]}</span> : <code>{macFile.sha256}</code>}</div>}
+          {macFile && <p class="small">{mac.verify}</p>}
+          {macFile && <code dir="ltr" style="display:block;padding:.6rem .8rem;border-radius:var(--r-sm);background:oklch(22% 0.03 292);border:1px solid oklch(32% 0.04 295);font-size:var(--step--2);overflow-wrap:anywhere">shasum -a 256 {macFile.name}</code>}
         </div>
       </div>
     </div>
@@ -94,8 +109,13 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
         <p class="small"><a href={GITHUB_URL + '/blob/main/docs/install-terminal.md'} target="_blank" rel="noopener">{c.terminal.docs}</a></p>
       </div>
       <div class="stack term-col" style="--flow:var(--space-s)">
-        <h3>{c.terminal.macH} <span class="soon">{c.terminal.soon}</span></h3>
-        <p class="small">{c.terminal.macText}</p>
+        <h3>{c.terminal.macH} {!macFile && <span class="soon">{c.terminal.soon}</span>}</h3>
+        {!macFile && <p class="small">{c.terminal.macText}</p>}
+        {macFile && <p class="small">{mac.termText}</p>}
+        {macFile && <div class="cmd"><pre><code>{TERM_MAC}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>}
+        {macFile && <h4>{c.terminal.safeH}</h4>}
+        {macFile && <p class="small">{c.terminal.safeText}</p>}
+        {macFile && <div class="cmd"><pre><code>{TERM_MAC_SAFE}</code></pre><button type="button" class="btn ghost cmd-copy" data-copy={TERM_MAC_SAFE} data-done={c.terminal.copied}>{c.terminal.copy}</button></div>}
       </div>
     </div>
     <p class="sr-only" aria-live="polite" data-copy-status></p>

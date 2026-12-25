@@ -119,10 +119,10 @@ const fa: M = {
     switchLede: 'کلید را بزنید و قطع اتصالات را ببینید.',
     states: [
       'متصل: امکانات آنلاین کار می‌کنند، هر کدام فقط وقتی که خودتان روشنش کنید یا آغازش کنید.',
-      'آفلاین: همهٔ اتصال‌ها به بیرون بسته است، ولی همه‌چیز روی رایانهٔ شما مثل قبل کار می‌کند: اسناد، جست‌وجو و مدل هوش مصنوعی.',
+      'آفلاین: همهٔ اتصال‌ها به بیرون بسته است، ولی همه‌چیز روی رایانه شما مثل قبل کار می‌کند: اسناد، جست‌وجو و مدل هوش مصنوعی.',
       'محرمانه: همهٔ محدودیت‌های آفلاین، به‌اضافهٔ این‌که کار وب انجام نمی‌شود و مدل به کلیپ‌بورد و پوشهٔ پروژه دسترسی ندارد.',
     ],
-    pc: 'رایانهٔ شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه', flow: 'روی رایانهٔ شما، اسناد به نمایهٔ جست‌وجو می‌روند و از آنجا به مدل هوش مصنوعی. در سطح «محرمانه»، کلیپ‌بورد و پوشهٔ پروژه از مدل جدا می‌شوند.',
+    pc: 'رایانه شما', local: ['اسناد', 'مدل هوش مصنوعی', 'نمایهٔ جست‌وجو'], clip: 'کلیپ‌بورد', folder: 'پوشهٔ پروژه', flow: 'روی رایانه شما، اسناد به نمایهٔ جست‌وجو می‌روند و از آنجا به مدل هوش مصنوعی. در سطح «محرمانه»، کلیپ‌بورد و پوشهٔ پروژه از مدل جدا می‌شوند.',
     themesH: '۲۳ پوسته. امتحانشان کنید.',
     themesLede: 'رنگ‌های ۲۳ پوستهٔ برنامه. یکی را برگزینید تا این صفحه هم همان را بپوشد.',
     themeNow: 'پوسته',
@@ -145,8 +145,8 @@ const fa: M = {
   },
   c: {
     h2: 'داده‌های شما روی همین رایانه می‌ماند، مگر آنکه خودتان امکانی آنلاین را روشن کنید.',
-    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانهٔ شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
-    cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانهٔ شما', read: 'خوانده شد',
+    lede: 'نامه‌ها، اسکن‌ها و ضبط‌ها به رایانه شما می‌آیند و همان‌جا می‌مانند، مگر آنکه خودتان آن‌ها را جایی بفرستید. مدل هوش مصنوعی به سراغ آن‌ها می‌آید، نه برعکس.',
+    cloud: 'سرور دیگران', blocked: 'بارگذاری نمی‌شود', pc: 'رایانه شما', read: 'خوانده شد',
     logo: `نشان ${I('StarkLLM')}: گره سه‌پر طلایی از یک نوار`,
   },
 };
@@ -157,8 +157,9 @@ const S = I('StarkLLM');
 const LEDE: Record<Lang, string> = {
   en: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
   de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
-  fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانهٔ خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
+  fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانه خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
   ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ خطاباتك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
+  pt: 'O StarkLLM é um assistente de IA que roda no seu próprio PC: ele lê as suas cartas e documentos, responde às suas perguntas indicando a página de origem e funciona sem internet depois que o modelo de IA é baixado.',
   es: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
   fr: 'StarkLLM est un assistant IA qui fonctionne sur votre propre PC : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne sans internet une fois le modèle d’IA téléchargé.',
   it: 'StarkLLM è un assistente IA che funziona sul Suo PC: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
@@ -240,6 +241,41 @@ const es: M = {
     ],
   },
   c: { ...C_EN, logo: 'Logotipo de StarkLLM: un nudo de trébol dorado hecho de una cinta' },
+};
+const pt: M = {
+  preview: en.preview, concepts: en.concepts,
+  replay: 'Ver de novo',
+  a: { local: 'Neste PC', added: 'Carta adicionada', reading: 'Lendo a página 1', ask: 'Pergunte sobre os seus documentos', win: 'Demonstração: o StarkLLM lê uma carta de exemplo e responde indicando a fonte' },
+  b: {
+    h2: 'Experimente aqui.',
+    lede: 'Três cartas de exemplo com nomes inventados. Escolha uma e veja o que o StarkLLM encontra. Tudo acontece nesta página: sem IA, nada é enviado.',
+    pick: 'Cartas de exemplo', found: 'Encontrado na carta', deadline: 'Prazo', safe: 'Nenhum sinal de alerta nesta carta.', warnH: 'Aviso',
+    ask: 'Pergunta', answer: 'Resposta', src: 'Fonte', tab1: 'Conta de água',
+    switchLede: '',
+    states: [
+      'Conectado: as funções online funcionam, cada uma só quando você a ativa ou inicia.',
+      'Sem conexão: todas as linhas para fora estão cortadas. Seus documentos e a IA continuam funcionando.',
+      'Confidencial: sem conexão e, além disso, nenhuma tarefa na web, nenhuma tarefa em uma pasta de projeto e nada na área de transferência.',
+    ],
+    pc: 'Seu PC', local: ['Documentos', 'Modelo de IA', 'Índice de busca'], clip: 'Área de transferência', folder: 'Pasta de projeto', flow: 'No seu PC, os documentos vão para o índice de busca e dali para o modelo de IA. No nível «Confidencial», a área de transferência e a pasta de projeto ficam separadas do modelo.',
+    themesH: '', themesLede: '', themeNow: 'Tema', more: '',
+    letters: [
+      {
+        tab: 'Aviso de encomenda', from: 'Central de Encomendas Express', subj: 'Sua encomenda está retida',
+        lines: ['Não foi possível entregar a sua encomenda PX-55-901.', 'Ainda há uma taxa alfandegária de [[2,99 €]] em aberto.', 'Pague [[em até 24 horas]] ou a encomenda será devolvida.', 'Pagamento só com um [[código de cartão-presente]] em [[parcel-release.example]].'],
+        fields: [{ k: 'Valor', v: '2,99 €', line: 1 }, { k: 'Pagar', v: 'Em até 24 horas', line: 2 }, { k: 'Forma de pagamento', v: 'Código de cartão-presente, por um link', line: 3 }],
+        warn: 'Pagamento com código de cartão-presente por um link e com pressa: sinais de uma carta falsa. Não pague antes de confirmar com o remetente por um contato que você já conheça.',
+        q: 'Preciso pagar isto?', a: 'Cuidado. A carta pede um código de cartão-presente por um link, em 24 horas. São sinais de uma carta falsa: confirme antes com a transportadora.', src: 'Aviso de encomenda, página 1',
+      },
+      {
+        tab: 'Notificação da Receita', from: 'Receita de Vila Exemplo', subj: 'Apuração do imposto de renda 2025',
+        lines: ['Apuramos o seu imposto de renda de 2025.', 'Você vai receber uma restituição de [[312,00 €]].', 'Ela será paga na sua conta com final [[0042]].', 'Você pode contestar esta notificação [[até 11 de janeiro de 2027]].'],
+        fields: [{ k: 'Restituição', v: '312,00 €', line: 1 }, { k: 'Conta', v: 'Final 0042', line: 2 }, { k: 'Contestar até', v: '11 de janeiro de 2027', line: 3 }],
+        q: 'Quanto vou receber de volta?', a: 'Uma restituição de 312,00 €, paga na sua conta com final 0042. Você pode contestar até 11 de janeiro de 2027.', src: 'Notificação da Receita, página 1',
+      },
+    ],
+  },
+  c: { ...C_EN, logo: 'Logotipo do StarkLLM: um nó de trevo dourado feito de uma fita' },
 };
 const it: M = {
   preview: en.preview, concepts: en.concepts,
@@ -417,13 +453,14 @@ const ar: M = {
   c: { ...C_EN, logo: `شعار ${I('StarkLLM')}: عقدة ثلاثية ذهبية من شريط واحد` },
 };
 
-const all: Record<Lang, M> = { en, de, fa, fr, es, it, tr, ja, zh, ar };
+const all: Record<Lang, M> = { en, de, fa, fr, pt, es, it, tr, ja, zh, ar };
 // The line under the privacy switch in every language (owner, 7 Dec 2026: "press the switch and see the connections cut").
 const SWITCH_LEDE: Record<Lang, string> = {
   en: 'Press the switch and watch the connections cut off.',
   de: 'Drücken Sie den Schalter und sehen Sie, wie die Verbindungen getrennt werden.',
   fr: 'Appuyez sur l’interrupteur et regardez les connexions se couper.',
   es: 'Pulse el interruptor y vea cómo se cortan las conexiones.',
+  pt: 'Aperte o interruptor e veja as conexões sendo cortadas.',
   it: 'Prema l’interruttore e guardi le connessioni interrompersi.',
   tr: 'Düğmeye basın ve bağlantıların kesildiğini görün.',
   ja: 'スイッチを押して、接続が切れる様子をご覧ください。',
@@ -476,6 +513,7 @@ const MORE_Q: Record<Lang, [string, string, string, string]> = {
   en: ['Which account do I pay to?', 'To account {acct} at {bank}. Please quote your customer number.', 'Until when can I object?', 'Your objection must reach them in writing by {date}.'],
   de: ['Auf welches Konto zahle ich?', 'Auf das Konto {acct} bei der {bank}, mit Ihrer Kundennummer als Verwendungszweck.', 'Bis wann kann ich widersprechen?', 'Ihr Widerspruch muss bis zum {date} schriftlich dort eingehen.'],
   fr: ['Sur quel compte dois-je payer ?', 'Sur le compte {acct} à la {bank}, en indiquant votre numéro client.', 'Jusqu’à quand puis-je contester ?', 'Votre contestation doit leur parvenir par écrit avant le {date}.'],
+  pt: ['Em qual conta devo pagar?', 'Na conta {acct} do {bank}, indicando o seu número de cliente.', 'Até quando posso contestar?', 'A sua contestação precisa chegar a eles por escrito até {date}.'],
   es: ['¿A qué cuenta tengo que pagar?', 'A la cuenta {acct} del {bank}, indicando su número de cliente.', '¿Hasta cuándo puedo reclamar?', 'Su reclamación debe llegarles por escrito hasta el {date}.'],
   it: ['Su quale conto devo pagare?', 'Sul conto {acct} presso la {bank}, indicando il Suo numero cliente.', 'Fino a quando posso fare reclamo?', 'Il reclamo deve pervenire per iscritto entro il {date}.'],
   tr: ['Hangi hesaba ödeme yapacağım?', '{bank}’daki {acct} numaralı hesaba, abone numaranızı belirterek.', 'Ne zamana kadar itiraz edebilirim?', 'İtirazınızın en geç {date} tarihine kadar yazılı olarak ulaşması gerekir.'],

@@ -1,0 +1,229 @@
+{
+ "questions": [
+  {
+   "q": "Para que serve exatamente este programa?",
+   "pages": [
+    "/pt/about",
+    "/pt/",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "Vocês cobram alguma coisa pelo programa?",
+   "pages": [
+    "/pt/download",
+    "/pt/contact",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Posso usar em uma empresa?",
+   "pages": [
+    "/pt/download",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Minhas cartas ficam só no meu computador?",
+   "pages": [
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/contact",
+    "/pt/download",
+    "/pt/about",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Preciso de conexão para conversar com a IA?",
+   "pages": [
+    "/pt/tech-local-models",
+    "/pt/tech-privacy",
+    "/pt/",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "O instalador tem assinatura digital?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "Quanta RAM é recomendada?",
+   "pages": [
+    "/pt/download",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Preciso instalar o WSL?",
+   "pages": [
+    "/pt/download",
+    "/pt/help",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Ele lê cartas em turco ou em chinês?",
+   "pages": [
+    "/pt/manual",
+    "/pt/product",
+    "/pt/",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "O telefone conversa com o PC?",
+   "pages": [
+    "/pt/phone",
+    "/pt/product",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "O aplicativo móvel já está disponível?",
+   "pages": [
+    "/pt/phone",
+    "/pt/download",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Como o programa me protege de e-mails ou cartas enganosas?",
+   "pages": [
+    "/pt/features",
+    "/pt/product",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Dá para conversar com os meus PDFs?",
+   "pages": [
+    "/pt/tech-rag",
+    "/pt/product",
+    "/pt/manual",
+    "/pt/",
+    "/pt/features",
+    "/pt/tech-knowledge-base"
+   ]
+  },
+  {
+   "q": "Que tipo de áudio ele consegue transcrever?",
+   "pages": [
+    "/pt/features",
+    "/pt/tech-voice",
+    "/pt/manual",
+    "/pt/tech-multimodal"
+   ]
+  },
+  {
+   "q": "Posso pedir a ele que leia uma foto?",
+   "pages": [
+    "/pt/features",
+    "/pt/tech-multimodal",
+    "/pt/product",
+    "/pt/manual",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Como faço para falar com o criador do programa?",
+   "pages": [
+    "/pt/contact",
+    "/pt/about"
+   ]
+  },
+  {
+   "q": "Onde relato um problema ou uma sugestão?",
+   "pages": [
+    "/pt/contact",
+    "/pt/about",
+    "/pt/help",
+    "/pt/download"
+   ]
+  },
+  {
+   "q": "Há algum rastreador neste site?",
+   "pages": [
+    "/pt/about",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Como tiro o StarkLLM do meu computador?",
+   "pages": [
+    "/pt/help",
+    "/pt/manual"
+   ]
+  },
+  {
+   "q": "O app para por completo quando eu o fecho?",
+   "pages": [
+    "/pt/manual",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Qual é o modelo escolhido para um computador fraco?",
+   "pages": [
+    "/pt/download",
+    "/pt/tech-local-models",
+    "/pt/manual",
+    "/pt/help"
+   ]
+  },
+  {
+   "q": "Dá para trocar as cores da interface?",
+   "pages": [
+    "/pt/tech-themes",
+    "/pt/",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/features",
+    "/pt/phone"
+   ]
+  },
+  {
+   "q": "A IA consegue mexer em arquivos do computador por conta própria?",
+   "pages": [
+    "/pt/tech-local-tools",
+    "/pt/features",
+    "/pt/manual",
+    "/pt/product",
+    "/pt/"
+   ]
+  },
+  {
+   "q": "Onde ficam os meus chats salvos?",
+   "pages": [
+    "/pt/help",
+    "/pt/tech-privacy",
+    "/pt/manual",
+    "/pt/privacy"
+   ]
+  },
+  {
+   "q": "Posso conectar o n8n?",
+   "pages": [
+    "/pt/features",
+    "/pt/manual",
+    "/pt/help",
+    "/pt/"
+   ]
+  }
+ ],
+ "unrelated": [],
+ "advice": []
+}

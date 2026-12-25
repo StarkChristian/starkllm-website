@@ -1,0 +1,146 @@
+type Section = { h: string; p?: string; list?: string[] };
+
+const labels = { what: 'O que é', why: 'Por que importa', how: 'Como o StarkLLM faz', example: 'Exemplo', limits: 'Bom saber', more: 'Mais recursos', cta: 'Baixar o StarkLLM', manual: 'Ler o manual' };
+type L = typeof labels;
+const s = (l: L, what: string, why: string, how: string | Section, example: string, limits?: string): Section[] => [
+  { h: l.what, p: what },
+  { h: l.why, p: why },
+  typeof how === 'string' ? { h: l.how, p: how } : { h: l.how, ...how },
+  { h: l.example, p: example },
+  ...(limits ? [{ h: l.limits, p: limits }] : []),
+];
+const pt = labels;
+
+const pages = {
+  'tech-rag': {
+    title: 'Respostas a partir dos seus documentos (RAG) | StarkLLM', eyebrow: 'Geração aumentada por recuperação',
+    h1: 'Respostas a partir dos seus documentos', lede: 'O StarkLLM lê os trechos relevantes dos seus arquivos antes de responder e mostra onde eles estão.',
+    shot: 'chat', shotAlt: 'O StarkLLM respondendo a uma pergunta a partir de um PDF local, com as fontes citadas (interface em inglês)',
+    sections: s(pt,
+      'A geração aumentada por recuperação (RAG, na sigla em inglês) significa que o modelo primeiro recebe os trechos dos seus documentos que correspondem à sua pergunta e responde a partir deles.',
+      'Um modelo de linguagem não sabe nada sobre os seus contratos, relatórios ou anotações. Sem os seus trechos, ele chuta, e um chute pode soar convincente.',
+      'A sua pergunta é pesquisada no espaço de trabalho (e, se você ativar, na sua base de conhecimento). Os melhores trechos são reordenados e entregues ao modelo junto com a pergunta. Cada resposta lista as fontes, com o nome do arquivo e a página ou a seção.',
+      'Você pergunta: «Qual é o prazo de aviso prévio no contrato com a Silva?». O StarkLLM encontra a cláusula no PDF, responde a partir dela e mostra «Contrato Silva.pdf, página 4».',
+      'O modelo ainda pode interpretar mal um trecho. Para decisões importantes, abra a página citada e confira.'),
+  },
+  'tech-hybrid-search': {
+    title: 'Busca híbrida | StarkLLM', eyebrow: 'Busca',
+    h1: 'Busca híbrida', lede: 'Busca pelo significado e pelas palavras exatas ao mesmo tempo.',
+    sections: s(pt,
+      'A busca híbrida combina a busca vetorial, que encontra trechos com o mesmo significado, com a busca por palavras-chave (BM25), que encontra palavras, nomes e números exatos.',
+      'Algumas perguntas precisam do significado («Como tratamos um prejuízo?»), outras do termo exato («fatura 8492-B»). Cada método sozinho deixa escapar um dos dois.',
+      'O StarkLLM executa as duas buscas no seu índice local, junta os resultados e os reordena com um pequeno modelo local (o cross-encoder TinyBERT) antes que o modelo de linguagem os veja.',
+      'Uma busca por «orçamento da NASA» encontra um trecho sobre «financiamento da Administração Nacional de Aeronáutica e Espaço» e também o trecho que cita exatamente «NASA».'),
+  },
+  'tech-semantic-chunking': {
+    title: 'Divisão semântica em trechos | StarkLLM', eyebrow: 'Indexação',
+    h1: 'Divisão semântica em trechos', lede: 'Os documentos são divididos onde o significado muda, não depois de um número fixo de caracteres.',
+    sections: s(pt,
+      'Antes que um documento possa ser pesquisado, ele é dividido em trechos («chunks»). Cada trecho é guardado com o seu arquivo, a página ou a seção.',
+      'Um trecho cortado no meio de uma frase ou de uma cláusula perde o sentido, e a busca passa a devolver respostas pela metade.',
+      'O StarkLLM divide o texto em frases e começa um novo trecho onde o assunto muda, o que é medido com o modelo de embeddings. Se isso não for possível, ele divide por parágrafos e frases, com uma pequena sobreposição. As tabelas (CSV, Excel, tabelas do Word) são mantidas linha por linha, com os nomes das colunas.',
+      'Um contrato é indexado cláusula por cláusula. Uma pergunta sobre «responsabilidade» recupera a cláusula de responsabilidade inteira, e não duas metades.',
+      'Arquivos longos sem pontuação, como alguns registros, ainda podem virar trechos grandes, nos quais valores isolados são mais difíceis de encontrar.'),
+  },
+  'tech-knowledge-base': {
+    title: 'Base de conhecimento | StarkLLM', eyebrow: 'Biblioteca',
+    h1: 'Base de conhecimento', lede: 'Uma pasta do seu PC na qual qualquer chat pode pesquisar.',
+    shot: 'kb', shotAlt: 'A base de conhecimento do StarkLLM com uma pasta indexada (interface em inglês)',
+    sections: s(pt,
+      'A base de conhecimento é uma pasta do seu PC (por padrão, «StarkLLM Knowledge Base», dentro de Documentos) cujos arquivos o StarkLLM indexa e mantém atualizados.',
+      'Material de consulta, como procedimentos, manuais ou anotações, é necessário em muitos projetos. Sem uma biblioteca compartilhada, você teria de enviar os mesmos arquivos para cada espaço de trabalho.',
+      'O StarkLLM verifica as pastas registradas a cada 30 segundos e indexa os arquivos novos e alterados; «Sincronizar agora» faz isso na hora. No chat, o botão da base de conhecimento decide se esses arquivos também são pesquisados. As fontes vindas dela citam o arquivo na sua pasta da base de conhecimento.',
+      'Você guarda o manual da sua equipe na pasta. Em um espaço de trabalho sobre um projeto novo, você pode perguntar sobre os arquivos do projeto e sobre o manual na mesma pergunta.'),
+  },
+  'tech-workspaces': {
+    title: 'Espaços de trabalho | StarkLLM', eyebrow: 'Organização',
+    h1: 'Espaços de trabalho', lede: 'Um espaço de trabalho por projeto, com documentos e chats próprios.',
+    sections: s(pt,
+      'Um espaço de trabalho guarda os documentos e os chats de um projeto. A base de conhecimento é compartilhada por todos os espaços de trabalho.',
+      'Se todos os arquivos ficam no mesmo lugar, uma pergunta sobre um caso pode trazer trechos de outro.',
+      'Cada espaço de trabalho tem o seu próprio índice. Um chat pesquisa apenas os documentos do seu espaço de trabalho, mais a base de conhecimento quando você a ativa.',
+      'Você troca de «Declaração de imposto 2025» para «Relançamento do site». Agora as respostas vêm apenas dos documentos do site.'),
+  },
+  'tech-multimodal': {
+    title: 'Arquivos e imagens compatíveis | StarkLLM', eyebrow: 'Arquivos',
+    h1: 'Arquivos, digitalizações e imagens', lede: 'Documentos, digitalizações, imagens e gravações.',
+    sections: s(pt,
+      'O StarkLLM lê documentos: PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, registros e imagens (PNG, JPG, WEBP, TIFF), de até 100 MB cada. As gravações (MP3, M4A, WAV, OGG, FLAC, a trilha de áudio de vídeos MP4, MOV e MKV e mais, de até 500 MB) são transcritas no seu PC, com os horários. Você as adiciona com o clipe de papel ou arrastando-as para a janela.',
+      'Documentos reais costumam ser digitalizações ou fotos, não texto que dá para selecionar. Um simples extrator de texto não encontra nada neles.',
+      { p: 'Cada tipo tem o seu próprio leitor:', list: [
+        'As páginas de PDF com texto são lidas diretamente; as páginas digitalizadas passam por OCR local (Tesseract) e, se isso encontrar pouco, por um modelo de imagens local.',
+        'As imagens são lidas primeiro com reconhecimento de texto; se isso encontrar pouco, um modelo de imagens local as descreve. Esse modelo é baixado uma única vez (cerca de 3 a 8 GB, dependendo do seu PC).',
+        'As planilhas e tabelas mantêm os nomes das colunas, de modo que os valores continuam ligados ao seu significado.',
+      ] },
+      'Você adiciona a foto de uma placa de estacionamento. Mais tarde, pergunta «Em que andar fica o estacionamento de visitantes?» e recebe «Andar P2, vagas 40 a 55», com a foto como fonte.',
+      'A escrita à mão e o texto pequeno ou borrado são lidos com menos confiabilidade. O modelo de imagens lê melhor o texto impresso do que quadros brancos.'),
+  },
+  'tech-local-models': {
+    title: 'Modelos locais com o Ollama | StarkLLM', eyebrow: 'Modelos',
+    h1: 'Modelos locais com o Ollama', lede: 'O modelo de linguagem roda no seu PC, com o seu hardware.',
+    sections: s(pt,
+      'O Ollama é um programa gratuito que executa modelos de linguagem abertos, como Qwen, Llama ou Mistral, na sua CPU ou placa de vídeo. O StarkLLM o usa para o chat, a busca e as imagens.',
+      'Um modelo local não precisa de conta nem de assinatura, continua funcionando sem internet depois de baixado, e os seus documentos nunca vão para um provedor de modelos.',
+      'O StarkLLM inicia o Ollama se ele estiver instalado, baixa os modelos padrão na primeira inicialização (cerca de 3 a 10 GB) e deixa você trocar de modelo no Model Hub. Modelos de raciocínio, como o Qwen 3, também funcionam.',
+      'Em um trem sem Wi-Fi, você adiciona um PDF e faz perguntas sobre ele. Tudo roda no notebook.',
+      'A qualidade e a velocidade das respostas dependem do modelo e do seu hardware. O modelo padrão (qwen3:4b) roda com 8 GB de RAM; modelos maiores respondem melhor, mas precisam de mais memória, de preferência em uma placa de vídeo.'),
+  },
+  'tech-privacy': {
+    title: 'Privacidade | StarkLLM', eyebrow: 'Privacidade',
+    h1: 'O que fica no seu PC', lede: 'Documentos, índice, chats e modelos ficam no seu computador. Alguns recursos opcionais se conectam à internet, e apenas quando você os usa.',
+    sections: [
+      { h: pt.what, p: 'O StarkLLM executa o banco de dados, o índice de busca e a interface web no seu PC (em um motor próprio, sem Docker desde a v2.2) e o modelo de linguagem no Ollama, também no seu PC. Não tem telemetria nem conta em um servidor.' },
+      { h: pt.why, p: 'Contratos, prontuários ou dados de pesquisa não devem ser enviados a um serviço na nuvem só para fazer uma pergunta sobre eles.' },
+      { h: 'Recursos online opcionais', p: 'Eles só se conectam à internet quando você os ativa ou os inicia. O chat avisa quando uma pergunta sai do seu PC. Configurações › Privacidade e rede lista cada conexão, e o nível «Sem conexão» do botão de privacidade recusa todas elas.', list: [
+        'Busca na web (botão no chat): a sua pergunta vai para o DuckDuckGo; só se ele não responder, para o Startpage, depois para o Mojeek e, como último recurso, para a busca pública da Wikipédia. Um de cada vez.',
+        'Telefone fora de casa (Configurações › Telefone, por telefone, desativado por padrão): o PC mantém uma conexão com o relay do StarkLLM (relay.starkllm.com). Primeiro tenta-se uma conexão direta e criptografada; o relay é o plano B e só repassa bytes criptografados. Perguntas, respostas e documentos ficam criptografados do telefone até o PC nos dois casos.',
+        'Tarefas na web (botão «Tarefa na web» no chat): o StarkLLM abre os sites da tarefa em uma janela própria; esses sites recebem o seu endereço IP e o que a tarefa digita neles.',
+        'Provedores de modelos na nuvem (Configurações, por exemplo DeepSeek, OpenRouter, Groq): a sua pergunta e os trechos encontrados vão para esse provedor.',
+        'Importação da web (página da web, YouTube, GitHub): o app baixa a página, a transcrição ou o repositório que você informou.',
+        'Modelos na nuvem do Ollama (nomes terminados em «:cloud»): a sua pergunta e os trechos encontrados vão para os servidores do Ollama.',
+        'Pacotes de idioma do OCR (Configurações › Leitura de fotos e digitalizações): um arquivo de idioma é baixado do GitHub.',
+        'Cotações de mercado (widget, desativado por padrão): obtidas do Yahoo Finance e do CoinGecko.',
+        'Verificação de atualizações (perguntada uma vez na primeira inicialização): pergunta ao GitHub qual é o número da versão mais recente, nada além disso.',
+      ] },
+      { h: 'Downloads únicos', p: 'Os modelos de IA (do Ollama), o modelo de imagens (na primeira imagem), o modelo de voz Whisper base (na primeira entrada de voz, cerca de 140 MB) e o Whisper large-v3-turbo (na primeira gravação, cerca de 1,6 GB) são baixados uma única vez. Nenhum documento, pergunta ou dado de uso é enviado junto. O reordenador da busca faz parte do app e funciona sem internet.' },
+      { h: 'Fora da lista de rede', p: 'Os comandos que você permite no Terminal (por exemplo npm install ou git push) e os servidores de ferramentas MCP que você adiciona em Configurações › Ferramentas locais são executados como programas seus. Eles podem usar a internet por conta própria, e as conexões deles não aparecem em Configurações › Privacidade e rede. No nível «Sem conexão», os comandos do Terminal que usam a internet são recusados e os servidores de ferramentas não iniciam.' },
+      { h: pt.example, p: 'Depois da primeira inicialização, você pode desligar o Wi-Fi. Adicionar documentos, pesquisar e responder continuam funcionando.' },
+    ],
+  },
+  'tech-local-tools': {
+    title: 'Ferramentas locais com aprovação | StarkLLM', eyebrow: 'Ferramentas',
+    h1: 'Ferramentas locais, com a sua aprovação', lede: 'O modelo pode pedir para consultar algo. Nada é executado até que você confirme.',
+    sections: s(pt,
+      'O StarkLLM tem um pequeno host de ferramentas integrado (MCP). O modelo pode solicitar três ferramentas somente de leitura: listar os arquivos do espaço de trabalho, pesquisar na base de conhecimento e buscar o texto exato de um trecho citado.',
+      'Com ferramentas, o modelo pode conferir os fatos em vez de chutar. Sem controle, as ferramentas poderiam fazer coisas que você não queria.',
+      { p: 'Cada chamada de ferramenta para em um cartão no chat:', list: [
+        'O cartão mostra a ferramenta e os seus argumentos; você pode editá-los, executar a chamada ou cancelá-la.',
+        'As três ferramentas integradas apenas leem. O Terminal (uma pasta de projeto que você escolhe) pode alterar arquivos e executar comandos do PowerShell; cada alteração é mostrada antes, e cada comando que pode mudar algo só é executado depois do seu sim.',
+        'O servidor só aceita uma chamada de ferramenta com um token de uso único vindo desse cartão.',
+      ] },
+      'O modelo não tem certeza de qual é a versão mais recente de um documento e pede para listar os arquivos do espaço de trabalho. Você vê o pedido, executa e a resposta usa a lista real de arquivos.'),
+  },
+  'tech-voice': {
+    title: 'Entrada e saída de voz | StarkLLM', eyebrow: 'Voz',
+    h1: 'Entrada e saída de voz', lede: 'Pergunte falando e ouça a resposta, tudo processado no seu PC.',
+    shot: 'settings', shotAlt: 'Configurações do StarkLLM (interface em inglês)',
+    sections: s(pt,
+      'O reconhecimento de voz transforma a sua pergunta em texto; a síntese de voz lê a resposta em voz alta.',
+      'Falar é mais rápido do que digitar quando a pergunta é longa, e ouvir ajuda quando as suas mãos ou os seus olhos estão ocupados.',
+      'O StarkLLM usa o Whisper para o reconhecimento de voz e vozes do Piper para inglês e alemão, ambos executados localmente. O áudio não é enviado a nenhum serviço. As gravações que você adiciona a um espaço de trabalho (reuniões, aulas, notas de voz) são transcritas neste PC, com os horários, pelo Whisper large-v3-turbo; depois você pergunta sobre elas como sobre qualquer documento.',
+      'Enquanto lê um documento em papel, você clica no microfone, faz a pergunta e ouve a resposta.',
+      'O modelo de reconhecimento de voz (Whisper base, cerca de 140 MB) é baixado na primeira entrada de voz, e o Whisper large-v3-turbo (cerca de 1,6 GB) na primeira gravação. No nível «Sem conexão», as gravações usam o modelo menor se ele estiver no PC.'),
+  },
+  'tech-themes': {
+    title: 'Temas | StarkLLM', eyebrow: 'Aparência',
+    shot: 'appearance', shotAlt: 'Configurações do StarkLLM, Aparência: a galeria de temas (interface em inglês)',
+    h1: 'Temas', lede: 'Escuro ou claro, calmo ou divertido, ou de alto contraste para quem tem baixa visão: o StarkLLM tem 23 temas.',
+    sections: [
+      { h: pt.what, p: 'O StarkLLM tem 23 temas.' },
+      { h: pt.why, p: 'As sessões longas cansam menos a vista quando o contraste e o brilho se adaptam à sua tela e ao seu ambiente.' },
+      { h: pt.how, p: 'Escolha um em Configurações › Aparência: a mudança aparece na hora e continua na próxima vez que você abrir o app.' },
+    ],
+  },
+};
+
+export default { labels, pages };

@@ -2313,6 +2313,102 @@
    "page": "/tr/features",
    "match": "Hiç tema seçmemiş olan herkes StarkLLM’i Karalama Gece temasıyla görür",
    "since": "2.8.1"
+  },
+  {
+   "id": "mac-needs",
+   "q": [
+    "Mac sürümü için ne gerekiyor?",
+    "StarkLLM için hangi Mac gerekli?",
+    "StarkLLM Intel işlemcili Mac’te çalışır mı?"
+   ],
+   "page": "/tr/download",
+   "match": "Apple çipi (M1 veya daha yenisi). Intel işlemcili Mac’ler desteklenmez.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-ollama",
+   "q": [
+    "Mac’te Ollama gerekli mi?",
+    "Mac’e başka ne kurmam gerekiyor?"
+   ],
+   "page": "/tr/download",
+   "match": "Yapay zekâ modellerini çalıştıran Ollama (ollama.com)",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "mac-not-yet",
+   "q": [
+    "Mac’te henüz ne yok?",
+    "Mac sürümünde ne eksik?",
+    "Web görevleri Mac’te çalışıyor mu?"
+   ],
+   "page": "/tr/download",
+   "match": "Mac’te henüz yok: StarkLLM’in kendi tarayıcı penceresindeki web görevleri",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "pt290",
+   "q": [
+    "StarkLLM Portekizce kullanılabiliyor mu?",
+    "Uygulama Portekizce konuşuyor mu?"
+   ],
+   "page": "/tr/manual",
+   "match": "Portekizce. Uygulama, yardım ve yükleyici artık Portekizce de kullanılabiliyor. Bu, on",
+   "since": "2.9.0"
+  },
+  {
+   "id": "tables290",
+   "q": [
+    "StarkLLM PDF’lerdeki tabloları okuyabilir mi?",
+    "PDF’deki bir tabloyu Excel olarak kaydedebilir miyim?"
+   ],
+   "page": "/tr/manual",
+   "match": "PDF’lerdeki tablolar. Bir PDF’teki çizgili tablo, tablo olarak görüntülenebilir ve CSV ya",
+   "since": "2.9.0"
+  },
+  {
+   "id": "ownmodel290",
+   "q": [
+    "Kendi yaptığım model sohbet modeli olur mu?",
+    "Kendi Ollama modelime ne olur?"
+   ],
+   "page": "/tr/manual",
+   "match": "Kendi modelleriniz. Ollama ile kendiniz oluşturduğunuz bir model asla kendiliğinden",
+   "since": "2.9.0"
+  },
+  {
+   "id": "winget290",
+   "q": [
+    "StarkLLM’i winget veya Homebrew ile kurabilir miyim?",
+    "StarkLLM’i terminalden kurabilir miyim?"
+   ],
+   "page": "/tr/manual",
+   "match": "Yakında: winget ve Homebrew ile kurulum. Yayımlandıktan sonra StarkLLM terminalden de",
+   "since": "2.9.0"
+  },
+  {
+   "id": "macsmall290",
+   "q": [
+    "8 veya 16 GB belleği olan bir Mac hangi modeli alır?",
+    "Mac’im daha küçük bir model mi alır?"
+   ],
+   "page": "/tr/manual",
+   "match": "20 GB’tan az belleği olan Mac’ler yeni kurulumda daha küçük yapay zekâ modelini alır.",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "android290",
+   "q": [
+    "Android uygulamasında neler yeni?",
+    "Android uygulaması tablette çalışır mı?"
+   ],
+   "page": "/tr/manual",
+   "match": "Tabletler. Geniş bir pencerede sohbet listesi ile açık sohbet yan yana durur. Farsça ve",
+   "since": "2.9.0"
   }
  ],
  "exclude": [

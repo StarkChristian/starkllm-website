@@ -22,7 +22,8 @@ import { help } from '../i18n/help';
 import { absoluteUrl, defaultLang, localePath, type Lang } from '../i18n/ui';
 import { metaOf } from '../lib/pagemeta';
 import { RELEASE, V, PENDING } from '../data/release';
-import { rel281, has281, rel282, has282, rel283, has283, rel284, has284, type Rel281 } from '../i18n/release281';
+import { rel281, has281, rel282, has282, rel283, has283, rel284, has284, rel290, has290, type Rel281 } from '../i18n/release281';
+import { hasMac, macText } from '../i18n/release290';
 import { md, releases } from '../data/changelog';
 
 const { lang, path } = Astro.props as { lang: Lang; path: string };
@@ -31,14 +32,17 @@ const files = import.meta.glob('../content-html/*.main*.html', { query: '?raw', 
 const suffix = lang === defaultLang ? '' : `.${lang}`;
 const file = (name: string) => files[`../content-html/${name}.main${suffix}.html`];
 const def = pages[path];
-const { title, description } = metaOf(lang, path);
+const meta = metaOf(lang, path);
+const title = meta.title;
+// download page: with the Mac download its description names Windows and Mac (src/i18n/release290.ts)
+const description = def.kind === 'download' && hasMac ? macText(lang).desc.replaceAll('{v}', V) : meta.description;
 
 // Structured data: the app itself on home and download, the help page's questions as an FAQPage.
 const app = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
   name: 'StarkLLM',
-  operatingSystem: 'Windows 10, Windows 11',
+  operatingSystem: hasMac ? 'Windows 10, Windows 11, macOS 15' : 'Windows 10, Windows 11',
   applicationCategory: 'ProductivityApplication',
   softwareVersion: V,
   ...(PENDING ? {} : { datePublished: RELEASE.published }),
@@ -82,7 +86,10 @@ const addNews = (h: string, show: boolean, r: Rel281 | undefined, version: strin
 };
 const news281 = (h: string) => addNews(addNews(h, has281, rel281[lang] ?? rel281.en, '2.8.1', 'new-280'), has282, rel282[lang] ?? rel282.en, '2.8.2', 'new-281');
 const news283 = (h: string) => addNews(news281(h), has283, rel283[lang] ?? rel283.en, '2.8.3', 'new-282');
-const news = (h: string) => addNews(news283(h), has284, rel284[lang] ?? rel284.en, '2.8.4', 'new-283');
+const news284 = (h: string) => addNews(news283(h), has284, rel284[lang] ?? rel284.en, '2.8.4', 'new-283');
+// 2.9.0 (2.8.5 has no section of its own); with the Mac download, "Mac: coming soon" under "Install from the terminal" becomes the .dmg line
+const mac = macText(lang);
+const news = (h: string) => addNews(hasMac ? news284(h).replaceAll(mac.was, mac.terminal) : news284(h), has290, rel290[lang] ?? rel290.en, '2.9.0', 'new-284');
 ---
 <SiteLayout title={title} description={description} lang={lang} path={path} htmlClass={def.kind === 'home' ? 'm-d m-b' : undefined} jsonLd={jsonLd} ogType={def.kind === 'tech' ? 'article' : 'website'}>
   {def.kind === 'home' && <HomeD lang={lang} />}

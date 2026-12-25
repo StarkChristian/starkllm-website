@@ -8,9 +8,10 @@ import ConceptD from './ConceptD.astro';
 import { start } from '../../i18n/site';
 import { modern } from '../../i18n/modern';
 import type { Lang } from '../../i18n/ui';
+import { macMeta } from '../../i18n/release290';
 
 const { lang, concept } = Astro.props as { lang: Lang; concept: 'a' | 'b' | 'c' | 'd' };
-const meta = start[lang].meta;
+const meta = macMeta(lang, start[lang].meta);
 const name = modern(lang).concepts[{ a: 0, b: 1, c: 2, d: 3 }[concept]];
 ---
 <ModernLayout lang={lang} concept={concept} title={`${meta.title} · ${name}`} description={meta.description} grain={concept !== 'c'}>

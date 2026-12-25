@@ -16,7 +16,7 @@ const notesLang = lang === 'en' ? undefined : 'en';
 const notesDir = dirOf(lang) === 'rtl' ? 'ltr' : undefined;
 // 2.8.0: its notes exist in every language (release280.ts); shown only once GitHub offers 2.8.0 or newer.
 const r280 = has280 ? (rel280[lang] ?? rel280.en)! : undefined;
-// Translated entries replace the English notes: 2.8.0 from release280.ts, 2.7.1, 2.7.2, 2.8.1 and 2.8.2 from release271/272/281/282.ts.
+// Translated entries replace the English notes: 2.8.0 from release280.ts, 2.7.1 to 2.9.0 from release271…290.ts, 2.0.0 to 2.7.0 from changelogOld.ts.
 // A version newer than the GitHub release the site offers (2.8.1 before its release) is left out.
 const own = (v: string) => (v === '2.8.0' ? r280 : translatedNotes(lang, v));
 const list = [
@@ -32,7 +32,8 @@ const list = [
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{c.hero.lede}</p>
-    {(r280?.notesLang || c.notesLang) && <p class="small muted">{r280?.notesLang || c.notesLang}</p>}
+    {/* Every version has a translated entry now (2.0.0 to 2.7.0 short, src/i18n/langs/<lang>/changelogOld.ts);
+        only the research beta before 2.0 stays in English, so the note about English notes moved there. */}
     <nav class="toc" aria-label={c.versions}>{list.map((r) => <a href={`#${r.id}`}>{r.version}</a>)}</nav>
   </header>
 
@@ -52,6 +53,7 @@ const list = [
     {beforeHtml && (
       <details class="log-entry faq" style="display:block">
         <summary>{c.older}</summary>
+        {lang !== 'en' && c.notesLang && <p class="small muted">{c.notesLang}</p>}
         <div class="log-body" lang={notesLang} dir={notesDir}><Fragment set:html={beforeHtml} /></div>
       </details>
     )}
