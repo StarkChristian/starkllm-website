@@ -8,8 +8,8 @@ export default {
   hero: {
     news: 'New in 2.7.0',
     newsText: 'StarkLLM now speaks ten languages',
-    h1: ['Ask your documents.', 'Keep them on your PC.'],
-    lede: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and also works offline.',
+    h1: ['Ask your documents.', 'Keep them on your computer.'],
+    lede: 'StarkLLM is an AI assistant that runs on your own computer: it reads your letters and documents, answers your questions with the source page, and also works offline.',
     cta1: 'Download for Windows',
     cta2: 'Watch it work',
     meta: 'Version {v} · {mb} MB · Windows 10 and 11 · Free, Apache 2.0',

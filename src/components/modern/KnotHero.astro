@@ -7,7 +7,8 @@ import { start, desk, fill } from '../../i18n/site';
 import { modern } from '../../i18n/modern';
 import { localePath, type Lang } from '../../i18n/ui';
 import { newsPill } from '../../i18n/release280';
-import { V, SIZE_MB, PENDING } from '../../data/release';
+import { RELEASE, V, SIZE_MB, PENDING } from '../../data/release';
+import { hasMac, macText } from '../../i18n/release290';
 
 const { lang, next } = Astro.props as { lang: Lang; next: string };
 const c = start[lang];
@@ -16,7 +17,23 @@ const m = modern(lang);
 const pill = newsPill(lang);
 const L = (p: string) => localePath(lang, p);
 const num = (n: number) => (lang === 'fa' ? n.toLocaleString('fa-IR') : String(n));
-const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ') : c.hero.meta;
+const noSize = (s: string) => s.split(' · ').filter((x) => !x.includes('{mb}')).join(' · ');
+const heroMeta = PENDING ? noSize(c.hero.meta) : c.hero.meta;
+// With the Mac download the main button fits the visitor's system (script below): Windows -> the .exe, Mac -> the .dmg,
+// with the size of that file and its system in the line under it. Anything else, and without JavaScript: a neutral
+// button to the download section and the line without a size, since the two files differ.
+const mt = hasMac ? macText(lang) : undefined;
+let os: { any: [string, string]; win: [string, string, string]; mac: [string, string, string] } | undefined;
+if (mt) {
+  const [winPart, bothPart] = mt.swap[1];
+  if (!c.hero.meta.includes(bothPart)) throw new Error(`[KnotHero] ${lang}: "${bothPart}" is not in the hero line "${c.hero.meta}" (swap[1] in src/i18n/langs/${lang}/release290.ts)`);
+  const line = (s: string, bytes: number) => fill(PENDING ? noSize(s) : s, { v: V, mb: num(Math.round(bytes / 1_000_000)) });
+  os = {
+    any: [mt.heroAny, fill(noSize(c.hero.meta), { v: V })],
+    win: [c.hero.cta1, RELEASE.setup.url, line(c.hero.meta.replace(bothPart, winPart), RELEASE.setup.size)],
+    mac: [mt.heroMac, RELEASE.mac!.url, line(c.hero.meta.replace(bothPart, `· ${mt.metaMac} ·`), RELEASE.mac!.size)],
+  };
+}
 ---
 <section class="c-hero" aria-labelledby="c-h1" data-hero>
   <div class="c-sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
@@ -26,10 +43,15 @@ const heroMeta = PENDING ? c.hero.meta.split(' · ').filter((x) => !x.includes('
       <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
       <p class="m-lede">{c.hero.lede}</p>
       <div class="c-ctas">
-        <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>
+        {os
+          ? <a class="m-btn pri" href="#download" data-os-btn data-win-h={os.win[1]} data-win-t={os.win[0]} data-mac-h={os.mac[1]} data-mac-t={os.mac[0]}><Icon name="download" size={18} /><span>{os.any[0]}</span></a>
+          : <a class="m-btn pri" href="#download"><Icon name="download" size={18} />{c.hero.cta1}</a>}
         <a class="m-btn" href={next}>{d.hero.cta2}<span class="m-flip"><Icon name="arrow" size={17} /></span></a>
       </div>
-      <p class="c-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>
+      {os
+        ? <p class="c-meta" data-win={os.win[2]} data-mac={os.mac[2]}>{os.any[1]}</p>
+        : <p class="c-meta">{fill(heroMeta, { v: V, mb: num(SIZE_MB) })}</p>}
+      {os && <script is:inline>(function(){var p=document.currentScript.previousElementSibling,b=document.querySelector('[data-os-btn]'),n=navigator,u=n.userAgentData,s=((u&&u.platform)||n.platform||'')+' '+n.userAgent,k='';if(/iPhone|iPad|iPod|Android/i.test(s)){k=''}else if(/Mac/i.test(s)){k=n.maxTouchPoints>1?'':'mac'}else if(/Win/i.test(s)){k='win'}if(!k||!b)return;b.href=b.getAttribute('data-'+k+'-h');b.lastChild.textContent=b.getAttribute('data-'+k+'-t');p.textContent=p.getAttribute('data-'+k)})()</script>}
     </div>
     <div class="c-knot" data-knot>
       <div class="c-halo" aria-hidden="true"></div>

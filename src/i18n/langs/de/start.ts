@@ -6,8 +6,8 @@ export default {
   hero: {
     news: 'Neu in 2.7.0',
     newsText: 'StarkLLM spricht jetzt zehn Sprachen',
-    h1: ['Befragen Sie Ihre Dokumente.', 'Behalten Sie sie auf Ihrem PC.'],
-    lede: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet auch ganz ohne Internet weiter.',
+    h1: ['Befragen Sie Ihre Dokumente.', 'Behalten Sie sie auf Ihrem Computer.'],
+    lede: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen Computer läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet auch ganz ohne Internet weiter.',
     cta1: 'Für Windows herunterladen',
     cta2: 'So sieht es aus',
     meta: 'Version {v} · {mb} MB · Windows 10 und 11 · Kostenlos, Apache 2.0',

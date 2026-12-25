@@ -52,6 +52,9 @@ export default {
       "Windows PCやMac上"
     ],
     "faqQ": "Mac版はありますか？",
+    "heroMac": "Mac版をダウンロード",
+    "heroAny": "無料でダウンロード",
+    "metaMac": "Apple シリコン搭載の Mac",
     "saySwap": [
       [
         "Windows PCで",

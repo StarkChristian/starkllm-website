@@ -51,6 +51,9 @@ export default {
       "بنظام Windows",
       "بنظام Windows أو على جهاز Mac"
     ],
-    "faqQ": "هل يوجد إصدار لجهاز Mac؟"
+    "faqQ": "هل يوجد إصدار لجهاز Mac؟",
+    "heroMac": "التنزيل لأجهزة Mac",
+    "heroAny": "التنزيل مجانًا",
+    "metaMac": "أجهزة Mac بشريحة Apple"
   }
 };

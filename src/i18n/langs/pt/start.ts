@@ -6,8 +6,8 @@ export default {
   hero: {
     news: 'Novidade na 2.7.0',
     newsText: 'O StarkLLM agora fala dez idiomas',
-    h1: ['Pergunte aos seus documentos.', 'Mantenha-os no seu PC.'],
-    lede: 'O StarkLLM é um assistente de IA que roda no seu próprio PC: ele lê as suas cartas e os seus documentos, responde às suas perguntas com a página de origem e também funciona sem internet.',
+    h1: ['Pergunte aos seus documentos.', 'Mantenha-os no seu computador.'],
+    lede: 'O StarkLLM é um assistente de IA que roda no seu próprio computador: ele lê as suas cartas e os seus documentos, responde às suas perguntas com a página de origem e também funciona sem internet.',
     cta1: 'Baixar para Windows',
     cta2: 'Veja-o em ação',
     meta: 'Versão {v} · {mb} MB · Windows 10 e 11 · Gratuito, Apache 2.0',

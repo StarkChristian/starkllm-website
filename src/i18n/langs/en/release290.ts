@@ -51,6 +51,9 @@ export default {
       "Windows PC",
       "Windows PC or Mac"
     ],
-    "faqQ": "Is there a version for Mac?"
+    "faqQ": "Is there a version for Mac?",
+    "heroMac": "Download for Mac",
+    "heroAny": "Download for free",
+    "metaMac": "Mac with Apple silicon"
   }
 };

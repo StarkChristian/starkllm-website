@@ -51,6 +51,9 @@ export default {
       "PC Windows",
       "PC Windows ou votre Mac"
     ],
-    "faqQ": "Existe-t-il une version pour Mac ?"
+    "faqQ": "Existe-t-il une version pour Mac ?",
+    "heroMac": "Télécharger pour Mac",
+    "heroAny": "Télécharger gratuitement",
+    "metaMac": "Mac à puce Apple"
   }
 };

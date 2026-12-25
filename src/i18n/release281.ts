@@ -35,6 +35,9 @@ export type Mac290 = {
   featuresNote: string;       // added to the features page's description with the Mac download: what it lists that is not on the Mac yet
   faqQ: string;               // home page question "Is there a version for Mac?" (answer: now + install + notYet, macFaq)
   saySwap?: [string, string][]; // more "Windows PC" -> "Windows PC or Mac" pairs for texts that word it unlike metaSwap (macSay)
+  heroMac: string;            // the home page's main button for a Mac visitor (links to the .dmg)
+  heroAny: string;            // the same button for any other system, or without JavaScript (links to #download)
+  metaMac: string;            // the line under that button for a Mac visitor: replaces "Windows and Mac" (swap[1])
 };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;
