@@ -462,7 +462,7 @@
     "L’application du téléphone fonctionne-t-elle avec les données mobiles ?"
    ],
    "page": "/fr/phone",
-   "match": "L’application StarkLLM pour Android travaille avec votre PC"
+   "match": "L’application StarkLLM pour Android travaille avec votre ordinateur"
   },
   {
    "id": "getapp",
@@ -542,7 +542,7 @@
     "Comment indexer un dossier entier de mon ordinateur ?"
    ],
    "page": "/fr/tech-knowledge-base",
-   "match": "La base de connaissances est un dossier sur votre PC"
+   "match": "La base de connaissances est un dossier sur votre ordinateur"
   },
   {
    "id": "formats",
@@ -643,7 +643,7 @@
     "D'autres logiciels peuvent-ils interroger mes documents ?"
    ],
    "page": "/fr/manual",
-   "match": "vous pouvez laisser des programmes de ce PC utiliser StarkLLM"
+   "match": "vous pouvez laisser des programmes de cet ordinateur utiliser StarkLLM"
   },
   {
    "id": "password",
@@ -745,7 +745,7 @@
     "Peut-il transcrire des fichiers audio ou vidéo ?"
    ],
    "page": "/fr/features",
-   "match": "Réunions, cours et mémos vocaux sont transcrits sur votre PC avec les horodatages"
+   "match": "Réunions, cours et mémos vocaux sont transcrits sur votre ordinateur avec les horodatages"
   },
   {
    "id": "images",
@@ -755,7 +755,7 @@
     "Peut-il décrire une image ?"
    ],
    "page": "/fr/features",
-   "match": "Collez une capture d’écran ou choisissez une photo, et un modèle d’images sur votre PC répond"
+   "match": "Collez une capture d’écran ou choisissez une photo, et un modèle d’images sur votre ordinateur répond"
   },
   {
    "id": "pairing",

@@ -12,8 +12,8 @@ export default {
   what: {
     h2: 'Ce qu’est StarkLLM',
     p: [
-      'StarkLLM est un assistant IA privé et local pour Windows. Il lit vos courriers et vos documents sur votre propre PC, répond en indiquant la page où il a trouvé la réponse, et accomplit des tâches pour vous sur des sites web et dans un dossier de projet, et il est conçu pour vous demander avant les étapes importantes.',
-      'Tout l’essentiel se passe sur votre machine : les documents, l’index de recherche et les modèles d’IA. Rien ne quitte votre PC tant que vous n’activez pas une fonction en ligne facultative, et Paramètres › Confidentialité et réseau liste chaque connexion.',
+      'StarkLLM est un assistant IA privé et local pour Windows. Il lit vos courriers et vos documents sur votre propre ordinateur, répond en indiquant la page où il a trouvé la réponse, et accomplit des tâches pour vous sur des sites web et dans un dossier de projet, et il est conçu pour vous demander avant les étapes importantes.',
+      'Tout l’essentiel se passe sur votre machine : les documents, l’index de recherche et les modèles d’IA. Rien ne quitte votre ordinateur tant que vous n’activez pas une fonction en ligne facultative, et Paramètres › Confidentialité et réseau liste chaque connexion.',
     ],
   },
   why: {
@@ -42,7 +42,7 @@ export default {
     h2: 'Ce qui vient ensuite',
     lede: 'Des projets pour 2026 et 2027, pas des promesses. Chaque étape ne sort qu’une fois testée.',
     items: [
-      { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et le PC essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
+      { when: 'Depuis la 2.7.0', title: 'Une ligne directe vers votre téléphone', text: 'Le téléphone et l’ordinateur essaient d’abord une connexion directe, avec le relais en solution de repli. Cela dépend des réseaux et n’est pas toujours possible. Dans les deux cas, le chiffrement reste de bout en bout.' },
       { when: 'Prochainement', title: 'L’application Android sur Google Play', text: 'Du test fermé à une version publique.' },
       { when: 'Plus tard', title: 'Son propre bac à sable pour le code', text: '« Exécuter » sur les blocs de code Python fonctionne de nouveau sans Docker, dans un bac à sable propre à StarkLLM.' },
       { when: 'En continu', title: 'Prêt pour de nouvelles ruses', text: 'Les escroqueries et les attaques contre les assistants IA évoluent sans cesse. Nous suivons les nouvelles méthodes et étendons pas à pas les vérifications de StarkLLM. Avant la sortie d’une nouvelle version, nous la testons sur une collection croissante d’exemples d’attaques. Prévu ensuite : vérifier si des fichiers contiennent du contenu actif, comme du code intégré, et comparer les QR codes de paiement avec le courrier imprimé. Les projets peuvent changer ; les notes de version décrivent ce qu’une version contient réellement.' },

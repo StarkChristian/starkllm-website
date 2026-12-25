@@ -51,6 +51,9 @@ export default {
       "Windows bilgisayarınızda",
       "Windows bilgisayarınızda veya Mac’inizde"
     ],
-    "faqQ": "Mac için bir sürüm var mı?"
+    "faqQ": "Mac için bir sürüm var mı?",
+    "heroMac": "Mac için indirin",
+    "heroAny": "Ücretsiz indirin",
+    "metaMac": "Apple çipli Mac"
   }
 };

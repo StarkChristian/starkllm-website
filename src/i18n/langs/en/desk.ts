@@ -40,7 +40,7 @@ export default {
     h2: 'You have lots of paper, and most of it is too private to upload anywhere, but we have the solution.',
     p1: 'A bill, a tax notice, a doctor’s letter, forty pages of contract. Somewhere in them are dates you must not miss.',
     p2: 'AI could read all of it, but most services want your papers on their servers first.',
-    p3: 'StarkLLM turns this around: the model comes to your PC, and your papers stay where they are.',
+    p3: 'StarkLLM turns this around: the model comes to your computer, and your papers stay where they are.',
     envelopes: ['Bill', 'Tax notice', 'Doctor’s letter', 'Contract, 40 pages'],
   },
   how: {
@@ -48,8 +48,8 @@ export default {
     lede: 'Four steps, with the page you can check at the end.',
     steps: [
       { t: 'Add', p: 'Drop in a PDF, a Word file, a scan, a photo or a recording. A scanner folder or a mail folder can bring letters in by itself.' },
-      { t: 'Read', p: 'The text is read on your PC. Fixed rules look for sender, amounts, accounts and dates and keep the page of each value.' },
-      { t: 'Ask', p: 'Ask in your own words. StarkLLM searches by words and by meaning, and a model on your PC writes the answer.' },
+      { t: 'Read', p: 'The text is read on your computer. Fixed rules look for sender, amounts, accounts and dates and keep the page of each value.' },
+      { t: 'Ask', p: 'Ask in your own words. StarkLLM searches by words and by meaning, and a model on your computer writes the answer.' },
       { t: 'Check', p: 'Sources stand below the answer. One click opens the document at that page with the passage marked.' },
     ],
   },
@@ -66,13 +66,13 @@ export default {
     holds: ['Sign-in', 'Payment', 'Robot check'],
     limits: 'Works best with a local model of 14B or more, which needs a strong graphics card. Smaller models finish simple tasks, but often stop on longer ones.',
   },
-  phone: { home: 'At home', away: 'Away from home', phone: 'Phone', pc: 'PC', relay: 'Relay', drawHome: 'Drawing: the phone talks to the PC over the home network, encrypted.', drawAway: 'Drawing: away from home, the encrypted connection runs directly or through the relay.' },
+  phone: { home: 'At home', away: 'Away from home', phone: 'Phone', pc: 'Computer', relay: 'Relay', drawHome: 'Drawing: the phone talks to the computer over the home network, encrypted.', drawAway: 'Drawing: away from home, the encrypted connection runs directly or through the relay.' },
   privacy: {
     switchH: 'One switch, three levels',
     switchNote: 'A more private level applies at once; a less private one asks first.',
   },
   check: {
-    h2: 'Is your PC enough?',
+    h2: 'Is your computer enough?',
     lede: 'Three questions. Nothing is detected and nothing is sent: the answer comes from your choices.',
     how: 'Windows shows the version and the memory in Settings › System › About; free space is in Settings › System › Storage.',
     q: [
@@ -81,7 +81,7 @@ export default {
       { k: 'disk', q: 'Is {disk} of disk space free?', a: ['Yes', 'No', 'I don’t know'] },
     ],
     wait: 'Answer the questions and the result appears here.',
-    ok: 'Your PC is enough. StarkLLM picks a model that fits it.',
+    ok: 'Your computer is enough. StarkLLM picks a model that fits it.',
     slow: 'It runs, with the smallest model. Answers take longer; {good} of memory makes it faster.',
     noOs: 'StarkLLM needs Windows 10 or 11 (64-bit). Mac: coming soon. The Mac version is in its final tests and will be released soon, signed with our Apple developer certificate.',
     noRam: 'With less than {min} of memory the AI models do not fit.',

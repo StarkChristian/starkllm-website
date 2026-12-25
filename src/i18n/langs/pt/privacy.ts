@@ -1,7 +1,7 @@
 export default {
   meta: {
-    title: 'Privacidade: o que fica no seu PC | StarkLLM',
-    description: 'O que nunca sai do seu PC, cada conexão que o StarkLLM pode fazer e quando, a criptografia no seu PC, arquivos de programa assinados, uma lista de materiais de software e como conferir tudo você mesmo.',
+    title: 'Privacidade: o que fica no seu computador | StarkLLM',
+    description: 'O que nunca sai do seu computador, cada conexão que o StarkLLM pode fazer e quando, a criptografia no seu computador, arquivos de programa assinados, uma lista de materiais de software e como conferir tudo você mesmo.',
   },
   hero: {
     eyebrow: 'Privacidade',
@@ -9,14 +9,14 @@ export default {
     lede: 'O StarkLLM foi criado para que os seus documentos nunca precisem de uma nuvem. O que vai para a internet é escolha sua, você pode ver cada conexão, e não precisa acreditar na nossa palavra.',
   },
   stays: {
-    h2: 'O que nunca sai do seu PC',
+    h2: 'O que nunca sai do seu computador',
     lede: 'Isto fica no seu próprio disco e no seu próprio processador ou placa de vídeo, a menos que você escolha um modelo na nuvem ou conecte outro programa por conta própria.',
     items: [
       { icon: 'doc', title: 'Os seus documentos', text: 'Cartas, contratos, livros, digitalizações, fotos e gravações, e o texto lido a partir deles.' },
       { icon: 'chat', title: 'Os seus chats', text: 'Perguntas, respostas e as suas fontes, a menos que você mesmo escolha um modelo na nuvem.' },
       { icon: 'search', title: 'O índice de busca', text: 'Os trechos e os vetores de cada documento, e os resumos dos documentos grandes.' },
-      { icon: 'pc', title: 'Os modelos de IA', text: 'Eles rodam no seu PC por meio do Ollama. Depois do primeiro download, o StarkLLM funciona sem internet.' },
-      { icon: 'inbox', title: 'Caixa de entrada e prazos', text: 'Remetentes, valores, contas e datas são encontrados por regras no seu PC.' },
+      { icon: 'pc', title: 'Os modelos de IA', text: 'Eles rodam no seu computador por meio do Ollama. Depois do primeiro download, o StarkLLM funciona sem internet.' },
+      { icon: 'inbox', title: 'Caixa de entrada e prazos', text: 'Remetentes, valores, contas e datas são encontrados por regras no seu computador.' },
       { icon: 'eyeoff', title: 'Nada sobre você', text: 'Sem telemetria, sem relatórios de falhas, sem estatísticas de uso, sem publicidade, sem conta em servidor.' },
     ],
   },
@@ -33,7 +33,7 @@ export default {
       { what: 'Verificação de atualizações', host: 'api.github.com', when: 'Ao iniciar, se você concordou na primeira inicialização', def: 'Desativada até você concordar' },
       { what: 'Download da atualização', host: 'github.com', when: 'Só depois de «Baixar e instalar»', def: 'Desativado' },
       { what: 'Modelos de IA', host: 'registry.ollama.ai (por meio do Ollama)', when: 'Primeira inicialização, para os modelos que faltam', def: 'Quando necessário' },
-      { what: 'Download do motor', host: 'github.com; para o motor Docker (avançado): ghcr.io e, se falhar, Docker Hub, pypi.org, deb.debian.org', when: 'Só se o motor desta versão não estiver no seu PC: o instalador o contém, então normalmente nunca', def: 'Quando necessário' },
+      { what: 'Download do motor', host: 'github.com; para o motor Docker (avançado): ghcr.io e, se falhar, Docker Hub, pypi.org, deb.debian.org', when: 'Só se o motor desta versão não estiver no seu computador: o instalador o contém, então normalmente nunca', def: 'Quando necessário' },
       { what: 'Modelo de busca extra (melhor ordem dos resultados em muitos idiomas)', host: 'huggingface.co', when: 'Só depois de você baixá-lo em Configurações › Busca de documentos', def: 'Desativado' },
       { what: 'Instalador do Ollama', host: 'ollama.com', when: 'Só depois de «Instalar o Ollama para mim»', def: 'Desativado' },
       { what: 'Pesquisa na web', host: 'DuckDuckGo; se não responder: Startpage, Mojeek, Wikipédia', when: 'Por pergunta, com o botão Pesquisa na web ativado', def: 'Desativada' },
@@ -48,9 +48,9 @@ export default {
       { what: 'Modelos de reconhecimento de fala', host: 'huggingface.co', when: 'No primeiro uso da entrada de voz ou de uma gravação', def: 'Desativados até serem usados' },
       { what: 'Idiomas de reconhecimento de texto', host: 'github.com', when: 'Só depois de «Baixar» em Configurações', def: 'Desativados' },
       { what: 'Telefone em casa', host: 'Entrada, de um telefone vinculado na sua rede doméstica', when: 'Depois de você ativar a conexão com o telefone e vincular um telefone', def: 'Desativado' },
-      { what: 'Telefone fora de casa', host: 'relay.starkllm.com (criptografado do telefone até o seu PC)', when: 'Só para telefones que você permitiu fora de casa', def: 'Desativado' },
-      { what: 'Telefone fora de casa, diretamente', host: 'O próprio telefone vinculado (criptografado do telefone até o seu PC)', when: 'Só para telefones que você permitiu fora de casa, enquanto «Tentar primeiro uma conexão direta (mais rápida; o relé continua como alternativa)» estiver ativado', def: 'Desativado' },
-      { what: 'Encontrar um caminho direto (STUN)', host: 'stun.cloudflare.com, o serviço STUN público da Cloudflare: ele só vê o endereço IP público e a porta do seu PC e do telefone, nenhum conteúdo', when: 'Só enquanto uma conexão direta de fora da sua rede de casa está sendo estabelecida (veja a linha anterior)', def: 'Desativado' },
+      { what: 'Telefone fora de casa', host: 'relay.starkllm.com (criptografado do telefone até o seu computador)', when: 'Só para telefones que você permitiu fora de casa', def: 'Desativado' },
+      { what: 'Telefone fora de casa, diretamente', host: 'O próprio telefone vinculado (criptografado do telefone até o seu computador)', when: 'Só para telefones que você permitiu fora de casa, enquanto «Tentar primeiro uma conexão direta (mais rápida; o relé continua como alternativa)» estiver ativado', def: 'Desativado' },
+      { what: 'Encontrar um caminho direto (STUN)', host: 'stun.cloudflare.com, o serviço STUN público da Cloudflare: ele só vê o endereço IP público e a porta do seu computador e do telefone, nenhum conteúdo', when: 'Só enquanto uma conexão direta de fora da sua rede de casa está sendo estabelecida (veja a linha anterior)', def: 'Desativado' },
       { what: 'Porta do roteador para telefones', host: 'Somente o roteador da sua rede doméstica (UPnP / NAT-PMP: permite que o roteador abra uma porta automaticamente)', when: 'Só depois de você ativar «Abrir uma porta no roteador para conexões diretas (UPnP / NAT-PMP)»', def: 'Desativada' },
     ],
     note: 'Os comandos que você permite no Terminal e os servidores de ferramentas que você adiciona rodam como programas seus: eles não estão listados, e aquilo a que se conectam depende deles. O Ollama e o Windows têm as suas próprias verificações de atualização, que o StarkLLM não controla.',
@@ -60,14 +60,14 @@ export default {
     text: 'Desde a 2.8.0, um interruptor na barra superior de cada página do aplicativo tem três níveis. Conectado: os recursos de internet que você ativou são permitidos, e cada conexão está listada em Configurações › Privacidade e rede. Sem conexão (o modo «Totalmente sem conexão» das versões anteriores): nada vai para a internet; sem pesquisa na web, tarefas na web, atualizações, downloads, modelos na nuvem, servidores de ferramentas ou conexão com o telefone. Confidencial: como Sem conexão, e o StarkLLM também não executa tarefas em uma pasta de projeto e não copia nada para a área de transferência. Um nível mais privado vale na hora; um menos privado pergunta antes. Em todos os níveis, os seus documentos, a caixa de entrada e os modelos locais continuam funcionando. A primeira inicialização pergunta uma vez se você quer ficar conectado ou sem conexão.',
   },
   atRest: {
-    h2: 'Criptografia no seu PC',
-    lede: 'Opcional (Configurações › Proteção). Útil se o seu notebook for perdido, se outras pessoas usarem o mesmo PC ou se você guardar backups em uma pasta na nuvem.',
+    h2: 'Criptografia no seu computador',
+    lede: 'Opcional (Configurações › Proteção). Útil se o seu notebook for perdido, se outras pessoas usarem o mesmo computador ou se você guardar backups em uma pasta na nuvem.',
     items: [
       { k: 'Criptografado no disco', v: 'Documentos, chats, nomes e títulos são criptografados no disco, e o índice de busca também pode ser bloqueado. A chave está ligada à sua conta do Windows.' },
       { k: 'Senha na inicialização', v: 'Uma senha opcional com uma chave de recuperação. A senha nunca é armazenada.' },
       { k: 'Backup criptografado', v: 'Um único arquivo de backup que você pode guardar onde quiser, inclusive em uma pasta na nuvem; sem a senha, ninguém consegue lê-lo. Um backup semanal automático mantém várias cópias.' },
     ],
-    limits: 'Com várias contas em um só PC, a primeira conta é a de administrador e pode fazer backup de todos os documentos, inclusive os de outras contas. Isso não protege contra malware que roda como você enquanto o StarkLLM está aberto. A criptografia de unidade do Windows (BitLocker) continua sendo recomendada: ela também cobre os programas e os modelos.',
+    limits: 'Com várias contas em um só computador, a primeira conta é a de administrador e pode fazer backup de todos os documentos, inclusive os de outras contas. Isso não protege contra malware que roda como você enquanto o StarkLLM está aberto. A criptografia de unidade do Windows (BitLocker) continua sendo recomendada: ela também cobre os programas e os modelos.',
   },
   signed: {
     h2: 'Arquivos de programa assinados',
@@ -84,7 +84,7 @@ export default {
     lede: 'Você não precisa confiar nas telas do próprio StarkLLM. Coloque o interruptor de privacidade em «Sem conexão», use o aplicativo e observe.',
     steps: [
       { t: 'Monitor de Recursos', v: 'Win + R, «resmon», guia Rede. Com o interruptor em «Sem conexão», StarkLLM.exe, python.exe e ollama.exe só devem se comunicar com 127.0.0.1.' },
-      { t: 'PowerShell', v: 'Liste cada conexão aberta que não vai para este PC, com o programa que a fez:' },
+      { t: 'PowerShell', v: 'Liste cada conexão aberta que não vai para este computador, com o programa que a fez:' },
       { t: 'Wireshark', v: 'A verificação mais forte: capture na sua placa de rede e filtre o tráfego local. Depois ative a pesquisa na web e veja o DuckDuckGo aparecer, para saber que a verificação funciona.' },
     ],
     code: "Get-NetTCPConnection -State Established |\n  Where-Object { $_.RemoteAddress -notin '127.0.0.1','::1' } |\n  ForEach-Object { $p = Get-Process -Id $_.OwningProcess -ErrorAction SilentlyContinue\n    [pscustomobject]@{ Process = $p.ProcessName; Remote = \"$($_.RemoteAddress):$($_.RemotePort)\" } } |\n  Sort-Object Process, Remote | Format-Table -AutoSize",

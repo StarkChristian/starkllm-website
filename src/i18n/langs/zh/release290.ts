@@ -51,6 +51,9 @@ export default {
       "Windows电脑上",
       "Windows电脑或Mac上"
     ],
-    "faqQ": "有Mac版吗？"
+    "faqQ": "有Mac版吗？",
+    "heroMac": "下载Mac版",
+    "heroAny": "免费下载",
+    "metaMac": "搭载 Apple 芯片的 Mac"
   }
 };

@@ -18,7 +18,7 @@ const en = {
   preview: 'Design preview',
   concepts: ['A · Cinematic', 'B · Playground', 'C · Spatial', 'D · Mixed'],
   replay: 'Play again',
-  a: { local: 'On this PC', added: 'Letter added', reading: 'Reading page 1', ask: 'Ask about your documents', win: 'Demo: StarkLLM reads a sample letter and answers with its source' },
+  a: { local: 'On this computer', added: 'Letter added', reading: 'Reading page 1', ask: 'Ask about your documents', win: 'Demo: StarkLLM reads a sample letter and answers with its source' },
   b: {
     h2: 'Try it here.',
     lede: 'Three sample letters with invented names. Pick one and watch what StarkLLM finds. Everything runs in this page: no AI, nothing is sent.',
@@ -30,7 +30,7 @@ const en = {
       'Offline: every line to the outside is cut. Your documents and the AI keep working.',
       'Confidential: offline, and in addition no web task, no task in a project folder and nothing copied to the clipboard.',
     ],
-    pc: 'Your PC', local: ['Documents', 'AI model', 'Search index'], clip: 'Clipboard', folder: 'Project folder', flow: 'On your PC, documents go into the search index and from there to the AI model. At the Confidential level, the clipboard and the project folder are cut off from the model.',
+    pc: 'Your computer', local: ['Documents', 'AI model', 'Search index'], clip: 'Clipboard', folder: 'Project folder', flow: 'On your computer, documents go into the search index and from there to the AI model. At the Confidential level, the clipboard and the project folder are cut off from the model.',
     themesH: '23 themes. Try them on.',
     themesLede: 'The colours of the 23 app themes. Pick one and this page wears it.',
     themeNow: 'Theme',
@@ -52,9 +52,9 @@ const en = {
     ] as DemoLetter[],
   },
   c: {
-    h2: 'Your data stays on this PC, unless you turn on a feature that goes online.',
-    lede: 'Letters, scans and recordings come to your PC and stay there unless you send them somewhere yourself. The AI model comes to them, not the other way round.',
-    cloud: 'Somebody else’s server', blocked: 'Not uploaded', pc: 'Your PC', read: 'read',
+    h2: 'Your data stays on this computer, unless you turn on a feature that goes online.',
+    lede: 'Letters, scans and recordings come to your computer and stay there unless you send them somewhere yourself. The AI model comes to them, not the other way round.',
+    cloud: 'Somebody else’s server', blocked: 'Not uploaded', pc: 'Your computer', read: 'read',
     logo: 'StarkLLM mark: a golden trefoil band knot',
   },
 };
@@ -65,7 +65,7 @@ const de: M = {
   preview: 'Design-Vorschau',
   concepts: ['A · Kino', 'B · Spielwiese', 'C · Raum', 'D · Mischung'],
   replay: 'Noch einmal abspielen',
-  a: { local: 'Auf diesem PC', added: 'Brief hinzugefügt', reading: 'Liest Seite 1', ask: 'Fragen Sie Ihre Dokumente', win: 'Demo: StarkLLM liest einen Beispielbrief und antwortet mit der Quelle' },
+  a: { local: 'Auf diesem Computer', added: 'Brief hinzugefügt', reading: 'Liest Seite 1', ask: 'Fragen Sie Ihre Dokumente', win: 'Demo: StarkLLM liest einen Beispielbrief und antwortet mit der Quelle' },
   b: {
     h2: 'Probieren Sie es hier aus.',
     lede: 'Drei Beispielbriefe mit erfundenen Namen. Wählen Sie einen und sehen Sie, was StarkLLM findet. Alles läuft auf dieser Seite: keine KI, nichts wird gesendet.',
@@ -77,7 +77,7 @@ const de: M = {
       'Offline: Jede Leitung nach außen ist gekappt. Ihre Dokumente und die KI arbeiten weiter.',
       'Vertraulich: offline und zusätzlich keine Web-Aufgabe, keine Aufgabe in einem Projektordner und nichts in der Zwischenablage.',
     ],
-    pc: 'Ihr PC', local: ['Dokumente', 'KI-Modell', 'Suchindex'], clip: 'Zwischenablage', folder: 'Projektordner', flow: 'Auf Ihrem PC gehen die Dokumente in den Suchindex und von dort zum KI-Modell. In der Stufe „Vertraulich“ sind Zwischenablage und Projektordner vom Modell getrennt.',
+    pc: 'Ihr Computer', local: ['Dokumente', 'KI-Modell', 'Suchindex'], clip: 'Zwischenablage', folder: 'Projektordner', flow: 'Auf Ihrem Computer gehen die Dokumente in den Suchindex und von dort zum KI-Modell. In der Stufe „Vertraulich“ sind Zwischenablage und Projektordner vom Modell getrennt.',
     themesH: '23 Farbschemata. Probieren Sie sie an.',
     themesLede: 'Die Farben der 23 Farbschemata der App. Wählen Sie eines, und diese Seite trägt es.',
     themeNow: 'Farbschema',
@@ -99,9 +99,9 @@ const de: M = {
     ],
   },
   c: {
-    h2: 'Ihre Daten bleiben auf diesem PC, außer Sie schalten eine Online-Funktion ein.',
-    lede: 'Briefe, Scans und Aufnahmen kommen auf Ihren PC und bleiben dort, solange Sie sie nicht selbst weitergeben. Das KI-Modell kommt zu ihnen, nicht umgekehrt.',
-    cloud: 'Fremder Server', blocked: 'Nicht hochgeladen', pc: 'Ihr PC', read: 'gelesen',
+    h2: 'Ihre Daten bleiben auf diesem Computer, außer Sie schalten eine Online-Funktion ein.',
+    lede: 'Briefe, Scans und Aufnahmen kommen auf Ihren Computer und bleiben dort, solange Sie sie nicht selbst weitergeben. Das KI-Modell kommt zu ihnen, nicht umgekehrt.',
+    cloud: 'Fremder Server', blocked: 'Nicht hochgeladen', pc: 'Ihr Computer', read: 'gelesen',
     logo: 'StarkLLM-Zeichen: ein goldener Kleeblattknoten aus einem Band',
   },
 };
@@ -155,17 +155,17 @@ const fa: M = {
 // has to be downloaded once. Same sentence in every language until the desk site's corrected text is merged.
 const S = I('StarkLLM');
 const LEDE: Record<Lang, string> = {
-  en: 'StarkLLM is an AI assistant that runs on your own PC: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
-  de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen PC läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
+  en: 'StarkLLM is an AI assistant that runs on your own computer: it reads your letters and documents, answers your questions with the source page, and works without internet once the AI model is downloaded.',
+  de: 'StarkLLM ist ein KI-Assistent, der auf Ihrem eigenen Computer läuft: Er liest Ihre Briefe und Dokumente, beantwortet Ihre Fragen mit der Quellseite und arbeitet ohne Internet, sobald das KI-Modell heruntergeladen ist.',
   fa: `${S} دستیار هوش مصنوعی‌ای است که روی رایانه خودتان اجرا می‌شود: نامه‌ها و اسنادتان را می‌خواند، با ذکر صفحهٔ منبع به پرسش‌هایتان پاسخ می‌دهد و پس از دانلود مدل هوش مصنوعی، بدون اینترنت هم کار می‌کند.`,
   ar: `${S} مساعد ذكاء اصطناعي يعمل على حاسوبك أنت: يقرأ خطاباتك ومستنداتك، ويجيب عن أسئلتك مع ذكر صفحة المصدر، ويعمل دون اتصال بالإنترنت بعد تنزيل نموذج الذكاء الاصطناعي.`,
-  pt: 'O StarkLLM é um assistente de IA que roda no seu próprio PC: ele lê as suas cartas e documentos, responde às suas perguntas indicando a página de origem e funciona sem internet depois que o modelo de IA é baixado.',
-  es: 'StarkLLM es un asistente de IA que funciona en su propio PC: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
-  fr: 'StarkLLM est un assistant IA qui fonctionne sur votre propre PC : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne sans internet une fois le modèle d’IA téléchargé.',
-  it: 'StarkLLM è un assistente IA che funziona sul Suo PC: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
+  pt: 'O StarkLLM é um assistente de IA que roda no seu próprio computador: ele lê as suas cartas e documentos, responde às suas perguntas indicando a página de origem e funciona sem internet depois que o modelo de IA é baixado.',
+  es: 'StarkLLM es un asistente de IA que funciona en su propio ordenador: lee sus cartas y documentos, responde a sus preguntas con la página de origen y funciona sin internet una vez descargado el modelo de IA.',
+  fr: 'StarkLLM est un assistant IA qui fonctionne sur votre propre ordinateur : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne sans internet une fois le modèle d’IA téléchargé.',
+  it: 'StarkLLM è un assistente IA che funziona sul Suo computer: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona senza internet una volta scaricato il modello di IA.',
   tr: 'StarkLLM, kendi bilgisayarınızda çalışan bir yapay zekâ asistanıdır: mektuplarınızı ve belgelerinizi okur, sorularınızı kaynak sayfasıyla yanıtlar ve yapay zekâ modeli indirildikten sonra internetsiz de çalışır.',
   zh: 'StarkLLM是一款在您自己的电脑上运行的AI助手：它阅读您的信件和文档，回答问题时注明出处页码；下载AI模型后，无需联网即可使用。',
-  ja: 'StarkLLMは、あなた自身のPCで動くAIアシスタントです。手紙や文書を読み、質問には出典のページを添えて答えます。AIモデルをダウンロードすれば、インターネットなしでも動きます。',
+  ja: 'StarkLLMは、あなた自身のパソコンで動くAIアシスタントです。手紙や文書を読み、質問には出典のページを添えて答えます。AIモデルをダウンロードすれば、インターネットなしでも動きます。',
 };
 export const heroLede = (lang: Lang): string => LEDE[lang] ?? LEDE.en;
 
@@ -175,7 +175,7 @@ const C_EN = en.c;
 const fr: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'Rejouer',
-  a: { local: 'Sur ce PC', added: 'Courrier ajouté', reading: 'Lecture de la page 1', ask: 'Posez une question sur vos documents', win: 'Démo : StarkLLM lit un courrier d’exemple et répond en citant sa source' },
+  a: { local: 'Sur cet ordinateur', added: 'Courrier ajouté', reading: 'Lecture de la page 1', ask: 'Posez une question sur vos documents', win: 'Démo : StarkLLM lit un courrier d’exemple et répond en citant sa source' },
   b: {
     h2: 'Essayez ici.',
     lede: 'Trois courriers d’exemple aux noms inventés. Choisissez-en un et regardez ce que StarkLLM trouve. Tout se passe dans cette page : pas d’IA, rien n’est envoyé.',
@@ -187,7 +187,7 @@ const fr: M = {
       'Hors ligne : toutes les lignes vers l’extérieur sont coupées. Vos documents et l’IA continuent de fonctionner.',
       'Confidentiel : hors ligne, et en plus aucune tâche web, aucune tâche dans un dossier de projet et rien dans le presse-papiers.',
     ],
-    pc: 'Votre PC', local: ['Documents', 'Modèle d’IA', 'Index de recherche'], clip: 'Presse-papiers', folder: 'Dossier de projet', flow: 'Sur votre PC, les documents vont dans l’index de recherche, puis de là vers le modèle d’IA. Au niveau « Confidentiel », le presse-papiers et le dossier de projet sont coupés du modèle.',
+    pc: 'Votre ordinateur', local: ['Documents', 'Modèle d’IA', 'Index de recherche'], clip: 'Presse-papiers', folder: 'Dossier de projet', flow: 'Sur votre ordinateur, les documents vont dans l’index de recherche, puis de là vers le modèle d’IA. Au niveau « Confidentiel », le presse-papiers et le dossier de projet sont coupés du modèle.',
     themesH: '', themesLede: '', themeNow: 'Thème', more: '',
     letters: [
       {
@@ -210,7 +210,7 @@ const fr: M = {
 const es: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'Reproducir de nuevo',
-  a: { local: 'En este PC', added: 'Carta añadida', reading: 'Leyendo la página 1', ask: 'Pregunte sobre sus documentos', win: 'Demostración: StarkLLM lee una carta de ejemplo y responde con su fuente' },
+  a: { local: 'En este ordenador', added: 'Carta añadida', reading: 'Leyendo la página 1', ask: 'Pregunte sobre sus documentos', win: 'Demostración: StarkLLM lee una carta de ejemplo y responde con su fuente' },
   b: {
     h2: 'Pruébelo aquí.',
     lede: 'Tres cartas de ejemplo con nombres inventados. Elija una y vea lo que encuentra StarkLLM. Todo ocurre en esta página: sin IA, no se envía nada.',
@@ -222,7 +222,7 @@ const es: M = {
       'Sin conexión: todas las líneas hacia fuera están cortadas. Sus documentos y la IA siguen funcionando.',
       'Confidencial: sin conexión y, además, ninguna tarea web, ninguna tarea en una carpeta de proyecto y nada en el portapapeles.',
     ],
-    pc: 'Su PC', local: ['Documentos', 'Modelo de IA', 'Índice de búsqueda'], clip: 'Portapapeles', folder: 'Carpeta de proyecto', flow: 'En su PC, los documentos pasan al índice de búsqueda y de ahí al modelo de IA. En el nivel «Confidencial», el portapapeles y la carpeta de proyecto quedan separados del modelo.',
+    pc: 'Su ordenador', local: ['Documentos', 'Modelo de IA', 'Índice de búsqueda'], clip: 'Portapapeles', folder: 'Carpeta de proyecto', flow: 'En su ordenador, los documentos pasan al índice de búsqueda y de ahí al modelo de IA. En el nivel «Confidencial», el portapapeles y la carpeta de proyecto quedan separados del modelo.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -245,7 +245,7 @@ const es: M = {
 const pt: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'Ver de novo',
-  a: { local: 'Neste PC', added: 'Carta adicionada', reading: 'Lendo a página 1', ask: 'Pergunte sobre os seus documentos', win: 'Demonstração: o StarkLLM lê uma carta de exemplo e responde indicando a fonte' },
+  a: { local: 'Neste computador', added: 'Carta adicionada', reading: 'Lendo a página 1', ask: 'Pergunte sobre os seus documentos', win: 'Demonstração: o StarkLLM lê uma carta de exemplo e responde indicando a fonte' },
   b: {
     h2: 'Experimente aqui.',
     lede: 'Três cartas de exemplo com nomes inventados. Escolha uma e veja o que o StarkLLM encontra. Tudo acontece nesta página: sem IA, nada é enviado.',
@@ -257,7 +257,7 @@ const pt: M = {
       'Sem conexão: todas as linhas para fora estão cortadas. Seus documentos e a IA continuam funcionando.',
       'Confidencial: sem conexão e, além disso, nenhuma tarefa na web, nenhuma tarefa em uma pasta de projeto e nada na área de transferência.',
     ],
-    pc: 'Seu PC', local: ['Documentos', 'Modelo de IA', 'Índice de busca'], clip: 'Área de transferência', folder: 'Pasta de projeto', flow: 'No seu PC, os documentos vão para o índice de busca e dali para o modelo de IA. No nível «Confidencial», a área de transferência e a pasta de projeto ficam separadas do modelo.',
+    pc: 'Seu computador', local: ['Documentos', 'Modelo de IA', 'Índice de busca'], clip: 'Área de transferência', folder: 'Pasta de projeto', flow: 'No seu computador, os documentos vão para o índice de busca e dali para o modelo de IA. No nível «Confidencial», a área de transferência e a pasta de projeto ficam separadas do modelo.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -280,7 +280,7 @@ const pt: M = {
 const it: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'Ripeti la demo',
-  a: { local: 'Su questo PC', added: 'Lettera aggiunta', reading: 'Lettura della pagina 1', ask: 'Chieda ai Suoi documenti', win: 'Demo: StarkLLM legge una lettera di esempio e risponde citando la fonte' },
+  a: { local: 'Su questo computer', added: 'Lettera aggiunta', reading: 'Lettura della pagina 1', ask: 'Chieda ai Suoi documenti', win: 'Demo: StarkLLM legge una lettera di esempio e risponde citando la fonte' },
   b: {
     h2: 'Lo provi qui.',
     lede: 'Tre lettere di esempio con nomi inventati. Ne scelga una e veda che cosa trova StarkLLM. Tutto avviene in questa pagina: nessuna IA, non viene inviato nulla.',
@@ -292,7 +292,7 @@ const it: M = {
       'Offline: ogni linea verso l’esterno è interrotta. I Suoi documenti e l’IA continuano a funzionare.',
       'Riservato: offline e, in più, nessuna attività web, nessuna attività in una cartella di progetto e niente negli appunti.',
     ],
-    pc: 'Il Suo PC', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto', flow: 'Sul Suo PC i documenti vanno nell’indice di ricerca e da lì al modello di IA. Al livello «Riservato» gli appunti e la cartella di progetto sono scollegati dal modello.',
+    pc: 'Il Suo computer', local: ['Documenti', 'Modello di IA', 'Indice di ricerca'], clip: 'Appunti', folder: 'Cartella di progetto', flow: 'Sul Suo computer i documenti vanno nell’indice di ricerca e da lì al modello di IA. Al livello «Riservato» gli appunti e la cartella di progetto sono scollegati dal modello.',
     themesH: '', themesLede: '', themeNow: 'Tema', more: '',
     letters: [
       {
@@ -350,7 +350,7 @@ const tr: M = {
 const ja: M = {
   preview: en.preview, concepts: en.concepts,
   replay: 'もう一度再生',
-  a: { local: 'このPC上', added: '手紙を追加しました', reading: '1ページ目を読んでいます', ask: '文書について質問する', win: 'デモ：StarkLLMがサンプルの手紙を読み、出典を添えて答えます' },
+  a: { local: 'このパソコン上', added: '手紙を追加しました', reading: '1ページ目を読んでいます', ask: '文書について質問する', win: 'デモ：StarkLLMがサンプルの手紙を読み、出典を添えて答えます' },
   b: {
     h2: 'ここで試してみてください。',
     lede: '架空の名前を使ったサンプルの手紙が3通あります。1通を選び、StarkLLMが何を見つけるかをご覧ください。すべてこのページ内で動きます。AIは使わず、何も送信されません。',
@@ -362,7 +362,7 @@ const ja: M = {
       'オフライン：外部への接続はすべて切れています。文書とAIはそのまま使えます。',
       '機密：オフラインに加え、Webタスクもプロジェクトフォルダーでの作業も行わず、クリップボードにも何もコピーしません。',
     ],
-    pc: 'あなたのPC', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー', flow: 'あなたのPCの中で、文書は検索インデックスに入り、そこからAIモデルへ渡ります。「機密」レベルでは、クリップボードとプロジェクトフォルダーはモデルから切り離されます。',
+    pc: 'あなたのパソコン', local: ['文書', 'AIモデル', '検索インデックス'], clip: 'クリップボード', folder: 'プロジェクトフォルダー', flow: 'あなたのパソコンの中で、文書は検索インデックスに入り、そこからAIモデルへ渡ります。「機密」レベルでは、クリップボードとプロジェクトフォルダーはモデルから切り離されます。',
     themesH: '', themesLede: '', themeNow: 'テーマ', more: '',
     letters: [
       {

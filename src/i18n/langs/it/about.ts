@@ -14,8 +14,8 @@ export default {
   what: {
     h2: 'Che cos’è StarkLLM',
     p: [
-      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo PC, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, ed è fatto per chiedere prima dei passaggi importanti.',
-      'Ogni funzione principale gira sul Suo computer: i documenti, l’indice di ricerca e i modelli di IA. Nulla lascia il Suo PC, a meno che Lei non attivi una funzione online facoltativa, e Impostazioni › Privacy e rete elenca ogni connessione.',
+      'StarkLLM è un assistente IA privato e locale per Windows. Legge le Sue lettere e i Suoi documenti sul Suo computer, risponde indicando la pagina in cui ha trovato la risposta e svolge attività per Lei sui siti web e in una cartella di progetto, ed è fatto per chiedere prima dei passaggi importanti.',
+      'Ogni funzione principale gira sul Suo computer: i documenti, l’indice di ricerca e i modelli di IA. Nulla lascia il Suo computer, a meno che Lei non attivi una funzione online facoltativa, e Impostazioni › Privacy e rete elenca ogni connessione.',
     ],
   },
   why: {
@@ -44,7 +44,7 @@ export default {
     h2: 'Che cosa arriverà',
     lede: 'Progetti per il 2026 e il 2027, non promesse. Ogni passo arriva solo quando è stato collaudato.',
     items: [
-      { when: 'Dalla 2.7.0', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e PC provano prima una connessione diretta, con il relay come riserva. Dipende dalle reti e non è sempre possibile. In entrambi i casi la cifratura resta da un capo all’altro.' },
+      { when: 'Dalla 2.7.0', title: 'Una linea diretta con il Suo telefono', text: 'Telefono e computer provano prima una connessione diretta, con il relay come riserva. Dipende dalle reti e non è sempre possibile. In entrambi i casi la cifratura resta da un capo all’altro.' },
       { when: 'Prossimo passo', title: 'L’app Android su Google Play', text: 'Dal test chiuso a una versione pubblica.' },
       { when: 'Più avanti', title: 'Una sandbox propria per il codice', text: '«Esegui» sui blocchi di codice Python funzionerà di nuovo senza Docker, dentro una sandbox di StarkLLM.' },
       { when: 'In corso', title: 'Pronti per nuovi trucchi', text: 'Le truffe e gli attacchi agli assistenti IA cambiano di continuo. Seguiamo i nuovi metodi ed estendiamo passo dopo passo i controlli di StarkLLM. Prima di pubblicare una nuova versione, la collaudiamo con una raccolta crescente di attacchi di esempio. Previsto come prossimo passo: controllare se i file contengono contenuti attivi, come codice incorporato, e confrontare i codici QR di pagamento con la lettera stampata. I piani possono cambiare; le note di rilascio descrivono che cosa contiene davvero una versione.' },

@@ -47,10 +47,10 @@ const pages = {
   },
   'tech-knowledge-base': {
     title: 'Base de connaissances | StarkLLM', eyebrow: 'Bibliothèque',
-    h1: 'Base de connaissances', lede: 'Un dossier sur votre PC que chaque discussion peut consulter.',
+    h1: 'Base de connaissances', lede: 'Un dossier sur votre ordinateur que chaque discussion peut consulter.',
     shot: 'kb', shotAlt: 'La base de connaissances de StarkLLM avec un dossier indexé (interface en anglais)',
     sections: s(fr,
-      'La base de connaissances est un dossier sur votre PC (par défaut « StarkLLM Knowledge Base », dans vos Documents) dont StarkLLM indexe les fichiers et qu’il maintient à jour.',
+      'La base de connaissances est un dossier sur votre ordinateur (par défaut « StarkLLM Knowledge Base », dans vos Documents) dont StarkLLM indexe les fichiers et qu’il maintient à jour.',
       'Les documents de référence, comme des procédures, des manuels ou des notes, servent dans de nombreux projets. Sans bibliothèque commune, vous ajouteriez les mêmes fichiers dans chaque espace de travail.',
       'StarkLLM examine les dossiers enregistrés toutes les 30 secondes et indexe les fichiers nouveaux et modifiés ; « Synchroniser maintenant » le fait immédiatement. Dans la discussion, l’interrupteur Base de connaissances décide si ces fichiers sont eux aussi consultés. Les sources qui en proviennent sont marquées « Personal KB ».',
       'Vous gardez le manuel de votre équipe dans ce dossier. Dans un espace de travail consacré à un nouveau projet, vous pouvez interroger les fichiers du projet et le manuel dans la même question.'),
@@ -68,11 +68,11 @@ const pages = {
     title: 'Fichiers et images pris en charge | StarkLLM', eyebrow: 'Fichiers',
     h1: 'Fichiers, scans et images', lede: 'Documents, scans, images et enregistrements.',
     sections: s(fr,
-      'StarkLLM lit les documents : PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, journaux et images (PNG, JPG, WEBP, TIFF), jusqu’à 100 Mo chacun. Les enregistrements (MP3, M4A, WAV, OGG, FLAC, le son des vidéos MP4, MOV et MKV et d’autres, jusqu’à 500 Mo) sont transcrits sur votre PC avec les horodatages. Vous les ajoutez avec le trombone ou en les déposant sur la fenêtre.',
+      'StarkLLM lit les documents : PDF, Word (DOCX), Excel (XLSX), PowerPoint (PPTX), EPUB, TXT, Markdown, CSV, JSON, XML, HTML, journaux et images (PNG, JPG, WEBP, TIFF), jusqu’à 100 Mo chacun. Les enregistrements (MP3, M4A, WAV, OGG, FLAC, le son des vidéos MP4, MOV et MKV et d’autres, jusqu’à 500 Mo) sont transcrits sur votre ordinateur avec les horodatages. Vous les ajoutez avec le trombone ou en les déposant sur la fenêtre.',
       'Les vrais documents sont souvent des scans ou des photos, pas du texte que l’on peut sélectionner. Un simple extracteur de texte n’y trouve rien.',
       { p: 'Chaque type a son propre lecteur :', list: [
         'Les pages de PDF qui contiennent du texte sont lues directement ; les pages numérisées passent par une reconnaissance de texte (OCR) locale (Tesseract) et, si elle trouve trop peu de choses, par un modèle d’image local.',
-        'Les images sont décrites et leur texte est lu par un modèle d’image local. Ce modèle est téléchargé une fois (environ 3 à 8 Go, selon votre PC), seulement quand la reconnaissance de texte trouve trop peu de choses.',
+        'Les images sont décrites et leur texte est lu par un modèle d’image local. Ce modèle est téléchargé une fois (environ 3 à 8 Go, selon votre ordinateur), seulement quand la reconnaissance de texte trouve trop peu de choses.',
         'Les feuilles de calcul et les tableaux conservent le nom de leurs colonnes, de sorte que les valeurs restent liées à leur signification.',
       ] },
       'Vous ajoutez la photo d’un panneau de parking. Plus tard, vous demandez « À quel niveau se trouve le parking visiteurs ? » et vous obtenez « Niveau P2, places 40 à 55 », avec la photo comme source.',
@@ -80,7 +80,7 @@ const pages = {
   },
   'tech-local-models': {
     title: 'Modèles locaux avec Ollama | StarkLLM', eyebrow: 'Modèles',
-    h1: 'Modèles locaux avec Ollama', lede: 'Le modèle de langage tourne sur votre PC, avec votre matériel.',
+    h1: 'Modèles locaux avec Ollama', lede: 'Le modèle de langage tourne sur votre ordinateur, avec votre matériel.',
     sections: s(fr,
       'Ollama est un programme gratuit qui fait tourner des modèles de langage ouverts, comme Qwen, Llama ou Mistral, sur votre processeur ou votre carte graphique. StarkLLM l’utilise pour la discussion, la recherche et les images.',
       'Un modèle local n’a besoin ni de compte ni d’abonnement, continue de fonctionner sans internet une fois téléchargé, et vos documents ne vont jamais chez un fournisseur de modèles.',
@@ -90,13 +90,13 @@ const pages = {
   },
   'tech-privacy': {
     title: 'Confidentialité | StarkLLM', eyebrow: 'Confidentialité',
-    h1: 'Ce qui reste sur votre PC', lede: 'Les documents, l’index, les discussions et les modèles restent sur votre ordinateur. Quelques fonctions facultatives se connectent à internet, et seulement quand vous les utilisez.',
+    h1: 'Ce qui reste sur votre ordinateur', lede: 'Les documents, l’index, les discussions et les modèles restent sur votre ordinateur. Quelques fonctions facultatives se connectent à internet, et seulement quand vous les utilisez.',
     sections: [
-      { h: fr.what, p: 'StarkLLM fait tourner sa base de données, son index de recherche et son interface web sur votre PC (dans son propre moteur, sans Docker depuis la v2.2), et le modèle de langage dans Ollama, lui aussi sur votre PC. Il n’a ni télémétrie ni compte sur un serveur.' },
+      { h: fr.what, p: 'StarkLLM fait tourner sa base de données, son index de recherche et son interface web sur votre ordinateur (dans son propre moteur, sans Docker depuis la v2.2), et le modèle de langage dans Ollama, lui aussi sur votre ordinateur. Il n’a ni télémétrie ni compte sur un serveur.' },
       { h: fr.why, p: 'Des contrats, des dossiers de patients ou des données de recherche ne devraient pas être envoyés à un service cloud juste pour poser une question à leur sujet.' },
-      { h: 'Fonctions en ligne facultatives', p: 'Elles ne se connectent à internet que lorsque vous les activez ou les lancez. La discussion indique quand une question quitte votre PC. Paramètres › Confidentialité et réseau liste chaque connexion, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes.', list: [
+      { h: 'Fonctions en ligne facultatives', p: 'Elles ne se connectent à internet que lorsque vous les activez ou les lancez. La discussion indique quand une question quitte votre ordinateur. Paramètres › Confidentialité et réseau liste chaque connexion, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes.', list: [
         'Recherche web (interrupteur dans la discussion) : votre question est envoyée à DuckDuckGo ; seulement s’il ne répond pas, à Startpage, puis à Mojeek, et en dernier recours à la recherche publique de Wikipedia. Un seul à la fois.',
-        'Téléphone hors de chez vous (Paramètres › Téléphone, par téléphone, désactivé par défaut) : le PC garde une connexion au relais StarkLLM (relay.starkllm.com). Une connexion directe chiffrée est d’abord essayée ; le relais sert de solution de repli et ne transmet que des octets chiffrés. Dans les deux cas, les questions, réponses et documents restent chiffrés du téléphone jusqu’au PC.',
+        'Téléphone hors de chez vous (Paramètres › Téléphone, par téléphone, désactivé par défaut) : l’ordinateur garde une connexion au relais StarkLLM (relay.starkllm.com). Une connexion directe chiffrée est d’abord essayée ; le relais sert de solution de repli et ne transmet que des octets chiffrés. Dans les deux cas, les questions, réponses et documents restent chiffrés du téléphone jusqu’à l’ordinateur.',
         'Tâches web (interrupteur « Tâche web » dans la discussion) : StarkLLM ouvre les sites web de la tâche dans sa propre fenêtre ; ces sites reçoivent votre adresse IP et ce que la tâche y saisit.',
         'Fournisseurs de modèles dans le cloud (Paramètres, par exemple DeepSeek, OpenRouter, Groq) : votre question et les passages trouvés sont envoyés à ce fournisseur.',
         'Import depuis le web (page web, YouTube, GitHub) : l’application télécharge la page, la transcription ou le dépôt que vous avez indiqué.',
@@ -125,14 +125,14 @@ const pages = {
   },
   'tech-voice': {
     title: 'Entrée et sortie vocales | StarkLLM', eyebrow: 'Voix',
-    h1: 'Entrée et sortie vocales', lede: 'Posez vos questions à voix haute et écoutez la réponse, le tout traité sur votre PC.',
+    h1: 'Entrée et sortie vocales', lede: 'Posez vos questions à voix haute et écoutez la réponse, le tout traité sur votre ordinateur.',
     shot: 'settings', shotAlt: 'Les paramètres de StarkLLM (interface en anglais)',
     sections: s(fr,
       'La reconnaissance vocale transforme votre question en texte ; la synthèse vocale lit la réponse à voix haute.',
       'Parler va plus vite que taper pour de longues questions, et écouter aide quand vos mains ou vos yeux sont occupés.',
-      'StarkLLM utilise Whisper pour la reconnaissance vocale et des voix Piper pour l’anglais et l’allemand, les deux fonctionnant en local. Aucun son n’est envoyé à un service. Les enregistrements que vous ajoutez à un espace de travail (réunions, cours, mémos vocaux) sont transcrits sur ce PC avec les horodatages par Whisper large-v3-turbo ; vous les interrogez ensuite comme n’importe quel document.',
+      'StarkLLM utilise Whisper pour la reconnaissance vocale et des voix Piper pour l’anglais et l’allemand, les deux fonctionnant en local. Aucun son n’est envoyé à un service. Les enregistrements que vous ajoutez à un espace de travail (réunions, cours, mémos vocaux) sont transcrits sur cet ordinateur avec les horodatages par Whisper large-v3-turbo ; vous les interrogez ensuite comme n’importe quel document.',
       'En lisant un document papier, vous cliquez sur le microphone, posez votre question et écoutez la réponse.',
-      'Le modèle de reconnaissance vocale (Whisper base, environ 140 Mo) est téléchargé à la première saisie vocale, et Whisper large-v3-turbo (environ 1,6 Go) au premier enregistrement. Au niveau « Hors ligne », les enregistrements utilisent le modèle plus petit s’il est sur le PC.'),
+      'Le modèle de reconnaissance vocale (Whisper base, environ 140 Mo) est téléchargé à la première saisie vocale, et Whisper large-v3-turbo (environ 1,6 Go) au premier enregistrement. Au niveau « Hors ligne », les enregistrements utilisent le modèle plus petit s’il est sur l’ordinateur.'),
   },
   'tech-themes': {
     title: 'Thèmes | StarkLLM', eyebrow: 'Apparence',

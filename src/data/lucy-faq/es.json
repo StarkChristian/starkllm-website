@@ -338,7 +338,7 @@
   {
    "id": "leave",
    "q": [
-    "¿Mis datos salen de mi PC?",
+    "¿Mis datos salen de mi ordenador?",
     "¿Mis datos se envían a la nube?",
     "¿StarkLLM envía mis documentos a alguna parte?",
     "¿Es privado?",
@@ -422,7 +422,7 @@
     "¿Necesito una tarjeta gráfica o GPU?",
     "¿Cuánta memoria necesita mi ordenador?",
     "¿Mi ordenador es lo bastante potente?",
-    "¿Qué especificaciones necesita mi PC?"
+    "¿Qué especificaciones necesita mi ordenador?"
    ],
    "page": "/es/download",
    "match": "Mínimo 8 GB de RAM (16 GB recomendados) y 15 GB libres en disco"
@@ -503,7 +503,7 @@
     "¿Funciona la app del teléfono con datos móviles?"
    ],
    "page": "/es/phone",
-   "match": "La app StarkLLM para Android trabaja junto con su PC"
+   "match": "La app StarkLLM para Android trabaja junto con su ordenador"
   },
   {
    "id": "getapp",
@@ -578,10 +578,10 @@
     "¿Cómo añado una carpeta a la Knowledge Base?",
     "¿Qué diferencia hay entre un Workspace y la Knowledge Base?",
     "¿Qué es la base de conocimiento?",
-    "¿Cómo vinculo una carpeta de mi PC?"
+    "¿Cómo vinculo una carpeta de mi ordenador?"
    ],
    "page": "/es/tech-knowledge-base",
-   "match": "La base de conocimiento es una carpeta de su PC"
+   "match": "La base de conocimiento es una carpeta de su ordenador"
   },
   {
    "id": "formats",
@@ -625,7 +625,7 @@
    "id": "tools",
    "q": [
     "¿Qué son las herramientas locales?",
-    "¿Puede el modelo ejecutar comandos en mi PC?",
+    "¿Puede el modelo ejecutar comandos en mi ordenador?",
     "¿La IA actúa sin preguntarme?",
     "¿La IA ejecuta programas sin preguntarme?",
     "¿Puede la IA ejecutar cosas en mi ordenador?"
@@ -685,7 +685,7 @@
     "¿Pueden mis propios scripts usar StarkLLM?"
    ],
    "page": "/es/manual",
-   "match": "puede dejar que programas de este PC usen StarkLLM"
+   "match": "puede dejar que programas de este ordenador usen StarkLLM"
   },
   {
    "id": "password",
@@ -726,7 +726,7 @@
    "q": [
     "¿Por qué son lentas las respuestas?",
     "¿Cómo puedo hacer que vaya más rápido?",
-    "¿Por qué va lento en mi PC?"
+    "¿Por qué va lento en mi ordenador?"
    ],
    "page": "/es/download",
    "match": "¿Por qué pueden ser lentas las respuestas?"
@@ -779,7 +779,7 @@
     "¿Puede pasar a texto archivos de audio o vídeo?"
    ],
    "page": "/es/features",
-   "match": "Reuniones, clases y notas de voz se transcriben en su PC con marcas de tiempo"
+   "match": "Reuniones, clases y notas de voz se transcriben en su ordenador con marcas de tiempo"
   },
   {
    "id": "images",
@@ -789,13 +789,13 @@
     "¿Puede describir una imagen?"
    ],
    "page": "/es/features",
-   "match": "Pegue una captura de pantalla o elija una foto, y responde un modelo de imágenes en su PC"
+   "match": "Pegue una captura de pantalla o elija una foto, y responde un modelo de imágenes en su ordenador"
   },
   {
    "id": "pairing",
    "q": [
     "¿Cómo vinculo mi teléfono?",
-    "¿Cómo conecto la app de Android con mi PC?",
+    "¿Cómo conecto la app de Android con mi ordenador?",
     "¿Cómo funciona la vinculación con código QR?"
    ],
    "page": "/es/phone",

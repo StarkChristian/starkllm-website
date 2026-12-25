@@ -10,15 +10,15 @@ export default {
   stop: 'Arrêter la visite',
   step: 'Étape {n} sur {m}',
   stripText: 'Lucy est la guide de StarkLLM.',
-  hero: { line: 'Bonjour, je suis Lucy ! Vos documents restent sur votre PC. Posez-moi vos questions sur StarkLLM, ou préférez-vous que je vous fasse visiter ?' },
+  hero: { line: 'Bonjour, je suis Lucy ! Vos documents restent sur votre ordinateur. Posez-moi vos questions sur StarkLLM, ou préférez-vous que je vous fasse visiter ?' },
   download: {
     news: 'La version {v} est sortie.',
     newsDate: 'Publiée le {d}.',
     point:
       'Le bouton de téléchargement, en haut, télécharge l’installeur. Depuis la v2.1.2, il est signé par « Open Source Developer Christian Stark », afin que Windows puisse vérifier l’éditeur. Pour le vérifier vous-même : clic droit sur le fichier, « Propriétés », « Signatures numériques ». Si Windows affiche quand même un avertissement, vérifiez ce nom et comparez la somme de contrôle plus haut.',
   },
-  privacy: 'Vos documents, votre index de recherche, vos discussions et vos modèles restent sur ce PC. Quelques fonctions supplémentaires peuvent se connecter à internet, mais seulement si vous les activez, et la discussion vous indique quand une question quitte votre PC.',
-  localModels: 'Les modèles de langage tournent sur votre propre PC avec Ollama. Après le premier téléchargement, StarkLLM continue de fonctionner sans internet.',
+  privacy: 'Vos documents, votre index de recherche, vos discussions et vos modèles restent sur cet ordinateur. Quelques fonctions supplémentaires peuvent se connecter à internet, mais seulement si vous les activez, et la discussion vous indique quand une question quitte votre ordinateur.',
+  localModels: 'Les modèles de langage tournent sur votre propre ordinateur avec Ollama. Après le premier téléchargement, StarkLLM continue de fonctionner sans internet.',
   shot: {
     product: 'Voici la discussion. Posez des questions sur vos documents, et la réponse montre d’où elle vient.',
     'tech-rag': 'Voici une réponse dans l’application. Les sources sont listées en dessous, pour que vous puissiez les vérifier.',
@@ -41,7 +41,7 @@ export default {
     placeholder: 'Posez une question sur StarkLLM',
     label: 'Votre question',
     send: 'Envoyer',
-    suggestions: ['StarkLLM est-il gratuit ?', 'Mes données quittent-elles mon PC ?', 'Comment l’installer ?', 'Pourquoi Windows m’avertit-il ?'],
+    suggestions: ['StarkLLM est-il gratuit ?', 'Mes données quittent-elles mon ordinateur ?', 'Comment l’installer ?', 'Pourquoi Windows m’avertit-il ?'],
     suggestionsLabel: 'Essayez par exemple',
     loading: 'Lucy se prépare…',
     loadError: 'Je n’ai pas pu charger mes notes. Réessayez plus tard, ou utilisez les liens ci-dessous.',
@@ -60,7 +60,7 @@ export default {
   tours: {
     home: [
       { sel: '.hero h1', text: 'StarkLLM est un assistant gratuit pour vos courriers et vos documents. Il tourne sur votre propre PC Windows.' },
-      { sel: '#how', text: 'Voici le parcours d’une question : vos fichiers, découpés en passages, recherchés par le sens et par les mots, avec une réponse donnée par un modèle sur votre PC, accompagnée de la page source.' },
+      { sel: '#how', text: 'Voici le parcours d’une question : vos fichiers, découpés en passages, recherchés par le sens et par les mots, avec une réponse donnée par un modèle sur votre ordinateur, accompagnée de la page source.' },
       { sel: '#letter', text: 'L’application en action : une question sur un courrier, avec une réponse qui donne le montant, la date d’échéance et la page d’où elle vient.' },
       { sel: '#features-h', text: 'Voici les principales fonctionnalités : la boîte de réception des courriers, les échéances, les scans et les photos, les alertes contre les faux courriers, les espaces de travail et plus encore.' },
       { sel: '#priv-h', text: 'Confidentialité : aucune télémétrie dans l’application. Les fonctions en ligne sont désactivées tant que vous ne les activez pas.' },
@@ -70,7 +70,7 @@ export default {
       { sel: '#rel-h', text: 'La version la plus récente, sa taille et le bouton de l’installeur se trouvent ici.' },
       { sel: '.sha', text: 'Cette somme de contrôle vous permet de vérifier que votre téléchargement est exactement le fichier que nous avons publié.' },
       { sel: '#setup-h', text: 'Voici les étapes pour installer et lancer StarkLLM.' },
-      { sel: '#pre-h', text: 'Avant de télécharger : ce dont votre PC a besoin.' },
+      { sel: '#pre-h', text: 'Avant de télécharger : ce dont votre ordinateur a besoin.' },
       { sel: '#faq-h', text: 'Les questions que l’on pose souvent, y compris sur l’avertissement de Windows.' },
     ],
     product: [
@@ -94,11 +94,11 @@ export default {
     ],
     manual: [
       { sel: '#what-it-is', text: 'Le manuel commence par expliquer ce qu’est StarkLLM. La liste des sections en haut vous aide à naviguer.' },
-      { sel: '#hardware', text: 'Ce dont votre PC a besoin : mémoire, carte graphique et espace disque.' },
+      { sel: '#hardware', text: 'Ce dont votre ordinateur a besoin : mémoire, carte graphique et espace disque.' },
       { sel: '#installation', text: 'Comment installer et lancer StarkLLM.' },
       { sel: '#first-week', text: 'Un parcours pour votre première semaine : quoi essayer, et dans quel ordre.' },
       { sel: '#inbox', text: 'La boîte de réception : les courriers regroupés en dossiers, avec leurs échéances et leurs montants.' },
-      { sel: '#knowledge-base', text: 'La base de connaissances : des dossiers de ce PC, lus et gardés consultables.' },
+      { sel: '#knowledge-base', text: 'La base de connaissances : des dossiers de cet ordinateur, lus et gardés consultables.' },
       { sel: '#troubleshooting', text: 'Si quelque chose ne marche pas, commencez ici.' },
       { sel: '#faq', text: 'Et les questions que l’on pose le plus souvent.' },
     ],

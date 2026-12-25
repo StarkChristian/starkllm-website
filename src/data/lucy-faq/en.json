@@ -368,7 +368,7 @@
     "Does the phone app work over mobile data?"
    ],
    "page": "/phone",
-   "match": "The StarkLLM app for Android works together with your PC"
+   "match": "The StarkLLM app for Android works together with your computer"
   },
   {
    "id": "getapp",
@@ -442,7 +442,7 @@
     "What is the difference between a workspace and the Knowledge Base?"
    ],
    "page": "/tech-knowledge-base",
-   "match": "The Knowledge Base is a folder on your PC"
+   "match": "The Knowledge Base is a folder on your computer"
   },
   {
    "id": "formats",
@@ -541,7 +541,7 @@
     "Can my own scripts use StarkLLM?"
    ],
    "page": "/manual",
-   "match": "you can let programs on this PC use StarkLLM"
+   "match": "you can let programs on this computer use StarkLLM"
   },
   {
    "id": "password",
@@ -635,7 +635,7 @@
     "Can it write down audio or video files?"
    ],
    "page": "/features",
-   "match": "Meetings, lectures and voice memos are written down on your PC with times"
+   "match": "Meetings, lectures and voice memos are written down on your computer with times"
   },
   {
    "id": "images",
@@ -645,7 +645,7 @@
     "Can it describe a picture?"
    ],
    "page": "/features",
-   "match": "Paste a screenshot or choose a photo, and an image model on your PC answers"
+   "match": "Paste a screenshot or choose a photo, and an image model on your computer answers"
   },
   {
    "id": "pairing",

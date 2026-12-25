@@ -15,7 +15,7 @@ export default {
   "mac": {
     "was": "Mac：近日公開。Mac版は最終テスト中で、Appleの開発者証明書で署名して近日公開します。",
     "now": "Mac：Apple シリコン（M1 以降）と macOS 15 以降が必要です。Intel 搭載の Mac には対応していません。",
-    "lede": "Windows 10 および 11、Apple シリコン搭載の Mac 向けに無料。ドキュメントはお使いのコンピューターから出ません。",
+    "lede": "Windows 10 および 11、Apple シリコン搭載の Mac 向けに無料。ドキュメントはお使いのパソコンから出ません。",
     "button": "Mac 版 v{v} をダウンロード（.dmg）",
     "h": "Mac 版 StarkLLM（最初のバージョン）",
     "os": "macOS {v} 以降",
@@ -33,7 +33,7 @@ export default {
     "file": "Mac 用ディスクイメージ",
     "verify": "Mac の「ターミナル」で確認：",
     "terminal": "Mac では、ダウンロードページの .dmg ファイルで StarkLLM をインストールしてください。",
-    "desc": "Windows・Mac用StarkLLM {v}のダウンロード：お使いのPC上で、あなたの文書をもとに答える無料・オープンソースのAIアシスタントです。インストーラー、SHA-256、セットアップ、動作要件。",
+    "desc": "Windows・Mac用StarkLLM {v}のダウンロード：お使いのパソコン上で、あなたの文書をもとに答える無料・オープンソースのAIアシスタントです。インストーラー、SHA-256、セットアップ、動作要件。",
     "winButton": "Windows 版 v{v} をダウンロード（.exe）",
     "termText": "「ターミナル」で 1 行を実行すると、GitHub から最新のリリースをダウンロードし、SHA-256 チェックサム、Apple の署名、Apple による確認を調べたうえで、StarkLLM を「アプリケーション」にコピーします。",
     "swap": [
@@ -52,6 +52,9 @@ export default {
       "Windows PCやMac上"
     ],
     "faqQ": "Mac版はありますか？",
+    "heroMac": "Mac版をダウンロード",
+    "heroAny": "無料でダウンロード",
+    "metaMac": "Apple シリコン搭載の Mac",
     "saySwap": [
       [
         "Windows PCで",

@@ -37,15 +37,15 @@ const lucyBase = {
     stop: 'Stop tour',
     step: 'Step {n} of {m}',
     stripText: 'Lucy is the StarkLLM guide.',
-    hero: { line: "Hi, I'm Lucy! Your documents stay on your PC. Ask me anything about StarkLLM, or shall I show you around?" },
+    hero: { line: "Hi, I'm Lucy! Your documents stay on your computer. Ask me anything about StarkLLM, or shall I show you around?" },
     download: {
       news: 'Version {v} is out.',
       newsDate: 'Released {d}.',
       point:
         'The download button above downloads the installer. Since v2.1.2 it is signed by "Open Source Developer Christian Stark", so Windows can verify the publisher. To check it yourself: right-click the file, Properties, Digital Signatures. If Windows still warns, check that name and compare the checksum above.',
     },
-    privacy: 'Your documents, your search index, your chats and your models stay on this PC. A few extra features can go online, but only when you switch them on, and the chat tells you when a question leaves your PC.',
-    localModels: 'The language models run on your own PC with Ollama. After the first download, StarkLLM keeps working without internet.',
+    privacy: 'Your documents, your search index, your chats and your models stay on this computer. A few extra features can go online, but only when you switch them on, and the chat tells you when a question leaves your computer.',
+    localModels: 'The language models run on your own computer with Ollama. After the first download, StarkLLM keeps working without internet.',
     shot: {
       product: 'This is the chat. Ask about your documents, and the answer shows where it comes from.',
       'tech-rag': 'Here is an answer in the app. The sources are listed under it, so you can check them.',
@@ -68,7 +68,7 @@ const lucyBase = {
       placeholder: 'Ask about StarkLLM',
       label: 'Your question',
       send: 'Send',
-      suggestions: ['Is StarkLLM free?', 'Does my data leave my PC?', 'How do I install it?', 'Why does Windows warn me?'],
+      suggestions: ['Is StarkLLM free?', 'Does my data leave my computer?', 'How do I install it?', 'Why does Windows warn me?'],
       suggestionsLabel: 'Try asking',
       loading: 'Lucy is getting ready…',
       loadError: 'I could not load my notes. Please try again later, or use the links below.',
@@ -87,7 +87,7 @@ const lucyBase = {
     tours: {
       home: [
         { sel: '.hero h1', text: 'StarkLLM is a free assistant for your letters and documents. It runs on your own Windows PC.' },
-        { sel: '#how', text: 'This is the path of a question: your files, split into passages, searched by meaning and by words, answered by a model on your PC, with the source page.' },
+        { sel: '#how', text: 'This is the path of a question: your files, split into passages, searched by meaning and by words, answered by a model on your computer, with the source page.' },
         { sel: '#letter', text: 'The app in action: a question about a letter, answered with the amount, the due date and the page it comes from.' },
         { sel: '#features-h', text: 'Here are the main features: the inbox for letters, deadlines, scans and photos, warnings for fake letters, workspaces and more.' },
         { sel: '#priv-h', text: 'Privacy: no telemetry in the app. Online features are off until you switch them on.' },
@@ -97,7 +97,7 @@ const lucyBase = {
         { sel: '#rel-h', text: 'The newest version, its size and the installer button are here.' },
         { sel: '.sha', text: 'This checksum lets you check that your download is exactly the file we published.' },
         { sel: '#setup-h', text: 'These are the steps to install and start StarkLLM.' },
-        { sel: '#pre-h', text: 'Before you download: what your PC needs.' },
+        { sel: '#pre-h', text: 'Before you download: what your computer needs.' },
         { sel: '#faq-h', text: 'Questions people ask, including the Windows warning.' },
       ],
       product: [
@@ -121,11 +121,11 @@ const lucyBase = {
       ],
       manual: [
         { sel: '#what-it-is', text: 'The manual starts with what StarkLLM is. The list of sections at the top helps you jump around.' },
-        { sel: '#hardware', text: 'What your PC needs: memory, graphics card and disk space.' },
+        { sel: '#hardware', text: 'What your computer needs: memory, graphics card and disk space.' },
         { sel: '#installation', text: 'How to install and start StarkLLM.' },
         { sel: '#first-week', text: 'A path for your first week: what to try in which order.' },
         { sel: '#inbox', text: 'The inbox: letters grouped into cases, with deadlines and amounts.' },
-        { sel: '#knowledge-base', text: 'The Knowledge Base: folders on this PC that are read and kept searchable.' },
+        { sel: '#knowledge-base', text: 'The Knowledge Base: folders on this computer that are read and kept searchable.' },
         { sel: '#troubleshooting', text: 'If something does not work, start here.' },
         { sel: '#faq', text: 'And the questions people ask most often.' },
       ],
@@ -144,15 +144,15 @@ const lucyBase = {
     stop: 'Rundgang beenden',
     step: 'Schritt {n} von {m}',
     stripText: 'Lucy ist die Begleiterin von StarkLLM.',
-    hero: { line: 'Hallo, ich bin Lucy! Ihre Dokumente bleiben auf Ihrem PC. Fragen Sie mich etwas zu StarkLLM, oder soll ich Ihnen die Seite zeigen?' },
+    hero: { line: 'Hallo, ich bin Lucy! Ihre Dokumente bleiben auf Ihrem Computer. Fragen Sie mich etwas zu StarkLLM, oder soll ich Ihnen die Seite zeigen?' },
     download: {
       news: 'Version {v} ist erschienen.',
       newsDate: 'Veröffentlicht am {d}.',
       point:
         'Mit dem Download-Knopf oben laden Sie den Installer herunter. Seit v2.1.2 ist er von „Open Source Developer Christian Stark“ signiert, damit Windows den Herausgeber überprüfen kann. Selbst prüfen: Rechtsklick auf die Datei, „Eigenschaften“, „Digitale Signaturen“. Warnt Windows trotzdem, prüfen Sie diesen Namen und vergleichen Sie die Prüfsumme weiter oben.',
     },
-    privacy: 'Ihre Dokumente, Ihr Suchindex, Ihre Chats und Ihre Modelle bleiben auf diesem PC. Einige zusätzliche Funktionen können ins Internet gehen, aber nur, wenn Sie sie einschalten, und der Chat sagt Ihnen, wenn eine Frage Ihren PC verlässt.',
-    localModels: 'Die Sprachmodelle laufen mit Ollama auf Ihrem eigenen PC. Nach dem ersten Download arbeitet StarkLLM auch ohne Internet weiter.',
+    privacy: 'Ihre Dokumente, Ihr Suchindex, Ihre Chats und Ihre Modelle bleiben auf diesem Computer. Einige zusätzliche Funktionen können ins Internet gehen, aber nur, wenn Sie sie einschalten, und der Chat sagt Ihnen, wenn eine Frage Ihren Computer verlässt.',
+    localModels: 'Die Sprachmodelle laufen mit Ollama auf Ihrem eigenen Computer. Nach dem ersten Download arbeitet StarkLLM auch ohne Internet weiter.',
     shot: {
       product: 'Das ist der Chat. Fragen Sie zu Ihren Dokumenten, und die Antwort zeigt, woher sie stammt.',
       'tech-rag': 'Hier sehen Sie eine Antwort in der App. Die Quellen stehen darunter, damit Sie sie prüfen können.',
@@ -175,7 +175,7 @@ const lucyBase = {
       placeholder: 'Fragen zu StarkLLM',
       label: 'Ihre Frage',
       send: 'Senden',
-      suggestions: ['Ist StarkLLM kostenlos?', 'Verlassen meine Daten meinen PC?', 'Wie installiere ich es?', 'Warum warnt mich Windows?'],
+      suggestions: ['Ist StarkLLM kostenlos?', 'Verlassen meine Daten meinen Computer?', 'Wie installiere ich es?', 'Warum warnt mich Windows?'],
       suggestionsLabel: 'Zum Beispiel',
       loading: 'Lucy macht sich bereit …',
       loadError: 'Ich konnte meine Notizen nicht laden. Bitte versuchen Sie es später noch einmal oder nutzen Sie die Links unten.',
@@ -194,7 +194,7 @@ const lucyBase = {
     tours: {
       home: [
         { sel: '.hero h1', text: 'StarkLLM ist ein kostenloser Assistent für Ihre Briefe und Dokumente. Er läuft auf Ihrem eigenen Windows-PC.' },
-        { sel: '#how', text: 'So läuft eine Frage ab: Ihre Dateien, in Abschnitte geteilt, nach Bedeutung und nach Wörtern durchsucht, beantwortet von einem Modell auf Ihrem PC, mit der Quellseite.' },
+        { sel: '#how', text: 'So läuft eine Frage ab: Ihre Dateien, in Abschnitte geteilt, nach Bedeutung und nach Wörtern durchsucht, beantwortet von einem Modell auf Ihrem Computer, mit der Quellseite.' },
         { sel: '#letter', text: 'Die App in Aktion: eine Frage zu einem Brief, beantwortet mit Betrag, Fälligkeit und der Seite, aus der die Antwort stammt.' },
         { sel: '#features-h', text: 'Hier die wichtigsten Funktionen: der Posteingang für Briefe, Fristen, Scans und Fotos, Warnungen vor gefälschten Briefen, Arbeitsbereiche und mehr.' },
         { sel: '#priv-h', text: 'Datenschutz: keine Telemetrie in der App. Online-Funktionen sind aus, bis Sie sie einschalten.' },
@@ -204,7 +204,7 @@ const lucyBase = {
         { sel: '#rel-h', text: 'Hier stehen die neueste Version, ihre Größe und der Knopf für den Installer.' },
         { sel: '.sha', text: 'Mit dieser Prüfsumme prüfen Sie, ob Ihr Download genau die Datei ist, die wir veröffentlicht haben.' },
         { sel: '#setup-h', text: 'Das sind die Schritte, um StarkLLM zu installieren und zu starten.' },
-        { sel: '#pre-h', text: 'Vor dem Download: was Ihr PC braucht.' },
+        { sel: '#pre-h', text: 'Vor dem Download: was Ihr Computer braucht.' },
         { sel: '#faq-h', text: 'Fragen, die oft gestellt werden, auch zur Windows-Warnung.' },
       ],
       product: [
@@ -228,11 +228,11 @@ const lucyBase = {
       ],
       manual: [
         { sel: '#what-it-is', text: 'Das Handbuch beginnt damit, was StarkLLM ist. Die Liste der Abschnitte oben hilft beim Springen.' },
-        { sel: '#hardware', text: 'Was Ihr PC braucht: Arbeitsspeicher, Grafikkarte und Speicherplatz.' },
+        { sel: '#hardware', text: 'Was Ihr Computer braucht: Arbeitsspeicher, Grafikkarte und Speicherplatz.' },
         { sel: '#installation', text: 'So installieren und starten Sie StarkLLM.' },
         { sel: '#first-week', text: 'Ein Weg für Ihre erste Woche: was Sie in welcher Reihenfolge ausprobieren.' },
         { sel: '#inbox', text: 'Der Posteingang: Briefe, nach Vorgängen gruppiert, mit Fristen und Beträgen.' },
-        { sel: '#knowledge-base', text: 'Die Wissensdatenbank: Ordner auf diesem PC, die gelesen und durchsuchbar gehalten werden.' },
+        { sel: '#knowledge-base', text: 'Die Wissensdatenbank: Ordner auf diesem Computer, die gelesen und durchsuchbar gehalten werden.' },
         { sel: '#troubleshooting', text: 'Wenn etwas nicht funktioniert, fangen Sie hier an.' },
         { sel: '#faq', text: 'Und die Fragen, die am häufigsten gestellt werden.' },
       ],

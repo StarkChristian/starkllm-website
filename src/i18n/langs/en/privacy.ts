@@ -4,8 +4,8 @@
 // .github/workflows/sbom.yml and RELEASE_NOTES.md of the app repo, v2.6.0.
 export default {
   meta: {
-    title: 'Privacy: what stays on your PC | StarkLLM',
-    description: 'What never leaves your PC, every connection StarkLLM can make and when, encryption on your PC, signed program files, a software bill of materials, and how to check it all yourself.',
+    title: 'Privacy: what stays on your computer | StarkLLM',
+    description: 'What never leaves your computer, every connection StarkLLM can make and when, encryption on your computer, signed program files, a software bill of materials, and how to check it all yourself.',
   },
   hero: {
     eyebrow: 'Privacy',
@@ -13,14 +13,14 @@ export default {
     lede: 'StarkLLM is built so that your documents never need a cloud. What goes online is your choice, you can see every connection, and you do not have to take our word for it.',
   },
   stays: {
-    h2: 'What never leaves your PC',
+    h2: 'What never leaves your computer',
     lede: 'These stay on your own disk and your own processor or graphics card, unless you choose a cloud model or connect another program yourself.',
     items: [
       { icon: 'doc', title: 'Your documents', text: 'Letters, contracts, books, scans, photos and recordings, and the text read from them.' },
       { icon: 'chat', title: 'Your chats', text: 'Questions, answers and their sources, unless you choose a cloud model yourself.' },
       { icon: 'search', title: 'The search index', text: 'The passages and vectors of every document, and the summaries of large ones.' },
-      { icon: 'pc', title: 'The AI models', text: 'They run on your PC through Ollama. After the first download, StarkLLM works without internet.' },
-      { icon: 'inbox', title: 'Inbox and deadlines', text: 'Senders, amounts, accounts and dates are found by rules on your PC.' },
+      { icon: 'pc', title: 'The AI models', text: 'They run on your computer through Ollama. After the first download, StarkLLM works without internet.' },
+      { icon: 'inbox', title: 'Inbox and deadlines', text: 'Senders, amounts, accounts and dates are found by rules on your computer.' },
       { icon: 'eyeoff', title: 'Nothing about you', text: 'No telemetry, no crash reports, no usage statistics, no advertising, no account on a server.' },
     ],
   },
@@ -37,7 +37,7 @@ export default {
       { what: 'Update check', host: 'api.github.com', when: 'At the start, if you agreed at the first start', def: 'Off until you agree' },
       { what: 'Update download', host: 'github.com', when: 'Only after "Download and install"', def: 'Off' },
       { what: 'AI models', host: 'registry.ollama.ai (through Ollama)', when: 'First start, for models that are missing', def: 'When needed' },
-      { what: 'Engine download', host: 'github.com; for the Docker engine (advanced): ghcr.io, and if that fails Docker Hub, pypi.org, deb.debian.org', when: 'Only if the engine of this version is not on your PC: the installer contains it, so normally never', def: 'When needed' },
+      { what: 'Engine download', host: 'github.com; for the Docker engine (advanced): ghcr.io, and if that fails Docker Hub, pypi.org, deb.debian.org', when: 'Only if the engine of this version is not on your computer: the installer contains it, so normally never', def: 'When needed' },
       { what: 'Extra search model (better order of results in many languages)', host: 'huggingface.co', when: 'Only after you download it in Settings › Document search', def: 'Off' },
       { what: 'Ollama installer', host: 'ollama.com', when: 'Only after "Install Ollama for me"', def: 'Off' },
       { what: 'Web search', host: 'DuckDuckGo; if it does not answer: Startpage, Mojeek, Wikipedia', when: 'Per question, with the Web Search button on', def: 'Off' },
@@ -52,9 +52,9 @@ export default {
       { what: 'Speech-recognition models', host: 'huggingface.co', when: 'First use of voice input or of a recording', def: 'Off until used' },
       { what: 'Text-recognition languages', host: 'github.com', when: 'Only after "Download" in Settings', def: 'Off' },
       { what: 'Phone at home', host: 'Incoming, from a paired phone on your home network', when: 'After you turned the phone link on and paired a phone', def: 'Off' },
-      { what: 'Phone away from home', host: 'relay.starkllm.com (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home', def: 'Off' },
-      { what: 'Phone away from home, directly', host: 'The paired phone itself (encrypted from the phone to your PC)', when: 'Only for phones you allowed away from home, while "Try a direct connection first (faster; the relay stays the fallback)" is on', def: 'Off' },
-      { what: 'Finding a direct path (STUN)', host: 'stun.cloudflare.com, Cloudflare’s public STUN service: it sees only the public IP address and port of your PC and of the phone, no content', when: 'Only while a direct connection from outside your home network is being set up (see the line above)', def: 'Off' },
+      { what: 'Phone away from home', host: 'relay.starkllm.com (encrypted from the phone to your computer)', when: 'Only for phones you allowed away from home', def: 'Off' },
+      { what: 'Phone away from home, directly', host: 'The paired phone itself (encrypted from the phone to your computer)', when: 'Only for phones you allowed away from home, while "Try a direct connection first (faster; the relay stays the fallback)" is on', def: 'Off' },
+      { what: 'Finding a direct path (STUN)', host: 'stun.cloudflare.com, Cloudflare’s public STUN service: it sees only the public IP address and port of your computer and of the phone, no content', when: 'Only while a direct connection from outside your home network is being set up (see the line above)', def: 'Off' },
       { what: 'Router port for phones', host: 'The router of your home network only (UPnP / NAT-PMP: lets the router open a port automatically)', when: 'Only after you turn on "Open a port on the router for direct connections (UPnP / NAT-PMP)"', def: 'Off' },
     ],
     note: 'Commands you allow in Terminal and tool servers you add run as your own programs: they are not listed, and what they connect to is up to them. Ollama and Windows have their own update checks, which StarkLLM does not control.',
@@ -64,14 +64,14 @@ export default {
     text: 'Since 2.8.0, a switch in the top bar of every page of the app has three levels. Connected: the internet features you turned on are allowed, and every connection is listed in Settings › Privacy & network. Offline (the "Fully offline" mode of earlier versions): nothing goes to the internet; no web search, web tasks, updates, downloads, cloud models, tool servers or phone link. Confidential: like Offline, and StarkLLM also runs no tasks in a project folder and copies nothing to the clipboard. A more private level applies at once; a less private one asks first. On every level your documents, the inbox and the local models keep working. The first start asks once whether to stay connected or go offline.',
   },
   atRest: {
-    h2: 'Encryption on your PC',
-    lede: 'Optional (Settings › Protection). Useful if your laptop is lost, if others use the same PC, or if you keep backups in a cloud folder.',
+    h2: 'Encryption on your computer',
+    lede: 'Optional (Settings › Protection). Useful if your laptop is lost, if others use the same computer, or if you keep backups in a cloud folder.',
     items: [
       { k: 'Encrypted on disk', v: 'Documents, chats, names and titles are encrypted on disk, and the search index can be locked too. The key is bound to your Windows account.' },
       { k: 'Start-up passphrase', v: 'An optional passphrase with a recovery key. The passphrase is never stored.' },
       { k: 'Encrypted backup', v: 'One backup file you can keep anywhere, also in a cloud folder; without the passphrase nobody can read it. An automatic weekly backup keeps several copies.' },
     ],
-    limits: 'With several accounts on one PC, the first account is the administrator and can back up all documents, also those of other accounts. It does not protect against malware that runs as you while StarkLLM is open. Windows drive encryption (BitLocker) is still recommended: it also covers the programs and the models.',
+    limits: 'With several accounts on one computer, the first account is the administrator and can back up all documents, also those of other accounts. It does not protect against malware that runs as you while StarkLLM is open. Windows drive encryption (BitLocker) is still recommended: it also covers the programs and the models.',
   },
   signed: {
     h2: 'Signed program files',

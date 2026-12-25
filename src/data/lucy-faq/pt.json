@@ -365,7 +365,7 @@
   {
    "id": "leave",
    "q": [
-    "Os meus dados saem do meu PC?",
+    "Os meus dados saem do meu computador?",
     "Meus dados são enviados para algum lugar?",
     "O StarkLLM envia telemetria?",
     "Ele tem telemetria ou conta online?",
@@ -512,7 +512,7 @@
     "Posso usar o StarkLLM no telefone?"
    ],
    "page": "/pt/phone",
-   "match": "O aplicativo StarkLLM para Android trabalha junto com o seu PC"
+   "match": "O aplicativo StarkLLM para Android trabalha junto com o seu computador"
   },
   {
    "id": "getapp",
@@ -592,7 +592,7 @@
     "Onde ficam os arquivos da base de conhecimento?"
    ],
    "page": "/pt/tech-knowledge-base",
-   "match": "A base de conhecimento é uma pasta do seu PC"
+   "match": "A base de conhecimento é uma pasta do seu computador"
   },
   {
    "id": "formats",
@@ -634,7 +634,7 @@
     "O que são as ferramentas locais?",
     "A IA executa programas no meu computador sem perguntar?",
     "Como funcionam as ferramentas?",
-    "A IA pode fazer algo no meu PC sem a minha permissão?"
+    "A IA pode fazer algo no meu computador sem a minha permissão?"
    ],
    "page": "/pt/tech-local-tools",
    "match": "Cada chamada de ferramenta para em um cartão no chat"
@@ -685,7 +685,7 @@
     "O StarkLLM funciona com MCP?"
    ],
    "page": "/pt/manual",
-   "match": "você pode permitir que programas deste PC usem o StarkLLM"
+   "match": "você pode permitir que programas deste computador usem o StarkLLM"
   },
   {
    "id": "password",
@@ -789,7 +789,7 @@
     "O StarkLLM converte áudio em texto?"
    ],
    "page": "/pt/features",
-   "match": "Reuniões, aulas e notas de voz são transcritas no seu PC com os horários"
+   "match": "Reuniões, aulas e notas de voz são transcritas no seu computador com os horários"
   },
   {
    "id": "images",
@@ -800,18 +800,18 @@
     "Ele analisa imagens?"
    ],
    "page": "/pt/features",
-   "match": "Cole uma captura de tela ou escolha uma foto, e um modelo de imagem no seu PC responde"
+   "match": "Cole uma captura de tela ou escolha uma foto, e um modelo de imagem no seu computador responde"
   },
   {
    "id": "pairing",
    "q": [
     "Como conecto o meu telefone?",
-    "Como vinculo o telefone ao PC?",
+    "Como vinculo o telefone ao computador?",
     "Como faço o pareamento com o QR code?",
     "Onde está o código QR para o telefone?"
    ],
    "page": "/pt/phone",
-   "match": "No PC, abra Configurações › Telefone e ative a conexão com o telefone"
+   "match": "No computador, abra Configurações › Telefone e ative a conexão com o telefone"
   },
   {
    "id": "keepsrunning",
