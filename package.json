@@ -5,11 +5,11 @@
   "version": "3.0.0",
   "scripts": {
     "dev": "node tools/fetch_release.mjs && node tools/make_crops.mjs && astro dev",
-    "build": "node tools/fetch_release.mjs && node tools/check_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs && node tools/build-lucy-knowledge.mjs && node --test tests/lucy-online.test.mjs",
+    "build": "node tools/fetch_release.mjs && node tools/check_release.mjs && node tools/make_crops.mjs && astro build && node tools/build-lucy-index.mjs && node tools/test-lucy.mjs && node tools/build-lucy-knowledge.mjs && node --test tests/lucy-online.test.mjs && node tools/make-headers.mjs dist",
     "preview": "astro preview",
     "check-links": "python3 -I tools/check_links.py --root dist",
     "test-lucy": "node tools/test-lucy.mjs --verbose",
-    "test-lucy-online": "node --test tests/lucy-online.test.mjs",
+    "test-lucy-online": "node --test tests/lucy-online.test.mjs && node tools/make-headers.mjs dist",
     "check-i18n": "python -I tools/check_i18n.py --root dist",
     "check-first-visit": "node tools/test-first-visit.mjs",
     "check-bidi": "node tools/bidi-isolate.mjs --root dist --check",
