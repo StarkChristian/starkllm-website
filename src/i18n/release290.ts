@@ -34,3 +34,25 @@ export const macMeta = <M extends { title: string; description?: string }>(lang:
   const desc = (s: string) => (hasMac && notOnMac ? put(s) + (/[。！？]$/.test(put(s)) ? '' : ' ') + macText(lang).featuresNote : put(s));   // no space after a CJK full stop
   return { ...meta, ...(title ? { title: put(meta.title) } : {}), ...(meta.description === undefined ? {} : { description: desc(meta.description) }) };
 };
+
+/** A text that names only the Windows PC (the footer line, Lucy's first step on the home page) names the Mac too once
+ * there is a Mac download. The words to replace are `metaSwap`, or a pair of `saySwap` where the text words it
+ * differently. The build stops if a text has none of them, so a later edit cannot drop the Mac unnoticed. */
+export const macSay = (lang: Lang, s: string): string => {
+  const m = macText(lang);
+  const pair = [m.metaSwap, ...(m.saySwap ?? [])].find(([a]) => s.includes(a));
+  if (!pair) throw new Error(`[release290] ${lang}: none of the words of metaSwap/saySwap is in "${s}" (src/i18n/langs/${lang}/release290.ts)`);
+  return hasMac ? s.replaceAll(pair[0], pair[1]) : s;
+};
+
+/** The home page's questions: with the Mac download, "Is there a version for Mac?" (`faqQ`) follows "What does my PC
+ * need?" (the third question). The answer is made of the Mac texts the download and help pages show. */
+export const macFaq = <T extends { faq: { items: string[][] } }>(texts: Record<string, T>): Record<string, T> => (hasMac
+  ? Object.fromEntries(Object.entries(texts).map(([l, v]) => {
+    const m = macText(l as Lang);
+    const a = [m.now, m.install, m.notYet].reduce((t, s) => t + (/[。！？]$/.test(t) ? '' : ' ') + s);   // no space after a CJK full stop
+    const items = [...v.faq.items];
+    items.splice(3, 0, [m.faqQ, a]);
+    return [l, { ...v, faq: { ...v.faq, items } }];
+  })) as Record<string, T>
+  : texts);

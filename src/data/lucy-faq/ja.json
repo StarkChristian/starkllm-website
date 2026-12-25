@@ -670,6 +670,67 @@
    "match": "Mac ではまだ使えないもの：StarkLLM 専用のブラウザーウィンドウでのウェブタスク",
    "since": "2.9.0",
    "mac": true
+  },
+  {
+   "id": "pt290",
+   "q": [
+    "StarkLLM はポルトガル語に対応していますか？",
+    "アプリはポルトガル語で使えますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "ポルトガル語。 アプリ、ヘルプ、インストーラーがポルトガ",
+   "since": "2.9.0"
+  },
+  {
+   "id": "tables290",
+   "q": [
+    "StarkLLM は PDF の表を読めますか？",
+    "PDF の表を Excel として保存できますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "PDF の表。 PDF 内の罫線のある表を、表として表示",
+   "since": "2.9.0"
+  },
+  {
+   "id": "ownmodel290",
+   "q": [
+    "自分で作ったモデルはチャットモデルになりますか？",
+    "自分の Ollama モデルはどうなりますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "自分で作ったモデル。 Ollama で自分で作ったモデル",
+   "since": "2.9.0"
+  },
+  {
+   "id": "winget290",
+   "q": [
+    "StarkLLM を winget や Homebrew でインストールできますか？",
+    "ターミナルから StarkLLM をインストールできますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "近日対応：winget と Homebrew でのインス",
+   "since": "2.9.0"
+  },
+  {
+   "id": "macsmall290",
+   "q": [
+    "メモリ 8 GB や 16 GB の Mac ではどのモデルになりますか？",
+    "私の Mac には小さいモデルが選ばれますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "メモリが 20 GB 未満の Mac では、新規インスト",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "android290",
+   "q": [
+    "Android アプリの新しい点は？",
+    "Android アプリはタブレットで使えますか？"
+   ],
+   "page": "/ja/manual",
+   "match": "タブレット。 横に広いウィンドウでは、チャットの一覧と開",
+   "since": "2.9.0"
   }
  ]
 }

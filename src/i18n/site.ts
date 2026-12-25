@@ -10,13 +10,15 @@ import enPrivacy from './langs/en/privacy';
 import enAbout from './langs/en/about';
 import enChangelog from './langs/en/changelog';
 import enDesk from './langs/en/desk';
-import { macNow } from './release290';
+import { macNow, macSay, macFaq } from './release290';
 
 // Built on first use, not while the modules load: the release data loads with a top-level await.
 const lazy = <T extends object>(make: () => T): T => { let v: T | undefined; return new Proxy({} as T, { get: (_, k) => (v ??= make())[k as keyof T], has: (_, k) => k in (v ??= make()), ownKeys: () => Reflect.ownKeys((v ??= make())), getOwnPropertyDescriptor: (_, k) => Reflect.getOwnPropertyDescriptor((v ??= make()), k) }); };
-export const common = lazy(() => macNow(byLang(import.meta.glob('./langs/*/common.ts', { eager: true, import: 'default' }), enCommon, 'common'))) as Record<Lang, typeof enCommon>;
+const footerMac = <T extends { footer: { tagline: string } }>(t: Record<string, T>): Record<string, T> =>
+  Object.fromEntries(Object.entries(t).map(([l, v]) => [l, { ...v, footer: { ...v.footer, tagline: macSay(l as Lang, v.footer.tagline) } }]));
+export const common = lazy(() => footerMac(macNow(byLang(import.meta.glob('./langs/*/common.ts', { eager: true, import: 'default' }), enCommon, 'common')))) as Record<Lang, typeof enCommon>;
 export const media = lazy(() => byLang(import.meta.glob('./langs/*/media.ts', { eager: true, import: 'default' }), enMedia, 'media')) as Record<Lang, typeof enMedia>;
-export const start = lazy(() => macNow(byLang(import.meta.glob('./langs/*/start.ts', { eager: true, import: 'default' }), enStart, 'start'))) as Record<Lang, typeof enStart>;
+export const start = lazy(() => macFaq(macNow(byLang(import.meta.glob('./langs/*/start.ts', { eager: true, import: 'default' }), enStart, 'start')))) as Record<Lang, typeof enStart>;   // + "Is there a version for Mac?"
 export const features = lazy(() => byLang(import.meta.glob('./langs/*/features.ts', { eager: true, import: 'default' }), enFeatures, 'features')) as Record<Lang, typeof enFeatures>;
 export const phone = lazy(() => byLang(import.meta.glob('./langs/*/phone.ts', { eager: true, import: 'default' }), enPhone, 'phone')) as Record<Lang, typeof enPhone>;
 export const privacy = lazy(() => byLang(import.meta.glob('./langs/*/privacy.ts', { eager: true, import: 'default' }), enPrivacy, 'privacy')) as Record<Lang, typeof enPrivacy>;

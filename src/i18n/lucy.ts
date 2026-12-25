@@ -1,6 +1,7 @@
 // Everything Lucy says, in English and German. The scripts contain no words: they read these texts from the page.
 // Kept in its own file (not in ui.ts) so the language restructuring in PR #19 can move or merge it later without conflicts.
 import { byLang, languages, type Lang } from './ui';
+import { macSay } from './release290';
 
 /** Which kind of page this is. `null` means Lucy must not appear (legal pages and pages that ask for the visitor's full attention). */
 export type LucyProfile = 'home' | 'download' | 'product' | 'tech' | 'help' | 'manual' | 'about' | 'lost';
@@ -262,7 +263,10 @@ const lucyBase = {
 } as const;
 
 // Other languages: src/i18n/langs/<lang>/lucy.ts (default export, same shape as lucyBase.en).
-export const lucy = { ...lucyBase, ...byLang(import.meta.glob('./langs/*/lucy.ts', { eager: true, import: 'default' }), lucyBase.en, 'lucy') } as unknown as Record<Lang, typeof lucyBase.en>;
+// Lucy's first step on the home page says "It runs on your own Windows PC": with the Mac download it names the Mac too (macSay).
+const lucyAll = { ...lucyBase, ...byLang(import.meta.glob('./langs/*/lucy.ts', { eager: true, import: 'default' }), lucyBase.en, 'lucy') } as unknown as Record<Lang, typeof lucyBase.en>;
+export const lucy = Object.fromEntries(Object.entries(lucyAll).map(([l, v]) => [l, { ...v, tours: { ...v.tours,
+  home: v.tours.home.map((s) => (s.sel === '.hero h1' ? { ...s, text: macSay(l as Lang, s.text) } : s)) } }])) as Record<Lang, typeof lucyBase.en>;
 
 export function fill(t: string, vars: Record<string, string>): string {
   return t.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');

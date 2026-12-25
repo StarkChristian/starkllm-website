@@ -863,6 +863,67 @@
    "match": "Pas encore sur Mac : les tâches web dans la fenêtre de navigateur de StarkLLM",
    "since": "2.9.0",
    "mac": true
+  },
+  {
+   "id": "pt290",
+   "q": [
+    "StarkLLM existe-t-il en portugais ?",
+    "L’application parle-t-elle portugais ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Portugais. L’application, son aide et le programme d’installation parlent maintenant",
+   "since": "2.9.0"
+  },
+  {
+   "id": "tables290",
+   "q": [
+    "StarkLLM peut-il lire les tableaux des PDF ?",
+    "Puis-je enregistrer un tableau d’un PDF en Excel ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Tableaux dans les PDF. Un tableau à bordures dans un PDF peut être affiché comme tableau",
+   "since": "2.9.0"
+  },
+  {
+   "id": "ownmodel290",
+   "q": [
+    "Un modèle que j’ai créé devient-il le modèle de discussion ?",
+    "Que devient mon propre modèle Ollama ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Vos propres modèles. Un modèle que vous avez créé vous-même avec Ollama ne devient jamais",
+   "since": "2.9.0"
+  },
+  {
+   "id": "winget290",
+   "q": [
+    "Puis-je installer StarkLLM avec winget ou Homebrew ?",
+    "Puis-je installer StarkLLM depuis le terminal ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Bientôt : installer avec winget et Homebrew. Après la publication, StarkLLM pourra aussi",
+   "since": "2.9.0"
+  },
+  {
+   "id": "macsmall290",
+   "q": [
+    "Quel modèle d’IA reçoit un Mac avec 8 ou 16 Go ?",
+    "Mon Mac reçoit-il un modèle plus petit ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Les Mac avec moins de 20 Go de mémoire reçoivent le plus petit modèle d’IA lors d’une",
+   "since": "2.9.0",
+   "mac": true
+  },
+  {
+   "id": "android290",
+   "q": [
+    "Quoi de neuf dans l’application Android ?",
+    "L’application Android fonctionne-t-elle sur tablette ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Tablettes. Dans une fenêtre large, la liste des discussions et la discussion ouverte sont",
+   "since": "2.9.0"
   }
  ],
  "exclude": [
