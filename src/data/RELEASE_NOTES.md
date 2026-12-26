@@ -1,10 +1,10 @@
 # StarkLLM Release Notes
 
-## Version 2.9.1 — Web tasks ask first when in doubt
+## Version 2.9.1 — Paying and signing in are always your own steps in web tasks
 
-- **Paying, buying and money transfers.** In a web task, StarkLLM looks at the page itself, and when in doubt it asks instead of stopping. When several signs of paying come together (for example a checkout page with a field for a card, or a form for an account number and an amount), it presses no button that acts and sends nothing from the form, whatever the button says; the task stops there and tells you which step is left for you. When there is only one sign (for example a saved card, or a total with a way to pay), it asks you first. Choose **Allow this click** only if the click does not pay, buy or sign in; otherwise choose **Do not allow** and do it yourself. A button whose whole name is a paying word, such as "Buy now", still stops the task. Booking, sending and deleting still ask you first, as before.
-- **Scheduled web tasks.** If a run stops before a step that is yours, it does not count as finished: the last answer stays as it was.
-- **Marked answers.** Fixed how answers from documents and web search are marked.
+- **Paying, buying, money transfers and signing in.** In a web task, StarkLLM does not do these steps for you, not even after a yes. When it is sure, the task stops before the step, and its answer tells you which step is left for you. When it is not sure, it asks first: the question says that the click might pay, buy or sign in, and "Do not allow" leaves the step to you. Booking, sending and deleting still ask you first, as before.
+- **Scheduled web tasks.** When a scheduled task stops before such a step, the list of scheduled tasks says so.
+- **Marked answers.** Fixed how answers from your documents and from web search are marked.
 
 Your documents and chats stay as they are.
 
