@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Telefone: StarkLLM para Android | StarkLLM',
-    description: 'O aplicativo StarkLLM para Android pergunta ao seu computador sobre os seus documentos, envia fotos de cartas e mostra os seus prazos. Em casa, diretamente; fora de casa, só se você permitir; criptografado do telefone até o seu computador.',
+    description: 'O aplicativo StarkLLM para Android consulta o seu computador sobre os seus documentos e mostra seus prazos. Fora de casa, só se você permitir.',
   },
   hero: {
     eyebrow: 'Android · prévia',

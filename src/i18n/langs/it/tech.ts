@@ -135,7 +135,7 @@ const pages = {
   'tech-themes': {
     title: 'Come funzionano i temi | StarkLLM', eyebrow: 'Aspetto',
     shot: 'appearance', shotAlt: 'Impostazioni di StarkLLM, Appearance: la galleria dei temi (interfaccia in inglese)',
-    h1: 'Temi', lede: 'Scuro o chiaro, sobrio o giocoso, oppure ad alto contrasto per chi vede poco: StarkLLM ha 23 temi.',
+    h1: 'Temi', lede: 'Scuro o chiaro, sobrio o giocoso, oppure ad alto contrasto per chi vede poco: StarkLLM ha 23 temi. Ne sceglie uno in Impostazioni › Aspetto.',
     sections: [
       { h: it.what, p: 'StarkLLM ha 23 temi.' },
       { h: it.why, p: 'Le sessioni lunghe affaticano meno gli occhi quando contrasto e luminosità si adattano al Suo schermo e al Suo ambiente.' },

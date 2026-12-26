@@ -2,7 +2,7 @@ import { V } from '../../../data/release';
 
 export default {
   labels: { cause: 'Causa probabile', fix: 'Che cosa fare', jump: 'Passare a', toc: ['Lista di controllo', 'Problemi', 'Ricevere aiuto', 'Limiti'] },
-  meta: { title: 'Aiuto e risoluzione dei problemi | StarkLLM', description: 'Come si incastrano le parti di StarkLLM, una lista di controllo per l\'installazione con una prova per ogni passaggio e le soluzioni ai problemi più frequenti: Ollama, modelli, porte, memoria, avvisi di sicurezza di Windows, documenti e qualità delle risposte.' },
+  meta: { title: 'Aiuto e risoluzione dei problemi | StarkLLM', description: 'Come si incastrano le parti di StarkLLM, una lista di controllo con una prova per passaggio e le soluzioni ai problemi frequenti: Ollama, modelli, porte.' },
   hero: { eyebrow: 'Aiuto', h1: 'Aiuto e risoluzione dei problemi', lede: 'Se StarkLLM non si avvia o una risposta sembra sbagliata, parta da qui. Ogni passaggio ha una prova, così vede quale parte manca.' },
   honest: 'Nota sincera: i passaggi sono stati ricavati dai controlli che l\'app esegue a ogni avvio e da prove reali. Non abbiamo potuto provare ogni PC Windows. Se qualcosa qui non corrisponde a ciò che vede, ci scriva a info@starkllm.com e correggeremo questa pagina.',
   how: {

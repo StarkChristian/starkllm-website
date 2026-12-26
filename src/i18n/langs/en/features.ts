@@ -4,7 +4,7 @@
 export default {
   meta: {
     title: 'Features | StarkLLM',
-    description: 'Everything StarkLLM does on your Windows PC, and where it stops: documents with sources, the inbox for letters, whole books, scans, images, recordings, web search, web tasks, terminal, tools and more.',
+    description: 'What StarkLLM does on your Windows PC: documents, letters, scans, web search.',
   },
   hero: {
     eyebrow: 'Features',

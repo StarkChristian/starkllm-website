@@ -5,7 +5,7 @@
 export default {
   meta: {
     title: 'Gizlilik: bilgisayarınızda kalanlar | StarkLLM',
-    description: 'Bilgisayarınızdan asla çıkmayanlar, StarkLLM’in kurabileceği her bağlantı ve ne zaman kurduğu, bilgisayarınızda şifreleme, imzalı program dosyaları, bir yazılım malzeme listesi ve bunların hepsini kendiniz nasıl kontrol edebileceğiniz.',
+    description: 'Bilgisayarınızdan asla çıkmayanlar, StarkLLM’in kurabileceği her bağlantı ve zamanı, şifreleme, imzalı program dosyaları ve nasıl kontrol edeceğiniz.',
   },
   hero: {
     eyebrow: 'Gizlilik',

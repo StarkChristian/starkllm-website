@@ -286,7 +286,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
     'tech-themes': {
       title: 'Wie Farbschemata funktionieren | StarkLLM', eyebrow: 'Darstellung',
       shot: 'appearance', shotAlt: 'StarkLLM-Einstellungen, Darstellung: die Auswahl der Farbschemata',
-      h1: 'Farbschemata', lede: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet 23 Farbschemata.',
+      h1: 'Farbschemata', lede: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet 23 Farbschemata. Wählen Sie eines unter Einstellungen › Darstellung.',
       sections: [
         { h: de.what, p: 'StarkLLM bietet 23 Farbschemata.' },
         { h: de.why, p: 'Bei langen Sitzungen werden die Augen geschont, wenn Kontrast und Helligkeit zu Bildschirm und Raum passen.' },

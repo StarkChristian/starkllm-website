@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Privacidad: lo que se queda en su ordenador | StarkLLM',
-    description: 'Lo que nunca sale de su ordenador, cada conexión que StarkLLM puede establecer y cuándo, el cifrado en su ordenador, los archivos de programa firmados, una lista de materiales de software y cómo comprobarlo todo usted mismo.',
+    description: 'Lo que nunca sale de su ordenador, cada conexión que StarkLLM puede establecer y cuándo, el cifrado, la lista de componentes del software y cómo comprobarlo.',
   },
   hero: {
     eyebrow: 'Privacidad',

@@ -8,7 +8,7 @@ type Group = { h: string; items: Problem[] };
 
 const helpBase = {
   en: {
-    meta: { title: 'Help & Troubleshooting | StarkLLM', description: 'How StarkLLM fits together, an install checklist with a test for every step, and fixes for the problems people hit most: Ollama, models, ports, memory, Windows security warnings, documents and answer quality.' },
+    meta: { title: 'Help & Troubleshooting | StarkLLM', description: 'How StarkLLM fits together, an install checklist with a test for every step, and fixes for common problems: Ollama, models, ports, memory, answer quality.' },
     hero: { eyebrow: 'Help', h1: 'Help & Troubleshooting', lede: 'If StarkLLM does not start or an answer looks wrong, start here. Every step has a test, so you can see which part is missing.' },
     honest: 'Honest note: the steps were assembled from the checks the app runs on every start and from real test runs. We could not test every Windows PC. If something here does not match what you see, tell us at info@starkllm.com and we will fix this page.',
     how: {
@@ -123,7 +123,7 @@ const helpBase = {
     cta: { h2: 'Back to the guides', manual: 'User manual', download: 'Download', contact: 'Contact us' },
   },
   de: {
-    meta: { title: 'Hilfe & Problemlösung | StarkLLM', description: 'Wie StarkLLM zusammenspielt, eine Installations-Checkliste mit Test pro Schritt und Lösungen für die häufigsten Probleme: Ollama, Modelle, Ports, Speicher, Windows-Sicherheitswarnungen, Dokumente und Antwortqualität.' },
+    meta: { title: 'Hilfe & Problemlösung | StarkLLM', description: 'Wie StarkLLM zusammenspielt, eine Installations-Checkliste mit Test pro Schritt und Lösungen für häufige Probleme: Ollama, Modelle, Ports, Antwortqualität.' },
     hero: { eyebrow: 'Hilfe', h1: 'Hilfe & Problemlösung', lede: 'Wenn StarkLLM nicht startet oder eine Antwort falsch aussieht, beginnen Sie hier. Jeder Schritt hat einen Test, damit Sie sehen, welcher Teil fehlt.' },
     honest: 'Ehrlicher Hinweis: Die Schritte stammen aus den Prüfungen, die die App bei jedem Start ausführt, und aus echten Testläufen. Wir konnten nicht jeden Windows-PC testen. Weicht etwas von dem ab, was Sie sehen, schreiben Sie uns an info@starkllm.com, dann korrigieren wir diese Seite.',
     how: {

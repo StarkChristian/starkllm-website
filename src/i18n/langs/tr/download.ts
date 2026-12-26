@@ -7,7 +7,7 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'İndir | StarkLLM', description: `Windows 10 ve 11 için StarkLLM ${V} sürümünü indirin: belgelerinizden kendi bilgisayarınızda yanıt veren ücretsiz, açık kaynaklı bir yapay zekâ asistanı. Yükleyici, SHA-256, kurulum ve gereksinimler.` },
+  meta: { title: 'İndir | StarkLLM', description: `Windows 10 ve 11 için StarkLLM ${V} sürümünü indirin: belgelerinizden yanıt veren ücretsiz, açık kaynaklı bir yapay zekâ asistanı. Yükleyici ve SHA-256.` },
   hero: { eyebrow: 'İndir', h1: 'StarkLLM’i indirin', lede: 'Windows 10 ve 11 için ücretsiz. Belgeleriniz bilgisayarınızda kalır.' },
   helpCallout: { h: 'Kurulum çalışmıyor mu?', text: 'StarkLLM kendi motorunu beraberinde getirir; ihtiyaç duyduğu tek diğer program yapay zekâ modelleri için Ollama’dır ve StarkLLM, Ollama’yı da sizin için kurabilir. Yardım sayfasında her adım için bir testin yer aldığı bir kontrol listesi ve en sık görülen sorunların çözümleri bulunur.', link: 'Yardım ve sorun gidermeyi açın' },
   release: {

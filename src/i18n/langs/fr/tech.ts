@@ -90,7 +90,7 @@ const pages = {
   },
   'tech-privacy': {
     title: 'Confidentialité | StarkLLM', eyebrow: 'Confidentialité',
-    h1: 'Ce qui reste sur votre ordinateur', lede: 'Les documents, l’index, les discussions et les modèles restent sur votre ordinateur. Quelques fonctions facultatives se connectent à internet, et seulement quand vous les utilisez.',
+    h1: 'Ce qui reste sur votre ordinateur', lede: 'Documents, index, discussions et modèles restent sur votre ordinateur. Quelques fonctions facultatives vont sur internet, seulement quand vous les utilisez.',
     sections: [
       { h: fr.what, p: 'StarkLLM fait tourner sa base de données, son index de recherche et son interface web sur votre ordinateur (dans son propre moteur, sans Docker depuis la v2.2), et le modèle de langage dans Ollama, lui aussi sur votre ordinateur. Il n’a ni télémétrie ni compte sur un serveur.' },
       { h: fr.why, p: 'Des contrats, des dossiers de patients ou des données de recherche ne devraient pas être envoyés à un service cloud juste pour poser une question à leur sujet.' },
@@ -137,7 +137,7 @@ const pages = {
   'tech-themes': {
     title: 'Comment fonctionnent les thèmes | StarkLLM', eyebrow: 'Apparence',
     shot: 'appearance', shotAlt: 'Les paramètres de StarkLLM, Appearance : la galerie de thèmes (interface en anglais)',
-    h1: 'Thèmes', lede: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose 23 thèmes.',
+    h1: 'Thèmes', lede: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose 23 thèmes dans Paramètres › Apparence.',
     sections: [
       { h: fr.what, p: 'StarkLLM propose 23 thèmes.' },
       { h: fr.why, p: 'Les longues séances fatiguent moins les yeux quand le contraste et la luminosité conviennent à votre écran et à votre pièce.' },
