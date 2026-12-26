@@ -51,10 +51,12 @@ const list = [
       </article>
     ))}
     {beforeHtml && (
-      <details class="log-entry faq" style="display:block">
+      <details class="log-entry faq" style="display:block" id="before-2-0">
         <summary>{c.older}</summary>
-        {lang !== 'en' && c.notesLang && <p class="small muted">{c.notesLang}</p>}
-        <div class="log-body" lang={notesLang} dir={notesDir}><Fragment set:html={beforeHtml} /></div>
+        {/* The research-beta notes are historical and only in English: other languages link to the English page. */}
+        {lang === 'en'
+          ? <div class="log-body"><Fragment set:html={beforeHtml} /></div>
+          : <p>{c.olderNote} <a href="/changelog#before-2-0" hreflang="en">{c.olderLink}</a></p>}
       </details>
     )}
   </div>

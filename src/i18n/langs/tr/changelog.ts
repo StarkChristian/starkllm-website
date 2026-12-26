@@ -13,6 +13,8 @@ export default {
   latest: 'En yeni',
   versions: 'Sürümler',
   older: '2.0 öncesi: araştırma betası',
+  olderNote: '2025 araştırma betasının notları yalnızca İngilizce sayfada yer alır. Güncel sürümleri anlatmazlar.',
+  olderLink: 'İngilizce sayfada okuyun',
   notesLang: 'Uygulamanın sürüm notları İngilizce yazılır ve burada özgün hâliyle gösterilir.',
   update: 'Zaten kurulu mu? Ayarlar › StarkLLM Hakkında › “Güncellemeleri denetle” › “İndir ve kur”.',
 };

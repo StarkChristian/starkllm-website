@@ -11,6 +11,8 @@ export default {
   latest: 'Aktuell',
   versions: 'Versionen',
   older: 'Vor 2.0: die Research-Beta',
+  olderNote: 'Die Versionshinweise der Research-Beta von 2025 stehen nur auf der englischen Seite. Sie beschreiben nicht die heutigen Versionen.',
+  olderLink: 'Auf der englischen Seite lesen',
   notesLang: 'Die Versionshinweise der App werden auf Englisch geschrieben und stehen hier im Original.',
   update: 'Schon installiert? Einstellungen › Über StarkLLM › „Nach Updates suchen“ › „Herunterladen und installieren“.',
 };
