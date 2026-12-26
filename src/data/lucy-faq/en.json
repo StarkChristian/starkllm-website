@@ -174,7 +174,7 @@
     "Tell me about StarkLLM"
    ],
    "page": "/about",
-   "match": "StarkLLM is a private, local-first AI assistant for Windows"
+   "match": "StarkLLM is a private, local-first AI assistant for Windows and Mac."
   },
   {
    "id": "free",
@@ -506,7 +506,7 @@
     "Where do I send feedback or report a problem?"
    ],
    "page": "/contact",
-   "match": "Email: info@starkllm.com. Responses typically"
+   "match": "info@starkllm.com"
   },
   {
    "id": "creator",
@@ -791,7 +791,7 @@
     "Can I install StarkLLM from the terminal?"
    ],
    "page": "/manual",
-   "match": "Coming soon: install with winget and Homebrew. After the release, StarkLLM can also be",
+   "match": "Planned: install with winget and Homebrew. Later, StarkLLM is to be installable",
    "since": "2.9.0"
   },
   {

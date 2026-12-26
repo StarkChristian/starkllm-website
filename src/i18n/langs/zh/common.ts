@@ -28,7 +28,7 @@ export default {
     codeSigning: '代码签名政策（英文）',
     privacyEn: '隐私政策（英文译本）',
     disclaimer: '按“现状”提供，不附带任何保证，也不承担任何责任。回答来自本地AI模型，可能有误：重要的事情请查看来源。',
-    site: '本网站不设置Cookie，不使用分析工具，也不从其他服务器加载任何内容。',
+    site: '本网站不设置Cookie，不使用分析工具。除了Cloudflare防止自动注册的检查外，不从其他服务器加载任何内容；该检查只有在您开始在新闻通讯栏中输入时才会加载。',
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
@@ -54,7 +54,7 @@ export default {
   cta: {
     h2: '用您自己的文档试一试。',
     text: '个人、研究和商业用途均免费。支持64位Windows 10和11。',
-    btn: '下载Windows版',
+    btn: '下载Windows版或Mac版',
     alt: '阅读用户手册',
   },
   limits: '局限',

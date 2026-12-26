@@ -42,7 +42,7 @@ export default {
         { k: 'Vorgänge je Absender', v: 'Briefe eines Absenders werden zu einem Vorgang zusammengefasst; der Vorgang mit der nächsten Frist steht oben. Ein Brief, der doppelt kam, als Foto und als PDF, wird markiert, ebenso ein Brief, der durch einen neueren ersetzt wurde.' },
         { k: 'Fristen auf der Startseite', v: 'Fristen, Termine und Zahlungsdaten mit Betrag und Seite. „Zum Kalender“ speichert sie als Kalenderdatei.' },
         { k: 'Briefe kommen von selbst', v: 'Wählen Sie einen Ordner (zum Beispiel den Ihres Scanners) unter Einstellungen › Briefe aus einem Ordner, oder fügen Sie ein Mailkonto unter Einstellungen › Briefe aus E-Mails hinzu.' },
-        { k: 'Antworten und weitergeben', v: 'StarkLLM entwirft Antwortbriefe in zehn Sprachen, und „Export für meine Steuerberatung“ fasst die Finanzbriefe eines Jahres in einer ZIP-Datei zusammen.' },
+        { k: 'Antworten und weitergeben', v: 'StarkLLM entwirft Antwortbriefe in elf Sprachen, und „Export für meine Steuerberatung“ fasst die Finanzbriefe eines Jahres in einer ZIP-Datei zusammen.' },
       ],
       limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk; kein KI-Modell rät sie. Prüfen Sie den Brief trotzdem, bevor Sie handeln.',
     },
@@ -73,7 +73,7 @@ export default {
       h2: 'Fotos und Scans, auf Ihrem Computer gelesen',
       lede: 'Texterkennung (OCR) macht aus dem Foto eines Briefs oder einer gescannten Seite Text, den Sie wie jedes Dokument durchsuchen und zitieren können.',
       points: [
-        { k: 'Eingebaut', v: 'Texterkennung für die zehn Sprachen der App (Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch) ist enthalten. Schief liegende Seiten werden gerade gedreht.' },
+        { k: 'Eingebaut', v: 'Texterkennung für die elf Sprachen der App (Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch) ist enthalten. Schief liegende Seiten werden gerade gedreht.' },
         { k: 'Weitere Sprachen', v: 'Andere Sprachen der Texterkennung fügen Sie unter Einstellungen › Fotos und Scans lesen hinzu; jede ist eine kleine Datei, die nur einmal heruntergeladen wird.' },
         { k: 'Vom Handy', v: 'Fotografieren Sie einen Brief mit der Android-App; Ihr Computer liest ihn, und das Foto wird nach dem Senden auf dem Handy gelöscht.' },
       ],
@@ -188,7 +188,7 @@ export default {
       lede: 'Hell und dunkel, ruhig und verspielt oder mit hohem Kontrast: von Kritzel-Nacht und Papier bis Echtes Schwarz und Hoher Kontrast hell, dazu Farbschemata mit Muster wie Kritzelei und Sternennacht.',
       points: [
         { k: 'Sofort umgeschaltet', v: 'Sie wählen eines unter Einstellungen › Darstellung; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten.' },
-        { k: 'Zehn Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Daten folgen Ihrer Sprache (auf Persisch im Sonnenkalender, Sonnen-Hidschri) oder dem Kalender, den Sie unter Einstellungen › Sprache › Kalender wählen: Gregorianisch, Sonnen-Hidschri oder Islamisch (Hidschri).' },
+        { k: 'Elf Sprachen', v: 'Die Oberfläche spricht Englisch, Deutsch, Spanisch, Französisch, Italienisch, Portugiesisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch, für Arabisch und Persisch von rechts nach links. Daten folgen Ihrer Sprache (auf Persisch im Sonnenkalender, Sonnen-Hidschri) oder dem Kalender, den Sie unter Einstellungen › Sprache › Kalender wählen: Gregorianisch, Sonnen-Hidschri oder Islamisch (Hidschri).' },
       ],
     },
   ],

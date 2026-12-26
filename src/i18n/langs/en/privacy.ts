@@ -96,7 +96,7 @@ export default {
   },
   site: {
     h2: 'And this website?',
-    text: 'It sets no cookies, uses no analytics and loads no fonts, scripts or videos from other servers. Lucy, the helper on these pages (not the browser window of web tasks in the app, which has the same name), answers in your browser; your questions are not sent anywhere.',
+    text: 'It sets no cookies, uses no analytics and loads no fonts, scripts or videos from other servers. The one exception is Cloudflare\'s check against automated sign-ups, loaded only when you start typing in the newsletter field. Lucy, the helper on these pages (not the browser window of web tasks in the app, which has the same name), answers in your browser; your questions are not sent anywhere.',
     link: 'Privacy policy of this website',
   },
 };

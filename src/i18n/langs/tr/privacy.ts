@@ -96,7 +96,7 @@ export default {
   },
   site: {
     h2: 'Peki bu web sitesi?',
-    text: 'Çerez yerleştirmez, analiz aracı kullanmaz ve başka sunuculardan yazı tipi, betik veya video yüklemez. Bu sayfalardaki yardımcı Lucy (uygulamadaki web görevlerinin aynı adı taşıyan tarayıcı penceresi değil) tarayıcınızda yanıt verir; sorularınız hiçbir yere gönderilmez.',
+    text: 'Çerez yerleştirmez, analiz aracı kullanmaz ve başka sunuculardan yazı tipi, betik veya video yüklemez. Tek istisna, Cloudflare’in otomatik kayıtlara karşı denetimidir; yalnızca bülten alanına yazmaya başladığınızda yüklenir. Bu sayfalardaki yardımcı Lucy (uygulamadaki web görevlerinin aynı adı taşıyan tarayıcı penceresi değil) tarayıcınızda yanıt verir; sorularınız hiçbir yere gönderilmez.',
     link: 'Bu web sitesinin gizlilik politikası',
   },
 };

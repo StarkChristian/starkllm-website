@@ -94,7 +94,7 @@ export default {
   },
   site: {
     h2: 'Et ce site web ?',
-    text: 'Il ne dépose aucun cookie, n’utilise aucun outil d’analyse et ne charge ni polices, ni scripts, ni vidéos depuis d’autres serveurs. Lucy, l’assistante de ces pages (à ne pas confondre avec la fenêtre de navigateur des tâches web dans l’application, qui porte le même nom), répond dans votre navigateur ; vos questions ne sont envoyées nulle part.',
+    text: 'Il ne dépose aucun cookie, n’utilise aucun outil d’analyse et ne charge ni polices, ni scripts, ni vidéos depuis d’autres serveurs. La seule exception est la vérification de Cloudflare contre les inscriptions automatiques, chargée uniquement quand vous commencez à écrire dans le champ de la lettre d’information. Lucy, l’assistante de ces pages (à ne pas confondre avec la fenêtre de navigateur des tâches web dans l’application, qui porte le même nom), répond dans votre navigateur ; vos questions ne sont envoyées nulle part.',
     link: 'Politique de confidentialité de ce site',
   },
 };

@@ -323,7 +323,7 @@
     "StarkLLM究竟是什么东西？"
    ],
    "page": "/zh/about",
-   "match": "StarkLLM是一款适用于Windows的私密、本地优先的AI助手"
+   "match": "StarkLLM是一款适用于Windows和Mac的私密、本"
   },
   {
    "id": "free",
@@ -677,7 +677,7 @@
     "我怎么联系开发者？"
    ],
    "page": "/zh/contact",
-   "match": "通常在工作日24–48小时内回复"
+   "match": "info@starkllm.com"
   },
   {
    "id": "creator",
@@ -984,7 +984,7 @@
     "可以在终端中安装 StarkLLM 吗？"
    ],
    "page": "/zh/manual",
-   "match": "即将推出：用 winget 和 Homebrew 安装。",
+   "match": "计划中：用 winget 和 Homebrew",
    "since": "2.9.0"
   },
   {

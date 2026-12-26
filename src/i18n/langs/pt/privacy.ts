@@ -92,7 +92,7 @@ export default {
   },
   site: {
     h2: 'E este site?',
-    text: 'Ele não define cookies, não usa análise de acessos e não carrega fontes, scripts nem vídeos de outros servidores. A Lucy, a assistente destas páginas (não a janela de navegador das tarefas na web no aplicativo, que tem o mesmo nome), responde no seu navegador; as suas perguntas não são enviadas a lugar nenhum.',
+    text: 'Ele não define cookies, não usa análise de acessos e não carrega fontes, scripts nem vídeos de outros servidores. A única exceção é a verificação da Cloudflare contra cadastros automáticos, carregada só quando você começa a digitar no campo da newsletter. A Lucy, a assistente destas páginas (não a janela de navegador das tarefas na web no aplicativo, que tem o mesmo nome), responde no seu navegador; as suas perguntas não são enviadas a lugar nenhum.',
     link: 'Política de privacidade deste site',
   },
 };

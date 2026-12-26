@@ -7,7 +7,7 @@ export default {
   },
   hero: {
     news: '2.7.0’da yeni',
-    newsText: 'StarkLLM artık on dil konuşuyor',
+    newsText: 'StarkLLM artık on bir dil konuşuyor',
     h1: ['Belgelerinize sorun.', 'Onlar bilgisayarınızda kalsın.'],
     lede: 'StarkLLM, kendi bilgisayarınızda çalışan bir yapay zekâ asistanıdır: mektuplarınızı ve belgelerinizi okur, sorularınızı kaynak sayfasıyla yanıtlar ve çevrimdışı da çalışır.',
     cta1: 'Windows için indirin',
@@ -26,7 +26,7 @@ export default {
     h2: 'Sizin için yaptıkları.',
     lede: 'StarkLLM’in yaptığı işlerden dokuzu; aksi belirtilmedikçe hepsi bilgisayarınızda.',
     items: [
-      { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'On dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'On bir dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
       { tag: 'Kaynaklar', title: 'Açabileceğiniz kaynaklar', text: 'Bir yanıtın altındaki kaynağa tıklayın; belge o sayfada, pasaj işaretlenmiş olarak açılır.', shot: '04-source-page', size: 'w2' },
       { tag: 'Güvenlik', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye kartıyla, kuponla veya kripto parayla, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir uyarı görünür.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Kitaplar', title: 'Bütün kitaplar', text: 'Büyük belgeler için arka planda bölüm özetleri yazılır; böylece “Sonu nasıl bitiyor?” sorusu da sayfalarıyla yanıt bulur.', shot: '06-book-summary', size: 'w2' },
@@ -92,7 +92,7 @@ export default {
     items: [
       ['StarkLLM ücretsiz mi?', 'Evet. StarkLLM, Apache 2.0 lisansı altında ücretsiz ve açık kaynaklıdır; kişisel, araştırma ve ticari kullanım için. Oluşturmanız gereken çevrimiçi bir hesap yoktur (StarkLLM bilgisayarınızdaki yerel hesapları kullanır); abonelik veya ücretli bir sürüm de yoktur.'],
       ['Bilgisayarımdan dışarı bir şey çıkar mı?', 'Siz açmadıkça hayır. Web araması, web görevleri, bulut modelleri, web’den içe aktarmalar, piyasa fiyatları, telefon aktarıcısı, güncelleme denetimi ve Gizlilik sayfasında listelenen diğer bağlantılar, siz açana veya başlatana kadar kapalıdır. Ayarlar › Gizlilik ve ağ her bağlantıyı listeler ve gizlilik anahtarının “Çevrimdışı” düzeyi hepsini reddeder. Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları kendi programlarınız olarak çalışır ve bu listenin kapsamında değildir.'],
-      ['Bilgisayarımın neye ihtiyacı var?', 'Windows 10 veya 11 (64 bit), 16 GB RAM (en az 8 GB), 15 GB boş disk alanı ve StarkLLM’in sizin için kurabileceği Ollama. Ekran kartı isteğe bağlıdır ama şiddetle önerilir: en az 6 GB kendi belleği olan bir NVIDIA ekran kartı yanıtları çok hızlandırır; tümleşik AMD Radeon ve Intel Arc veya Iris grafik birimleri de kullanılır. Mac: yakında. Mac sürümü son testlerde ve yakında Apple geliştirici sertifikamızla imzalanmış olarak yayımlanacak.'],
+      ['Bilgisayarımın neye ihtiyacı var?', 'Windows 10 veya 11 (64 bit) ya da Apple çipli (M1 veya daha yeni) ve macOS 15 veya daha yeni bir Mac; 16 GB RAM (en az 8 GB), 15 GB boş disk alanı ve StarkLLM’in sizin için kurabileceği Ollama. Ekran kartı isteğe bağlıdır ama şiddetle önerilir: en az 6 GB kendi belleği olan bir NVIDIA ekran kartı yanıtları çok hızlandırır; tümleşik AMD Radeon ve Intel Arc veya Iris grafik birimleri de kullanılır. Mac: yakında. Mac sürümü son testlerde ve yakında Apple geliştirici sertifikamızla imzalanmış olarak yayımlanacak.'],
       ['Docker gerekli mi?', 'Hayır. StarkLLM 2.2 sürümünden beri kendi motorunu yükleyicinin içinde getirir. Docker Desktop yalnızca ileri düzey kullanıcılar için bir seçenektir, o kadar.'],
       ['Telefon uygulaması var mı?', 'Evet, Android için, önizleme olarak. Bilgisayarınızla birlikte çalışır: belgeler ve yapay zekâ modeli bilgisayarda kalır. iPhone uygulaması yakında geliyor.'],
       ['Yanıtlara güvenebilir miyim?', 'Kontrol edin. Yapay zekâ modelleri küçük yerel modellerdir ve yanılabilir. Bu yüzden belgelerinizle ilgili her yanıt kaynağını belirtir ve belgelerinizde bulunmayan bir alıntı yanıtın altında işaretlenir.'],

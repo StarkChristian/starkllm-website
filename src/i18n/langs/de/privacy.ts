@@ -92,7 +92,7 @@ export default {
   },
   site: {
     h2: 'Und diese Website?',
-    text: 'Sie setzt keine Cookies, nutzt keine Webanalyse und lädt keine Schriften, Skripte oder Videos von fremden Servern. Lucy, die Helferin auf diesen Seiten (nicht das gleichnamige Browserfenster der Web-Aufgaben in der App), antwortet in Ihrem Browser; Ihre Fragen werden nirgendwohin gesendet.',
+    text: 'Sie setzt keine Cookies, nutzt keine Webanalyse und lädt keine Schriften, Skripte oder Videos von fremden Servern. Die einzige Ausnahme ist die Prüfung von Cloudflare gegen automatische Anmeldungen, die erst geladen wird, wenn Sie im Newsletter-Feld zu tippen beginnen. Lucy, die Helferin auf diesen Seiten (nicht das gleichnamige Browserfenster der Web-Aufgaben in der App), antwortet in Ihrem Browser; Ihre Fragen werden nirgendwohin gesendet.',
     link: 'Datenschutzerklärung dieser Website',
   },
 };

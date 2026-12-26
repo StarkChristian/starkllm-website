@@ -56,7 +56,7 @@ for f in sorted(root.rglob("*.html")):
         if other == lang: continue
         hits = sum(1 for w in words if w in lst)
         # the German imprint mentions English terms; the English footer names German legal pages: allow a few hits
-        limit = 0.06 if rel in SINGLE else a.max   # the German legal pages sit in the English interface (navigation, footer)
+        limit = 0.07 if rel in SINGLE else a.max   # the German legal pages sit in the English interface (navigation, footer with the privacy sentence)
         if hits / n > limit and hits > 8:
             print(f"{rel}: {hits} {other} words in a {lang} page ({hits / n:.1%})"); bad += 1
 print(f"{bad} page(s) with mixed languages" if bad else "no language mixing found")

@@ -42,7 +42,7 @@ export default {
         { k: 'Expedientes por remitente', v: 'Las cartas de un mismo remitente forman un expediente, y el expediente con el plazo más próximo va primero. Una carta que llegó dos veces, como foto y como PDF, se marca, igual que una carta que otra más reciente sustituye.' },
         { k: 'Plazos en la página de inicio', v: 'Plazos, citas y fechas de pago con el importe y la página. «Añadir al calendario» los guarda como archivo de calendario.' },
         { k: 'Las cartas llegan solas', v: 'Elija una carpeta (por ejemplo la de su escáner) en Ajustes › Cartas desde una carpeta, o añada una cuenta de correo en Ajustes › Cartas del correo electrónico.' },
-        { k: 'Responder y entregar', v: 'StarkLLM redacta una carta de respuesta en diez idiomas, y «Exportar para mi asesor fiscal» reúne las cartas financieras de un año en un solo archivo ZIP.' },
+        { k: 'Responder y entregar', v: 'StarkLLM redacta una carta de respuesta en once idiomas, y «Exportar para mi asesor fiscal» reúne las cartas financieras de un año en un solo archivo ZIP.' },
       ],
       limits: 'Las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés se entienden con sus plazos e importes; las cartas en otros idiomas se archivan y se pueden buscar, pero sin esos datos. Las fechas y los importes se encuentran con reglas fijas, no los adivina un modelo, pero compruebe la carta antes de actuar.',
     },
@@ -73,7 +73,7 @@ export default {
       h2: 'Fotos y escaneos, leídos en su ordenador',
       lede: 'El reconocimiento de texto (OCR) convierte la foto de una carta o una página escaneada en texto que puede buscar y citar como cualquier otro documento.',
       points: [
-        { k: 'Integrado', v: 'El reconocimiento de texto para los diez idiomas de la app (inglés, alemán, español, francés, italiano, turco, árabe, persa, chino y japonés) viene incluido. Las páginas se enderezan si hace falta.' },
+        { k: 'Integrado', v: 'El reconocimiento de texto para los once idiomas de la app (inglés, alemán, español, francés, italiano, portugués, turco, árabe, persa, chino y japonés) viene incluido. Las páginas se enderezan si hace falta.' },
         { k: 'Más idiomas', v: 'Añada otros idiomas de reconocimiento de texto en Ajustes › Lectura de fotos y escaneos; cada uno es un archivo pequeño que se descarga una sola vez.' },
         { k: 'Desde su teléfono', v: 'Haga una foto de una carta con la app para Android; su ordenador la lee, y la foto se elimina del teléfono después de enviarla.' },
       ],
@@ -188,7 +188,7 @@ export default {
       lede: 'Claros y oscuros, sobrios y divertidos, o de alto contraste: de Noche de garabatos y Papel a Negro puro y Alto contraste claro, además de temas con dibujos como Garabatos y Noche estrellada.',
       points: [
         { k: 'Cambio al instante', v: 'Elija uno en Ajustes › Apariencia: el cambio se ve al instante y se mantiene la próxima vez que abra la aplicación.' },
-        { k: 'Diez idiomas', v: 'La interfaz habla inglés, alemán, español, francés, italiano, turco, árabe, persa, chino y japonés, de derecha a izquierda en árabe y persa. Las fechas siguen su idioma (hégira solar en persa), o el calendario que elija en Ajustes › Idioma y región › Calendario: gregoriano, hégira solar o islámico.' },
+        { k: 'Once idiomas', v: 'La interfaz habla inglés, alemán, español, francés, italiano, portugués, turco, árabe, persa, chino y japonés, de derecha a izquierda en árabe y persa. Las fechas siguen su idioma (hégira solar en persa), o el calendario que elija en Ajustes › Idioma y región › Calendario: gregoriano, hégira solar o islámico.' },
       ],
     },
   ],

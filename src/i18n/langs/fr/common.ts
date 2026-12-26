@@ -29,7 +29,7 @@ export default {
     codeSigning: 'Politique de signature du code (en anglais)',
     privacyEn: 'Politique de confidentialité (traduction anglaise)',
     disclaimer: 'Fourni « tel quel », sans garantie ni responsabilité. Les réponses proviennent de modèles d’IA locaux et peuvent être fausses : pour tout ce qui compte, vérifiez la source.',
-    site: 'Ce site ne dépose aucun cookie, n’utilise aucun outil d’analyse et ne charge rien depuis d’autres serveurs.',
+    site: 'Ce site ne dépose aucun cookie et n’utilise aucun outil d’analyse. Il ne charge rien depuis d’autres serveurs, sauf la vérification de Cloudflare contre les inscriptions automatiques, et seulement quand vous commencez à écrire dans le champ de la lettre d’information.',
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
@@ -55,7 +55,7 @@ export default {
   cta: {
     h2: 'Essayez-le avec vos propres documents.',
     text: 'Gratuit pour un usage personnel, de recherche et commercial. Windows 10 et 11, 64 bits.',
-    btn: 'Télécharger pour Windows',
+    btn: 'Télécharger pour Windows ou Mac',
     alt: 'Lire le manuel',
   },
   limits: 'Limites',

@@ -210,7 +210,7 @@
     "Erzähl mir etwas über StarkLLM"
    ],
    "page": "/de/about",
-   "match": "StarkLLM ist ein privater KI-Assistent für Windows, der auf Ihrem eigenen Computer läuft"
+   "match": "StarkLLM ist ein privater KI-Assistent für Windows und Mac, der auf"
   },
   {
    "id": "free",
@@ -849,7 +849,7 @@
     "Kann ich StarkLLM im Terminal installieren?"
    ],
    "page": "/de/manual",
-   "match": "Bald: Installation mit winget und Homebrew. Nach der Veröffentlichung lässt sich StarkLLM",
+   "match": "Geplant: Installation mit winget und Homebrew. Später soll sich StarkLLM auch",
    "since": "2.9.0"
   },
   {
