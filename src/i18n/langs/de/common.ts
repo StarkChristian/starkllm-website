@@ -27,7 +27,7 @@ export default {
     codeSigning: 'Code-Signatur (Richtlinie, Englisch)',
     privacyEn: 'Privacy policy (englische Übersetzung)',
     disclaimer: 'Bereitgestellt „wie besehen“, ohne Gewährleistung oder Haftung. Antworten stammen von lokalen KI-Modellen und können falsch sein: Prüfen Sie bei Wichtigem die Quelle.',
-    site: 'Diese Website setzt keine Cookies, nutzt keine Webanalyse und lädt nichts von fremden Servern.',
+    site: 'Diese Website setzt keine Cookies und nutzt keine Webanalyse. Sie lädt nichts von fremden Servern, außer der Prüfung von Cloudflare gegen automatische Anmeldungen, und nur, wenn Sie im Newsletter-Feld zu tippen beginnen.',
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
@@ -53,7 +53,7 @@ export default {
   cta: {
     h2: 'Probieren Sie es mit Ihren eigenen Dokumenten.',
     text: 'Kostenlos für private, wissenschaftliche und gewerbliche Nutzung. Windows 10 und 11, 64 Bit.',
-    btn: 'Für Windows herunterladen',
+    btn: 'Für Windows oder Mac herunterladen',
     alt: 'Zum Handbuch',
   },
   limits: 'Grenzen',

@@ -7,7 +7,7 @@ export default {
   },
   hero: {
     news: 'Novità della 2.7.0',
-    newsText: 'StarkLLM ora parla dieci lingue',
+    newsText: 'StarkLLM ora parla undici lingue',
     h1: ['Interroghi i Suoi documenti.', 'Li tenga sul Suo computer.'],
     lede: 'StarkLLM è un assistente IA che funziona sul Suo computer: legge le Sue lettere e i Suoi documenti, risponde alle Sue domande indicando la pagina di origine e funziona anche offline.',
     cta1: 'Download per Windows',
@@ -26,7 +26,7 @@ export default {
     h2: 'Che cosa fa per Lei.',
     lede: 'Nove cose che StarkLLM sa fare, tutte sul Suo computer, salvo dove è indicato diversamente.',
     items: [
-      { tag: 'Posta in arrivo', title: 'Lettere lette e archiviate', text: 'Bollette, solleciti, avvisi fiscali e contratti in dieci lingue: mittente, importi, conti e scadenze, ciascuno trovato parola per parola su una pagina. Una pratica per mittente, la scadenza più vicina in alto.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Posta in arrivo', title: 'Lettere lette e archiviate', text: 'Bollette, solleciti, avvisi fiscali e contratti in undici lingue: mittente, importi, conti e scadenze, ciascuno trovato parola per parola su una pagina. Una pratica per mittente, la scadenza più vicina in alto.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fonti', title: 'Fonti che può aprire', text: 'Clicchi su una fonte sotto una risposta e il documento si apre a quella pagina, con il passaggio evidenziato.', shot: '04-source-page', size: 'w2' },
       { tag: 'Sicurezza', title: 'Avvisi per le lettere false', text: 'Compare un avviso rosso quando una lettera chiede un pagamento con una carta regalo, un buono o criptovalute, tramite un link o su un nuovo conto, o nasconde una nota per gli assistenti IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libri', title: 'Libri interi', text: 'I documenti lunghi ricevono in background i riassunti dei capitoli, così anche «Come finisce?» ha una risposta, con le pagine.', shot: '06-book-summary', size: 'w2' },
@@ -92,7 +92,7 @@ export default {
     items: [
       ['StarkLLM è gratuito?', 'Sì. StarkLLM è gratuito e open source con licenza Apache 2.0, per uso personale, di ricerca e commerciale. Non c’è alcun account online da creare (StarkLLM usa account locali sul Suo computer), nessun abbonamento e nessuna versione a pagamento.'],
       ['Qualcosa lascia il mio computer?', 'No, a meno che Lei non lo attivi. Ricerca web, attività web, modelli cloud, importazioni dal web, prezzi di mercato, relay del telefono, controllo degli aggiornamenti e le altre connessioni elencate nella pagina Privacy restano spenti finché Lei non li attiva o li avvia. Impostazioni › Privacy e rete elenca ogni connessione, e il livello «Offline» dell’interruttore della privacy le rifiuta tutte. I comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi e non sono coperti da questo elenco.'],
-      ['Di che cosa ha bisogno il mio computer?', 'Windows 10 o 11 (64 bit), 16 GB di RAM (almeno 8 GB), 15 GB di spazio libero su disco e Ollama, che StarkLLM può installare per Lei. Una scheda grafica è facoltativa, ma molto consigliata: una scheda NVIDIA con 6 GB o più di memoria video rende le risposte molto più veloci; vengono usate anche le grafiche integrate AMD Radeon e Intel Arc o Iris. Mac: in arrivo. La versione per Mac è nell’ultima fase di test e uscirà presto, firmata con il nostro certificato sviluppatore Apple.'],
+      ['Di che cosa ha bisogno il mio computer?', 'Windows 10 o 11 (64 bit), oppure un Mac con Apple silicon (M1 o successivo) e macOS 15 o successivo; 16 GB di RAM (almeno 8 GB), 15 GB di spazio libero su disco e Ollama, che StarkLLM può installare per Lei. Una scheda grafica è facoltativa, ma molto consigliata: una scheda NVIDIA con 6 GB o più di memoria video rende le risposte molto più veloci; vengono usate anche le grafiche integrate AMD Radeon e Intel Arc o Iris. Mac: in arrivo. La versione per Mac è nell’ultima fase di test e uscirà presto, firmata con il nostro certificato sviluppatore Apple.'],
       ['Mi serve Docker?', 'No. Dalla versione 2.2 StarkLLM porta il proprio motore all’interno dell’installer. Docker Desktop è un’opzione per utenti esperti, niente di più.'],
       ['Esiste un’app per il telefono?', 'Sì, per Android, come anteprima. Lavora insieme al Suo computer: i documenti e il modello di IA restano sul computer. L’app per iPhone arriverà presto.'],
       ['Posso fidarmi delle risposte?', 'Le controlli. I modelli di IA sono piccoli modelli locali e possono sbagliare. Per questo ogni risposta sui Suoi documenti indica la sua fonte, e una citazione che non si trova nei Suoi documenti viene segnalata sotto la risposta.'],

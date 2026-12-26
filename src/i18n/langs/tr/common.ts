@@ -29,7 +29,7 @@ export default {
     codeSigning: 'Kod imzalama politikası',
     privacyEn: 'Gizlilik politikası (İngilizce çeviri)',
     disclaimer: 'Olduğu gibi, hiçbir garanti veya sorumluluk üstlenilmeden sunulur. Yanıtlar yerel yapay zekâ modellerinden gelir ve yanlış olabilir: önemli olan her şeyde kaynağı kontrol edin.',
-    site: 'Bu web sitesi çerez yerleştirmez, analiz aracı kullanmaz ve başka sunuculardan hiçbir şey yüklemez.',
+    site: 'Bu web sitesi çerez yerleştirmez ve analiz aracı kullanmaz. Cloudflare’in otomatik kayıtlara karşı denetimi dışında başka sunuculardan hiçbir şey yüklemez; o da yalnızca bülten alanına yazmaya başladığınızda yüklenir.',
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
@@ -55,7 +55,7 @@ export default {
   cta: {
     h2: 'Kendi belgelerinizle deneyin.',
     text: 'Kişisel, araştırma ve ticari kullanım için ücretsiz. Windows 10 ve 11, 64 bit.',
-    btn: 'Windows için indirin',
+    btn: 'Windows veya Mac için indirin',
     alt: 'Kılavuzu okuyun',
   },
   limits: 'Sınırlar',

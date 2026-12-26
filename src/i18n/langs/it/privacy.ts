@@ -96,7 +96,7 @@ export default {
   },
   site: {
     h2: 'E questo sito?',
-    text: 'Non imposta cookie, non usa strumenti di analisi e non carica caratteri, script o video da altri server. Lucy, l’assistente di queste pagine (da non confondere con la finestra del browser delle attività web nell’app, che ha lo stesso nome), risponde nel Suo browser; le Sue domande non vengono inviate da nessuna parte.',
+    text: 'Non imposta cookie, non usa strumenti di analisi e non carica caratteri, script o video da altri server. L’unica eccezione è il controllo di Cloudflare contro le iscrizioni automatiche, caricato solo quando Lei inizia a scrivere nel campo della newsletter. Lucy, l’assistente di queste pagine (da non confondere con la finestra del browser delle attività web nell’app, che ha lo stesso nome), risponde nel Suo browser; le Sue domande non vengono inviate da nessuna parte.',
     link: 'Informativa sulla privacy di questo sito',
   },
 };

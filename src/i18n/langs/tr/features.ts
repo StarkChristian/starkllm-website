@@ -45,7 +45,7 @@ export default {
         { k: 'Gönderen başına yazışmalar', v: 'Aynı göndericinin mektupları tek bir yazışmada toplanır; en yakın son tarihli yazışma en üstte. Hem fotoğraf hem PDF olarak iki kez gelen bir mektup işaretlenir, yerini daha yeni bir mektubun aldığı mektup da.' },
         { k: 'Başlangıç sayfasında son tarihler', v: 'Mektuplarınızda bulunan son tarihler, randevular ve ödeme tarihleri, tutarı ve sayfasıyla. “Takvime ekle” bunları bir takvim dosyası olarak kaydeder.' },
         { k: 'Mektuplar kendiliğinden gelir', v: 'Ayarlar › Bir klasörden mektuplar bölümünde bir klasör seçin (örneğin tarayıcınızınki) ya da Ayarlar › E-postadan gelen mektuplar bölümünde bir posta hesabı ekleyin.' },
-        { k: 'Yanıtlayın ve teslim edin', v: 'StarkLLM on dilde bir yanıt mektubu hazırlar; “Mali müşavirim için dışa aktar” bir yılın mali mektuplarını tek bir ZIP dosyasında toplar.' },
+        { k: 'Yanıtlayın ve teslim edin', v: 'StarkLLM on bir dilde bir yanıt mektubu hazırlar; “Mali müşavirim için dışa aktar” bir yılın mali mektuplarını tek bir ZIP dosyasında toplar.' },
       ],
       limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
     },
@@ -76,7 +76,7 @@ export default {
       h2: 'Fotoğraflar ve taramalar bilgisayarınızda okunur',
       lede: 'Metin tanıma (OCR), bir mektubun fotoğrafını veya taranmış bir sayfayı, diğer her belge gibi arayıp alıntılayabileceğiniz metne dönüştürür.',
       points: [
-        { k: 'Yerleşik', v: 'Metin tanıma, uygulamanın on dili (İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca) için dahildir. Sayfalar gerekirse düz çevrilir.' },
+        { k: 'Yerleşik', v: 'Metin tanıma, uygulamanın on bir dili (İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Türkçe, Arapça, Farsça, Çince ve Japonca) için dahildir. Sayfalar gerekirse düz çevrilir.' },
         { k: 'Daha fazla dil', v: 'Ayarlar › Fotoğrafları ve taramaları okuma bölümünden başka metin tanıma dilleri ekleyin; her biri bir kez indirilen küçük bir dosyadır.' },
         { k: 'Telefonunuzdan', v: 'Android uygulamasıyla bir mektubun fotoğrafını çekin; bilgisayarınız onu okur ve fotoğraf gönderildikten sonra telefondan silinir.' },
       ],
@@ -191,7 +191,7 @@ export default {
       lede: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de 23 tema var; Karalama Gece ve Kâğıt’tan Tam Siyah ve Yüksek Karşıtlık Açık’a, ayrıca Karalama ve Yıldızlı Gece gibi desenli temalar.',
       points: [
         { k: 'Anında değişir', v: 'Ayarlar › Görünüm bölümünden birini seçtiğinizde değişiklik hemen görünür ve bir sonraki açılışta da korunur.' },
-        { k: 'On dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca konuşur; Arapça ve Farsça için sağdan sola düzen vardır. Tarihler dilinize uyar (Farsçada Hicri şemsi) ya da Ayarlar › Dil ve Bölge › Takvim bölümünde seçtiğiniz takvime: Miladi, Hicri şemsi veya Hicri kameri.' },
+        { k: 'On bir dil', v: 'Arayüz İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Türkçe, Arapça, Farsça, Çince ve Japonca konuşur; Arapça ve Farsça için sağdan sola düzen vardır. Tarihler dilinize uyar (Farsçada Hicri şemsi) ya da Ayarlar › Dil ve Bölge › Takvim bölümünde seçtiğiniz takvime: Miladi, Hicri şemsi veya Hicri kameri.' },
       ],
     },
   ],

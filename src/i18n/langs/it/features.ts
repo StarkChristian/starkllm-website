@@ -45,7 +45,7 @@ export default {
         { k: 'Una pratica per mittente', v: 'Le lettere di uno stesso mittente diventano una pratica, con in alto quella dalla scadenza più vicina. Una lettera arrivata due volte, come foto e come PDF, viene segnalata, e così anche una lettera che una lettera più recente sostituisce.' },
         { k: 'Scadenze nella pagina iniziale', v: 'Scadenze, appuntamenti e date di pagamento con l’importo e la pagina. «Aggiungi al calendario» le salva come file di calendario.' },
         { k: 'Le lettere arrivano da sole', v: 'Scelga una cartella (per esempio quella del Suo scanner) in Impostazioni › Lettere da una cartella, oppure aggiunga un account di posta in Impostazioni › Lettere dalle e-mail.' },
-        { k: 'Rispondere e consegnare', v: 'StarkLLM prepara una lettera di risposta in dieci lingue, e «Esporta per il mio consulente fiscale» riunisce le lettere finanziarie di un anno in un unico file ZIP.' },
+        { k: 'Rispondere e consegnare', v: 'StarkLLM prepara una lettera di risposta in undici lingue, e «Esporta per il mio consulente fiscale» riunisce le lettere finanziarie di un anno in un unico file ZIP.' },
       ],
       limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
     },
@@ -76,7 +76,7 @@ export default {
       h2: 'Foto e scansioni, lette sul Suo computer',
       lede: 'Il riconoscimento del testo (OCR) trasforma la foto di una lettera o una pagina scansionata in testo che può cercare e citare come qualsiasi altro documento.',
       points: [
-        { k: 'Incluso', v: 'Il riconoscimento del testo per le dieci lingue dell’app (inglese, tedesco, spagnolo, francese, italiano, turco, arabo, persiano, cinese e giapponese) è incluso. Se serve, le pagine vengono raddrizzate.' },
+        { k: 'Incluso', v: 'Il riconoscimento del testo per le undici lingue dell’app (inglese, tedesco, spagnolo, francese, italiano, portoghese, turco, arabo, persiano, cinese e giapponese) è incluso. Se serve, le pagine vengono raddrizzate.' },
         { k: 'Altre lingue', v: 'Aggiunga altre lingue di riconoscimento del testo in Impostazioni › Lettura di foto e scansioni; ognuna è un piccolo file, scaricato una sola volta.' },
         { k: 'Dal Suo telefono', v: 'Fotografi una lettera con l’app Android; il Suo computer la legge, e dopo l’invio la foto viene eliminata dal telefono.' },
       ],
@@ -191,7 +191,7 @@ export default {
       lede: 'Chiari e scuri, sobri e giocosi, oppure ad alto contrasto: da «Scarabocchi notturni» e «Carta» a «Nero assoluto» e «Contrasto elevato chiaro», più temi con motivi come «Scarabocchi» e «Notte stellata».',
       points: [
         { k: 'Cambio immediato', v: 'Ne sceglie uno in Impostazioni › Aspetto: la modifica si vede subito e resta anche al prossimo avvio.' },
-        { k: 'Dieci lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano, turco, arabo, persiano, cinese e giapponese, con un layout da destra a sinistra per arabo e persiano. Le date seguono la lingua (egira solare in persiano) o il calendario che sceglie in Impostazioni › Lingua e formati › Calendario: gregoriano, egira solare o islamico.' },
+        { k: 'Undici lingue', v: 'L’interfaccia parla inglese, tedesco, spagnolo, francese, italiano, portoghese, turco, arabo, persiano, cinese e giapponese, con un layout da destra a sinistra per arabo e persiano. Le date seguono la lingua (egira solare in persiano) o il calendario che sceglie in Impostazioni › Lingua e formati › Calendario: gregoriano, egira solare o islamico.' },
       ],
     },
   ],

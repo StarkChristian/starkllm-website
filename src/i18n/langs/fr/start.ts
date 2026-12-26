@@ -6,7 +6,7 @@ export default {
   },
   hero: {
     news: 'Nouveau dans la 2.7.0',
-    newsText: 'StarkLLM parle désormais dix langues',
+    newsText: 'StarkLLM parle désormais onze langues',
     h1: ['Interrogez vos documents.', 'Gardez-les sur votre ordinateur.'],
     lede: 'StarkLLM est un assistant IA qui fonctionne sur votre propre ordinateur : il lit vos courriers et vos documents, répond à vos questions en indiquant la page source et fonctionne aussi hors ligne.',
     cta1: 'Télécharger pour Windows',
@@ -25,7 +25,7 @@ export default {
     h2: 'Ce qu’il fait pour vous.',
     lede: 'Neuf choses que fait StarkLLM, toutes sur votre ordinateur, sauf mention contraire.',
     items: [
-      { tag: 'Boîte de réception', title: 'Les courriers, lus et classés', text: 'Factures, rappels, avis d’imposition et contrats en dix langues : expéditeur, montants, comptes et échéances, chacun trouvé mot pour mot sur une page. Un dossier par expéditeur, l’échéance la plus proche en premier.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Boîte de réception', title: 'Les courriers, lus et classés', text: 'Factures, rappels, avis d’imposition et contrats en onze langues : expéditeur, montants, comptes et échéances, chacun trouvé mot pour mot sur une page. Un dossier par expéditeur, l’échéance la plus proche en premier.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Des sources que vous pouvez ouvrir', text: 'Cliquez sur une source sous une réponse : le document s’ouvre à cette page, avec le passage mis en évidence.', shot: '04-source-page', size: 'w2' },
       { tag: 'Sécurité', title: 'Alerte aux faux courriers', text: 'Un avertissement rouge apparaît quand un courrier demande un paiement par carte cadeau, bon d’achat ou cryptomonnaie, via un lien ou vers un nouveau compte, ou cache une note destinée aux assistants IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Livres', title: 'Des livres entiers', text: 'Les grands documents reçoivent des résumés de chapitres en arrière-plan : « Comment ça se termine ? » obtient une réponse, avec les pages.', shot: '06-book-summary', size: 'w2' },
@@ -91,7 +91,7 @@ export default {
     items: [
       ['StarkLLM est-il gratuit ?', 'Oui. StarkLLM est gratuit et open source sous licence Apache 2.0, pour un usage personnel, de recherche et commercial. Il n’y a pas de compte en ligne à créer (StarkLLM utilise des comptes locaux sur votre ordinateur), pas d’abonnement et pas de version payante.'],
       ['Quelque chose quitte-t-il mon ordinateur ?', 'Pas tant que vous ne l’activez pas. La recherche web, les tâches web, les modèles cloud, les imports depuis le web, les cours du marché, le relais du téléphone, la vérification des mises à jour et les autres connexions listées sur la page Confidentialité sont désactivés jusqu’à ce que vous les activiez ou les lanciez. Paramètres › Confidentialité et réseau liste chaque connexion, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes. Les commandes que vous autorisez dans le terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes et ne sont pas couverts par cette liste.'],
-      ['De quoi mon ordinateur a-t-il besoin ?', 'Windows 10 ou 11 (64 bits), 16 Go de RAM (8 Go au minimum), 15 Go d’espace disque libre et Ollama, que StarkLLM peut installer pour vous. Une carte graphique est facultative, mais vivement recommandée : une carte NVIDIA avec 6 Go ou plus de mémoire propre rend les réponses bien plus rapides ; les puces graphiques intégrées AMD Radeon et Intel Arc ou Iris sont aussi utilisées. Mac : bientôt disponible. La version Mac est en dernière phase de test et sortira bientôt, signée avec notre certificat de développeur Apple.'],
+      ['De quoi mon ordinateur a-t-il besoin ?', 'Windows 10 ou 11 (64 bits), ou un Mac avec puce Apple silicon (M1 ou plus récent) et macOS 15 ou plus récent ; 16 Go de RAM (8 Go au minimum), 15 Go d’espace disque libre et Ollama, que StarkLLM peut installer pour vous. Une carte graphique est facultative, mais vivement recommandée : une carte NVIDIA avec 6 Go ou plus de mémoire propre rend les réponses bien plus rapides ; les puces graphiques intégrées AMD Radeon et Intel Arc ou Iris sont aussi utilisées. Mac : bientôt disponible. La version Mac est en dernière phase de test et sortira bientôt, signée avec notre certificat de développeur Apple.'],
       ['Ai-je besoin de Docker ?', 'Non. Depuis la version 2.2, StarkLLM apporte son propre moteur dans l’installeur. Docker Desktop est une option pour les utilisateurs avancés, rien de plus.'],
       ['Existe-t-il une application pour téléphone ?', 'Oui, pour Android, en aperçu. Elle fonctionne avec votre ordinateur : les documents et le modèle d’IA restent sur l’ordinateur. L’application pour iPhone arrive bientôt.'],
       ['Puis-je me fier aux réponses ?', 'Vérifiez-les. Les modèles d’IA sont de petits modèles locaux et peuvent se tromper. C’est pourquoi chaque réponse sur vos documents indique sa source, et une citation qui ne figure pas dans vos documents est signalée sous la réponse.'],

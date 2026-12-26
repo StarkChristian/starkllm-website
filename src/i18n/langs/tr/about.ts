@@ -13,7 +13,7 @@ export default {
   what: {
     h2: 'StarkLLM nedir',
     p: [
-      'StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli adımlardan önce size sormak için tasarlanmıştır.',
+      'StarkLLM, Windows ve Mac için özel, yerel öncelikli bir yapay zekâ asistanıdır. Mektuplarınızı ve belgelerinizi kendi bilgisayarınızda okur, yanıtı bulduğu sayfayla birlikte verir ve web sitelerinde ve bir proje klasöründe sizin için görevler yapar; önemli adımlardan önce size sormak için tasarlanmıştır.',
       'Tüm temel işlevler kendi makinenizde çalışır: belgeler, arama dizini ve yapay zekâ modelleri. İsteğe bağlı bir çevrimiçi özelliği açmadıkça hiçbir şey bilgisayarınızdan çıkmaz ve Ayarlar › Gizlilik ve ağ her bağlantıyı listeler.',
     ],
   },
@@ -43,11 +43,10 @@ export default {
     h2: 'Sırada ne var',
     lede: '2026 ve 2027 için planlar, söz değil. Her adım ancak test edildikten sonra yayımlanır.',
     items: [
-      { when: '2.7.0’dan beri', title: 'Telefonunuza doğrudan bir hat', text: 'Telefon ve bilgisayar önce doğrudan bir bağlantı dener; aktarıcı yedek yoldur. Bu, ağınıza bağlıdır ve her zaman mümkün olmaz. Şifreleme her iki durumda da uçtan uca kalır.' },
       { when: 'Sırada', title: 'Google Play’de Android uygulaması', text: 'Kapalı testten herkese açık bir sürüme.' },
       { when: 'Daha sonra', title: 'Kod için kendi korumalı alanı', text: 'Python kod bloklarındaki “Çalıştır” yeniden Docker olmadan, StarkLLM’in kendi korumalı alanında çalışacak.' },
       { when: 'Sürekli', title: 'Yeni hilelere hazır', text: 'Dolandırıcılık yöntemleri ve yapay zekâ asistanlarına yönelik saldırılar sürekli değişiyor. Yeni yöntemleri takip ediyor ve StarkLLM’in denetimlerini adım adım genişletiyoruz. Yeni bir sürümü yayımlamadan önce, onu giderek büyüyen bir örnek saldırı koleksiyonuyla test ediyoruz. Sırada planlanan: dosyaları gömülü kod gibi etkin içerik açısından denetlemek ve ödeme QR kodlarını basılı mektupla karşılaştırmak. Planlar değişebilir; bir sürümün gerçekte neler içerdiğini sürüm notları açıklar.' },
-      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on dilinin hepsinde; her dilde uygulamadan alınmış ekran görüntüleriyle.' },
+      { when: 'Sürekli', title: 'Her sayfa her dilde', text: 'Bu web sitesi uygulamanın on bir dilinin hepsinde. Bazı sayfalarda uygulamanın ekran görüntüleri henüz sizin dilinizde değil; adım adım yenileri ekleniyor.' },
     ],
   },
   related: {

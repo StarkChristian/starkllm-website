@@ -11,7 +11,7 @@ export default {
   what: {
     h2: 'Was StarkLLM ist',
     p: [
-      'StarkLLM ist ein privater KI-Assistent für Windows, der auf Ihrem eigenen Computer läuft. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen Computer, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, und ist so gebaut, dass er vor wichtigen Schritten fragt.',
+      'StarkLLM ist ein privater KI-Assistent für Windows und Mac, der auf Ihrem eigenen Computer läuft. Er liest Ihre Briefe und Dokumente auf Ihrem eigenen Computer, antwortet mit der Seite, auf der die Antwort steht, und erledigt Aufgaben für Sie auf Websites und in einem Projektordner, und ist so gebaut, dass er vor wichtigen Schritten fragt.',
       'Alle Kernabläufe laufen auf Ihrem Rechner: die Dokumente, der Suchindex und die KI-Modelle. Nichts verlässt Ihren Computer, solange Sie keine optionale Online-Funktion einschalten, und Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf.',
     ],
   },
@@ -41,11 +41,10 @@ export default {
     h2: 'Was als Nächstes kommt',
     lede: 'Pläne für 2026 und 2027, keine Versprechen. Jeder Schritt erscheint erst, wenn er getestet ist.',
     items: [
-      { when: 'Seit 2.7.0', title: 'Ein direkter Weg zu Ihrem Handy', text: 'Handy und Computer versuchen zuerst eine direkte Verbindung, mit dem Relay als Rückfallebene. Das hängt von den Netzen ab und ist nicht immer möglich. Die Verschlüsselung bleibt in jedem Fall Ende zu Ende.' },
       { when: 'Als Nächstes', title: 'Die Android-App bei Google Play', text: 'Vom geschlossenen Test zur öffentlichen Version.' },
       { when: 'Später', title: 'Eine eigene Sandbox für Code', text: '„Ausführen“ bei Python-Codeblöcken funktioniert wieder ohne Docker, in einer eigenen Sandbox von StarkLLM.' },
       { when: 'Laufend', title: 'Bereit für neue Tricks', text: 'Betrugsmaschen und Angriffe auf KI-Assistenten ändern sich ständig. Wir verfolgen neue Methoden und erweitern die Prüfungen von StarkLLM Schritt für Schritt. Vor jeder Veröffentlichung testen wir die neue Version mit einer wachsenden Sammlung von Beispielangriffen. Als Nächstes geplant: Dateien auf aktive Inhalte wie eingebetteten Code prüfen und Zahlungs-QR-Codes mit dem gedruckten Brief vergleichen. Pläne können sich ändern; was eine Version tatsächlich enthält, steht in den Versionshinweisen.' },
-      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen zehn Sprachen der App, mit Screenshots aus der App in jeder Sprache.' },
+      { when: 'Laufend', title: 'Jede Seite in jeder Sprache', text: 'Diese Website in allen elf Sprachen der App. Nicht jede Seite zeigt schon Screenshots der App in Ihrer Sprache; weitere kommen Schritt für Schritt.' },
     ],
   },
   related: {

@@ -44,7 +44,7 @@ export default {
         { k: 'Un dossier par expéditeur', v: 'Les courriers d’un même expéditeur forment un seul dossier, celui dont l’échéance est la plus proche en premier. Un courrier arrivé deux fois, en photo et en PDF, est signalé, tout comme un courrier qu’un courrier plus récent remplace.' },
         { k: 'Les échéances sur la page d’accueil', v: 'Échéances, rendez-vous et dates de paiement, avec le montant et la page. « Ajouter au calendrier » les enregistre dans un fichier de calendrier.' },
         { k: 'Les courriers arrivent tout seuls', v: 'Choisissez un dossier (par exemple celui de votre scanner) dans Paramètres › Courriers depuis un dossier, ou ajoutez un compte de messagerie dans Paramètres › Courriers reçus par e-mail.' },
-        { k: 'Répondre et transmettre', v: 'StarkLLM rédige une lettre de réponse en dix langues, et « Exporter pour mon conseiller fiscal » réunit les courriers financiers d’une année dans un seul fichier ZIP.' },
+        { k: 'Répondre et transmettre', v: 'StarkLLM rédige une lettre de réponse en onze langues, et « Exporter pour mon conseiller fiscal » réunit les courriers financiers d’une année dans un seul fichier ZIP.' },
       ],
       limits: 'Les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
     },
@@ -75,7 +75,7 @@ export default {
       h2: 'Photos et scans, lus sur votre ordinateur',
       lede: 'La reconnaissance de texte (OCR) transforme la photo d’un courrier ou une page scannée en texte que vous pouvez rechercher et citer comme n’importe quel autre document.',
       points: [
-        { k: 'Intégré', v: 'La reconnaissance de texte pour les dix langues de l’application (anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais) est incluse. Les pages sont redressées si nécessaire.' },
+        { k: 'Intégré', v: 'La reconnaissance de texte pour les onze langues de l’application (anglais, allemand, espagnol, français, italien, portugais, turc, arabe, persan, chinois et japonais) est incluse. Les pages sont redressées si nécessaire.' },
         { k: 'D’autres langues', v: 'Ajoutez d’autres langues de reconnaissance de texte dans Paramètres › Lecture des photos et des scans ; chacune est un petit fichier, téléchargé une seule fois.' },
         { k: 'Depuis votre téléphone', v: 'Photographiez un courrier avec l’application Android ; votre ordinateur le lit, et la photo est supprimée du téléphone après l’envoi.' },
       ],
@@ -190,7 +190,7 @@ export default {
       lede: 'Clairs et sombres, sobres et ludiques, ou à contraste élevé : de Gribouillis de nuit et Papier à Noir absolu et Contraste élevé clair, plus des thèmes à motifs comme Gribouillis et Nuit étoilée.',
       points: [
         { k: 'Changés instantanément', v: 'Vous en choisissez un dans Paramètres › Apparence ; le changement s’applique aussitôt et reste en place au prochain démarrage.' },
-        { k: 'Dix langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien, turc, arabe, persan, chinois et japonais, de droite à gauche pour l’arabe et le persan. Les dates suivent votre langue (hégire solaire en persan), ou le calendrier que vous choisissez dans Paramètres › Langue et région › Calendrier : grégorien, hégire solaire ou islamique.' },
+        { k: 'Onze langues', v: 'L’interface parle anglais, allemand, espagnol, français, italien, portugais, turc, arabe, persan, chinois et japonais, de droite à gauche pour l’arabe et le persan. Les dates suivent votre langue (hégire solaire en persan), ou le calendrier que vous choisissez dans Paramètres › Langue et région › Calendrier : grégorien, hégire solaire ou islamique.' },
       ],
     },
   ],
