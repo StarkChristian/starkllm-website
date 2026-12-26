@@ -1715,7 +1715,7 @@
     "StarkLLM tam olarak nedir, ne yapar?"
    ],
    "page": "/tr/about",
-   "match": "StarkLLM, Windows için özel, yerel öncelikli bir yapay zekâ asistanıdır"
+   "match": "StarkLLM, Windows ve Mac için özel, yerel öncelikli bir yapay zekâ"
   },
   {
    "id": "free",
@@ -2091,7 +2091,7 @@
     "Geri bildirimi veya sorunu nereye göndereyim?"
    ],
    "page": "/tr/contact",
-   "match": "E-posta: info@starkllm.com. Yanıtlar genellikle"
+   "match": "info@starkllm.com"
   },
   {
    "id": "creator",
@@ -2386,7 +2386,7 @@
     "StarkLLM’i terminalden kurabilir miyim?"
    ],
    "page": "/tr/manual",
-   "match": "Yakında: winget ve Homebrew ile kurulum. Yayımlandıktan sonra StarkLLM terminalden de",
+   "match": "Planlandı: winget ve Homebrew ile kurulum. Daha sonra StarkLLM terminalden de",
    "since": "2.9.0"
   },
   {

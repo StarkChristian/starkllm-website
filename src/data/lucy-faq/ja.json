@@ -101,7 +101,7 @@
     "これは何のアプリですか？"
    ],
    "page": "/ja/about",
-   "match": "StarkLLMは、Windows向けのプライベートでローカルファーストなAIアシスタントです"
+   "match": "StarkLLMは、WindowsとMac向けのプライベート"
   },
   {
    "id": "free",
@@ -418,7 +418,7 @@
     "サポートに連絡するには？"
    ],
    "page": "/ja/contact",
-   "match": "通常、営業日の24～48時間以内にお返事します"
+   "match": "info@starkllm.com"
   },
   {
    "id": "creator",
@@ -708,7 +708,7 @@
     "ターミナルから StarkLLM をインストールできますか？"
    ],
    "page": "/ja/manual",
-   "match": "近日対応：winget と Homebrew でのインス",
+   "match": "予定：winget と Homebrew でのイ",
    "since": "2.9.0"
   },
   {

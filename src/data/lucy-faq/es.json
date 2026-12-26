@@ -308,7 +308,7 @@
     "¿Qué puedo hacer con StarkLLM?"
    ],
    "page": "/es/about",
-   "match": "StarkLLM es un asistente de IA privado y local para Windows"
+   "match": "StarkLLM es un asistente de IA privado y local para Windows y Mac."
   },
   {
    "id": "free",
@@ -648,7 +648,7 @@
     "¿Dónde reporto un fallo o un bug?"
    ],
    "page": "/es/contact",
-   "match": "Correo electrónico: info@starkllm.com. Respuesta habitual"
+   "match": "info@starkllm.com"
   },
   {
    "id": "creator",
@@ -937,7 +937,7 @@
     "¿Puedo instalar StarkLLM desde el terminal?"
    ],
    "page": "/es/manual",
-   "match": "Pronto: instalar con winget y Homebrew. Tras la publicación, StarkLLM también se podrá",
+   "match": "Previsto: instalar con winget y Homebrew. Más adelante, StarkLLM también se",
    "since": "2.9.0"
   },
   {

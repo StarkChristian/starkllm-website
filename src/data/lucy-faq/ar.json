@@ -181,7 +181,7 @@
   {
    "id": "what",
    "page": "/ar/about",
-   "match": "مساعد ذكاء اصطناعي خاص لنظام Windows، يعمل محليًا في",
+   "match": "StarkLLM مساعد ذكاء اصطناعي خاص لنظام Windows وMac، يعمل محليًا في",
    "q": [
     "ما هو StarkLLM؟",
     "ماذا يفعل StarkLLM؟",
@@ -530,7 +530,7 @@
   {
    "id": "contact",
    "page": "/ar/contact",
-   "match": "البريد الإلكتروني: info@starkllm.com",
+   "match": "info@starkllm.com",
    "q": [
     "كيف أتواصل معكم؟",
     "ما عنوان بريدكم الإلكتروني؟",
@@ -839,7 +839,7 @@
     "هل يمكنني تثبيت StarkLLM من الطرفية؟"
    ],
    "page": "/ar/manual",
-   "match": "قريبًا: التثبيت باستخدام winget و Homebrew. بعد الإصدار يمكن تثبيت StarkLLM من الطرفية",
+   "match": "مخطط له: التثبيت باستخدام winget و Homebrew. لاحقًا، يُراد أن يمكن تثبيت",
    "since": "2.9.0"
   },
   {
