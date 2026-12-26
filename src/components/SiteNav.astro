@@ -7,6 +7,8 @@ import { common } from '../i18n/site';
 const { lang = 'en', path = '/' } = Astro.props as { lang?: Lang; path?: string };
 const t = common[lang].nav;
 const switchTo = langsFor(path).filter((l) => l !== lang);
+// The /legal notice pages exist only in the newer languages; the switch also offers the German originals and the English translation.
+const legalMore = path.replace(/\/$/, '') === '/legal' ? [{ l: 'de' as Lang, href: '/impressum' }, { l: 'en' as Lang, href: '/privacy-policy' }] : [];
 const items = [
   { href: '/', label: t.home },
   { href: '/features', label: t.features },
@@ -31,7 +33,7 @@ const here = path.replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
     </div>
     <ul class="nav-tools" role="list">
       {switchTo.length > 0 && (
-        <li class="lang"><details><summary aria-label={`${t.language}: ${languages[lang].name}`}><Icon name="globe" size={17} />{lang.toUpperCase()}</summary><div class="lang-menu">{switchTo.map((l) => <a href={localePath(l, path)} hreflang={l} lang={l} dir={dirOf(l) === "rtl" ? "rtl" : undefined}>{languages[l].name}</a>)}</div></details></li>
+        <li class="lang"><details><summary aria-label={`${t.language}: ${languages[lang].name}`}><Icon name="globe" size={17} />{lang.toUpperCase()}</summary><div class="lang-menu">{switchTo.map((l) => <a href={localePath(l, path)} hreflang={l} lang={l} dir={dirOf(l) === "rtl" ? "rtl" : undefined}>{languages[l].name}</a>)}{legalMore.map((m) => <a href={m.href} hreflang={m.l} lang={m.l}>{languages[m.l].name}</a>)}</div></details></li>
       )}
       <li><button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label={t.theme} title={t.theme}><Icon name="moon" size={19} class="ico-moon" /><Icon name="sun" size={19} class="ico-sun" /></button></li>
       <li><a class="icon-btn" href="https://github.com/StarkChristian/StarkLLM" target="_blank" rel="noopener" aria-label={t.github} title={t.github}><Icon name="github" size={19} /></a></li>

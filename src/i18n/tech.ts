@@ -153,7 +153,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'The speech recognition model (Whisper base, about 140 MB) is downloaded on the first voice input, and Whisper large-v3-turbo (about 1.6 GB) on the first recording. At the Offline level, recordings use the smaller model if it is on the computer.'),
     },
     'tech-themes': {
-      title: 'Themes | StarkLLM', eyebrow: 'Appearance',
+      title: 'How themes work | StarkLLM', eyebrow: 'Appearance',
       shot: 'appearance', shotAlt: 'StarkLLM settings, Appearance: the theme gallery',
       h1: 'Themes', lede: 'Dark or light, calm or playful, or high contrast for low vision: StarkLLM has 23 themes.',
       sections: [
@@ -284,7 +284,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
         'Das Spracherkennungsmodell (Whisper base, etwa 140 MB) wird bei der ersten Spracheingabe heruntergeladen, Whisper large-v3-turbo (etwa 1,6 GB) bei der ersten Aufnahme. In der Stufe „Offline“ nutzen Aufnahmen das kleinere Modell, wenn es auf dem Computer ist.'),
     },
     'tech-themes': {
-      title: 'Farbschemata | StarkLLM', eyebrow: 'Darstellung',
+      title: 'Wie Farbschemata funktionieren | StarkLLM', eyebrow: 'Darstellung',
       shot: 'appearance', shotAlt: 'StarkLLM-Einstellungen, Darstellung: die Auswahl der Farbschemata',
       h1: 'Farbschemata', lede: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet 23 Farbschemata.',
       sections: [

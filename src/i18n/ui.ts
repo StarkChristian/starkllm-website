@@ -160,5 +160,9 @@ export function alternatesFor(path: string): { hreflang: string; href: string }[
   const langs = langsFor(path);
   if (langs.length < 2) return [];
   const x = XDEFAULT[key(path)] ? SITE + XDEFAULT[key(path)] : absoluteUrl(langs.includes(defaultLang) ? defaultLang : langs[0], path);
-  return [...langs.map((l) => ({ hreflang: langTag(l), href: absoluteUrl(l, path) })), { hreflang: 'x-default', href: x }];
+  const extra = key(path) === '/legal' ? [{ hreflang: 'de', href: SITE + '/impressum' }] : [];
+  return [...langs.map((l) => ({ hreflang: langTag(l), href: absoluteUrl(l, path) })), ...extra, { hreflang: 'x-default', href: x }];
 }
+
+/** The German imprint answers the /legal notice pages of the other languages: it carries the same hreflang group. */
+export const imprintAlternates = () => alternatesFor('/legal');

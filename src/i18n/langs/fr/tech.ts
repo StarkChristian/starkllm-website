@@ -135,7 +135,7 @@ const pages = {
       'Le modèle de reconnaissance vocale (Whisper base, environ 140 Mo) est téléchargé à la première saisie vocale, et Whisper large-v3-turbo (environ 1,6 Go) au premier enregistrement. Au niveau « Hors ligne », les enregistrements utilisent le modèle plus petit s’il est sur l’ordinateur.'),
   },
   'tech-themes': {
-    title: 'Thèmes | StarkLLM', eyebrow: 'Apparence',
+    title: 'Comment fonctionnent les thèmes | StarkLLM', eyebrow: 'Apparence',
     shot: 'appearance', shotAlt: 'Les paramètres de StarkLLM, Appearance : la galerie de thèmes (interface en anglais)',
     h1: 'Thèmes', lede: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose 23 thèmes.',
     sections: [
