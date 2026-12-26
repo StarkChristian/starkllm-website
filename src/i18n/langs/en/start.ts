@@ -7,7 +7,7 @@ export default {
   },
   hero: {
     news: 'New in 2.7.0',
-    newsText: 'StarkLLM now speaks ten languages',
+    newsText: 'StarkLLM now speaks eleven languages',
     h1: ['Ask your documents.', 'Keep them on your computer.'],
     lede: 'StarkLLM is an AI assistant that runs on your own computer: it reads your letters and documents, answers your questions with the source page, and also works offline.',
     cta1: 'Download for Windows',
@@ -26,7 +26,7 @@ export default {
     h2: 'What it does for you.',
     lede: 'Nine of the things StarkLLM does, every one of them on your computer unless it says otherwise.',
     items: [
-      { tag: 'Inbox', title: 'Letters, read and filed', text: 'Bills, reminders, tax notices and contracts in ten languages: sender, amounts, accounts and deadlines, each found word for word on a page. One case per sender, the nearest deadline first.', shot: '02-inbox', size: 'w4' },
+      { tag: 'Inbox', title: 'Letters, read and filed', text: 'Bills, reminders, tax notices and contracts in eleven languages: sender, amounts, accounts and deadlines, each found word for word on a page. One case per sender, the nearest deadline first.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Sources you can open', text: 'Click a source under an answer and the document opens at that page, with the passage marked.', shot: '04-source-page', size: 'w2' },
       { tag: 'Safety', title: 'Warnings for fake letters', text: 'A red warning appears when a letter asks for payment by gift card, voucher or crypto, through a link or to a new account, or hides a note to AI assistants.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Books', title: 'Whole books', text: 'Large documents get chapter summaries in the background, so "How does it end?" gets an answer, with the pages.', shot: '06-book-summary', size: 'w2' },
@@ -92,7 +92,7 @@ export default {
     items: [
       ['Is StarkLLM free?', 'Yes. StarkLLM is free and open source under the Apache 2.0 license, for personal, research and commercial use. There is no online account to create (StarkLLM uses local accounts on your computer), no subscription and no paid tier.'],
       ['Does anything leave my computer?', 'Not unless you switch it on. Web search, web tasks, cloud models, imports from the web, market prices, the phone relay, the update check and the other connections listed on the Privacy page are off until you turn them on or start them. Settings › Privacy & network lists every connection, and the Offline level of the privacy switch refuses all of them. Commands you allow in the terminal and tool servers you add run as your own programs and are not covered by that list.'],
-      ['What does my computer need?', 'Windows 10 or 11 (64-bit), 16 GB of RAM (8 GB at least), 15 GB of free disk space and Ollama, which StarkLLM can install for you. A graphics card is optional, but strongly recommended: an NVIDIA card with 6 GB or more of its own memory makes answers much faster; integrated AMD Radeon and Intel Arc or Iris graphics are used too. Mac: coming soon. The Mac version is in its final tests and will be released soon, signed with our Apple developer certificate.'],
+      ['What does my computer need?', 'Windows 10 or 11 (64-bit), or a Mac with Apple silicon (M1 or newer) and macOS 15 or newer; 16 GB of RAM (8 GB at least), 15 GB of free disk space and Ollama, which StarkLLM can install for you. A graphics card is optional, but strongly recommended: an NVIDIA card with 6 GB or more of its own memory makes answers much faster; integrated AMD Radeon and Intel Arc or Iris graphics are used too. Mac: coming soon. The Mac version is in its final tests and will be released soon, signed with our Apple developer certificate.'],
       ['Do I need Docker?', 'No. Since version 2.2 StarkLLM brings its own engine inside the installer. Docker Desktop is an option for advanced users, nothing more.'],
       ['Is there a phone app?', 'Yes, for Android, as a preview. It works together with your computer: the documents and the AI model stay on the computer. The iPhone app is coming soon.'],
       ['Can I trust the answers?', 'Check them. The AI models are small local models and can be wrong. That is why every answer about your documents names its source, and a quotation that is not in your documents is flagged under the answer.'],

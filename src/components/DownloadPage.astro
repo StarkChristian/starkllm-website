@@ -28,7 +28,9 @@ const has270 = maj > 2 || (maj === 2 && min >= 7);
 // 2.9.0: the first Mac version (Apple silicon). Shown only when the release has the disk image (src/i18n/release290.ts).
 const mac = macText(lang);
 const macFile = hasMac ? RELEASE.mac! : undefined;
-const macSize = macFile ? `${(macFile.size / 1_000_000).toLocaleString(languages[lang].locale.replace('_', '-'), { minimumFractionDigits: 1, maximumFractionDigits: 1 })} MB` : '';
+// the same unit word as the Windows size in src/i18n/langs/<lang>/download.ts
+const MB_UNIT: Partial<Record<Lang, string>> = { fr: 'Mo', ar: 'ميغابايت', fa: 'مگابایت' };
+const macSize = macFile ? `${(macFile.size / 1_000_000).toLocaleString(languages[lang].locale.replace('_', '-'), { minimumFractionDigits: 1, maximumFractionDigits: 1 })} ${MB_UNIT[lang] ?? 'MB'}` : '';
 const np = newsPill(lang);
 const pill = np ?? (has260 && !quiet ? { ...n, anchor: '' } : undefined);
 // Persian pages write the version in Persian digits (۲٫۷٫۲); every other language as it is.

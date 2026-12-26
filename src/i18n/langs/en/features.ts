@@ -45,7 +45,7 @@ export default {
         { k: 'Cases per sender', v: 'Letters of one sender become one case, the case with the nearest deadline first. A letter that came twice, as a photo and as a PDF, is marked, and so is a letter that a newer letter replaces.' },
         { k: 'Deadlines on the start page', v: 'Deadlines, appointments and payment dates with the amount and the page. "Add to calendar" saves them as a calendar file.' },
         { k: 'Letters come in by themselves', v: 'Choose a folder (for example your scanner\'s) in Settings › Letters from a folder, or add a mail account in Settings › Letters from e-mail.' },
-        { k: 'Reply and hand over', v: 'StarkLLM drafts a reply letter in ten languages, and "Export for my tax advisor" puts a year\'s financial letters into one ZIP file.' },
+        { k: 'Reply and hand over', v: 'StarkLLM drafts a reply letter in eleven languages, and "Export for my tax advisor" puts a year\'s financial letters into one ZIP file.' },
       ],
       limits: 'Letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
     },
@@ -76,7 +76,7 @@ export default {
       h2: 'Photos and scans, read on your computer',
       lede: 'Text recognition (OCR) turns a photo of a letter or a scanned page into text you can search and cite like any other document.',
       points: [
-        { k: 'Built in', v: 'Text recognition for the ten languages of the app (English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese) is included. Pages are turned upright if needed.' },
+        { k: 'Built in', v: 'Text recognition for the eleven languages of the app (English, German, Spanish, French, Italian, Portuguese, Turkish, Arabic, Persian, Chinese and Japanese) is included. Pages are turned upright if needed.' },
         { k: 'More languages', v: 'Add other text-recognition languages in Settings › Reading photos and scans; each is a small file, downloaded once.' },
         { k: 'From your phone', v: 'Take a photo of a letter with the Android app; your computer reads it, and the photo is deleted on the phone after sending.' },
       ],
@@ -191,7 +191,7 @@ export default {
       lede: 'Light and dark, calm and playful, or high contrast: from Doodle Night and Paper to True Black and High Contrast Light, plus pattern themes such as Doodle and Starry Night.',
       points: [
         { k: 'Switched at once', v: 'You pick one in Settings › Appearance; the change shows at once and stays for the next start.' },
-        { k: 'Ten languages', v: 'The interface speaks English, German, Spanish, French, Italian, Turkish, Arabic, Persian, Chinese and Japanese, with a right-to-left layout for Arabic and Persian. Dates follow your language (Solar Hijri in Persian), or the calendar you choose in Settings › Language & Locale › Calendar: Gregorian, Solar Hijri or Islamic.' },
+        { k: 'Eleven languages', v: 'The interface speaks English, German, Spanish, French, Italian, Portuguese, Turkish, Arabic, Persian, Chinese and Japanese, with a right-to-left layout for Arabic and Persian. Dates follow your language (Solar Hijri in Persian), or the calendar you choose in Settings › Language & Locale › Calendar: Gregorian, Solar Hijri or Islamic.' },
       ],
     },
   ],

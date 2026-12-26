@@ -14,7 +14,7 @@ export default {
   what: {
     h2: 'What StarkLLM is',
     p: [
-      'StarkLLM is a private, local-first AI assistant for Windows. It reads your letters and documents on your own computer, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, and it is built to ask before important steps.',
+      'StarkLLM is a private, local-first AI assistant for Windows and Mac. It reads your letters and documents on your own computer, answers with the page it found the answer on, and does tasks for you on websites and in a project folder, and it is built to ask before important steps.',
       'Every core workflow runs on your machine: the documents, the search index and the AI models. Nothing leaves your computer unless you turn on an optional online feature, and Settings › Privacy & network lists every connection.',
     ],
   },
@@ -44,11 +44,10 @@ export default {
     h2: 'What comes next',
     lede: 'Plans for 2026 and 2027, not promises. Each step ships only when it is tested.',
     items: [
-      { when: 'Since 2.7.0', title: 'A direct line to your phone', text: 'Phone and computer try a direct connection first, with the relay as the fallback. It depends on the networks and is not always possible. The encryption stays end to end either way.' },
       { when: 'Next', title: 'The Android app on Google Play', text: 'From the closed test to a public release.' },
       { when: 'Later', title: 'Its own sandbox for code', text: '"Run" on Python code blocks works again without Docker, inside a sandbox of StarkLLM\'s own.' },
       { when: 'Ongoing', title: 'Ready for new tricks', text: 'Scams and attacks on AI assistants keep changing. We follow new methods and extend StarkLLM\'s checks step by step. Before each version is released, we test it against a growing collection of sample attacks. Planned next: checking files for active content such as embedded code, and comparing payment QR codes with the printed letter. Plans can change; the release notes describe what a version actually contains.' },
-      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all ten languages of the app, with screenshots of the app in each language.' },
+      { when: 'Ongoing', title: 'Every page in every language', text: 'This website in all eleven languages of the app. Not every page shows screenshots of the app in your language yet; more are added step by step.' },
     ],
   },
   related: {

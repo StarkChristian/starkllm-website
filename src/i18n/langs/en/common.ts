@@ -29,7 +29,7 @@ export default {
     codeSigning: 'Code signing policy',
     privacyEn: 'Privacy policy (English translation)',
     disclaimer: 'Provided "as is", without warranty or liability. Answers come from local AI models and can be wrong: check the source for anything important.',
-    site: 'This website sets no cookies, uses no analytics and loads nothing from other servers.',
+    site: 'This website sets no cookies and uses no analytics. It loads nothing from other servers, except Cloudflare\'s check against automated sign-ups, and only when you start typing in the newsletter field.',
     bottom: '© 2026 Christian Stark · Apache 2.0',
   },
   trust: [
@@ -55,7 +55,7 @@ export default {
   cta: {
     h2: 'Try it with your own documents.',
     text: 'Free for personal, research and commercial use. Windows 10 and 11, 64-bit.',
-    btn: 'Download for Windows',
+    btn: 'Download for Windows or Mac',
     alt: 'Read the manual',
   },
   limits: 'Limits',
