@@ -299,7 +299,7 @@
                 <h2>7. Visão geral da instalação</h2>
                 <p>A instalação tem três etapas; nada precisa ser preparado antes:</p>
                 <ol>
-                    <li>Instale o <code>StarkLLM-v2.9.0-Setup.exe</code> (recomendado). O motor faz parte do instalador; o Docker Desktop e o WSL2 não são necessários.</li>
+                    <li>Instale o <code>StarkLLM-v2.9.1-Setup.exe</code> (recomendado). O motor faz parte do instalador; o Docker Desktop e o WSL2 não são necessários.</li>
                     <li>Inicie o StarkLLM. Se o Ollama estiver ausente, escolha &ldquo;Instalar o Ollama para mim&rdquo; ou instale-o você mesmo em <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</li>
                     <li>Na primeira inicialização, o aplicativo baixa os modelos de IA (cerca de 3 a 10 GB), mostra o progresso e depois exibe o StarkLLM na própria janela. Opcional: baixe os modelos você mesmo em um terminal (o modelo de chat que cabe no seu computador, veja a seção 6, por exemplo qwen3:4b):
                         <div class="code-block">
@@ -314,7 +314,7 @@
 
             <section id="first-launch">
                 <h2>8. Iniciando o StarkLLM</h2>
-                <p>O StarkLLM v2.9.0 roda na própria janela, como um programa normal do Windows. Use o instalador (não existe versão portátil desde a 2.0.13). As opções de inicialização:</p>
+                <p>O StarkLLM v2.9.1 roda na própria janela, como um programa normal do Windows. Use o instalador (não existe versão portátil desde a 2.0.13). As opções de inicialização:</p>
 
                 <div class="alert info" style="margin-bottom: 1rem;">
                     <strong>A primeira inicialização:</strong> Na primeira vez, o aplicativo de desktop inicia o motor integrado e o Ollama
@@ -324,12 +324,12 @@
 
                 <div class="alert info" id="signature">
                     <h4>Confira a assinatura do instalador</h4>
-                    <p>Desde a v2.1.2, o instalador, o StarkLLM.exe e o desinstalador são assinados por &ldquo;Open Source Developer Christian Stark&rdquo; (certificado Certum com carimbo de data e hora), para que o Windows possa verificar o editor. Para conferir: clique com o botão direito em <code>StarkLLM-v2.9.0-Setup.exe</code>, escolha <strong>Propriedades</strong> e abra <strong>Assinaturas Digitais</strong>. O signatário deve ser &ldquo;Open Source Developer Christian Stark&rdquo; e, em <strong>Detalhes</strong>, deve constar &ldquo;Esta assinatura digital está OK&rdquo;. Compare também a soma de verificação SHA-256 com a da <a href="/pt/download">página de download</a>.</p>
+                    <p>Desde a v2.1.2, o instalador, o StarkLLM.exe e o desinstalador são assinados por &ldquo;Open Source Developer Christian Stark&rdquo; (certificado Certum com carimbo de data e hora), para que o Windows possa verificar o editor. Para conferir: clique com o botão direito em <code>StarkLLM-v2.9.1-Setup.exe</code>, escolha <strong>Propriedades</strong> e abra <strong>Assinaturas Digitais</strong>. O signatário deve ser &ldquo;Open Source Developer Christian Stark&rdquo; e, em <strong>Detalhes</strong>, deve constar &ldquo;Esta assinatura digital está OK&rdquo;. Compare também a soma de verificação SHA-256 com a da <a href="/pt/download">página de download</a>.</p>
                     <p>Se o SmartScreen ou o Smart App Control ainda emitir um aviso, continue apenas se o nome e a soma de verificação coincidirem (no SmartScreen: <strong>Mais informações</strong> &rsaquo; <strong>Executar assim mesmo</strong>). Caso contrário, não execute o arquivo: baixe-o de novo e avise-nos em <a href="mailto:info@starkllm.com">info@starkllm.com</a>. Nunca desative o Smart App Control, o SmartScreen nem outras configurações de segurança para instalar o StarkLLM.</p>
                 </div>
 
                 <h3>Opção 1 &mdash; O instalador do Windows (recomendado)</h3>
-                <p>Execute o <code>StarkLLM-v2.9.0-Setup.exe</code> para instalar o aplicativo nativo do Windows. Ele cria atalhos na área de trabalho e no menu Iniciar. Ao iniciá-lo, ele inicia o motor integrado e o Ollama, baixa os modelos que faltam e depois exibe o StarkLLM na própria janela. Os dados ficam em <code>%APPDATA%\StarkLLM\data</code>; a pasta da base de conhecimento é <code>Documents\StarkLLM Knowledge Base</code>. Quando você fecha o StarkLLM, o motor também é encerrado.</p>
+                <p>Execute o <code>StarkLLM-v2.9.1-Setup.exe</code> para instalar o aplicativo nativo do Windows. Ele cria atalhos na área de trabalho e no menu Iniciar. Ao iniciá-lo, ele inicia o motor integrado e o Ollama, baixa os modelos que faltam e depois exibe o StarkLLM na própria janela. Os dados ficam em <code>%APPDATA%\StarkLLM\data</code>; a pasta da base de conhecimento é <code>Documents\StarkLLM Knowledge Base</code>. Quando você fecha o StarkLLM, o motor também é encerrado.</p>
 
                 <h3>Opção 2 &mdash; A partir do código-fonte com Docker Compose (desenvolvedores)</h3>
                 <p>Para desenvolvimento, ambientes sem interface ou servidores, inicie o motor a partir do código-fonte no GitHub em contêineres (precisa do Docker):</p>
