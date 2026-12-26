@@ -1,0 +1,6 @@
+// StarkLLM 2.9.1 (it): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). Small fixes only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.9.1 (src/i18n/release281.ts).
+export default {
+  "title": "Pagare e accedere sono sempre passi Suoi nelle attività web",
+  "notes": "- **Pagamenti, acquisti, trasferimenti di denaro e accesso.** In un'attività web StarkLLM non esegue questi passi al posto Suo, nemmeno dopo un sì. Quando ne è sicuro, l'attività si ferma prima del passo e la sua risposta Le dice quale passo resta a Lei. Quando non ne è sicuro, chiede prima: la domanda dice che il clic potrebbe pagare, acquistare o eseguire un accesso, e con \"Non permettere\" il passo resta a Lei. Prima di prenotare, inviare o eliminare, StarkLLM Le chiede conferma, come finora.\n- **Attività web pianificate.** Quando un'attività pianificata si ferma prima di un passo di questo tipo, l'elenco delle attività pianificate lo indica.\n- **Risposte contrassegnate.** Corretto il modo in cui vengono contrassegnate le risposte tratte dai Suoi documenti e dalla ricerca web.\n\nI Suoi documenti e le Sue chat restano come sono."
+};

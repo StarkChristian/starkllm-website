@@ -8,6 +8,7 @@ import { RELEASE } from '../data/release';
 // nothing of 2.8.1 appears before the latest release is 2.8.1 or newer. To show it earlier (for a preview), change
 // SINCE_281; to hide it again, raise it.
 // 2.8.2 to 2.8.4 work the same way: src/i18n/langs/<lang>/release282.ts to release284.ts, SINCE_282 to SINCE_284 (no help note).
+// 2.9.1 (release291.ts) is one change, like 2.8.5: only a changelog entry, no SINCE_ switch (released('2.9.1') in the changelog).
 // 2.9.0 too (release290.ts, SINCE_290); its files also hold the words of the first Mac version (`mac`, see src/i18n/release290.ts).
 export type Point = { k: string; v: string };
 export type Notes = { title: string; notes: string };
@@ -54,6 +55,7 @@ export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts
 export const rel283 = byFolder<Rel281>(import.meta.glob('./langs/*/release283.ts', { eager: true, import: 'default' }));
 export const rel284 = byFolder<Rel281>(import.meta.glob('./langs/*/release284.ts', { eager: true, import: 'default' }));
 export const rel290 = byFolder<Rel281>(import.meta.glob('./langs/*/release290.ts', { eager: true, import: 'default' }));
+const rel291 = byFolder<Notes>(import.meta.glob('./langs/*/release291.ts', { eager: true, import: 'default' }));  // one change: only a changelog entry
 const rel285 = byFolder<Notes>(import.meta.glob('./langs/*/release285.ts', { eager: true, import: 'default' }));  // one repair: only a changelog entry
 const rel272 = byFolder<Notes>(import.meta.glob('./langs/*/release272.ts', { eager: true, import: 'default' }));
 const rel271 = byFolder<Notes>(import.meta.glob('./langs/*/release271.ts', { eager: true, import: 'default' }));
@@ -81,10 +83,10 @@ export const has290 = atLeast(RELEASE.version, SINCE_290);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0), if there is one for this language.
+/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0, 2.9.1), if there is one for this language.
  * 2.9.0 has one in English too: the site shows a shorter text than the app's release notes. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
-  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
+  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290, '2.9.1': rel291 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
   if (r?.title && r.notes) return { title: r.title, notes: r.notes };
   const o = relOld[lang]?.[version];
   return o?.title && o.notes ? { title: o.title, notes: o.notes } : undefined;

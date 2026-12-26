@@ -1,0 +1,6 @@
+// StarkLLM 2.9.1 (fr): changelog entry, translated from the release notes of the app (RELEASE_NOTES.md). Small fixes only, so
+// no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.9.1 (src/i18n/release281.ts).
+export default {
+  "title": "Payer et se connecter restent toujours vos propres étapes dans les tâches web",
+  "notes": "- **Paiements, achats, virements et connexion.** Dans une tâche web, StarkLLM ne fait pas ces étapes à votre place, même après un oui. Quand il en est sûr, la tâche s'arrête avant l'étape et sa réponse vous indique l'étape qui vous reste. Quand il n'en est pas sûr, il demande d'abord : la question dit que le clic pourrait payer, acheter ou vous connecter, et « Ne pas autoriser » vous laisse l'étape. Avant de réserver, d'envoyer ou de supprimer, StarkLLM vous demande toujours votre accord, comme jusqu'ici.\n- **Tâches web planifiées.** Quand une tâche planifiée s'arrête avant une telle étape, la liste des tâches planifiées l'indique.\n- **Réponses marquées.** Correction de la façon dont sont marquées les réponses issues de vos documents et de la recherche web.\n\nVos documents et vos conversations restent tels quels."
+};
