@@ -101,6 +101,12 @@
   .nav-menu[popover] { display: flex; position: static; inset: auto; width: auto; margin: 0; padding: 0; border: 0; background: none; overflow: visible; color: inherit; }
   .nav-menu .nav-get-in { display: none; }
 }
+/* 1024-1279 px: longer menu words (de, fr) need tighter links so the bar does not run past the window */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav-menu a.nav-link { padding-inline: 0.4rem; white-space: nowrap; }
+  .nav-menu, .nav-menu > ul, .nav-tools { gap: 0; }
+  .lang summary { padding-inline: 0.45rem; }
+}
 
 /* ---- footer ------------------------------------------------------------------------------------------------------ */
 .site-foot { margin-top: var(--space-3xl); border-top: 1px solid var(--line); background: var(--bg-2); padding-block: var(--space-2xl) var(--space-l); font-size: var(--step--1); color: var(--fg-3); }

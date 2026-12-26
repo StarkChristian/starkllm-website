@@ -1,16 +1,39 @@
 ---
+// 404 (one file for the whole site, as GitHub Pages serves it). It shows Lucy's "lost" line and four links in every
+// language; a small script picks the block of the language in the address (/de/..., /fa/...), English otherwise.
+// An address under /en/ (English has no prefix) is sent to the same page without it.
 import SiteLayout from '../layouts/SiteLayout.astro';
-import LegacyBody from '../components/LegacyBody.astro';
 import Lucy from '../components/Lucy.astro';
 import { lucy } from '../i18n/lucy';
-import head from '../content-html/404.head.html?raw';
-import main from '../content-html/404.main.html?raw';
-const t = lucy.en;
+import { common } from '../i18n/site';
+import { languages, localePath, dirOf, type Lang } from '../i18n/ui';
+const langs = Object.keys(languages) as Lang[];
+const pick = `(function(){try{
+var p=location.pathname;
+if(/^\\/en(\\/|$)/.test(p)){location.replace((p.replace(/^\\/en/,'')||'/')+location.search+location.hash);return}
+var m=p.match(/^\\/([a-z]{2})(\\/|$)/),l=m&&m[1];
+var b=l&&document.querySelector('[data-lost-lang="'+l+'"]');
+if(!b)return;
+document.querySelector('[data-lost-lang="en"]').hidden=true;b.hidden=false;
+}catch(e){}})()`;
 ---
-<SiteLayout canonical="" title={"Page Not Found (404) | StarkLLM"} description="This page does not exist (any more). The start page, the download and the help pages of StarkLLM are one click away." headExtra={head} path="/404">
+<SiteLayout canonical="" title={"Page Not Found (404) | StarkLLM"} description="This page does not exist (any more). The start page, the download and the help pages of StarkLLM are one click away." headExtra={'<meta name="robots" content="noindex, follow">'} path="/404">
   <div class="lucy-lost">
     <div class="lucy-walker"><div class="lucy-flip"><Lucy lang="en" state="walk" size={90} uid="lucy-lost" /></div></div>
   </div>
-  <p class="lucy-lost-line">{t.lost.line} <a href="/">{t.lost.back}</a></p>
-  <div class="wrap prose"><LegacyBody html={main} /></div>
+  <div class="wrap" style="text-align:center;max-width:44rem;margin-inline:auto;padding-block:var(--space-l) var(--space-2xl)">
+    {langs.map((l) => (
+      <section data-lost-lang={l} lang={l} dir={dirOf(l)} hidden={l !== 'en'}>
+        <p class="eyebrow">404</p>
+        <h1 style="font-size:var(--step-3);margin-block:var(--space-xs) var(--space-m)">{lucy[l].lost.line}</h1>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn primary" href={localePath(l, '/')}>{lucy[l].lost.back}</a>
+          <a class="btn" href={localePath(l, '/features')}>{common[l].nav.features}</a>
+          <a class="btn" href={localePath(l, '/download')}>{common[l].nav.download}</a>
+          <a class="btn" href={localePath(l, '/help')}>{common[l].nav.help}</a>
+        </div>
+      </section>
+    ))}
+  </div>
+  <script is:inline set:html={pick} />
 </SiteLayout>
