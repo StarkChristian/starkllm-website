@@ -2,5 +2,5 @@
 // no news pill, manual section or feature point. Nothing shows before the GitHub release is 2.9.1 (src/i18n/release281.ts).
 export default {
   "title": "Nelle attività web pagare è sempre un passo Suo",
-  "notes": "- **Pagamenti, acquisti e trasferimenti di denaro.** In un'attività web StarkLLM non propone più di premere un pulsante che paga, compra o sposta denaro, nemmeno dopo un sì. L'attività si ferma prima, e la sua risposta Le dice quale passo resta a Lei. Lo stesso vale per ogni pulsante di un modulo che chiede una carta. Prenotare, inviare ed eliminare Le chiedono sempre prima, come finora.\n\nNon è cambiato nient'altro. I Suoi documenti e le Sue chat restano come sono."
+  "notes": "- **Pagamenti, acquisti e trasferimenti di denaro.** In un'attività web StarkLLM non propone più di premere un pulsante che paghi, compri o sposti denaro, nemmeno dopo un sì. L'attività si ferma prima, e la sua risposta Le dice quale passo resta a Lei. Lo stesso vale per ogni pulsante di un modulo che chieda una carta. Prima di prenotare, inviare o eliminare, StarkLLM Le chiede conferma, come finora.\n\nNon è cambiato nient'altro. I Suoi documenti e le Sue chat restano come sono."
 };
