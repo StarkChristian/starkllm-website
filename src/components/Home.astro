@@ -49,7 +49,7 @@ const webName = has280 ? 'Lucy by StarkLLM' : 'StarkLLM';
 <section class="hero dhero" id="desk" aria-labelledby="hero-h">
   <div class="wrap-wide dhero-grid">
     <div class="htx">
-      {pill && <a class="news" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span><Icon name="arrow" size={15} /></a>}
+      {pill && <a class="news" href={L('/changelog') + pill.anchor}><b><bdi dir="ltr" data-hero-version>{pill.tag}</bdi></b><span>{pill.pill}</span><Icon name="arrow" size={15} /></a>}
       <h1 id="hero-h"><span>{c.hero.h1[0]}</span> <span class="b">{c.hero.h1[1]}</span></h1>
       <p class="lede">{c.hero.lede}</p>
       <div class="btn-row acts">

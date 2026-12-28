@@ -10,10 +10,11 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = themesText[lang];
 const groups: ThemeGroup[] = ['dark', 'light', 'contrast', 'pattern'];
+import { themesNew } from '../data/themesGate';
 ---
 <div class="wrap">
   <header class="page-hero">
-    <span class="eyebrow">{t.since}</span>
+    {themesNew && <span class="eyebrow">{t.since}</span>}
     <h1>{t.page.h1}</h1>
     <p class="lede">{themeFill(t.page.lede, lang)}</p>
     <p class="small muted">{t.page.zoomHint}</p>

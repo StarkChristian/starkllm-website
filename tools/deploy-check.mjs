@@ -3,7 +3,8 @@
 // Stops with exit code 1 when the newsletter endpoint is missing or differs from the source, when _headers is missing or
 // still has its placeholder, when a header line is longer than Cloudflare's 2,000 characters, or when a page has an inline
 // script whose hash is not in the CSP (the browser would block it) or an inline event handler, or when a page was
-// built with one of Cloudflare's Turnstile test keys.
+// built with one of Cloudflare's Turnstile test keys, or when the hero of a first page shows another version than the
+// release in src/data/release.json (heroVersionProblems).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,6 +51,41 @@ export function checkDeployDir(root, sourceFunctions = path.resolve('functions')
   const { hashes, handlers } = inlineScripts(root);
   for (const [h, page] of hashes) if (!csp.includes(`'${h}'`)) problems.push(`inline script on ${page} is not in the CSP (${h})`);
   for (const h of handlers.slice(0, 20)) problems.push(`inline event handler (blocked by the CSP): ${h}`);
+  // the release the site was built for: src/data/release.json (written by tools/fetch_release.mjs before every build)
+  const relFile = new URL('../src/data/release.json', import.meta.url);
+  if (!fs.existsSync(relFile)) problems.push('src/data/release.json is missing: the hero version cannot be checked (run npm run build)');
+  else problems.push(...heroVersionProblems(root, JSON.parse(fs.readFileSync(relFile, 'utf8')).version));
+  return problems;
+}
+
+/** The hero of the first page in every language shows the release the site offers (src/data/release.json) and no
+ *  other version: its badge says "v<version>" and links to that version's changelog entry. Returns the problems. */
+export function heroVersionProblems(root, version) {
+  const problems = [];
+  const homes = [path.join(root, 'index.html'), ...fs.readdirSync(root, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && fs.existsSync(path.join(root, d.name, 'index.html')) && /^[a-z]{2}$/.test(d.name))
+    .map((d) => path.join(root, d.name, 'index.html'))].filter((f) => fs.existsSync(f));
+  if (!homes.length) return ['no first page (index.html) found'];
+  const fa = (s) => s.replace(/[۰-۹]/g, (c) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c))).replace(/٫/g, '.');
+  const anchor = '#v' + version.replace(/\./g, '-');
+  for (const f of homes) {
+    const page = path.relative(root, f);
+    const html = fs.readFileSync(f, 'utf8');
+    const at = html.search(/<section[^>]*\sdata-hero[\s>]/);
+    if (at < 0) { problems.push(`${page}: no hero (<section data-hero>)`); continue; }
+    const hero = html.slice(at, html.indexOf('</section>', at));
+    const badge = hero.match(/<bdi[^>]*data-hero-version[^>]*>([^<]*)<\/bdi>/);
+    if (!badge) problems.push(`${page}: the hero has no version badge (data-hero-version)`);
+    else if (badge[1].trim() !== 'v' + version) problems.push(`${page}: the hero badge says "${badge[1].trim()}", the release is v${version}`);
+    const link = hero.match(/<a[^>]*href="[^"]*changelog(#[^"]*)"[^>]*>\s*<b>\s*<bdi[^>]*data-hero-version/);
+    if (badge && (!link || link[1] !== anchor)) problems.push(`${page}: the hero badge does not link to the changelog entry ${anchor}`);
+    // visible text only; the licence name "Apache 2.0" is not a StarkLLM version
+    const text = fa(hero.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]*>/g, ' ')).replace(/Apache\s+2\.0/g, 'Apache');
+    for (const m of text.matchAll(/(?<![\d.])v?(\d+\.\d+(?:\.\d+)?)(?![\d.])/g)) {
+      if (m[1] !== version && !version.startsWith(m[1] + '.')) problems.push(`${page}: the hero shows version ${m[0]}, the release is ${version}`);
+      else if (m[1] !== version) problems.push(`${page}: the hero shows the short version ${m[0]}, the release is ${version}`);
+    }
+  }
   return problems;
 }
 
