@@ -1,0 +1,2 @@
+# The release notes are parsed at build time (src/data/releaseNotes.ts): keep them LF on every checkout.
+src/data/RELEASE_NOTES.md text eol=lf
