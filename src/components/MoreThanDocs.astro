@@ -1,0 +1,37 @@
+---
+// "More than documents" (first page, after the live window): what StarkLLM does besides reading documents, in three
+// tiles, each linked to its full description. Only real screenshots (the web task); the others show an icon.
+// Texts: src/i18n/langs/<lang>/agent.ts.
+import Icon from './Icon.astro';
+import ShotCard from './ShotCard.astro';
+import { agentText } from '../i18n/agent';
+import { start } from '../i18n/site';
+import { localePath, type Lang } from '../i18n/ui';
+import { shotFile } from '../lib/shots';
+
+const { lang } = Astro.props as { lang: Lang };
+const a = agentText(lang);
+const ph = start[lang].phone;
+const L = (p: string) => localePath(lang, p);
+const webShot = shotFile('09-web-task', lang);
+---
+<section class="b-sec d-agent" id="more-than-documents" aria-labelledby="d-agent-h">
+  <div class="m-wrap">
+    <div class="b-head"><p class="m-eb">{a.eb}</p><h2 id="d-agent-h" class="m-h2">{a.h2}</h2><p class="m-lede">{a.lede}</p></div>
+    <div class="d-agent-grid">
+      <article class="d-tile d-agent-web">
+        {webShot && <ShotCard name="09-web-task" lang={lang} sizes="(max-width: 1079px) min(100vw, 600px), 560px" />}
+        <span class="b-ci"><Icon name="web" size={20} /></span><p class="m-eb">{a.web.eb}</p><h3>{a.web.h3}</h3><p>{a.web.p}</p>
+        <a class="m-more" href={L('/features') + '#web-tasks'}>{a.web.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+      </article>
+      <article class="d-tile">
+        <span class="b-ci"><Icon name="plug" size={20} /></span><p class="m-eb">{a.auto.eb.split('n8n').flatMap((x, i) => (i ? [<span class="d-nc">n8n</span>, x] : [x]))}</p><h3>{a.auto.h3}</h3><p>{a.auto.p}</p>
+        <a class="m-more" href={L('/features') + '#tools'}>{a.auto.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+      </article>
+      <article class="d-tile">
+        <span class="b-ci"><Icon name="phone" size={20} /></span><p class="m-eb">{ph.badge}</p><h3>{a.phone.h3}</h3><p>{a.phone.p}</p>
+        <a class="m-more" href={L('/phone')}>{ph.more}<span class="m-flip"><Icon name="arrow" size={16} /></span></a>
+      </article>
+    </div>
+  </div>
+</section>

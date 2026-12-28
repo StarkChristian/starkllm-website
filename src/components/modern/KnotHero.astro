@@ -7,6 +7,7 @@ import { start, desk, fill } from '../../i18n/site';
 import { modern } from '../../i18n/modern';
 import { localePath, type Lang } from '../../i18n/ui';
 import { newsPill } from '../../i18n/release280';
+import { agentText } from '../../i18n/agent';
 import { RELEASE, V, SIZE_MB, PENDING } from '../../data/release';
 import { hasMac, macText } from '../../i18n/release290';
 
@@ -41,7 +42,7 @@ if (mt) {
     <div class="c-copy">
       {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b><bdi dir="ltr" data-hero-version>{pill.tag}</bdi></b><span>{pill.pill}</span></a>}
       <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
-      <p class="m-lede">{c.hero.lede}</p>
+      <p class="m-lede">{c.hero.lede} {agentText(lang).ledeMore}</p>
       <div class="c-ctas">
         {os
           ? <a class="m-btn pri" href="#download" data-os-btn data-win-h={os.win[1]} data-win-t={os.win[0]} data-mac-h={os.mac[1]} data-mac-t={os.mac[0]}><Icon name="download" size={18} /><span>{os.any[0]}</span></a>
