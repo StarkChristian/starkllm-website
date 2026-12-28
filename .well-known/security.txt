@@ -1,7 +1,0 @@
-# How to report a security problem in StarkLLM or on this website (RFC 9116).
-Contact: https://github.com/StarkChristian/StarkLLM/security/advisories/new
-Contact: mailto:info@starkllm.com
-Expires: 2027-12-31T23:00:00.000Z
-Policy: https://github.com/StarkChristian/StarkLLM/blob/main/SECURITY.md
-Preferred-Languages: en, de
-Canonical: https://www.starkllm.com/.well-known/security.txt
