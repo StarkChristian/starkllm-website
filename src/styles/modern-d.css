@@ -155,3 +155,10 @@ html[data-scheme='light'] .pa .s-shadow { flood-opacity: 0.14; }
 .d-check { align-items: center; }
 @media (max-width: 1080px) { .d-who-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .d-who-grid { grid-template-columns: minmax(0, 1fr); } .d-faq { padding: 1.4rem 1.2rem; } .pa-label { font-size: 36px; } }
+
+/* "More than documents" (MoreThanDocs.astro): the web task with its screenshot, wide; automations and phone beside it */
+.d-agent-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.d-agent-web { grid-row: span 2; }
+.d-agent-web .shot-frame { margin-block-end: 0.6rem; max-width: 600px; }
+.d-agent .d-nc { text-transform: none; } /* the name n8n stays lower case in the upper-case eyebrow */
+@media (max-width: 1080px) { .d-agent-grid { grid-template-columns: minmax(0, 1fr); } .d-agent-web { grid-row: auto; } }
