@@ -5,7 +5,7 @@ import AppShot from './AppShot.astro';
 import CtaBand from './CtaBand.astro';
 import { features, common, type FeatureSection } from '../i18n/site';
 import { localePath, type Lang } from '../i18n/ui';
-import { hasThemes } from '../data/themesGate';
+import { hasThemes, themesNew } from '../data/themesGate';
 import { themesText, themeFill } from '../i18n/themes';
 import { rel281, has281, rel282, has282, rel283, has283, rel284, has284 } from '../i18n/release281';
 import { hasMac, macText } from '../i18n/release290';
@@ -41,7 +41,7 @@ const sections = (c.sections as FeatureSection[]).map((s) => (s.id === 'themes' 
     <section class="feature" id={s.id} aria-labelledby={`${s.id}-h`}>
       <div class="feature-in">
         <div class="feature-copy">
-          <span class="eyebrow">{s.tag}</span>{s.id === 'themes' && hasThemes && <span class="badge">{tt.since}</span>}
+          <span class="eyebrow">{s.tag}</span>{s.id === 'themes' && themesNew && <span class="badge">{tt.since}</span>}
           <h2 id={`${s.id}-h`}>{s.h2}</h2>
           <p class="lede">{s.lede}</p>
           <ul class="points">

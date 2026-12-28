@@ -46,7 +46,7 @@ const walkShot: Record<string, string> = { chat: '03-chat-sources', sources: '04
 ---
 <div class="wrap">
   <header class="page-hero">
-    {pill && <a class="news-pill" href={localePath(lang, '/changelog') + pill.anchor}><b>{pill.tag}</b>{pill.pill}<Icon name="arrow" size={15} /></a>}
+    {pill && <a class="news-pill" href={localePath(lang, '/changelog') + pill.anchor}><b><bdi dir="ltr">{pill.tag}</bdi></b>{pill.pill}<Icon name="arrow" size={15} /></a>}
     <span class="eyebrow">{c.hero.eyebrow}</span>
     <h1>{c.hero.h1}</h1>
     <p class="lede">{start[lang].hero.lede}</p>

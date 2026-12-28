@@ -39,7 +39,7 @@ if (mt) {
   <div class="c-sky" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
   <div class="m-wrap c-hero-in">
     <div class="c-copy">
-      {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b>{pill.tag}</b><span>{pill.pill}</span></a>}
+      {pill && <a class="m-pill" href={L('/changelog') + pill.anchor}><b><bdi dir="ltr" data-hero-version>{pill.tag}</bdi></b><span>{pill.pill}</span></a>}
       <h1 id="c-h1" class="c-h1">{c.hero.h1[0]} <span class="m-grad">{c.hero.h1[1]}</span></h1>
       <p class="m-lede">{c.hero.lede}</p>
       <div class="c-ctas">

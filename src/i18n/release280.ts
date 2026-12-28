@@ -17,15 +17,19 @@ const has270 = maj > 2 || (maj === 2 && min >= 7);
 /** 2.8.5 is one repair only: no "New in ..." on the first page and the download page, for this version alone. */
 export const quiet = RELEASE.version === '2.8.5';
 
-/** The news pill of the newest release offered: 2.9.0, 2.8.4, 2.8.3, 2.8.2, 2.8.1 or 2.8.0 once GitHub offers it, before that 2.7.0. */
+/** The anchor of a version on the changelog page (2.9.1 -> #v2-9-1). */
+export const changelogAnchor = (version: string) => '#v' + version.replace(/\./g, '-');
+
+/** The badge in the hero of the first page and on the download page.
+ * tag: always the release the site offers ("v" + RELEASE.version, from src/data/release.json), so it can never fall
+ * behind a new release; digits need no translation. pill: the words of the newest release with its own feature pill
+ * (2.9.0 now; a small release such as 2.9.1 has none). The link goes to the changelog entry of the offered release.
+ * tools/check_release.mjs (hero check) stops the build if a built first page shows another version. */
 export function newsPill(lang: Lang): { tag: string; pill: string; anchor: string } | undefined {
   if (quiet) return undefined;
-  if (has290) { const r = rel290[lang] ?? rel290.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-9-0' }; }
-  if (has284) { const r = rel284[lang] ?? rel284.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-4' }; }
-  if (has283) { const r = rel283[lang] ?? rel283.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-3' }; }
-  if (has282) { const r = rel282[lang] ?? rel282.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-2' }; }
-  if (has281) { const r = rel281[lang] ?? rel281.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-1' }; }
-  if (has280) { const r = rel280[lang] ?? rel280.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-8-0' }; }
-  if (has270) { const r = rel270[lang] ?? rel270.en!; return { tag: r.tag, pill: r.pill, anchor: '#v2-7-0' }; }
-  return undefined;
+  const r = has290 ? (rel290[lang] ?? rel290.en!) : has284 ? (rel284[lang] ?? rel284.en!) : has283 ? (rel283[lang] ?? rel283.en!)
+    : has282 ? (rel282[lang] ?? rel282.en!) : has281 ? (rel281[lang] ?? rel281.en!) : has280 ? (rel280[lang] ?? rel280.en!)
+    : has270 ? (rel270[lang] ?? rel270.en!) : undefined;
+  if (!r) return undefined;
+  return { tag: 'v' + RELEASE.version, pill: r.pill, anchor: changelogAnchor(RELEASE.version) };
 }
