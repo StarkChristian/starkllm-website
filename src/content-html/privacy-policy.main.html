@@ -8,7 +8,7 @@
             <p style="font-size: 0.95rem; background: rgba(212,175,55,0.08); padding: 1rem; border-radius: 6px; border: 1px solid rgba(212,175,55,0.4);"><strong>Courtesy translation. The German version is legally binding.</strong> This English text is provided for information only. Read the German original here: <a href="/datenschutz" hreflang="de">Datenschutzerklärung</a>.</p>
 
             <h2>1. Data protection at a glance</h2>
-            <p><strong>General information:</strong> The protection of your personal data is important to us. StarkLLM is designed as a private, local open-source research project. By default, the application itself runs locally on your own hardware. This statement informs you about the nature, scope and purpose of the collection and use of personal data on this website.</p>
+            <p><strong>General information:</strong> The protection of your personal data is important to us. StarkLLM is a local open-source project. By default, the application runs on your own hardware. This statement informs you about the nature, scope and purpose of the collection and use of personal data on this website, in the StarkLLM desktop app and in the StarkLLM phone app for Android and iPhone.</p>
 
             <h2>2. Controller</h2>
             <p>
@@ -97,7 +97,18 @@
             <p><strong>Public STUN server for direct connections:</strong> So that the phone and your PC can find a direct path to each other, both ask Cloudflare’s public STUN service (<code>stun.cloudflare.com</code>) under which public IP address and port they appear on the internet. This happens only while a direct connection from outside your home network is being set up, and only if you turned the direct connection on (see above). Cloudflare sees the public IP address and port of your PC and of your phone, and nothing else. The request contains no identifier, and no content of your messages passes through this server. StarkLLM runs no STUN server of its own.</p>
             <p><strong>One-time downloads without your data:</strong> The AI models you choose (through Ollama), the image model (through Ollama, at the first question about an image), the speech recognition model Whisper base (at the first voice input) and Whisper large-v3-turbo (about 1.6 GB, at the first recording) are downloaded from the internet once. No documents, questions or usage data are transmitted in the process. A small re-ranking model for the search is part of the app and works without internet; the larger multilingual one is downloaded only on request (see above).</p>
 
-            <h2>5. Your rights</h2>
+            <h2 id="phone-app">5. StarkLLM for Android and iPhone (phone app)</h2>
+            <p>The phone app sends your content only to the computers you paired with it. Your questions, photos, files and dictation go from the phone to your own computer and nowhere else, and the answers come back the same way. The phone app has no account, and it contains no analytics, crash-reporting or advertising service. We do not collect this content.</p>
+            <p><strong>At home</strong>, the phone connects to your computer directly in your home network.</p>
+            <p><strong>Away from home</strong> (off by default; only if you switched on "Phones away from home" on your computer and "Also away from home (directly or through the relay)" for this phone):</p>
+            <ul>
+                <li>Our StarkLLM relay (<code>relay.starkllm.com</code>) connects your phone to your computer. The relay is reached through Cloudflare’s network (see section 3). The connection is encrypted end to end between your phone and your computer, so neither the relay nor Cloudflare can read what passes through it. They see the IP addresses of your phone and your computer, when a connection is open and how much data passes. The relay uses the IP addresses only to make the connection and to limit misuse, keeps them in memory only and writes no record of them. What else the relay keeps for each computer, such as its random ID, is described in section 4.</li>
+                <li>If "Try a direct connection first (faster; the relay stays the fallback)" is on at your computer, the phone and the computer may each ask Cloudflare’s public STUN server (<code>stun.cloudflare.com</code>) for their public address. Cloudflare, Inc. sees the IP address and port of the phone or the computer for this request. The request contains nothing else: no name, no account, no content. Cloudflare’s privacy policy applies to this request: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.</li>
+            </ul>
+            <p>The legal basis is Art. 6(1) lit. b GDPR (providing the function you switched on) and lit. f GDPR (protecting the relay against misuse).</p>
+            <p>To stop all of this, switch off "Phones away from home" on your computer, or remove the phone there. Uninstalling the app deletes everything it kept on the phone.</p>
+
+            <h2>6. Your rights</h2>
             <p>Within the framework of the applicable statutory provisions, you have the right at any time to:</p>
             <ul>
                 <li>information about your personal data stored by us (Art. 15 GDPR)</li>
