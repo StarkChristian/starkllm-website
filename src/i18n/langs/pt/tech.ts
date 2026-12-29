@@ -132,9 +132,9 @@ const pages = {
       'O modelo de reconhecimento de voz (Whisper base, cerca de 140 MB) é baixado na primeira entrada de voz, e o Whisper large-v3-turbo (cerca de 1,6 GB) na primeira gravação. No nível «Sem conexão», as gravações usam o modelo menor se ele estiver no computador.'),
   },
   'tech-themes': {
-    title: 'Temas | StarkLLM', eyebrow: 'Aparência',
+    title: 'Como os temas funcionam | StarkLLM', eyebrow: 'Aparência',
     shot: 'appearance', shotAlt: 'Configurações do StarkLLM, Aparência: a galeria de temas (interface em inglês)',
-    h1: 'Temas', lede: 'Escuro ou claro, calmo ou divertido, ou de alto contraste para quem tem baixa visão: o StarkLLM tem 23 temas.',
+    h1: 'Temas', lede: 'Escuro ou claro, calmo ou divertido, ou de alto contraste para baixa visão: o StarkLLM tem 23 temas. Você escolhe um em Configurações › Aparência.',
     sections: [
       { h: pt.what, p: 'O StarkLLM tem 23 temas.' },
       { h: pt.why, p: 'As sessões longas cansam menos a vista quando o contraste e o brilho se adaptam à sua tela e ao seu ambiente.' },

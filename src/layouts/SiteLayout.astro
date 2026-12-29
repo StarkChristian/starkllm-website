@@ -42,6 +42,8 @@ const hreflangs = alternates ?? alternatesFor(path);
 const lucyKind = lucyProfile(path);
 // Open Graph: every page gets its own image (src/pages/og/[slug].png.ts) unless its older head brings tags of its own.
 const ownOg = headExtra.includes('og:title');
+// og:locale of a page whose text is in another language than the site part it belongs to (the German legal texts)
+const ogLocale = (contentLang && (languages as Record<string, { locale?: string }>)[contentLang]?.locale) || languages[lang]?.locale || 'en_US';
 const ogImage = SITE + ogPathFor(lang, path);
 const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const ldJson = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -87,7 +89,7 @@ const speculation = JSON.stringify({
         <meta property="og:image" content={ogImage} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:locale" content={languages[lang]?.locale ?? 'en_US'} />
+        <meta property="og:locale" content={ogLocale} />
         <meta name="twitter:card" content="summary_large_image" />
       </>
     )}

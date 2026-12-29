@@ -47,7 +47,7 @@ const app = {
   softwareVersion: V,
   ...(PENDING ? {} : { datePublished: RELEASE.published }),
   ...(PENDING ? {} : { fileSize: `${Math.round(RELEASE.setup.size / 1_000_000)} MB` }),
-  downloadUrl: RELEASE.setup.url,
+  downloadUrl: hasMac && RELEASE.mac ? [RELEASE.setup.url, RELEASE.mac.url] : RELEASE.setup.url,
   url: absoluteUrl(lang, '/'),
   license: 'https://www.apache.org/licenses/LICENSE-2.0',
   isAccessibleForFree: true,

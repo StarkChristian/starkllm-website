@@ -6,7 +6,7 @@ export default {
   path: 'Impostazioni › Aspetto',
   strip: {
     h2: 'Scelga il Suo stile',
-    text: 'Scuro o chiaro, sobrio o giocoso, oppure ad alto contrasto per chi vede poco: StarkLLM ha {n} temi. Ne sceglie uno in {path} e la modifica si vede subito.',
+    text: 'Scuro o chiaro, sobrio o giocoso, oppure ad alto contrasto per chi vede poco: StarkLLM ha {n} temi. Ne sceglie uno in {path}.',
     more: 'Tutti i {n} temi',
   },
   page: {

@@ -132,7 +132,7 @@ const pages = {
       '语音识别模型（Whisper base，约140 MB）在首次语音输入时下载，Whisper large-v3-turbo（约1.6 GB）在首次录音时下载。在“离线”级别下，如果电脑上有较小的模型，录音会使用它。'),
   },
   'tech-themes': {
-    title: '主题 | StarkLLM', eyebrow: '外观',
+    title: '主题的工作原理 | StarkLLM', eyebrow: '外观',
     shot: 'appearance', shotAlt: 'StarkLLM设置中的“Appearance”（外观）：主题库（英文界面）',
     h1: '主题', lede: '深色或浅色，沉静或活泼，还有为低视力用户准备的高对比度：StarkLLM共有23款主题。',
     sections: [

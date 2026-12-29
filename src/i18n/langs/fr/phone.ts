@@ -2,7 +2,7 @@
 export default {
   meta: {
     title: 'Téléphone : StarkLLM pour Android | StarkLLM',
-    description: 'L’application StarkLLM pour Android interroge votre ordinateur sur vos documents, envoie des photos de courriers et affiche vos échéances. À la maison en direct, hors de chez vous seulement si vous l’autorisez, chiffré du téléphone jusqu’à votre ordinateur.',
+    description: 'L’application StarkLLM pour Android interroge votre ordinateur sur vos documents et affiche vos échéances. Hors de chez vous, si vous l’autorisez.',
   },
   hero: {
     eyebrow: 'Android · aperçu',

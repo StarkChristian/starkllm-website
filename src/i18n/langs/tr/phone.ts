@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'Telefon: Android için StarkLLM | StarkLLM',
-    description: 'Android için StarkLLM uygulaması belgeleriniz hakkında bilgisayarınıza soru sorar, mektup fotoğrafları gönderir ve son tarihlerinizi gösterir. Evde doğrudan, evden uzakta yalnızca siz izin verirseniz; telefondan bilgisayarınıza kadar şifreli.',
+    description: 'Android için StarkLLM uygulaması belgeleriniz hakkında bilgisayarınıza soru sorar, mektup fotoğrafları gönderir ve son tarihlerinizi gösterir.',
   },
   hero: {
     eyebrow: 'Android · önizleme',

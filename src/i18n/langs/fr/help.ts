@@ -5,7 +5,7 @@ import { V } from '../../../data/release';
 export default {
   // Libellés fixes de la page (cause, solution, liens de la table des matières).
   labels: { cause: 'Cause probable', fix: 'Que faire', jump: 'Aller à', toc: ['Liste de contrôle', 'Problèmes', 'Obtenir de l’aide', 'Limites'] },
-  meta: { title: 'Aide et dépannage | StarkLLM', description: 'Comment les éléments de StarkLLM s’articulent, une liste de contrôle d’installation avec un test pour chaque étape, et les solutions aux problèmes les plus courants : Ollama, modèles, ports, mémoire, avertissements de sécurité de Windows, documents et qualité des réponses.' },
+  meta: { title: 'Aide et dépannage | StarkLLM', description: 'Comment les éléments de StarkLLM s’articulent, une liste d’installation avec un test par étape et les solutions aux problèmes courants : Ollama, modèles.' },
   hero: { eyebrow: 'Aide', h1: 'Aide et dépannage', lede: 'Si StarkLLM ne démarre pas ou si une réponse vous paraît fausse, commencez ici. Chaque étape comporte un test, ce qui vous permet de voir quel élément manque.' },
   honest: 'Remarque honnête : ces étapes ont été établies à partir des vérifications que l’application effectue à chaque démarrage et de vrais essais. Nous n’avons pas pu tester tous les PC Windows. Si quelque chose ici ne correspond pas à ce que vous voyez, dites-le-nous à info@starkllm.com et nous corrigerons cette page.',
   how: {

@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'Phone: StarkLLM for Android | StarkLLM',
-    description: 'The StarkLLM app for Android asks your computer about your documents, sends photos of letters and shows your deadlines. At home directly, away from home only if you allow it, encrypted from the phone to your computer.',
+    description: 'The StarkLLM app for Android asks your computer about your documents, sends photos of letters and shows your deadlines. Away from home only if you allow it.',
   },
   hero: {
     eyebrow: 'Android · preview',

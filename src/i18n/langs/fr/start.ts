@@ -2,7 +2,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Une IA privée pour vos documents, sur votre PC Windows',
-    description: 'StarkLLM lit vos courriers et vos documents sur votre propre PC Windows et répond en indiquant la page où il a trouvé la réponse. Gratuit et open source, sans télémétrie. Les fonctions en ligne seulement si vous les activez.',
+    description: 'StarkLLM lit vos courriers et vos documents sur votre PC Windows et répond en indiquant la page trouvée. Gratuit et open source, sans télémétrie.',
   },
   hero: {
     news: 'Nouveau dans la 2.7.0',

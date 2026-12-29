@@ -6,7 +6,7 @@ export default {
   path: 'Paramètres › Apparence',
   strip: {
     h2: 'Choisissez votre style',
-    text: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose {n} thèmes. Vous en choisissez un dans {path}, et le changement s’applique aussitôt.',
+    text: 'Sombre ou clair, sobre ou ludique, ou à contraste élevé pour les personnes malvoyantes : StarkLLM propose {n} thèmes, à choisir dans {path}.',
     more: 'Voir les {n} thèmes',
   },
   page: {

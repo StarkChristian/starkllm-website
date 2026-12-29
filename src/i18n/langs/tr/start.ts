@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Belgeleriniz için gizliliğinizi koruyan yapay zekâ, Windows bilgisayarınızda',
-    description: 'StarkLLM mektuplarınızı ve belgelerinizi kendi Windows bilgisayarınızda okur ve yanıtı bulduğu sayfayla birlikte verir. Ücretsiz ve açık kaynaklı, telemetri yok. Çevrimiçi özellikler yalnızca siz açtığınızda çalışır.',
+    description: 'StarkLLM mektuplarınızı ve belgelerinizi Windows bilgisayarınızda okur, yanıtı bulduğu sayfayla verir. Ücretsiz, açık kaynaklı, telemetrisiz.',
   },
   hero: {
     news: '2.7.0’da yeni',

@@ -19,7 +19,7 @@ Approved`;
 
 const downloadBase = {
   en: {
-    meta: { title: 'Download | StarkLLM', description: `Download StarkLLM ${V} for Windows 10 and 11: a free, open-source AI assistant that answers from your documents on your own computer. Installer, SHA-256, setup and requirements.` },
+    meta: { title: 'Download | StarkLLM', description: `Download StarkLLM ${V} for Windows 10 and 11: a free, open-source AI assistant that answers from your documents on your computer. Installer, SHA-256, setup.` },
     hero: { eyebrow: 'Download', h1: 'Download StarkLLM', lede: 'Free for Windows 10 and 11. Your documents stay on your computer.' },
     helpCallout: { h: 'Installation not working?', text: 'StarkLLM brings its own engine; the only other program it needs is Ollama for the AI models, and it can install Ollama for you. The Help page has a checklist with a test for every step and fixes for the most common problems.', link: 'Open Help & Troubleshooting' },
     release: {
@@ -119,7 +119,7 @@ const downloadBase = {
     contribute: { h2: 'Contribute and suggest improvements', text: 'StarkLLM is an open, evolving project. If you hit a bug, have a feature idea or want to inspect the source:', repo: 'Browse the source code and open issues.', mail: 'Email' },
   },
   de: {
-    meta: { title: 'Download | StarkLLM', description: `StarkLLM ${V} für Windows 10 und 11 herunterladen: ein kostenloser Open-Source-KI-Assistent, der aus Ihren Dokumenten auf Ihrem eigenen Computer antwortet. Installer, SHA-256, Einrichtung und Voraussetzungen.` },
+    meta: { title: 'Download | StarkLLM', description: `StarkLLM ${V} für Windows 10 und 11 herunterladen: ein kostenloser Open-Source-KI-Assistent, der aus Ihren Dokumenten antwortet. Installer und SHA-256.` },
     hero: { eyebrow: 'Download', h1: 'StarkLLM herunterladen', lede: 'Kostenlos für Windows 10 und 11. Ihre Dokumente bleiben auf Ihrem Computer.' },
     helpCallout: { h: 'Die Installation klappt nicht?', text: 'StarkLLM bringt seine eigene Engine mit; das einzige weitere Programm ist Ollama für die KI-Modelle, und auch das kann StarkLLM für Sie installieren. Die Hilfe-Seite hat eine Checkliste mit einem Test für jeden Schritt und Lösungen für die häufigsten Probleme.', link: 'Hilfe & Problemlösung öffnen' },
     release: {

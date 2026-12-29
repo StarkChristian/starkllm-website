@@ -6,7 +6,7 @@ const bytes = (b: number, locale: string) => b.toLocaleString(locale);
 const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 
 export default {
-  meta: { title: 'Download | StarkLLM', description: `Scarichi StarkLLM ${V} per Windows 10 e 11: un assistente IA gratuito e open source che risponde a partire dai Suoi documenti, sul Suo computer. Installer, SHA-256, installazione e requisiti.` },
+  meta: { title: 'Download | StarkLLM', description: `Scarichi StarkLLM ${V} per Windows 10 e 11: un assistente IA gratuito e open source che risponde a partire dai Suoi documenti. Installer e SHA-256.` },
   hero: { eyebrow: 'Download', h1: 'Scarica StarkLLM', lede: 'Gratuito per Windows 10 e 11. I Suoi documenti restano sul Suo computer.' },
   helpCallout: { h: 'L\'installazione non funziona?', text: 'StarkLLM porta con sé il proprio motore; l\'unico altro programma di cui ha bisogno è Ollama per i modelli di IA, e può anche installarlo per Lei. La pagina Aiuto ha una lista di controllo con una prova per ogni passaggio e le soluzioni per i problemi più comuni.', link: 'Aiuto e risoluzione dei problemi' },
   release: {

@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Recursos | StarkLLM',
-    description: 'Tudo o que o StarkLLM faz no seu PC com Windows, e onde ele para: documentos com fontes, caixa de entrada para cartas, livros inteiros, digitalizações, imagens, gravações, pesquisa na web, tarefas na web, terminal, ferramentas e mais.',
+    description: 'O que o StarkLLM faz no seu PC com Windows: documentos, cartas, digitalizações.',
   },
   hero: {
     eyebrow: 'Recursos',

@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Funktionen | StarkLLM',
-    description: 'Alles, was StarkLLM auf Ihrem Windows-PC kann, und wo es aufhört: Dokumente mit Quellen, der Posteingang für Briefe, ganze Bücher, Scans, Bilder, Aufnahmen, Websuche, Web-Aufgaben, Terminal, Werkzeuge und mehr.',
+    description: 'Was StarkLLM auf Ihrem Windows-PC kann: Dokumente, Briefe, Scans, Websuche und mehr.',
   },
   hero: {
     eyebrow: 'Funktionen',

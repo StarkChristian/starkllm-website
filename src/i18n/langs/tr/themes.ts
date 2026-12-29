@@ -6,7 +6,7 @@ export default {
   path: 'Ayarlar › Görünüm',
   strip: {
     h2: 'Görünümünüzü seçin',
-    text: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de {n} tema var. {path} bölümünden birini seçtiğinizde değişiklik hemen görünür.',
+    text: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de {n} tema var. Birini {path} bölümünden seçersiniz.',
     more: '{n} temanın hepsini görün',
   },
   page: {

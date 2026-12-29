@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Private KI für Ihre Dokumente, auf Ihrem Windows-PC',
-    description: 'StarkLLM liest Ihre Briefe und Dokumente auf Ihrem eigenen Windows-PC und antwortet mit der Seite, auf der die Antwort steht. Kostenlos und quelloffen, ohne Telemetrie. Online-Funktionen nur, wenn Sie sie einschalten.',
+    description: 'StarkLLM liest Ihre Briefe und Dokumente auf Ihrem Windows-PC und antwortet mit der Fundstelle. Kostenlos, quelloffen, ohne Telemetrie.',
   },
   hero: {
     news: 'Neu in 2.7.0',

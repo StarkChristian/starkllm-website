@@ -6,7 +6,7 @@ export default {
   path: 'Configurações › Aparência',
   strip: {
     h2: 'Escolha o seu visual',
-    text: 'Escuro ou claro, calmo ou divertido, ou de alto contraste para baixa visão: o StarkLLM tem {n} temas. Você escolhe um em {path}, e a mudança aparece na hora.',
+    text: 'Escuro ou claro, calmo ou divertido, ou de alto contraste para baixa visão: o StarkLLM tem {n} temas. Você escolhe um em {path}.',
     more: 'Ver os {n} temas',
   },
   page: {

@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'Confidentialité : ce qui reste sur votre ordinateur | StarkLLM',
-    description: 'Ce qui ne quitte jamais votre ordinateur, chaque connexion que StarkLLM peut établir et quand, le chiffrement sur votre ordinateur, les fichiers de programme signés, la liste des composants logiciels, et comment tout vérifier vous-même.',
+    description: 'Ce qui ne quitte jamais votre ordinateur, chaque connexion que StarkLLM peut établir et quand, le chiffrement, les fichiers signés et comment tout vérifier.',
   },
   hero: {
     eyebrow: 'Confidentialité',

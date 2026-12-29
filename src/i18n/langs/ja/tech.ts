@@ -132,7 +132,7 @@ const pages = {
       '音声認識モデル（Whisper base、約140 MB）は最初の音声入力のときに、Whisper large-v3-turbo（約1.6 GB）は最初の録音のときにダウンロードされます。「オフライン」レベルでは、パソコンにあれば小さいほうのモデルで録音を文字に起こします。'),
   },
   'tech-themes': {
-    title: 'テーマ | StarkLLM', eyebrow: '外観',
+    title: 'テーマのしくみ | StarkLLM', eyebrow: '外観',
     shot: 'appearance', shotAlt: 'StarkLLMの設定、Appearance（外観）：テーマギャラリー（英語のインターフェース）',
     h1: 'テーマ', lede: 'ダークかライトか、落ち着いた雰囲気か遊び心のあるものか。ロービジョンの方向けのハイコントラストもあります。StarkLLMのテーマは全23種類。',
     sections: [
