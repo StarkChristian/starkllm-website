@@ -5,7 +5,7 @@
 export default {
   meta: {
     title: 'Privacy: what stays on your computer | StarkLLM',
-    description: 'What never leaves your computer, every connection StarkLLM can make and when, encryption on your computer, signed program files, a software bill of materials, and how to check it all yourself.',
+    description: 'What never leaves your computer, every connection StarkLLM can make and when, encryption, signed program files, a software bill of materials, how to check.',
   },
   hero: {
     eyebrow: 'Privacy',

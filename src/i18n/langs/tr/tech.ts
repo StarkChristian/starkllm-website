@@ -134,9 +134,9 @@ const pages = {
       'Konuşma tanıma modeli (Whisper base, yaklaşık 140 MB) ilk sesli girişte, Whisper large-v3-turbo (yaklaşık 1,6 GB) ise ilk kayıtta indirilir. “Çevrimdışı” düzeyinde kayıtlar, bilgisayarda varsa daha küçük modeli kullanır.'),
   },
   'tech-themes': {
-    title: 'Temalar | StarkLLM', eyebrow: 'Görünüm',
+    title: 'Temalar nasıl çalışır | StarkLLM', eyebrow: 'Görünüm',
     shot: 'appearance', shotAlt: 'StarkLLM ayarları, Appearance (Görünüm): tema galerisi (arayüz İngilizce)',
-    h1: 'Temalar', lede: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de 23 tema var.',
+    h1: 'Temalar', lede: 'Koyu ya da açık, sakin ya da eğlenceli, ya da az gören kişiler için yüksek kontrast: StarkLLM’de 23 tema var. Ayarlar › Görünüm bölümünden birini seçin.',
     sections: [
       { h: en.what, p: 'StarkLLM’de 23 tema var.' },
       { h: en.why, p: 'Kontrast ve parlaklık ekranınıza ve odanıza uyduğunda uzun oturumlar gözlere daha az yük bindirir.' },

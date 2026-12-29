@@ -1,6 +1,6 @@
 // Titres et descriptions des pages HTML (manuel, à propos, contact) et page d'information juridique, en français.
 export default {
-  manual: { title: 'Manuel d’utilisation | StarkLLM', description: 'Le manuel d’utilisation de StarkLLM : installation, premier démarrage, documents, courriers et échéances, conversation avec sources, base de connaissances, outils, paramètres et dépannage.' },
+  manual: { title: 'Manuel d’utilisation | StarkLLM', description: 'Le manuel d’utilisation de StarkLLM : installation, premier démarrage, documents, courriers et échéances, discussion avec sources, outils et paramètres.' },
   about: { title: 'À propos | StarkLLM' },
   contact: { title: 'Contact et assistance | StarkLLM', description: 'Contact et assistance pour StarkLLM : e-mail, GitHub et communauté.' },
   legal: {

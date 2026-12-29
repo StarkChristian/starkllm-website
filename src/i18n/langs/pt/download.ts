@@ -7,7 +7,7 @@ const SETUP = RELEASE.setup.size, PORTABLE = RELEASE.portable?.size ?? 0;
 const L = 'pt-BR';
 
 export default {
-  meta: { title: 'Download | StarkLLM', description: `Baixe o StarkLLM ${V} para Windows 10 e 11: um assistente de IA gratuito e de código aberto que responde a partir dos seus documentos no seu próprio computador. Instalador, SHA-256, instalação e requisitos.` },
+  meta: { title: 'Download | StarkLLM', description: `Baixe o StarkLLM ${V} para Windows 10 e 11: um assistente de IA gratuito e de código aberto que responde a partir dos seus documentos. Instalador, SHA-256.` },
   hero: { eyebrow: 'Download', h1: 'Baixar o StarkLLM', lede: 'Grátis para Windows 10 e 11. Seus documentos ficam no seu computador.' },
   helpCallout: { h: 'A instalação não funciona?', text: 'O StarkLLM traz o próprio motor; o único outro programa de que precisa é o Ollama, para os modelos de IA, e ele também pode instalá-lo para você. A página de ajuda tem uma lista de verificação com um teste para cada passo e soluções para os problemas mais comuns.', link: 'Abrir Ajuda e solução de problemas' },
   release: {

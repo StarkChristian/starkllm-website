@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Datenschutz: was auf Ihrem Computer bleibt | StarkLLM',
-    description: 'Was Ihren Computer nie verlässt, jede Verbindung, die StarkLLM herstellen kann, und wann, Verschlüsselung der gespeicherten Daten, signierte Programmdateien, eine Stückliste der Software und wie Sie alles selbst prüfen.',
+    description: 'Was Ihren Computer nie verlässt, jede Verbindung von StarkLLM und wann, Verschlüsselung, signierte Programmdateien, Stückliste und wie Sie alles prüfen.',
   },
   hero: {
     eyebrow: 'Datenschutz',

@@ -6,7 +6,7 @@ export default {
   path: 'Ajustes › Apariencia',
   strip: {
     h2: 'Elija su estilo',
-    text: 'Oscuro o claro, sereno o divertido, o de alto contraste para personas con baja visión: StarkLLM tiene {n} temas. Elija uno en {path} y el cambio se ve al instante.',
+    text: 'Oscuro o claro, sereno o divertido, o de alto contraste para personas con baja visión: StarkLLM tiene {n} temas. Elija uno en {path}.',
     more: 'Ver los {n} temas',
   },
   page: {

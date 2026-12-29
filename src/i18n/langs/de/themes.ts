@@ -6,12 +6,12 @@ export default {
   path: 'Einstellungen › Darstellung',
   strip: {
     h2: 'Wählen Sie Ihr Design',
-    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Farbschemata. Sie wählen eines unter {path}, und die Änderung ist sofort sichtbar.',
+    text: 'Dunkel oder hell, ruhig oder verspielt, oder mit hohem Kontrast bei Sehschwäche: StarkLLM bietet {n} Farbschemata, wählbar unter {path}.',
     more: 'Alle {n} Farbschemata ansehen',
   },
   page: {
     title: 'Farbschemata | StarkLLM',
-    description: 'Alle {n} Farbschemata von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast und Farbschemata mit Muster. Sie wählen eines unter Einstellungen › Darstellung.',
+    description: 'Alle {n} Farbschemata von StarkLLM 2.8 mit je einem Bild: dunkel, hell, hoher Kontrast, mit Muster. Sie wählen eines unter Einstellungen › Darstellung.',
     h1: 'Farbschemata',
     lede: 'StarkLLM bietet {n} Farbschemata. Sie wählen eines unter {path}; die Änderung ist sofort sichtbar und bleibt auch beim nächsten Start erhalten. Jedes Bild zeigt die Startseite von StarkLLM 2.8 im jeweiligen Design.',
     groups: { dark: 'Dunkel', light: 'Hell', contrast: 'Hoher Kontrast', pattern: 'Mit Muster' },

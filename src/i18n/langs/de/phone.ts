@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'Handy: StarkLLM für Android | StarkLLM',
-    description: 'Die StarkLLM-App für Android fragt Ihren Computer zu Ihren Dokumenten, sendet Fotos von Briefen und zeigt Ihre Fristen. Zu Hause direkt, unterwegs nur, wenn Sie es erlauben, verschlüsselt vom Handy bis zu Ihrem Computer.',
+    description: 'Die StarkLLM-App für Android fragt Ihren Computer zu Ihren Dokumenten, sendet Fotos von Briefen und zeigt Ihre Fristen. Unterwegs nur, wenn Sie es erlauben.',
   },
   hero: {
     eyebrow: 'Android · Vorschau',

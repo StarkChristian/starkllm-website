@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Private AI for your documents, on your Windows PC',
-    description: 'StarkLLM reads your letters and documents on your own Windows PC and answers with the page it found the answer on. Free and open source, no telemetry. Online features only when you switch them on.',
+    description: 'StarkLLM reads your letters and documents on your own Windows PC and answers with the page it found. Free and open source, no telemetry.',
   },
   hero: {
     news: 'New in 2.7.0',

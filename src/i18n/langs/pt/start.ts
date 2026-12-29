@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'StarkLLM · IA privada para os seus documentos, no seu PC com Windows',
-    description: 'O StarkLLM lê as suas cartas e os seus documentos no seu próprio PC com Windows e responde indicando a página em que encontrou a resposta. Gratuito e de código aberto, sem telemetria. Recursos online só quando você os ativa.',
+    description: 'O StarkLLM lê suas cartas e seus documentos no seu PC com Windows e responde indicando a página. Gratuito e de código aberto, sem telemetria.',
   },
   hero: {
     news: 'Novidade na 2.7.0',

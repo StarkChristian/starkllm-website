@@ -1,7 +1,7 @@
 import { V } from '../../../data/release';
 
 export default {
-  meta: { title: 'Ayuda y solución de problemas | StarkLLM', description: 'Cómo encajan las piezas de StarkLLM, una lista de instalación con una prueba para cada paso y soluciones a los problemas más habituales: Ollama, modelos, puertos, memoria, avisos de seguridad de Windows, documentos y calidad de las respuestas.' },
+  meta: { title: 'Ayuda y solución de problemas | StarkLLM', description: 'Cómo encajan las piezas de StarkLLM, una lista de instalación con una prueba por paso y soluciones a los problemas habituales: Ollama, modelos, puertos.' },
   hero: { eyebrow: 'Ayuda', h1: 'Ayuda y solución de problemas', lede: 'Si StarkLLM no arranca o una respuesta parece incorrecta, empiece aquí. Cada paso tiene una prueba, para que vea qué pieza falta.' },
   honest: 'Una nota sincera: los pasos se han reunido a partir de las comprobaciones que la aplicación hace en cada arranque y de pruebas reales. No hemos podido probarlo en todos los PC con Windows. Si algo de lo que ve aquí no coincide con lo que le sale, escríbanos a info@starkllm.com y corregiremos esta página.',
   how: {
