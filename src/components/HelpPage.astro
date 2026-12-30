@@ -4,12 +4,15 @@
 import Icon from './Icon.astro';
 import { help } from '../i18n/help';
 import { localePath, type Lang } from '../i18n/ui';
-import { rel281, has281 } from '../i18n/release281';
+import { rel281, has281, rel210, has210 } from '../i18n/release281';
 import { hasMac, macText } from '../i18n/release290';
 
 const { lang } = Astro.props as { lang: Lang };
 const c = help[lang];
 const inApp = has281 ? (rel281[lang] ?? rel281.en)?.help : undefined; // 2.8.1: tour, help centre, Lucy, support form
+// 2.10: a note on what is new and a group of new problems after the others (release210.ts)
+const r210 = has210 ? (rel210[lang] ?? rel210.en) : undefined;
+const groups = [...c.problems.groups, ...(r210?.problems ? [r210.problems] : [])];
 const L = (c as any).labels ?? (lang === 'de'
   ? { cause: 'Wahrscheinliche Ursache', fix: 'Was zu tun ist', jump: 'Direkt zu', toc: ['Checkliste', 'Probleme', 'Hilfe holen', 'Grenzen'] }
   : { cause: 'Likely cause', fix: 'What to do', jump: 'Jump to', toc: ['Checklist', 'Problems', 'Get help', 'Limits'] });
@@ -25,6 +28,7 @@ const gap = colon === ':' ? ' ' : '';
     <h1>{c.hero.h1}</h1>
     <p class="lede">{c.hero.lede}</p>
     {inApp && <div class="callout" style="margin-top:var(--space-m)"><p>{inApp}</p></div>}
+    {r210?.help && <div class="callout" style="margin-top:var(--space-m)"><p>{r210.help}</p></div>}
     <nav class="toc" aria-label={L.jump}>
       <a href="#steps-h">{L.toc[0]}</a><a href="#problems-h">{L.toc[1]}</a><a href="#report-h">{L.toc[2]}</a><a href="#limits-h">{L.toc[3]}</a>
     </nav>
@@ -67,7 +71,7 @@ const gap = colon === ':' ? ' ' : '';
 <section class="section alt" aria-labelledby="problems-h">
   <div class="wrap">
     <div class="sec-head"><h2 id="problems-h">{c.problems.h2}</h2><p class="lede">{c.problems.lede}</p></div>
-    {c.problems.groups.map((g) => (
+    {groups.map((g) => (
       <div style="margin-top:var(--space-xl)">
         <h3 style="font-size:var(--step-2);margin-bottom:var(--space-s)">{g.h}</h3>
         <div class="faq">

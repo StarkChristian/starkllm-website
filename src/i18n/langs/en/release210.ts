@@ -1,0 +1,101 @@
+// StarkLLM 2.10 (en): news pill, manual section, help note, three new help problems and feature points, written from
+// the merged changes since 2.9.2 and the app's own help (frontend/help/en). The changelog entry (title, notes) comes
+// with the release notes. Nothing of it shows before the GitHub release is 2.10.0 or newer (src/i18n/release281.ts).
+export default {
+  "tag": "New in 2.10",
+  "pill": "Talk with StarkLLM, translate letters, fill in forms",
+  "manual": {
+    "nav": "New in 2.10",
+    "h2": "New in 2.10",
+    "intro": "With StarkLLM 2.10 you can talk with StarkLLM and hear the answer, read a letter side by side in your own language, get help with a PDF form, and scan a letter straight into the inbox. Everything new in 2.9 (below) is still part of it.",
+    "list": "- **Talk.** Hold a button, speak, and hear the answer. Your voice is written down on your computer and not kept. StarkLLM always says that its voice is an AI voice.\n- **Translate a letter.** In the preview, **Translate** shows the letter and a translation in plain words side by side, paragraph by paragraph. Only a model on your computer translates. The original counts.\n- **PDF forms.** StarkLLM lists the boxes of a form and explains each one with **What do I put here?**. **Fill in** proposes only what it knows from your memory and says where it comes from. Then save or print the form.\n- **Scan a letter.** In the **Inbox**, a scanner on your home network scans straight into StarkLLM. All pages become one PDF.\n- **Temporary chat.** A chat that is not saved and not remembered. It disappears when you close it.\n- **Go back in a chat.** **Rewind to here** takes the later messages out, and **New chat from here** starts a new chat at that point. Removed messages go to the trash.\n- **Lock StarkLLM with Windows Hello.** Off by default. While StarkLLM is locked, your chats stay hidden and your phone cannot use it.\n- **Deadlines as a calendar.** The deadlines can be shown as a list or as a calendar, in Persian with the Persian calendar.\n- **A question before secrets.** When a message looks like a password, PIN, code, card number or IBAN, StarkLLM asks before it sends it."
+  },
+  "help": "New in 2.10: Talk, translating a letter, PDF forms, the scan button in the inbox, the temporary chat and the Windows Hello lock. The help centre in the app (F1) explains each of them.",
+  "problems": {
+    "h": "New in 2.10",
+    "items": [
+      {
+        "q": "29. Talk does not hear me, or I hear no answer",
+        "cause": "Talk needs the microphone, a speech model on your computer and a voice for the language of the answer. Without a voice for that language the answer is only written.",
+        "fix": [
+          "Allow the microphone for StarkLLM in the Windows settings (Privacy > Microphone), or on a Mac in System Settings (Privacy & Security > Microphone).",
+          "Hold the button for the whole time you speak, or turn on \"Tap to start and stop\". A press that is much too short is ignored.",
+          "Check that \"Read answers aloud\" is on. Add a voice under Settings > Look and language > Languages.",
+          "If the voice interrupts itself, use headphones or turn off \"Interrupt by speaking\"."
+        ]
+      },
+      {
+        "q": "30. \"No scanner found\"",
+        "cause": "The scanner and the computer must be on the same home network, and the privacy switch must be on \"Connected\". Some scanners do not answer the search.",
+        "fix": [
+          "Switch the scanner on and wake it up. Check that it is not on a guest network.",
+          "Set the privacy switch at the top to \"Connected\".",
+          "Type the scanner's address (for example 192.168.1.40) and choose \"Add scanner\". The address is on the scanner's display or in the list of devices of your router.",
+          "If your scanner cannot scan over the network, let it save into a folder and add that folder under Settings > Documents and letters > Letters from a folder."
+        ]
+      },
+      {
+        "q": "31. \"Translation needs a model that runs on this computer\"",
+        "cause": "StarkLLM translates a letter only with an AI model on your computer, never with a cloud model.",
+        "fix": [
+          "Choose a model that runs on this computer in the Model Hub, then press \"Translate\" again.",
+          "A very long letter is translated in parts. \"Stop\" ends it; what is translated stays."
+        ]
+      }
+    ]
+  },
+  "features": {
+    "documents": [
+      {
+        "k": "Translate a letter",
+        "v": "Press Translate in the preview: the letter and a translation in plain words stand side by side, paragraph by paragraph. Amounts, dates and IBANs are checked against the original. Only a model on your computer translates, and the original counts."
+      },
+      {
+        "k": "PDF forms",
+        "v": "StarkLLM lists the boxes of a PDF form and explains each one in plain words with \"What do I put here?\". \"Fill in\" proposes only what it knows from your memory and says where it comes from. Tax, ID and bank numbers you type yourself. Then save or print the form."
+      },
+      {
+        "k": "Go back in a chat",
+        "v": "\"Rewind to here\" takes the later messages out of a chat, and \"New chat from here\" starts a new chat at that point. Removed messages go to the trash and can be brought back."
+      }
+    ],
+    "privacy-switch": [
+      {
+        "k": "Temporary chat",
+        "v": "For a question that nothing should keep: a temporary chat is not saved, not remembered and not found in the search. It disappears when you close it."
+      },
+      {
+        "k": "Lock with Windows Hello",
+        "v": "Off by default. StarkLLM asks for Windows Hello when it starts and after you were away. Until then your chats stay hidden and your phone cannot use StarkLLM. The lock hides StarkLLM; it does not encrypt anything."
+      }
+    ],
+    "inbox": [
+      {
+        "k": "Deadlines as a calendar",
+        "v": "Show the deadlines as a list or as a calendar. In Persian the calendar uses the Persian months."
+      },
+      {
+        "k": "One card per deadline",
+        "v": "The start page shows a card for each deadline that comes up, with a Done button."
+      }
+    ],
+    "safety": [
+      {
+        "k": "A question before secrets",
+        "v": "When a message looks like a password, PIN, code, card number or IBAN, StarkLLM asks before it sends it."
+      }
+    ],
+    "scans": [
+      {
+        "k": "Scan a letter",
+        "v": "In the Inbox, a scanner on your home network scans straight into StarkLLM, with no driver to install. All pages become one PDF. The privacy switch must be on Connected, and the pages go from the scanner to your computer only."
+      }
+    ],
+    "voice": [
+      {
+        "k": "Talk",
+        "v": "Hold a button, speak, and hear the answer. Your voice is written down on your computer and not kept. You can stop the voice with Esc or by speaking. StarkLLM always says that its voice is an AI voice, not a person."
+      }
+    ]
+  }
+};
