@@ -8,6 +8,7 @@ import { download } from '../i18n/download';
 import { help } from '../i18n/help';
 import { tech } from '../i18n/tech';
 import { themesText, themeFill } from '../i18n/themes';
+import { modelsText } from '../i18n/models';
 import { macMeta } from '../i18n/release290';
 
 const heads = import.meta.glob('../content-html/*.head*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -31,6 +32,7 @@ export function metaOf(lang: Lang, path: string): PageMeta {
     case 'manual':
     case 'contact': { const m = pageMeta[lang][def.kind]; return { title: m.title, description: m.description ?? descIn(headOf(def.kind, lang)) }; }
     case 'themes': { const t = themesText[lang]; return { title: t.page.title, description: themeFill(t.page.description, lang) }; }
+    case 'models': { const t = modelsText[lang]; return { title: t.title, description: t.description }; }
     case 'legal': { const L = pageMeta[lang].legal!; return { title: L.title, description: L.description }; }
   }
   const single: Record<string, string> = { '/impressum': 'Impressum', '/datenschutz': 'Datenschutzerklärung', '/privacy-policy': 'Privacy policy', '/code-signing': 'Code signing policy' };

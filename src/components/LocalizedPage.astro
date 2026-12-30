@@ -6,6 +6,7 @@ import FeaturesPage from './FeaturesPage.astro';
 import PhonePage from './PhonePage.astro';
 import PrivacyPage from './PrivacyPage.astro';
 import ThemesPage from './ThemesPage.astro';
+import ModelsPage from './ModelsPage.astro';
 import { themesText, themeFill, themeOverview } from '../i18n/themes';
 import { hasThemes } from '../data/themesGate';
 import { manualModelsHtml } from '../i18n/manualModels';
@@ -97,6 +98,7 @@ const news = (h: string) => addNews(hasMac ? news284(h).replaceAll(mac.was, mac.
   {def.kind === 'phone' && <PhonePage lang={lang} />}
   {def.kind === 'privacy' && <PrivacyPage lang={lang} />}
   {def.kind === 'themes' && <ThemesPage lang={lang} />}
+  {def.kind === 'models' && <ModelsPage lang={lang} />}
   {def.kind === 'changelog' && <ChangelogPage lang={lang} />}
   {def.kind === 'about' && <AboutPage lang={lang} />}
   {def.kind === 'download' && <DownloadPage lang={lang} />}

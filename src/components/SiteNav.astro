@@ -4,6 +4,7 @@
 import Icon from './Icon.astro';
 import { languages, langsFor, localePath, dirOf, navLabel, type Lang } from '../i18n/ui';
 import { common } from '../i18n/site';
+import { modelsText } from '../i18n/models';
 const { lang = 'en', path = '/' } = Astro.props as { lang?: Lang; path?: string };
 const t = common[lang].nav;
 const switchTo = langsFor(path).filter((l) => l !== lang);
@@ -12,6 +13,7 @@ const items = [
   { href: '/features', label: t.features },
   { href: '/phone', label: t.phone },
   { href: '/privacy', label: t.privacy },
+  { href: '/models', label: modelsText[lang].nav },
   { href: '/manual', label: t.manual },
   { href: '/help', label: t.help },
   { href: '/about', label: t.about },

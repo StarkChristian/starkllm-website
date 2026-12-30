@@ -3,7 +3,7 @@
 // src/pages/[...page].astro (default language) and src/pages/[lang]/[...page].astro (all others).
 import { techOrder, type TechSlug } from './tech';
 
-export type PageKind = 'home' | 'features' | 'phone' | 'privacy' | 'changelog' | 'download' | 'help' | 'tech' | 'manual' | 'about' | 'contact' | 'legal' | 'themes';
+export type PageKind = 'home' | 'features' | 'phone' | 'privacy' | 'changelog' | 'download' | 'help' | 'tech' | 'manual' | 'about' | 'contact' | 'legal' | 'themes' | 'models';
 export type PageDef = { kind: PageKind; slug?: TechSlug };
 
 export const pages: Record<string, PageDef> = {
@@ -19,6 +19,7 @@ export const pages: Record<string, PageDef> = {
   '/contact': { kind: 'contact' },
   '/legal': { kind: 'legal' },
   '/themes': { kind: 'themes' },
+  '/models': { kind: 'models' },
   ...Object.fromEntries(techOrder.map((slug) => [`/${slug}`, { kind: 'tech' as const, slug }])),
 };
 

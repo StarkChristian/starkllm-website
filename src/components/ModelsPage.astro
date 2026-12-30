@@ -1,0 +1,68 @@
+---
+// /models "Which AI model is right for me?": the models of the app's Model Hub by use, then how to change the model,
+// a few points to know, and a closed section on models whose safety training was removed (no names, nothing offered).
+// Texts: src/i18n/models.ts (en, de) and src/i18n/langs/<lang>/models.ts; facts: ROWS in src/i18n/models.ts.
+import { ROWS, modelsText } from '../i18n/models';
+import type { Lang } from '../i18n/ui';
+import CtaBand from './CtaBand.astro';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = modelsText[lang];
+---
+<div class="wrap">
+  <header class="page-hero">
+    <span class="eyebrow">{t.eyebrow}</span>
+    <h1>{t.h1}</h1>
+    <p class="lede">{t.lede}</p>
+  </header>
+
+  <section class="feature" aria-labelledby="models-use-h">
+    <h2 id="models-use-h">{t.tableH}</h2>
+    <div class="table-scroll">
+      <table class="models-table">
+        <thead><tr>{t.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>
+          {ROWS.map((r) => (
+            <tr id={`model-${r.id}`}>
+              <th scope="row">{t.rows[r.id].want}<span class="small muted models-note">{t.rows[r.id].note}</span></th>
+              <td>{r.models.map((m, i) => <>{i > 0 && <br />}<bdi dir="ltr"><code>{m}</code></bdi></>)}</td>
+              <td><bdi dir="ltr">{r.size}</bdi></td>
+              <td>{t.rows[r.id].needs}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">{t.source}</p>
+  </section>
+
+  <section class="feature" aria-labelledby="models-change-h">
+    <h2 id="models-change-h">{t.changeH}</h2>
+    <p>{t.change}</p>
+  </section>
+
+  <section class="feature" aria-labelledby="models-know-h">
+    <h2 id="models-know-h">{t.knowH}</h2>
+    <ul class="check-list">{t.know.map((k) => <li>{k}</li>)}</ul>
+  </section>
+
+  <section class="feature" aria-label={t.modH}>
+    <details class="callout plain models-mod" id="modified-models">
+      <summary><strong>{t.modH}</strong></summary>
+      {t.mod.map((p) => <p>{p}</p>)}
+    </details>
+  </section>
+</div>
+<CtaBand lang={lang} />
+
+<style>
+  .table-scroll { overflow-x: auto; margin-top: var(--space-s); }
+  .models-table { width: 100%; border-collapse: collapse; }
+  .models-table th, .models-table td { text-align: start; vertical-align: top; padding: .6rem .7rem; border-bottom: 1px solid var(--line, rgba(127,127,127,.25)); }
+  .models-table thead th { font-size: var(--step--1, .9rem); }
+  .models-table tbody th { font-weight: 600; min-width: 14rem; }
+  .models-note { display: block; font-weight: 400; margin-top: .25rem; }
+  .models-mod summary { cursor: pointer; }
+  .models-mod p { margin-top: var(--space-s); }
+</style>
