@@ -113,10 +113,16 @@ test('addresses with % or quotes are refused; + is kept', async () => {
   assert.match(lastBody, /contactinfo=[^&]*name%252Btag/);
 });
 
-test('Turnstile is off by default and refuses when switched on without a valid token', async () => {
+test('Turnstile is off without a secret and refuses when switched on without a valid token', async () => {
   assert.equal(await send(), 200);
   assert.equal(await send({ e: { ...env, NL_TURNSTILE: 'on' } }), 403);
   assert.equal(await send({ e: { ...env, NL_TURNSTILE: 'on', TURNSTILE_SECRET: 's' }, extra: { 'cf-turnstile-response': 'bad' } }), 403);
+});
+
+test('Turnstile is on once its secret is set, also without NL_TURNSTILE, unless NL_TURNSTILE=off', async () => {
+  assert.equal(await send({ e: { ...env, TURNSTILE_SECRET: 's' } }), 403);
+  assert.equal(await send({ e: { ...env, TURNSTILE_SECRET: 's' }, extra: { 'cf-turnstile-response': 'bad' } }), 403);
+  assert.equal(await send({ e: { ...env, TURNSTILE_SECRET: 's', NL_TURNSTILE: 'off' } }), 200);
 });
 
 const on = { ...env, NL_TURNSTILE: 'on', TURNSTILE_SECRET: 's3' };

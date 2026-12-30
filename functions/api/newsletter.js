@@ -137,15 +137,16 @@ async function overLimit(request, env, email) {
   return false;
 }
 
-// Cloudflare Turnstile ("are you a person" check of the sign-up form). OFF until the plain variable NL_TURNSTILE=on is set
-// in the Pages project; it then needs the secret TURNSTILE_SECRET. The form sends the token as cf-turnstile-response
+// Cloudflare Turnstile ("are you a person" check of the sign-up form). ON as soon as the secret TURNSTILE_SECRET is set in
+// the Pages project, or the plain variable NL_TURNSTILE=on (which then needs the secret); NL_TURNSTILE=off turns it off. The form sends the token as cf-turnstile-response
 // (src/components/NewsletterSignup.astro, built in when the site has a site key). A token counts only when Cloudflare says
 // it was made on our own pages (hostname) for this form (action); each token works once and for five minutes.
 export const TURNSTILE_ACTION = 'newsletter';
 const TURNSTILE_HOSTS = /^(www\.)?starkllm\.com$/;
 const TURNSTILE_PREVIEW_HOSTS = /^([a-z0-9-]+\.)?starkllm-website\.pages\.dev$/;
 async function turnstileOk(env, form, request) {
-  if (env.NL_TURNSTILE !== 'on') return true;
+  if (env.NL_TURNSTILE === 'off') return true;
+  if (env.NL_TURNSTILE !== 'on' && !env.TURNSTILE_SECRET) return true;
   if (!env.TURNSTILE_SECRET) return false;
   const token = String(form.get('cf-turnstile-response') || '');
   if (!token || token.length > 2048) return false;
