@@ -40,8 +40,9 @@
 .brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--fg); font-weight: 680; font-size: 1.12rem; letter-spacing: -0.02em; text-decoration: none; margin-inline-end: auto; }
 /* Logo F (trefoil band knot), square. Two-tone violet; the lighter pair in dark mode (system setting or the toggle). */
 .brand-mark { flex: none; width: 30px; height: 30px; }
-/* Right-to-left pages keep the lockup's own order: mark on the left, word on its right. */
-[dir='rtl'] .brand { flex-direction: row-reverse; }
+/* Right-to-left pages: the links and controls on the right, the brand on the left edge of the header. */
+[dir='rtl'] .nav-in > .brand { order: 1; margin-inline-end: 0; margin-inline-start: auto; }
+[dir='rtl'] .nav-tools > .menu-li { order: -1; }
 .brand-mark-dark { display: none; }
 :root[data-theme='dark'] .brand-mark-light { display: none; }
 :root[data-theme='dark'] .brand-mark-dark { display: block; }
