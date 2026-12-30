@@ -33,6 +33,8 @@ SINGLE = {"impressum": "de", "datenschutz": "de", "privacy-policy": "en", "404":
 
 def visible(h):
     h = re.sub(r"<(script|style|template|svg|pre|code|noscript)[^>]*>.*?</\1>", " ", h, flags=re.S)
+    # hidden sections are not shown (the 404 page holds one block per language and shows only the visitor's)
+    h = re.sub(r"<section\b[^>]*\shidden\b[^>]*>.*?</section>", " ", h, flags=re.S)
     return html.unescape(re.sub(r"<[^>]+>", " ", h))
 
 bad = 0
