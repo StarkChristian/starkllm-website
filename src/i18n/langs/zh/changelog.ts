@@ -11,6 +11,8 @@ export default {
   latest: '最新',
   versions: '版本',
   older: '2.0之前：研究测试版',
+  olderNote: '2025 年研究测试版的说明只保留在英文页面上，不描述当前版本。',
+  olderLink: '在英文页面上阅读',
   notesLang: '应用的版本说明以英文撰写，此处保留英文原文。',
   update: '已经安装了？“设置 › 关于 StarkLLM”›“检查更新”›“下载并安装”。',
 };

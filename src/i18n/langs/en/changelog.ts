@@ -13,6 +13,8 @@ export default {
   latest: 'Latest',
   versions: 'Versions',
   older: 'Before 2.0: the research beta',
+  olderNote: 'The notes of the 2025 research beta are kept on the English page. They do not describe current versions.',
+  olderLink: 'Read them on the English page',
   notesLang: '',
   update: 'Already installed? Settings › About StarkLLM › "Check for updates" › "Download and install".',
 };

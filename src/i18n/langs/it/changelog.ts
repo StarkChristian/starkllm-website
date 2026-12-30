@@ -13,6 +13,8 @@ export default {
   latest: 'La più recente',
   versions: 'Versioni',
   older: 'Prima della 2.0: la beta di ricerca',
+  olderNote: 'Le note della beta di ricerca del 2025 si trovano solo nella pagina in inglese. Non descrivono le versioni attuali.',
+  olderLink: 'Leggerle nella pagina in inglese',
   notesLang: 'Le note di rilascio dell’app sono scritte in inglese e qui sono riportate nell’originale.',
   update: 'Già installato? Impostazioni › Informazioni su StarkLLM › «Verifica aggiornamenti» › «Scarica e installa».',
 };
