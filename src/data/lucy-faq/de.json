@@ -872,6 +872,107 @@
    "page": "/de/manual",
    "match": "Tablets. In einem breiten Fenster stehen die Liste der Chats und der offene Chat",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "Was ist „Sprechen“ in StarkLLM?",
+    "Kann ich mit StarkLLM mündlich ein Gespräch führen?"
+   ],
+   "page": "/de/features",
+   "match": "Halten Sie eine Taste gedrückt, sprechen Sie und hören Sie",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "Kann StarkLLM einen Brief übersetzen?",
+    "Kann ich einen Brief in meiner eigenen Sprache lesen?",
+    "Kann StarkLLM ein Dokument für mich übersetzen?"
+   ],
+   "page": "/de/features",
+   "match": "Drücken Sie in der Vorschau auf „Übersetzen“",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "Kann StarkLLM mir helfen, ein PDF-Formular auszufüllen?",
+    "Kann StarkLLM mir ein Formular erklären?"
+   ],
+   "page": "/de/features",
+   "match": "StarkLLM listet die Felder eines PDF-Formulars auf und",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "Kann ich in einem Chat zurückgehen?",
+    "Kann ich die letzten Nachrichten aus einem Chat entfernen?"
+   ],
+   "page": "/de/features",
+   "match": "„Bis hierhin zurückspulen“ nimmt die späteren Nachrichten",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "Was ist ein temporärer Chat?",
+    "Kann ich chatten, ohne dass der Chat gespeichert wird?"
+   ],
+   "page": "/de/features",
+   "match": "Für eine Frage, von der nichts bleiben soll",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "Kann ich StarkLLM sperren?",
+    "Funktioniert StarkLLM mit Windows Hello?"
+   ],
+   "page": "/de/features",
+   "match": "Standardmäßig aus",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "Kann ich meine Fristen in einem Kalender sehen?",
+    "Gibt es einen Kalender mit den Fristen?"
+   ],
+   "page": "/de/features",
+   "match": "Zeigen Sie die Fristen als Liste oder als Kalender an",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "Was passiert, wenn ich ein Passwort in den Chat eingebe?",
+    "Fragt StarkLLM nach, bevor ich ein Passwort sende?"
+   ],
+   "page": "/de/features",
+   "match": "Wenn eine Nachricht wie ein Passwort, eine PIN, ein Code",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "Kann ich einen Brief direkt in StarkLLM einscannen?",
+    "Funktioniert StarkLLM mit meinem Netzwerkscanner?"
+   ],
+   "page": "/de/features",
+   "match": "Im Posteingang scannt ein Scanner in Ihrem Heimnetz direkt",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "Was ist neu in StarkLLM 2.10?",
+    "Was hat sich in Version 2.10 geändert?"
+   ],
+   "page": "/de/manual",
+   "match": "Mit StarkLLM 2",
+   "since": "2.10.0"
   }
  ],
  "exclude": [

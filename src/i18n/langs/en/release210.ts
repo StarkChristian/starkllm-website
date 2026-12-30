@@ -1,6 +1,6 @@
 // StarkLLM 2.10 (en): news pill, manual section, help note, three new help problems and feature points, written from
-// the merged changes since 2.9.2 and the app's own help (frontend/help/en). The changelog entry (title, notes) comes
-// with the release notes. Nothing of it shows before the GitHub release is 2.10.0 or newer (src/i18n/release281.ts).
+// the merged changes since 2.9.2 and the app's own help (frontend/help/en), and the changelog entry
+// (title, notes) from the release notes (RELEASE_NOTES.md). Nothing of it shows before the GitHub release is 2.10.0 or newer (src/i18n/release281.ts).
 export default {
   "tag": "New in 2.10",
   "pill": "Talk with StarkLLM, translate letters, fill in forms",

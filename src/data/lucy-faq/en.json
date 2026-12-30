@@ -814,6 +814,107 @@
    "page": "/manual",
    "match": "Tablets. In a wide window the list of chats and the open chat are side by side. In",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "What is Talk in StarkLLM?",
+    "Can I have a spoken conversation with StarkLLM?"
+   ],
+   "page": "/features",
+   "match": "Hold a button, speak, and hear the answer",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "Can StarkLLM translate a letter?",
+    "Can StarkLLM translate a letter into my language?",
+    "Can StarkLLM translate a document for me?"
+   ],
+   "page": "/features",
+   "match": "Press Translate in the preview",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "Can StarkLLM help me fill in a PDF form?",
+    "Can StarkLLM explain a form to me?"
+   ],
+   "page": "/features",
+   "match": "StarkLLM lists the boxes of a PDF form and explains each",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "Can I go back in a chat?",
+    "Can I take the last messages out of a chat?"
+   ],
+   "page": "/features",
+   "match": "\"Rewind to here\" takes the later messages out of a chat",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "What is a temporary chat?",
+    "Can I chat without the chat being saved?"
+   ],
+   "page": "/features",
+   "match": "For a question that nothing should keep",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "Can I lock StarkLLM?",
+    "Does StarkLLM work with Windows Hello?"
+   ],
+   "page": "/features",
+   "match": "Off by default",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "Can I see my deadlines in a calendar?",
+    "Is there a calendar of the deadlines?"
+   ],
+   "page": "/features",
+   "match": "Show the deadlines as a list or as a calendar",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "What happens if I type a password in the chat?",
+    "Does StarkLLM ask before I send a password?"
+   ],
+   "page": "/features",
+   "match": "When a message looks like a password, PIN, code, card",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "Can I scan a letter straight into StarkLLM?",
+    "Does StarkLLM work with my network scanner?"
+   ],
+   "page": "/features",
+   "match": "In the Inbox, a scanner on your home network scans straight",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "What is new in StarkLLM 2.10?",
+    "What changed in version 2.10?"
+   ],
+   "page": "/manual",
+   "match": "With StarkLLM 2",
+   "since": "2.10.0"
   }
  ]
 }

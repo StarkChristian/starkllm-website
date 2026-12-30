@@ -58,8 +58,8 @@ export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts
 export const rel283 = byFolder<Rel281>(import.meta.glob('./langs/*/release283.ts', { eager: true, import: 'default' }));
 export const rel284 = byFolder<Rel281>(import.meta.glob('./langs/*/release284.ts', { eager: true, import: 'default' }));
 export const rel290 = byFolder<Rel281>(import.meta.glob('./langs/*/release290.ts', { eager: true, import: 'default' }));
-// 2.10 (release210.ts, SINCE_210): news pill, manual section, help note and problems, feature points; the changelog entry
-// (title, notes) is added once the release notes exist.
+// 2.10 (release210.ts, SINCE_210): news pill, manual section, help note and problems, feature points, and the changelog
+// entry (title, notes; English in src/data/RELEASE_NOTES.md).
 export const rel210 = byFolder<Rel281>(import.meta.glob('./langs/*/release210.ts', { eager: true, import: 'default' }));
 const rel291 = byFolder<Notes>(import.meta.glob('./langs/*/release291.ts', { eager: true, import: 'default' }));  // one change: only a changelog entry
 const rel292 = byFolder<Notes>(import.meta.glob('./langs/*/release292.ts', { eager: true, import: 'default' }));  // small changes: only a changelog entry
@@ -92,7 +92,7 @@ export const has210 = atLeast(RELEASE.version, SINCE_210);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0, 2.9.1, 2.9.2), if there is one for this language.
+/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0, 2.9.1, 2.9.2, 2.10.0), if there is one for this language.
  * 2.9.0 has one in English too: the site shows a shorter text than the app's release notes. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
   const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290, '2.9.1': rel291, '2.9.2': rel292, '2.10.0': rel210 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
