@@ -52,11 +52,15 @@ export default {
       },
       {
         "k": "PDF forms",
-        "v": "StarkLLM lists the boxes of a PDF form and explains each one in plain words with \"What do I put here?\". \"Fill in\" proposes only what it knows from your memory and says where it comes from. Tax, ID and bank numbers you type yourself. Then save or print the form."
+        "v": "StarkLLM lists the boxes of a PDF form and explains each one in plain words with \"What do I put here?\". \"Fill in\" proposes only what it knows from your memory and says where it comes from. Tax, ID and bank numbers you type yourself. What you typed stays when you go back to the boxes. Then save or print the form."
       },
       {
         "k": "Go back in a chat",
         "v": "\"Rewind to here\" takes the later messages out of a chat, and \"New chat from here\" starts a new chat at that point. Removed messages go to the trash and can be brought back."
+      },
+      {
+        "k": "Delete for good",
+        "v": "Data you delete for good is overwritten in the database, not only marked as free. The first start after the update rewrites the database once, after a copy of it and only when there is enough free disk space. It can take a few minutes."
       }
     ],
     "privacy-switch": [
@@ -116,7 +120,7 @@ export default {
       {
         "icon": "key",
         "title": "Pairing that you allow",
-        "text": "The phone and the computer show the same six digits, and a phone is paired only after you press \"Allow\" on the computer. If the camera does not read the code within 10 seconds, the app says what to try."
+        "text": "The phone and the computer show the same six digits, and a phone is paired only after you press \"Allow\" on the computer. The code on the computer is larger and sits on a white border, and the camera opens only when you tap. If it does not read the code within 10 seconds, the app says what to try."
       },
       {
         "icon": "calendar",
@@ -131,7 +135,17 @@ export default {
       {
         "icon": "home",
         "title": "Clear when it cannot connect",
-        "text": "Away from home, the app shows \"Not reachable\" within 15 seconds and says why. The computer renews its certificate without pairing again."
+        "text": "Away from home, the app shows \"Not reachable\" within 15 seconds and says why, and it notices just as fast when the computer is back. If the computer removed the phone, the app says so. The computer renews its certificate without pairing again."
+      },
+      {
+        "icon": "chat",
+        "title": "A document in a chat",
+        "text": "A document you attach in a chat goes with your next question, on Android and on the iPhone. A report on an answer made on the phone shows on the computer within about 20 seconds."
+      },
+      {
+        "icon": "phone",
+        "title": "iPhone: VoiceOver and large text",
+        "text": "VoiceOver reads the month of a date as a word. With large text, Lucy and the dot of a deadline grow, and chat titles are not cut."
       },
       {
         "icon": "globe",
