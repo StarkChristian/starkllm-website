@@ -408,7 +408,7 @@
     "Como começo a usar o StarkLLM?"
    ],
    "page": "/pt/download",
-   "match": "O StarkLLM traz o próprio motor; não precisa de Docker Desktop nem de WSL2"
+   "match": "O StarkLLM traz o próprio mecanismo; não precisa de Docker Desktop nem de WSL2"
   },
   {
    "id": "smartscreen",
@@ -500,15 +500,16 @@
     "Como adiciono uma carta?"
    ],
    "page": "/pt/features",
-   "match": "Adicione uma carta como PDF, digitalização ou foto do seu telefone"
+   "match": "Adicione uma carta como PDF, digitalização ou foto do seu celular"
   },
   {
    "id": "phone",
    "q": [
-    "Posso usar no meu telefone?",
-    "Existe um aplicativo para o telefone?",
+    "Posso usar no meu celular?",
+    "Existe um aplicativo para o celular?",
     "Tem versão para Android?",
     "O aplicativo móvel já está disponível?",
+    "Posso usar o StarkLLM no celular?",
     "Posso usar o StarkLLM no telefone?"
    ],
    "page": "/pt/phone",
@@ -518,9 +519,9 @@
    "id": "getapp",
    "q": [
     "Como consigo o aplicativo para Android?",
-    "Onde baixo o aplicativo do telefone?",
+    "Onde baixo o aplicativo do celular?",
     "O aplicativo está no Google Play?",
-    "Como instalo o app no meu telefone Android?"
+    "Como instalo o aplicativo no meu celular Android?"
    ],
    "page": "/pt/phone",
    "match": "O aplicativo Android está no Google Play em fase de teste"
@@ -805,24 +806,26 @@
   {
    "id": "pairing",
    "q": [
-    "Como conecto o meu telefone?",
-    "Como vinculo o telefone ao computador?",
-    "Como faço o pareamento com o QR code?",
-    "Onde está o código QR para o telefone?"
+    "Como conecto o meu celular?",
+    "Como pareio o celular ao computador?",
+    "Como faço o pareamento com o código QR?",
+    "Onde está o código QR para o celular?",
+    "Como conecto o meu telefone ao computador?"
    ],
    "page": "/pt/phone",
-   "match": "No computador, abra Configurações › Telefone e ative a conexão com o telefone"
+   "match": "No computador, abra Configurações › Celular e ative a conexão com o celular"
   },
   {
    "id": "keepsrunning",
    "q": [
     "O StarkLLM continua funcionando depois de fechar?",
     "Ele continua rodando em segundo plano depois que saio?",
-    "Como desligo o motor do StarkLLM?",
-    "O motor do StarkLLM continua ativo depois de fechar o aplicativo?"
+    "Como desligo o mecanismo do StarkLLM?",
+    "O mecanismo do StarkLLM continua ativo depois de fechar o aplicativo?",
+    "Como desligo o motor do StarkLLM?"
    ],
    "page": "/pt/manual",
-   "match": "Desde a v2.2, não: quando você fecha ou encerra o StarkLLM, o motor dele também é encerrado"
+   "match": "Desde a v2.2, não: quando você fecha ou encerra o StarkLLM, o mecanismo dele também é encerrado"
   },
   {
    "id": "tour281",
@@ -912,7 +915,7 @@
    "id": "pt290",
    "q": [
     "O StarkLLM está em português?",
-    "O app fala português?"
+    "O aplicativo fala português?"
    ],
    "page": "/pt/manual",
    "match": "Português. O aplicativo, a ajuda e o instalador agora falam português. É o décimo",
@@ -962,11 +965,11 @@
   {
    "id": "android290",
    "q": [
-    "O que há de novo no app de Android?",
-    "O app de Android funciona em tablets?"
+    "O que há de novo no aplicativo de Android?",
+    "O aplicativo de Android funciona em tablets?"
    ],
    "page": "/pt/manual",
-   "match": "Tablets. Em uma janela larga, a lista de conversas e a conversa aberta ficam lado a lado.",
+   "match": "Tablets. Em uma janela larga, a lista de chats e o chat aberto ficam lado a lado.",
    "since": "2.9.0"
   }
  ]

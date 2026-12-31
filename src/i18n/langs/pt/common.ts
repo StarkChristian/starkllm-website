@@ -2,7 +2,7 @@ export default {
   nav: {
     home: 'Início',
     features: 'Recursos',
-    phone: 'Telefone',
+    phone: 'Celular',
     privacy: 'Privacidade',
     manual: 'Manual',
     help: 'Ajuda',

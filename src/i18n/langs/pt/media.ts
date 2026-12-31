@@ -11,8 +11,8 @@ export default {
     '09-web-task': 'Uma tarefa na web na janela do navegador do StarkLLM, com a barra de endereço e os passos listados ao lado da página',
     '10-terminal': 'Terminal em uma pasta de projeto: uma alteração em um arquivo é mostrada antes de ser feita, com botões para permitir ou não',
     '11-compare-models': 'Comparar modelos: a mesma pergunta respondida por dois modelos locais, lado a lado',
-    '12-settings-phone': 'Configurações, Telefone: um telefone Android vinculado com a opção «Também fora de casa (pelo relé)»',
-    '13-privacy-network': 'Configurações, Privacidade e rede: a lista de todas as conexões com horário, host e finalidade, e o interruptor de privacidade com os seus níveis',
+    '12-settings-phone': 'Configurações, Celular: um celular Android pareado com a opção «Também fora de casa (pelo relay)»',
+    '13-privacy-network': 'Configurações, Privacidade e rede: a lista de todas as conexões com horário, host e finalidade, e o modo de privacidade com os seus níveis',
     '14-themes': 'Configurações, Aparência: a galeria de temas, um claro e um escuro',
     '15-settings-models': 'Configurações, Modelo e geração: o modelo de chat local, se ele cabe neste computador, e as configurações de geração',
     'phone-01-chat': 'O aplicativo StarkLLM para Android: uma pergunta sobre uma conta de luz, respondida pelo computador com o valor, a data de vencimento e etiquetas de fonte, e depois um aviso de fraude sobre um lembrete de uma transportadora',
@@ -23,6 +23,6 @@ export default {
     'v2-web-task': { title: 'Uma tarefa na web', caption: 'O StarkLLM abre um site na sua própria janela de navegador, navega por ele e responde com o link.' },
     'v3-terminal': { title: 'Terminal: ajuda com código', caption: 'Uma alteração é mostrada primeiro, só é executada depois de um sim, e «Desfazer as alterações nos arquivos» a reverte.' },
     'v4-inbox': { title: 'A caixa de entrada', caption: 'As cartas viram casos por remetente, com prazos, valores e a página de onde vem cada um.' },
-    'v5-privacy': { title: 'Privacidade e rede', caption: 'Cada conexão é listada, e um único interruptor deixa o StarkLLM sem conexão.' },
+    'v5-privacy': { title: 'Privacidade e rede', caption: 'Cada conexão é listada, e um único interruptor deixa o StarkLLM offline.' },
   },
 };
