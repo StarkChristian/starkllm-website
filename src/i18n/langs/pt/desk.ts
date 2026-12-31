@@ -65,9 +65,9 @@ export default {
     holds: ['Login', 'Pagamento', 'Verificação de robô'],
     limits: 'Funciona melhor com um modelo local de 14B ou mais, que precisa de uma placa de vídeo potente. Modelos menores concluem tarefas simples, mas muitas vezes param nas mais longas.',
   },
-  phone: { home: 'Em casa', away: 'Fora de casa', phone: 'Telefone', pc: 'Computador', relay: 'Relay', drawHome: 'Desenho: o telefone fala com o computador pela rede de casa, com criptografia.', drawAway: 'Desenho: fora de casa, a conexão criptografada segue direta ou pelo relay.' },
+  phone: { home: 'Em casa', away: 'Fora de casa', phone: 'Celular', pc: 'Computador', relay: 'Relay', drawHome: 'Desenho: o celular fala com o computador pela rede de casa, com criptografia.', drawAway: 'Desenho: fora de casa, a conexão criptografada segue direta ou pelo relay.' },
   privacy: {
-    switchH: 'Um interruptor, três níveis',
+    switchH: 'Um modo de privacidade, três níveis',
     switchNote: 'Um nível mais privado vale na hora; um menos privado pergunta antes.',
   },
   check: {
@@ -84,7 +84,7 @@ export default {
     slow: 'Funciona, com o menor modelo. As respostas demoram mais; com {good} de memória fica mais rápido.',
     noOs: 'O StarkLLM precisa do Windows 10 ou 11 (64 bits). Mac: em breve. A versão para Mac está nos testes finais e será lançada em breve, assinada com o nosso certificado de desenvolvedor da Apple.',
     noRam: 'Com menos de {min} de memória, os modelos de IA não cabem.',
-    noDisk: 'Libere primeiro {disk}: o aplicativo, o motor e os modelos precisam desse espaço.',
+    noDisk: 'Libere primeiro {disk}: o aplicativo, o mecanismo e os modelos precisam desse espaço.',
     unknown: 'Confira em Configurações › Sistema › Sobre e responda de novo.',
   },
 };

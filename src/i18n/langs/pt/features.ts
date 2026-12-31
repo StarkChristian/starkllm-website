@@ -22,22 +22,22 @@ export default {
       limits: 'As respostas vêm de um modelo local e podem estar erradas: confira a fonte em tudo o que for importante. E-books com proteção contra cópia (DRM) são recusados.',
     },
     {
-      id: 'privacy-switch', icon: 'offline', tag: 'Interruptor de privacidade',
-      h2: 'Um interruptor, três níveis',
+      id: 'privacy-switch', icon: 'offline', tag: 'Modo de privacidade',
+      h2: 'Um modo de privacidade, três níveis',
       lede: 'Um interruptor na barra superior de cada página define o quanto o StarkLLM é privado.',
       points: [
         { k: 'Conectado', v: 'Os recursos online que você ativou funcionam, e Configurações › Privacidade e rede lista todas as conexões.' },
-        { k: 'Sem conexão', v: 'Nada vai para a internet: sem pesquisa na web, tarefas na web, atualizações, downloads, modelos na nuvem, servidores de ferramentas ou conexão com o telefone. Os documentos, a caixa de entrada e os modelos locais continuam funcionando.' },
-        { k: 'Confidencial', v: 'Como Sem conexão, e o StarkLLM também não inicia nenhuma tarefa em uma pasta de projeto e não copia nada para a área de transferência.' },
+        { k: 'Offline', v: 'Nada vai para a internet: sem pesquisa na web, tarefas na web, atualizações, downloads, modelos na nuvem, servidores de ferramentas ou conexão com o celular. Os documentos, a caixa de entrada e os modelos locais continuam funcionando.' },
+        { k: 'Confidencial', v: 'Como o Offline, e o StarkLLM também não inicia nenhuma tarefa em uma pasta de projeto e não copia nada para a área de transferência.' },
       ],
       limits: 'Um nível mais privado vale na hora; um menos privado pergunta antes. Programas que você mesmo executa não são cobertos.',
     },
     {
       id: 'inbox', icon: 'inbox', tag: 'Caixa de entrada · Prazos', shot: '02-inbox',
       h2: 'Cada carta, lida e organizada',
-      lede: 'Adicione uma carta como PDF, digitalização ou foto do seu telefone. O StarkLLM a lê no seu computador e sugere o que fazer em seguida. Ele nunca renomeia, move nem apaga os seus arquivos.',
+      lede: 'Adicione uma carta como PDF, digitalização ou foto do seu celular. O StarkLLM a lê no seu computador e sugere o que fazer em seguida. Ele nunca renomeia, move nem apaga os seus arquivos.',
       points: [
-        { k: 'O que ele lê', v: 'O tipo de carta (conta, lembrete, notificação de imposto, contrato, multa e mais), remetente, data, números de referência, valores, contas bancárias e prazos.' },
+        { k: 'O que ele lê', v: 'O tipo de carta (conta, aviso de cobrança, notificação de imposto, contrato, multa e mais), remetente, data, números de referência, valores, contas bancárias e prazos.' },
         { k: 'Cada valor tem uma fonte', v: 'Cada valor é encontrado literalmente em uma página. Clique nele e a carta abre naquela página, com a linha destacada.' },
         { k: 'Casos por remetente', v: 'As cartas de um mesmo remetente viram um só caso, com o caso de prazo mais próximo primeiro. Uma carta que chegou duas vezes, como foto e como PDF, é marcada, e também uma carta que é substituída por uma mais nova.' },
         { k: 'Prazos na página inicial', v: 'Prazos, compromissos e datas de pagamento com o valor e a página. «Adicionar ao calendário» os salva como um arquivo de calendário.' },
@@ -74,8 +74,8 @@ export default {
       lede: 'O reconhecimento de texto (OCR) transforma a foto de uma carta ou uma página digitalizada em texto que você pode pesquisar e citar como qualquer outro documento.',
       points: [
         { k: 'Já incluído', v: 'O reconhecimento de texto para os dez idiomas do aplicativo (inglês, alemão, espanhol, francês, italiano, turco, árabe, persa, chinês e japonês) está incluído. As páginas são giradas para ficar na posição correta, se necessário.' },
-        { k: 'Mais idiomas', v: 'Adicione outros idiomas de reconhecimento de texto em Configurações › Leitura de fotos e digitalizações; cada um é um arquivo pequeno, baixado uma única vez.' },
-        { k: 'Do seu telefone', v: 'Tire uma foto de uma carta com o aplicativo Android; o seu computador a lê, e a foto é apagada do telefone após o envio.' },
+        { k: 'Mais idiomas', v: 'Adicione outros idiomas de reconhecimento de texto em Configurações › Leitura de fotos e documentos digitalizados; cada um é um arquivo pequeno, baixado uma única vez.' },
+        { k: 'Do seu celular', v: 'Tire uma foto de uma carta com o aplicativo Android; o seu computador a lê, e a foto é apagada do celular após o envio.' },
       ],
       limits: 'Escrita à mão e fotos desfocadas são lidas mal. Confira os valores e as datas de uma carta fotografada com o papel.',
     },
@@ -97,7 +97,7 @@ export default {
         { k: 'Um modelo grande de reconhecimento de fala', v: 'O Whisper (large-v3-turbo) escreve o texto, em segundo plano, com indicação de progresso.' },
         { k: 'Formatos', v: 'MP3, M4A, WAV, OGG, FLAC, a faixa de áudio de vídeos MP4, MOV e MKV e mais, com até 500 MB.' },
       ],
-      limits: 'O modelo de fala é baixado uma única vez, na primeira gravação (cerca de 1,6 GB). No nível Sem conexão, é usado o modelo de ditado menor, se ele estiver no computador.',
+      limits: 'O modelo de fala é baixado uma única vez, na primeira gravação (cerca de 1,6 GB). No modo Offline, é usado o modelo de ditado menor, se ele estiver no computador.',
     },
     {
       id: 'web-search', icon: 'search', tag: 'Pesquisa na web',
@@ -107,7 +107,7 @@ export default {
         { k: 'Um buscador por vez', v: 'A sua pergunta vai para o DuckDuckGo. Só se ele não responder o StarkLLM consulta o Startpage, depois o Mojeek e, como último recurso, a pesquisa pública da Wikipédia.' },
         { k: 'Números só dos resultados', v: 'As respostas vindas da web são feitas para usar apenas os números dos resultados, e o chat mostra quando uma pergunta sai do seu computador.' },
       ],
-      limits: 'O buscador recebe a sua pergunta. A pesquisa na web nunca é usada para perguntas vindas do telefone, e fica desativada no nível Sem conexão do interruptor de privacidade.',
+      limits: 'O buscador recebe a sua pergunta. A pesquisa na web nunca é usada para perguntas vindas do celular, e fica desativada no modo de privacidade Offline.',
     },
     {
       id: 'web-tasks', icon: 'web', tag: 'Tarefas na web', shot: '09-web-task', video: 'v2-web-task',
@@ -168,7 +168,7 @@ export default {
       h2: 'Fale a sua pergunta, ouça a resposta',
       lede: 'O StarkLLM usa o Whisper para reconhecimento de fala e vozes Piper para ler em voz alta, ambos no seu computador.',
       points: [
-        { k: 'Ditado', v: 'Clique no microfone e fale; o texto vai para o campo da pergunta. No telefone, segure o botão e o computador escreve o que você disse.' },
+        { k: 'Ditado', v: 'Clique no microfone e fale; o texto vai para o campo da pergunta. No celular, segure o botão e o computador escreve o que você disse.' },
         { k: 'Ler em voz alta', v: 'As respostas podem ser lidas em voz alta com vozes Piper em inglês e alemão.' },
       ],
       limits: 'O modelo de ditado é baixado uma única vez, na primeira vez que você usa a entrada de voz (cerca de 140 MB).',
@@ -192,5 +192,5 @@ export default {
       ],
     },
   ],
-  phone: { h2: 'E pelo seu telefone', text: 'O aplicativo StarkLLM para Android pergunta ao seu computador do sofá ou, se você permitir, de qualquer lugar.', link: 'O aplicativo para telefone' },
+  phone: { h2: 'E pelo seu celular', text: 'O aplicativo StarkLLM para Android pergunta ao seu computador do sofá ou, se você permitir, de qualquer lugar.', link: 'O aplicativo para celular' },
 };

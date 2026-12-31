@@ -4,7 +4,7 @@ export default {
   "ledeMore": "Ele também pode fazer tarefas para você e foi feito para perguntar antes das etapas importantes.",
   "eb": "Mais do que documentos",
   "h2": "Ele também resolve tarefas.",
-  "lede": "O StarkLLM também trabalha em sites, com as suas automações e a partir do seu telefone.",
+  "lede": "O StarkLLM também trabalha em sites, com as suas automações e a partir do seu celular.",
   "web": {
     "eb": "Tarefas na web · Windows",
     "h3": "Tarefas em sites, no próprio navegador",
@@ -18,7 +18,7 @@ export default {
     "more": "Automações e conexões"
   },
   "phone": {
-    "h3": "Do seu telefone",
-    "p": "Pergunte ao seu computador pelo telefone, envie fotos de cartas e veja os seus prazos. Fora de casa, só se você permitir."
+    "h3": "Do seu celular",
+    "p": "Pergunte ao seu computador pelo celular, envie fotos de cartas e veja os seus prazos. Fora de casa, só se você permitir."
   }
 };

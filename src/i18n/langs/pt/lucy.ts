@@ -16,7 +16,7 @@ export default {
     point:
       'O botão de download acima baixa o instalador. Desde a v2.1.2, ele é assinado por «Open Source Developer Christian Stark», para que o Windows possa verificar o editor. Para conferir você mesmo: clique com o botão direito no arquivo, Propriedades, Assinaturas Digitais. Se o Windows ainda assim avisar, confira esse nome e compare a soma de verificação que aparece acima.',
   },
-  privacy: 'Seus documentos, seu índice de busca, seus chats e seus modelos ficam neste computador. Alguns recursos extras podem se conectar à internet, mas só quando você os ativa, e o chat avisa quando uma pergunta sai do seu computador.',
+  privacy: 'Seus documentos, seu índice de pesquisa, seus chats e seus modelos ficam neste computador. Alguns recursos extras podem se conectar à internet, mas só quando você os ativa, e o chat avisa quando uma pergunta sai do seu computador.',
   localModels: 'Os modelos de linguagem rodam no seu próprio computador com o Ollama. Depois do primeiro download, o StarkLLM continua funcionando sem internet.',
   shot: {
     product: 'Este é o chat. Pergunte sobre os seus documentos, e a resposta mostra de onde vem.',
@@ -97,7 +97,7 @@ export default {
       { sel: '#installation', text: 'Como instalar e abrir o StarkLLM.' },
       { sel: '#first-week', text: 'Um roteiro para a sua primeira semana: o que testar e em que ordem.' },
       { sel: '#inbox', text: 'A caixa de entrada: cartas agrupadas em casos, com prazos e valores.' },
-      { sel: '#knowledge-base', text: 'A base de conhecimento: pastas deste computador que são lidas e mantidas disponíveis para busca.' },
+      { sel: '#knowledge-base', text: 'A base de conhecimento: pastas deste computador que são lidas e mantidas disponíveis para pesquisa.' },
       { sel: '#troubleshooting', text: 'Se algo não funciona, comece por aqui.' },
       { sel: '#faq', text: 'E as perguntas que as pessoas mais fazem.' },
     ],
