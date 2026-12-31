@@ -1,6 +1,6 @@
-// StarkLLM 2.10 (en): news pill, manual section, help note, three new help problems and feature points, written from
-// the merged changes since 2.9.2 and the app's own help (frontend/help/en), and the changelog entry
-// (title, notes) from the release notes (RELEASE_NOTES.md). Nothing of it shows before the GitHub release is 2.10.0 or newer (src/i18n/release281.ts).
+// StarkLLM 2.10 (en): news pill, manual section, help note, three new help problems, feature points and the phone page's
+// 2.10 cards (phone), written from the merged changes since 2.9.2 and the app's own help (frontend/help/en), and the
+// changelog entry (title, notes) from the release notes (RELEASE_NOTES.md). Nothing of it shows before the GitHub release is 2.10.0 or newer (src/i18n/release281.ts).
 export default {
   "tag": "New in 2.10",
   "pill": "Talk with StarkLLM, translate letters, fill in forms",
@@ -95,7 +95,50 @@ export default {
       {
         "k": "Talk",
         "v": "Hold a button, speak, and hear the answer. Your voice is written down on your computer and not kept. You can stop the voice with Esc or by speaking. StarkLLM always says that its voice is an AI voice, not a person."
+      },
+      {
+        "k": "Talk your way",
+        "v": "Hold the button or the space bar, or tap once to start and once to send. \"Send when I stop speaking\" and \"Always confirm before sending\" are in the Talk settings. Talk works with the keyboard and with a screen reader."
+      },
+      {
+        "k": "The answer as it is written",
+        "v": "Talk reads the same answer as the chat, with every amount, date and number as written. An IBAN is read in groups of four. A long answer stops at a good place, and \"Read the rest\" goes on."
+      },
+      {
+        "k": "Always a computer voice",
+        "v": "At the start Talk says that it is an AI voice, and the panel shows \"Computer voice\" while it speaks. If the microphone gives no sound, Talk ends the turn with a message. These notices cannot be turned off."
       }
     ]
+  },
+  "phone": {
+    "h2": "New on the phone with 2.10",
+    "items": [
+      {
+        "icon": "key",
+        "title": "Pairing that you allow",
+        "text": "The phone and the computer show the same six digits, and a phone is paired only after you press \"Allow\" on the computer. If the camera does not read the code within 10 seconds, the app says what to try."
+      },
+      {
+        "icon": "calendar",
+        "title": "Reminders with the computer off",
+        "text": "The phone keeps the deadlines and hints of the next 30 days, so reminders still come when the computer is off. No cloud account is used."
+      },
+      {
+        "icon": "doc",
+        "title": "The right letter",
+        "text": "A question from the phone is answered from the letter you just sent or showed, also when you photograph a letter inside a chat."
+      },
+      {
+        "icon": "home",
+        "title": "Clear when it cannot connect",
+        "text": "Away from home, the app shows \"Not reachable\" within 15 seconds and says why. The computer renews its certificate without pairing again."
+      },
+      {
+        "icon": "globe",
+        "title": "More languages",
+        "text": "The Android app now also speaks Russian, Hindi, Indonesian and Portuguese of Portugal."
+      }
+    ],
+    "pairNote": "Since 2.10, the phone and the computer then show the same six digits. If they match, press \"Allow\" on the computer."
   }
 };

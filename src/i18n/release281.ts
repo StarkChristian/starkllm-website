@@ -49,6 +49,8 @@ export type Rel281 = Partial<Notes> & {
   problems?: { h: string; items: HelpProblem[] };                        // 2.10: a group of new problems on the help page
   help?: string;
   features: Partial<Record<string, Point[]>>;
+  /** 2.10: cards for the phone page and a line under its pairing steps. */
+  phone?: { h2: string; items: { icon: string; title: string; text: string }[]; pairNote: string };
 };
 
 const byFolder = <T>(m: Record<string, unknown>) =>
