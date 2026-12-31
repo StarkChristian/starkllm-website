@@ -1,0 +1,229 @@
+{
+ "questions": [
+  {
+   "q": "Для чого саме потрібна ця програма?",
+   "pages": [
+    "/uk/about",
+    "/uk/",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Ви берете щось за програму?",
+   "pages": [
+    "/uk/download",
+    "/uk/contact",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "Чи можна використовувати його на підприємстві?",
+   "pages": [
+    "/uk/download",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "Мої листи залишаються тільки на моєму комп’ютері?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/contact",
+    "/uk/download",
+    "/uk/about",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чи потрібне з’єднання, щоб розмовляти зі ШІ?",
+   "pages": [
+    "/uk/tech-local-models",
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чи має інсталятор цифровий підпис?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Скільки оперативної пам’яті рекомендовано?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Чи треба встановлювати WSL?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Чи читає він листи турецькою або китайською?",
+   "pages": [
+    "/uk/manual",
+    "/uk/product",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи телефон спілкується з ПК?",
+   "pages": [
+    "/uk/phone",
+    "/uk/product",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Мобільний застосунок уже вийшов?",
+   "pages": [
+    "/uk/phone",
+    "/uk/download",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Як програма захищає мене від оманливих ел. листів чи листів?",
+   "pages": [
+    "/uk/features",
+    "/uk/product",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Чи можна поспілкуватися зі своїми PDF?",
+   "pages": [
+    "/uk/tech-rag",
+    "/uk/product",
+    "/uk/manual",
+    "/uk/",
+    "/uk/features",
+    "/uk/tech-knowledge-base"
+   ]
+  },
+  {
+   "q": "Які аудіозаписи він може перетворити на текст?",
+   "pages": [
+    "/uk/features",
+    "/uk/tech-voice",
+    "/uk/manual",
+    "/uk/tech-multimodal"
+   ]
+  },
+  {
+   "q": "Чи можна попросити його прочитати фото?",
+   "pages": [
+    "/uk/features",
+    "/uk/tech-multimodal",
+    "/uk/product",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Як зв’язатися з творцем програми?",
+   "pages": [
+    "/uk/contact",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "Де повідомити про помилку або пропозицію?",
+   "pages": [
+    "/uk/contact",
+    "/uk/about",
+    "/uk/help",
+    "/uk/download"
+   ]
+  },
+  {
+   "q": "Чи є на цьому сайті якийсь трекер?",
+   "pages": [
+    "/uk/about",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Як прибрати StarkLLM зі свого комп’ютера?",
+   "pages": [
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Застосунок повністю зупиняється, коли я його закриваю?",
+   "pages": [
+    "/uk/manual",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Яку модель вибирають для слабкого комп’ютера?",
+   "pages": [
+    "/uk/download",
+    "/uk/tech-local-models",
+    "/uk/manual",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Чи можна змінити кольори інтерфейсу?",
+   "pages": [
+    "/uk/tech-themes",
+    "/uk/",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи може ШІ сам щось робити з файлами на комп’ютері?",
+   "pages": [
+    "/uk/tech-local-tools",
+    "/uk/features",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Де зберігаються мої чати?",
+   "pages": [
+    "/uk/help",
+    "/uk/tech-privacy",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чи можна підключити n8n?",
+   "pages": [
+    "/uk/features",
+    "/uk/manual",
+    "/uk/help",
+    "/uk/"
+   ]
+  }
+ ],
+ "unrelated": [],
+ "advice": []
+}

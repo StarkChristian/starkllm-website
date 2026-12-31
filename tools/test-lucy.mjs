@@ -3,13 +3,19 @@
 // For every language: realistic visitor questions with the expected source page(s), unrelated questions that must NOT be answered,
 // and legal-advice questions that must be refused. Every answer must be text that exists on the cited page.
 // Fails (exit 1) below 85% correct top-1 source, on any invented text, any answered unrelated question, or a missed refusal.
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createEngine, fold } from '../src/scripts/lucy-engine.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const MIN_RATE = 0.85;
+const SITE_VERSION = existsSync(join(ROOT, 'src/data/release.json')) ? JSON.parse(readFileSync(join(ROOT, 'src/data/release.json'), 'utf8')).version : '0.0.0';
+const atLeast = (a, b) => {
+  const [x, y] = [a, b].map((v) => v.split('.').map(Number));
+  for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0);
+  return true;
+};
 const flat = (s) => fold(s).replace(/[^\p{L}\p{N}]+/gu, '');
 const verbose = process.argv.includes('--verbose');
 let failed = false;
@@ -17,6 +23,10 @@ const summary = [];
 
 for (const file of readdirSync(join(ROOT, 'tests/lucy')).filter((f) => /^(questions|heldout)\./.test(f)).sort().reverse()) {
   const lang = file.split('.')[1];
+  // A language that is shown only from a later release on (top-level "since" in its lucy-faq file) is not tested before it.
+  const faqFile = join(ROOT, `src/data/lucy-faq/${lang}.json`);
+  const since = existsSync(faqFile) ? JSON.parse(readFileSync(faqFile, 'utf8')).since : undefined;
+  if (since && !atLeast(SITE_VERSION, since)) { summary.push(`${lang}: not tested, shown from ${since} on`); continue; }
   const held = file.startsWith('heldout');   // questions written after the tuning: reported, not tuned on, gate only on invented text
   const data = JSON.parse(readFileSync(join(ROOT, `dist/assets/lucy/index-${lang}.json`), 'utf8'));
   const T = JSON.parse(readFileSync(join(ROOT, 'tests/lucy', file), 'utf8'));

@@ -120,7 +120,8 @@ const urlOf = (file) => {
 export function build() {
   if (!existsSync(DIST)) throw new Error('dist/ missing: run astro build first');
   mkdirSync(OUT, { recursive: true });
-  const langs = readdirSync(DATA).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')));
+  // A language with a top-level "since" (Ukrainian: 2.11.0, src/data/langGate.ts) has no pages before that release: skipped.
+  const langs = readdirSync(DATA).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(DATA, f), 'utf8'))).filter((L) => !L.since || atLeast(SITE_VERSION, L.since));
   const report = [];
   const prefixed = langs.filter((l) => !l.default).map((l) => l.lang);
   for (const L of langs) {

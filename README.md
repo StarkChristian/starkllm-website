@@ -141,6 +141,10 @@ Example: Portuguese (`pt`, added Dec 2026; the pt files are the worked example).
 3. Create `src/content-html/manual.main.pt.html` and `contact.main.pt.html` (translations of the English ones; links go to `/pt/...`).
 4. Lucy: `src/data/lucy-faq/pt.json` (stop words, suffixes, FAQ questions with the phrase of the answer passage) and `tests/lucy/questions.pt.json` (40+ questions, unrelated and legal-advice questions). `npm run build` runs the quality gate.
 5. Build with `SITE_LANGS=en,pt npm run build` while working (only those languages are built), then `npm run build`, `npm run check-links`, `npm run check-i18n`.
+6. A language that comes with a later app release (Ukrainian: 2.11) is gated: `src/data/langGate.ts` (`UK_SINCE`, `hasUk`)
+   keeps it out of `languages` until the release the site offers is that version, so it has no pages, hreflang tags,
+   sitemap entries or switcher entry before then, and its Lucy file carries a top-level `"since"` that the index build and
+   the Lucy test respect. To preview it, lower the version locally and never commit that.
 
 If the app has an interface in that language, add its screenshots (`tools/screenshots/`, `tools/make_shots.py --lang pt`) and point `shots` at them in `src/i18n/shots.ts` instead of the English ones.
 
