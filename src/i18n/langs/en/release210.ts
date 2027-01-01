@@ -10,7 +10,7 @@ export default {
     "intro": "With StarkLLM 2.10 you can talk with StarkLLM and hear the answer, read a letter side by side in your own language, get help with a PDF form, and scan a letter straight into the inbox. Everything new in 2.9 (below) is still part of it.",
     "list": "- **Talk.** Hold a button, speak, and hear the answer. Your voice is written down on your computer and not kept. StarkLLM always says that its voice is an AI voice.\n- **Translate a letter.** In the preview, **Translate** shows the letter and a translation in plain words side by side, paragraph by paragraph. Only a model on your computer translates. The original counts.\n- **PDF forms.** StarkLLM lists the boxes of a form and explains each one with **What do I put here?**. **Fill in** proposes only what it knows from your memory and says where it comes from. Then save or print the form.\n- **Scan a letter.** In the **Inbox**, a scanner on your home network scans straight into StarkLLM. All pages become one PDF.\n- **Temporary chat.** A chat that is not saved and not remembered. It disappears when you close it.\n- **Go back in a chat.** **Rewind to here** takes the later messages out, and **New chat from here** starts a new chat at that point. Removed messages go to the trash.\n- **Lock StarkLLM with Windows Hello.** Off by default. While StarkLLM is locked, your chats stay hidden and your phone cannot use it.\n- **Deadlines as a calendar.** The deadlines can be shown as a list or as a calendar, in Persian with the Persian calendar.\n- **A question before secrets.** When a message looks like a password, PIN, code, card number or IBAN, StarkLLM asks before it sends it."
   },
-  "help": "New in 2.10: Talk, translating a letter, PDF forms, the scan button in the inbox, the temporary chat and the Windows Hello lock. The help centre in the app (F1) explains each of them.",
+  "help": "New in 2.10: Talk, translating a letter, PDF forms, the scan button in the inbox, the temporary chat and the Windows Hello lock. The help centre in the app (F1) explains each of them. Its page \"What is new in StarkLLM 2.10\" lists the changes in plain words.",
   "problems": {
     "h": "New in 2.10",
     "items": [
@@ -70,7 +70,7 @@ export default {
       },
       {
         "k": "Lock with Windows Hello",
-        "v": "Off by default. StarkLLM asks for Windows Hello when it starts and after you were away. Until then your chats stay hidden and your phone cannot use StarkLLM. The lock hides StarkLLM; it does not encrypt anything."
+        "v": "Off by default. StarkLLM asks for Windows Hello when it starts and after you were away. Until then your chats stay hidden and your phone cannot use StarkLLM. The lock hides StarkLLM; it does not encrypt anything. If Windows Hello cannot be used at all, StarkLLM also opens after you lock the computer (Windows key + L) and sign in to Windows again."
       }
     ],
     "inbox": [
