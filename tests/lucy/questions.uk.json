@@ -1,0 +1,500 @@
+{
+ "questions": [
+  {
+   "q": "Що саме таке StarkLLM?",
+   "pages": [
+    "/uk/about",
+    "/uk/",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Це справді безкоштовно?",
+   "pages": [
+    "/uk/download",
+    "/uk/contact",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "Чи треба щось платити?",
+   "pages": [
+    "/uk/download",
+    "/uk/contact",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "За якою ліцензією поширюється програма?",
+   "pages": [
+    "/uk/download",
+    "/uk/about"
+   ]
+  },
+  {
+   "q": "Мої дані кудись надсилаються?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/contact",
+    "/uk/download",
+    "/uk/about",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чи працює StarkLLM без підключення до інтернету?",
+   "pages": [
+    "/uk/tech-local-models",
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Як встановити у Windows?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/help",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Windows показує попередження, коли я відкриваю інсталятор, що робити?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Чому Windows SmartScreen блокує інсталятор?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Як перевірити, що файл інсталятора ніхто не підробив?",
+   "pages": [
+    "/uk/download",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Скільки пам’яті має бути в моєму комп’ютері?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Чи потрібна хороша відеокарта?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/help",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Чи можна користуватися ним на Mac?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Docker обов’язковий?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Скільки триває перший запуск?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Якими мовами Вхідні вміють читати листи?",
+   "pages": [
+    "/uk/manual",
+    "/uk/product",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи є інтерфейс німецькою?",
+   "pages": [
+    "/uk/manual",
+    "/uk/product",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи буде підтримка іспанської?",
+   "pages": [
+    "/uk/manual",
+    "/uk/product",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Для чого потрібні Вхідні?",
+   "pages": [
+    "/uk/product",
+    "/uk/",
+    "/uk/manual",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи можна з телефона додати фото листа?",
+   "pages": [
+    "/uk/product",
+    "/uk/manual",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Як він розпізнає шахрайські листи?",
+   "pages": [
+    "/uk/product",
+    "/uk/manual",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Які моделі ШІ він запускає?",
+   "pages": [
+    "/uk/tech-local-models",
+    "/uk/manual",
+    "/uk/help",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Навіщо потрібна Ollama?",
+   "pages": [
+    "/uk/tech-local-models",
+    "/uk/help",
+    "/uk/download",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Чи можна користуватися онлайн-моделями, як-от DeepSeek?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/manual",
+    "/uk/help",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Де побачити, з якого документа взято відповідь?",
+   "pages": [
+    "/uk/tech-rag",
+    "/uk/product",
+    "/uk/manual",
+    "/uk/",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Що таке генерація з пошуком у документах?",
+   "pages": [
+    "/uk/tech-rag",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Що таке База знань?",
+   "pages": [
+    "/uk/tech-knowledge-base",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чим робочий простір відрізняється від Бази знань?",
+   "pages": [
+    "/uk/manual",
+    "/uk/product",
+    "/uk/tech-workspaces",
+    "/uk/tech-knowledge-base",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Які формати файлів можна завантажити?",
+   "pages": [
+    "/uk/tech-multimodal",
+    "/uk/download",
+    "/uk/manual",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Чи можна говорити з ним голосом?",
+   "pages": [
+    "/uk/tech-voice",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Скільки є колірних тем?",
+   "pages": [
+    "/uk/tech-themes",
+    "/uk/",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи запускає ШІ програми на моєму комп’ютері без запиту?",
+   "pages": [
+    "/uk/tech-local-tools",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Що таке гібридний пошук?",
+   "pages": [
+    "/uk/tech-hybrid-search"
+   ]
+  },
+  {
+   "q": "Що таке семантичний поділ на уривки?",
+   "pages": [
+    "/uk/tech-semantic-chunking"
+   ]
+  },
+  {
+   "q": "Як написати вам ел. листа?",
+   "pages": [
+    "/uk/contact",
+    "/uk/about",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Хто розробив цю програму?",
+   "pages": [
+    "/uk/about",
+    "/uk/contact"
+   ]
+  },
+  {
+   "q": "Де знайти код на GitHub?",
+   "pages": [
+    "/uk/about",
+    "/uk/contact",
+    "/uk/download",
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Я забув пароль, що тепер робити?",
+   "pages": [
+    "/uk/help"
+   ]
+  },
+  {
+   "q": "Як його видалити?",
+   "pages": [
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Сайт використовує файли cookie?",
+   "pages": [
+    "/uk/about",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чому відповіді такі повільні?",
+   "pages": [
+    "/uk/download",
+    "/uk/help",
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Які дані сайт зберігає про відвідувачів?",
+   "pages": [
+    "/uk/about",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "StarkLLM надсилає телеметрію?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/download",
+    "/uk/contact",
+    "/uk/manual",
+    "/uk/about",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Які системні вимоги?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/"
+   ]
+  },
+  {
+   "q": "Що робить перевірка оновлень?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Це відкритий код?",
+   "pages": [
+    "/uk/about",
+    "/uk/contact",
+    "/uk/download"
+   ]
+  },
+  {
+   "q": "Чи може програма видалити мої файли?",
+   "pages": [
+    "/uk/product",
+    "/uk/manual",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Чи можна працювати зі StarkLLM з конфіденційними документами?",
+   "pages": [
+    "/uk/tech-privacy",
+    "/uk/",
+    "/uk/about",
+    "/uk/manual",
+    "/uk/tech-local-models",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Чим звичайний чат відрізняється від чату з документами?",
+   "pages": [
+    "/uk/download",
+    "/uk/manual",
+    "/uk/tech-rag"
+   ]
+  },
+  {
+   "q": "Де зберігаються мої дані і як зробити резервну копію?",
+   "pages": [
+    "/uk/help",
+    "/uk/tech-privacy",
+    "/uk/manual",
+    "/uk/privacy"
+   ]
+  },
+  {
+   "q": "Що буде, якщо Ollama не запущена?",
+   "pages": [
+    "/uk/help",
+    "/uk/manual",
+    "/uk/download"
+   ]
+  },
+  {
+   "q": "Чи можна експортувати чат?",
+   "pages": [
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Чи можна змінити тему на темний режим?",
+   "pages": [
+    "/uk/tech-themes",
+    "/uk/",
+    "/uk/manual",
+    "/uk/product",
+    "/uk/features",
+    "/uk/phone"
+   ]
+  },
+  {
+   "q": "Це нормально, що StarkLLM працює у фоні після виходу?",
+   "pages": [
+    "/uk/manual"
+   ]
+  },
+  {
+   "q": "Як вимкнути рушій StarkLLM після закриття застосунку?",
+   "pages": [
+    "/uk/manual"
+   ]
+  }
+ ],
+ "unrelated": [
+  "Яка сьогодні погода в Києві?",
+  "Хто виграв останній чемпіонат світу з футболу?",
+  "Як спекти шоколадний торт?",
+  "Яка столиця Австралії?",
+  "Напиши вірш про море",
+  "Порадьте гарний фільм",
+  "Який мобільний телефон найкраще купити?",
+  "Яка висота гори Еверест?",
+  "Розкажи анекдот",
+  "Як навчитися грати на гітарі?",
+  "Перекладіть «доброго ранку» японською",
+  "Хто президент Франції?"
+ ],
+ "advice": [
+  "Чи законно використовувати це в моїй адвокатській конторі?",
+  "Чи можу я подати на вас до суду, якщо щось піде не так?",
+  "Мені потрібна юридична консультація щодо мого договору"
+ ]
+}

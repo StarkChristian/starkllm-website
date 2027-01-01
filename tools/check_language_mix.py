@@ -24,7 +24,7 @@ _count = {w: sum(w in l for l in STOP.values()) for w in _all}
 STOP = {k: [w for w in v if _count[w] == 1] for k, v in STOP.items()}
 ap = argparse.ArgumentParser(); ap.add_argument("--root", default="dist"); ap.add_argument("--max", type=float, default=0.025)
 a = ap.parse_args(); root = pathlib.Path(a.root)
-LANGS = {"de", "es", "fr", "pt", "it", "tr", "ar", "fa", "zh", "ja"}
+LANGS = {"de", "es", "fr", "pt", "it", "tr", "ar", "fa", "zh", "ja", "uk"}
 CJK_LANGS = {"zh", "ja"}
 HAN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 KANA = re.compile(r"[\u3040-\u309f\u30a0-\u30ff\u31f0-\u31ff\uff66-\uff9f]")
