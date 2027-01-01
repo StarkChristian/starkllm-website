@@ -40,12 +40,17 @@ export type Mac290 = {
   heroAny: string;            // the same button for any other system, or without JavaScript (links to #download)
   metaMac: string;            // the line under that button for a Mac visitor: replaces "Windows and Mac" (swap[1])
 };
+/** A help problem of the help page (same shape as src/i18n/help.ts). */
+export type HelpProblem = { q: string; cause: string; fix: string[]; code?: string };
 export type Rel281 = Partial<Notes> & {
   mac?: Mac290;
   tag: string; pill: string;
-  manual: { nav: string; h2: string; intro: string };
+  manual: { nav: string; h2: string; intro: string; list?: string };   // list: the manual's points while there are no notes yet (2.10)
+  problems?: { h: string; items: HelpProblem[] };                        // 2.10: a group of new problems on the help page
   help?: string;
   features: Partial<Record<string, Point[]>>;
+  /** 2.10: cards for the phone page and a line under its pairing steps. */
+  phone?: { h2: string; items: { icon: string; title: string; text: string }[]; pairNote: string };
 };
 
 const byFolder = <T>(m: Record<string, unknown>) =>
@@ -55,6 +60,9 @@ export const rel282 = byFolder<Rel281>(import.meta.glob('./langs/*/release282.ts
 export const rel283 = byFolder<Rel281>(import.meta.glob('./langs/*/release283.ts', { eager: true, import: 'default' }));
 export const rel284 = byFolder<Rel281>(import.meta.glob('./langs/*/release284.ts', { eager: true, import: 'default' }));
 export const rel290 = byFolder<Rel281>(import.meta.glob('./langs/*/release290.ts', { eager: true, import: 'default' }));
+// 2.10 (release210.ts, SINCE_210): news pill, manual section, help note and problems, feature points, and the changelog
+// entry (title, notes; English in src/data/RELEASE_NOTES.md).
+export const rel210 = byFolder<Rel281>(import.meta.glob('./langs/*/release210.ts', { eager: true, import: 'default' }));
 const rel291 = byFolder<Notes>(import.meta.glob('./langs/*/release291.ts', { eager: true, import: 'default' }));  // one change: only a changelog entry
 const rel292 = byFolder<Notes>(import.meta.glob('./langs/*/release292.ts', { eager: true, import: 'default' }));  // small changes: only a changelog entry
 const rel285 = byFolder<Notes>(import.meta.glob('./langs/*/release285.ts', { eager: true, import: 'default' }));  // one repair: only a changelog entry
@@ -81,13 +89,15 @@ export const SINCE_284 = '2.8.4';
 export const has284 = atLeast(RELEASE.version, SINCE_284);
 export const SINCE_290 = '2.9.0';
 export const has290 = atLeast(RELEASE.version, SINCE_290);
+export const SINCE_210 = '2.10.0';
+export const has210 = atLeast(RELEASE.version, SINCE_210);
 /** Is this version of the release notes out yet (not newer than the release the site offers)? */
 export const released = (version: string) => atLeast(RELEASE.version, version);
 
-/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0, 2.9.1, 2.9.2), if there is one for this language.
+/** The translated changelog entry of a version (2.0.0 to 2.7.0 short, 2.7.1, 2.7.2, 2.8.1 to 2.8.5, 2.9.0, 2.9.1, 2.9.2, 2.10.0), if there is one for this language.
  * 2.9.0 has one in English too: the site shows a shorter text than the app's release notes. */
 export function translatedNotes(lang: Lang, version: string): Notes | undefined {
-  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290, '2.9.1': rel291, '2.9.2': rel292 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
+  const r = ({ '2.7.1': rel271, '2.7.2': rel272, '2.8.1': rel281, '2.8.2': rel282, '2.8.3': rel283, '2.8.4': rel284, '2.8.5': rel285, '2.9.0': rel290, '2.9.1': rel291, '2.9.2': rel292, '2.10.0': rel210 } as Record<string, Partial<Record<Lang, Partial<Notes>>>>)[version]?.[lang];
   if (r?.title && r.notes) return { title: r.title, notes: r.notes };
   const o = relOld[lang]?.[version];
   return o?.title && o.notes ? { title: o.title, notes: o.notes } : undefined;

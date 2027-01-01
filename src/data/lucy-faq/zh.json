@@ -1007,6 +1007,107 @@
    "page": "/zh/manual",
    "match": "平板电脑。 在宽窗口中，对话列表和打开的对话并排显示。在",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "StarkLLM 的语音对话是什么？",
+    "我可以和 StarkLLM 用语音交谈吗？"
+   ],
+   "page": "/zh/features",
+   "match": "按住一个按钮说话，然后听回答",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "StarkLLM 能翻译信件吗？",
+    "我能用自己的语言读一封信吗？",
+    "StarkLLM 能帮我翻译文档吗？"
+   ],
+   "page": "/zh/features",
+   "match": "在预览中按“翻译”",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "StarkLLM 能帮我填写 PDF 表格吗？",
+    "StarkLLM 能给我解释表格吗？"
+   ],
+   "page": "/zh/features",
+   "match": "StarkLLM 列出 PDF 表格的填写框，并",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "可以在对话中往回退吗？",
+    "能把最后几条消息从对话中去掉吗？"
+   ],
+   "page": "/zh/features",
+   "match": "“退回到这里”会去掉对话中之后的消息，“从这里开",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "什么是临时对话？",
+    "可以聊天但不保存记录吗？"
+   ],
+   "page": "/zh/features",
+   "match": "用于不应留下任何记录的问题",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "可以锁定 StarkLLM 吗？",
+    "StarkLLM 支持 Windows Hello 吗？"
+   ],
+   "page": "/zh/features",
+   "match": "默认关闭",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "能在日历里看我的截止日期吗？",
+    "有截止日期的日历吗？"
+   ],
+   "page": "/zh/features",
+   "match": "将截止日期显示为列表或日历",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "在聊天里输入密码会怎样？",
+    "StarkLLM 在发送密码前会先问我吗？"
+   ],
+   "page": "/zh/features",
+   "match": "当消息看起来像密码、PIN、验证码、卡号或 IB",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "我能把信件直接扫描到 StarkLLM 吗？",
+    "StarkLLM 能配合我的网络扫描仪使用吗？"
+   ],
+   "page": "/zh/features",
+   "match": "在收件箱中，家庭网络里的扫描仪可以直接扫描到 S",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "StarkLLM 2.10 有什么新功能？",
+    "2.10 版本有哪些变化？"
+   ],
+   "page": "/zh/manual",
+   "match": "有了 StarkLLM 2",
+   "since": "2.10.0"
   }
  ],
  "exclude": [

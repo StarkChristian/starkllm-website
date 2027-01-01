@@ -924,6 +924,107 @@
    "page": "/fr/manual",
    "match": "Tablettes. Dans une fenêtre large, la liste des discussions et la discussion ouverte sont",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "Puis-je parler avec StarkLLM et entendre la réponse ?",
+    "Est-ce que je peux parler de vive voix avec StarkLLM ?"
+   ],
+   "page": "/fr/features",
+   "match": "Maintenez un bouton, parlez et écoutez la réponse",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "Est-ce que StarkLLM peut traduire un courrier ?",
+    "Puis-je lire un courrier dans ma propre langue ?",
+    "Est-ce que StarkLLM peut me traduire un document ?"
+   ],
+   "page": "/fr/features",
+   "match": "Appuyez sur « Traduire » dans l’aperçu",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "Est-ce que StarkLLM peut m'aider à remplir un formulaire PDF ?",
+    "Est-ce que StarkLLM peut m'expliquer un formulaire ?"
+   ],
+   "page": "/fr/features",
+   "match": "StarkLLM dresse la liste des cases d’un formulaire PDF et",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "Puis-je revenir en arrière dans une conversation ?",
+    "Puis-je retirer les derniers messages d'une conversation ?"
+   ],
+   "page": "/fr/features",
+   "match": "« Revenir jusqu'ici » retire les messages suivants d’une",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "C'est quoi une conversation temporaire ?",
+    "Puis-je discuter sans que la conversation soit enregistrée ?"
+   ],
+   "page": "/fr/features",
+   "match": "Pour une question dont rien ne doit rester",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "Puis-je verrouiller StarkLLM ?",
+    "Est-ce que StarkLLM fonctionne avec Windows Hello ?"
+   ],
+   "page": "/fr/features",
+   "match": "Désactivé par défaut",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "Puis-je voir mes échéances dans un calendrier ?",
+    "Y a-t-il un calendrier des échéances ?"
+   ],
+   "page": "/fr/features",
+   "match": "Affichez les échéances en liste ou en calendrier",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "Que se passe-t-il si je tape un mot de passe dans la conversation ?",
+    "Est-ce que StarkLLM demande avant que j'envoie un mot de passe ?"
+   ],
+   "page": "/fr/features",
+   "match": "Quand un message ressemble à un mot de passe, un code PIN",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "Puis-je numériser un courrier directement dans StarkLLM ?",
+    "Est-ce que StarkLLM fonctionne avec mon scanner réseau ?"
+   ],
+   "page": "/fr/features",
+   "match": "Dans la Boîte de réception, un scanner de votre réseau",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "Quoi de neuf dans StarkLLM 2.10 ?",
+    "Qu'est-ce qui a changé dans la version 2.10 ?"
+   ],
+   "page": "/fr/manual",
+   "match": "Avec StarkLLM 2",
+   "since": "2.10.0"
   }
  ],
  "exclude": [

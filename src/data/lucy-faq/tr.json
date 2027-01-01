@@ -2409,6 +2409,107 @@
    "page": "/tr/manual",
    "match": "Tabletler. Geniş bir pencerede sohbet listesi ile açık sohbet yan yana durur. Farsça ve",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "StarkLLM'de Sesli sohbet nedir?",
+    "StarkLLM ile sesli konuşabilir miyim?"
+   ],
+   "page": "/tr/features",
+   "match": "Bir düğmeyi basılı tutun, konuşun ve yanıtı dinleyin",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "StarkLLM bir mektubu çevirebilir mi?",
+    "Bir mektubu kendi dilimde okuyabilir miyim?",
+    "StarkLLM benim için bir belgeyi çevirebilir mi?"
+   ],
+   "page": "/tr/features",
+   "match": "Önizlemede Çevir'e basın",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "StarkLLM bir PDF formunu doldurmama yardım edebilir mi?",
+    "StarkLLM bana bir formu açıklayabilir mi?"
+   ],
+   "page": "/tr/features",
+   "match": "StarkLLM bir PDF formunun kutularını listeler ve her birini",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "Bir sohbette geri dönebilir miyim?",
+    "Son mesajları sohbetten çıkarabilir miyim?"
+   ],
+   "page": "/tr/features",
+   "match": "“Buraya kadar geri dön” bir sohbetten sonraki mesajları",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "Geçici sohbet nedir?",
+    "Sohbet kaydedilmeden yazışabilir miyim?"
+   ],
+   "page": "/tr/features",
+   "match": "Hiçbir şeyin saklamaması gereken bir soru için",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "StarkLLM'i kilitleyebilir miyim?",
+    "StarkLLM Windows Hello ile çalışır mı?"
+   ],
+   "page": "/tr/features",
+   "match": "Varsayılan olarak kapalıdır",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "Son tarihlerimi takvimde görebilir miyim?",
+    "Son tarihlerin bir takvimi var mı?"
+   ],
+   "page": "/tr/features",
+   "match": "Son tarihleri liste veya takvim olarak gösterin",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "Sohbete bir parola yazarsam ne olur?",
+    "StarkLLM bir parolayı göndermeden önce soruyor mu?"
+   ],
+   "page": "/tr/features",
+   "match": "Bir mesaj parola, PIN, kod, kart numarası veya IBAN gibi",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "Bir mektubu doğrudan StarkLLM'e tarayabilir miyim?",
+    "StarkLLM ağ tarayıcımla çalışır mı?"
+   ],
+   "page": "/tr/features",
+   "match": "Gelen kutusunda, ev ağınızdaki bir belge tarayıcı doğrudan",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "StarkLLM 2.10'da neler yeni?",
+    "2.10 sürümünde ne değişti?"
+   ],
+   "page": "/tr/manual",
+   "match": "StarkLLM 2",
+   "since": "2.10.0"
   }
  ],
  "exclude": [

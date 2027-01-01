@@ -960,6 +960,107 @@
    "page": "/es/manual",
    "match": "Tabletas. En una ventana ancha, la lista de chats y el chat abierto aparecen uno al lado",
    "since": "2.9.0"
+  },
+  {
+   "id": "talk210",
+   "q": [
+    "¿Qué es Hablar en StarkLLM?",
+    "¿Puedo tener una conversación hablada con StarkLLM?"
+   ],
+   "page": "/es/features",
+   "match": "Mantenga pulsado un botón, hable y escuche la respuesta",
+   "since": "2.10.0"
+  },
+  {
+   "id": "translate210",
+   "q": [
+    "¿Puede StarkLLM traducir una carta?",
+    "¿Puedo leer una carta en mi propio idioma?",
+    "¿Puede StarkLLM traducirme un documento?"
+   ],
+   "page": "/es/features",
+   "match": "Pulse «Traducir» en la vista previa",
+   "since": "2.10.0"
+  },
+  {
+   "id": "forms210",
+   "q": [
+    "¿Puede StarkLLM ayudarme a rellenar un formulario PDF?",
+    "¿Puede StarkLLM explicarme un formulario?"
+   ],
+   "page": "/es/features",
+   "match": "StarkLLM enumera las casillas de un formulario PDF y",
+   "since": "2.10.0"
+  },
+  {
+   "id": "rewind210",
+   "q": [
+    "¿Puedo volver atrás en un chat?",
+    "¿Puedo quitar los últimos mensajes de un chat?"
+   ],
+   "page": "/es/features",
+   "match": "«Volver hasta aquí» quita de un chat los mensajes",
+   "since": "2.10.0"
+  },
+  {
+   "id": "tempchat210",
+   "q": [
+    "¿Qué es un chat temporal?",
+    "¿Puedo chatear sin que se guarde el chat?"
+   ],
+   "page": "/es/features",
+   "match": "Para una pregunta de la que no debe quedar nada",
+   "since": "2.10.0"
+  },
+  {
+   "id": "lock210",
+   "q": [
+    "¿Puedo bloquear StarkLLM?",
+    "¿Funciona StarkLLM con Windows Hello?"
+   ],
+   "page": "/es/features",
+   "match": "Desactivado de forma predeterminada",
+   "since": "2.10.0"
+  },
+  {
+   "id": "calendar210",
+   "q": [
+    "¿Puedo ver mis plazos en un calendario?",
+    "¿Hay un calendario de los plazos?"
+   ],
+   "page": "/es/features",
+   "match": "Vea los plazos como lista o como calendario",
+   "since": "2.10.0"
+  },
+  {
+   "id": "secrets210",
+   "q": [
+    "¿Qué pasa si escribo una contraseña en el chat?",
+    "¿StarkLLM pregunta antes de que envíe una contraseña?"
+   ],
+   "page": "/es/features",
+   "match": "Cuando un mensaje parece una contraseña, un PIN, un código",
+   "since": "2.10.0"
+  },
+  {
+   "id": "scan210",
+   "q": [
+    "¿Puedo escanear una carta directamente en StarkLLM?",
+    "¿Funciona StarkLLM con mi escáner de red?"
+   ],
+   "page": "/es/features",
+   "match": "En la Bandeja de entrada, un escáner de su red doméstica",
+   "since": "2.10.0"
+  },
+  {
+   "id": "new210",
+   "q": [
+    "¿Qué hay de nuevo en StarkLLM 2.10?",
+    "¿Qué ha cambiado en la versión 2.10?"
+   ],
+   "page": "/es/manual",
+   "match": "Con StarkLLM 2",
+   "since": "2.10.0"
   }
  ],
  "exclude": [
