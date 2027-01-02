@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>StarkLLM hero logo: samples A to E</title>
+<link rel="icon" href="logo-gold.svg">
+<style>
+@font-face { font-family: 'Geist'; src: url('fonts/geist-latin-wght-normal.woff2') format('woff2-variations'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Vazirmatn'; src: url('fonts/vazirmatn-arabic-latin-wght.woff2') format('woff2-variations'); font-weight: 100 900; font-display: swap; }
+
+/* the site's own colours (src/styles/tokens.css) and the app's golds (logo-gold.svg, index.css --gold-ink) */
+:root {
+  --mark: url('logo-gold.svg');
+  --gold: #cc911e; --gold-lite: #ffe59e; --gold-deep: #5c3808; --gold-ink: #8a6d0b;
+  --brand: #6A11D6;
+  color-scheme: dark;
+  font-family: 'Geist', system-ui, sans-serif;
+  background: #08070c; color: #e9e6f1;
+}
+body { margin: 0; padding: 28px 28px 60px; }
+.page-head { max-width: 1400px; margin: 0 auto 8px; }
+.page-head h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.01em; }
+.page-head p { margin: 4px 0; color: #b9b3c9; max-width: 80ch; line-height: 1.5; }
+.page-head button { font: inherit; font-weight: 600; margin-top: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid #4b3577; background: #1d1a29; color: #f3f1f8; cursor: pointer; }
+.page-head button:focus-visible { outline: 2px solid var(--gold-lite); outline-offset: 2px; }
+
+section.v { max-width: 1400px; margin: 44px auto 0; padding-top: 24px; border-top: 1px solid #2a2638; }
+section.v > h2 { margin: 0; font-size: 24px; display: flex; gap: 14px; align-items: baseline; }
+section.v > h2 b { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, var(--gold-lite), var(--gold)); color: #241600; font-size: 22px; }
+section.v > p { margin: 8px 0 16px; color: #b9b3c9; max-width: 90ch; line-height: 1.5; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) 375px; gap: 18px 22px; align-items: start; }
+.cap { font: 600 12px/1.2 ui-monospace, Consolas, monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #8f89a1; margin: 0 0 6px; }
+
+/* one hero, as on the homepage: the site's dark and light grounds (--bg #0D0C13 / #F6F4EF) */
+.hero { container-type: inline-size; border-radius: 14px; overflow: hidden; border: 1px solid #2a2638; position: relative; isolation: isolate; }
+.hero.dark  { --bg: #0D0C13; --fg: #F3F1F8; --fg-2: #CBC6D8; --accent: #B78CFF; --line: #2A2638; color-scheme: dark; }
+.hero.light { --bg: #F6F4EF; --fg: #1A1726; --fg-2: #3F3B4D; --accent: #6A11D6; --line: #E3DFD6; color-scheme: light; border-color: #cfc9bd; }
+.hero { background: var(--bg); color: var(--fg); }
+.hero.dark::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(55% 60% at 75% 45%, color-mix(in oklch, var(--brand) 22%, transparent), transparent 70%); }
+.hero.light::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(55% 60% at 75% 45%, color-mix(in oklch, var(--brand) 7%, transparent), transparent 70%); }
+[dir='rtl'].hero::before { scale: -1 1; }
+.hero-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: center; padding: 44px 40px; min-height: 360px; box-sizing: border-box; }
+.copy h3 { margin: 0; font-size: 42px; line-height: 1.04; font-weight: 850; letter-spacing: -0.02em; }
+.copy h3 span { display: block; }
+.copy h3 .b { font-weight: 300; color: var(--accent); }
+.copy .btn { display: inline-flex; margin-top: 22px; padding: 11px 20px; border-radius: 999px; background: linear-gradient(135deg, #8c14fc, #6a0dc4); color: #fff; font-weight: 700; font-size: 15px; }
+[dir='rtl'] { font-family: 'Vazirmatn', system-ui, sans-serif; }
+[dir='rtl'] .copy h3 { letter-spacing: 0; line-height: 1.3; font-size: 38px; }
+.art { display: grid; place-items: center; position: relative; }
+
+/* mobile width: the logo above the heading, smaller */
+@container (max-width: 560px) {
+  .hero-in { grid-template-columns: 1fr; padding: 28px 22px 30px; gap: 18px; min-height: 0; }
+  .art { order: -1; }
+  .copy h3 { font-size: 32px; }
+  [dir='rtl'] .copy h3 { font-size: 29px; }
+  .copy .btn { margin-top: 16px; }
+}
+
+/* ── the mark, drawn from the app's own file (frontend/public/logo-gold.svg), never mirrored in RTL ── */
+.mark { position: relative; display: block; aspect-ratio: 1; width: min(300px, 80%); background: var(--mark) center / contain no-repeat; }
+@container (max-width: 560px) { .mark { width: 180px; } }
+
+/* the app's light (BrandMark.module.css, word for word): a soft band with a bright core, masked with the mark, and a
+   four-pointed star on the top of the knot. Runs only when the JS adds .shine, never with reduced motion. */
+.glint { position: absolute; inset: 0; overflow: hidden; -webkit-mask: var(--mark) center / contain no-repeat; mask: var(--mark) center / contain no-repeat; pointer-events: none; display: none; }
+.glint::before { content: ""; position: absolute; inset: -20%;
+  background: linear-gradient(112deg, transparent 30%, rgba(255,255,255,0.22) 42%, rgba(255,255,255,0.96) 49%, rgba(255,255,255,0.96) 51%, rgba(255,255,255,0.22) 58%, transparent 70%); }
+.star { position: absolute; left: 46%; top: 8.5%; width: 26%; height: 26%; margin: -13% 0 0 -13%;
+  background: radial-gradient(circle, #ffffff 0%, #ffffff 35%, #fff0c8 100%);
+  clip-path: polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%); pointer-events: none; display: none; }
+.shine .glint, .shine .star { display: block; }
+.shine .glint::before { animation: brandMarkLight 1.5s cubic-bezier(0.45, 0.05, 0.35, 1) both; }
+.shine .star { animation: brandMarkStar 0.9s ease-out 0.62s both; }
+/* a still frame in the middle of one run, for the screenshots (?still=1) */
+.still .glint, .still .star { display: block; }
+.still .glint::before { animation: brandMarkLight 1.5s cubic-bezier(0.45, 0.05, 0.35, 1) -0.78s both paused; }
+.still .star { animation: brandMarkStar 0.9s ease-out -0.2s both paused; }
+@keyframes brandMarkLight { from { transform: translateX(-75%); } to { transform: translateX(75%); } }
+@keyframes brandMarkStar { 0% { transform: scale(0) rotate(0deg); opacity: 0; } 35% { transform: scale(1) rotate(45deg); opacity: 1; } 100% { transform: scale(0) rotate(90deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .shine .glint, .shine .star { display: none; } }
+
+/* on the light ground the gold alone is weak (about 2:1): a thin dark gold edge, as the app gives its violet mark */
+.hero.light .mark.edge { filter: drop-shadow(0 0 0.6px var(--gold-deep)) drop-shadow(0 0 0.6px var(--gold-deep)); }
+
+/* A: the mark with the name under it */
+.va .lockup { width: 100%; display: grid; justify-items: center; gap: 14px; }
+.va .mark { width: min(250px, 70%); }
+.va .word { font-weight: 800; font-size: 40px; letter-spacing: -0.02em; color: var(--fg); direction: ltr; unicode-bidi: isolate; }
+.va .word em { font-style: normal; background: linear-gradient(180deg, #ffe59e 0%, #e7b84a 45%, #b07a18 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero.light.va .word em { background: linear-gradient(180deg, #b8861c 0%, #8a6d0b 60%, #6b5204 100%); -webkit-background-clip: text; background-clip: text; }
+@container (max-width: 560px) { .va .mark { width: 150px; } .va .word { font-size: 30px; } }
+
+/* B: bigger, with a soft gold glow and a faint floor */
+.vb .mark { width: min(360px, 92%); }
+.vb .art::before { content: ''; position: absolute; inset: -8% -4%; z-index: -1; background: radial-gradient(closest-side, color-mix(in oklch, #e7b84a 34%, transparent), color-mix(in oklch, #cc911e 10%, transparent) 60%, transparent); }
+.vb .art::after { content: ''; position: absolute; left: 18%; right: 18%; bottom: -6%; height: 9%; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, rgba(204,145,30,0.32), transparent); }
+.hero.light.vb .art::before { background: radial-gradient(closest-side, color-mix(in oklch, #e7b84a 20%, transparent), transparent); }
+@container (max-width: 560px) { .vb .mark { width: 220px; } }
+
+/* D: one flat gold, the same outline (the mark as a mask); on the light ground the darker gold of the app */
+.vd .mark { background: none; }
+.vd .mark::before { content: ''; position: absolute; inset: 0; background: var(--flat, #d9a23a); -webkit-mask: url('logo-mono.svg') center / contain no-repeat; mask: url('logo-mono.svg') center / contain no-repeat; }
+.hero.light.vd { --flat: #8a6d0b; }
+
+/* E: the app icon, the gold mark on its dark tile (the phone and desktop icon's ground) */
+.ve .tile { width: min(290px, 78%); aspect-ratio: 1; border-radius: 22%; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 30% 15%, #161a26, #090c14 60%); box-shadow: 0 1px 0 rgba(255,229,158,0.18) inset, 0 0 0 1px rgba(255,229,158,0.10), 0 24px 50px -18px rgba(0,0,0,0.55); }
+.hero.light.ve .tile { box-shadow: 0 1px 0 rgba(255,229,158,0.18) inset, 0 0 0 1px rgba(0,0,0,0.08), 0 22px 40px -20px rgba(26,23,38,0.45); }
+.ve .tile .mark { width: 78%; }
+@container (max-width: 560px) { .ve .tile { width: 170px; } }
+
+body.only section.v:not(.on) { display: none; }
+body.only .page-head { display: none; }
+body.only section.v { margin-top: 0; border-top: 0; padding-top: 0; }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <h1>Hero logo: samples A to E</h1>
+  <p>The big logo at the top of the homepage, drawn from the app's own gold mark (frontend/public/logo-gold.svg in the app, the same file the iPhone app uses). No new symbol: only size, glow, light and ground change. Everything is vector (SVG), so it stays sharp at every size.</p>
+  <p>Each sample: dark and light site theme, computer and phone width, and Persian (right to left). The light runs across the mark every 9 to 14 seconds, as in the app, and never when the system asks for less motion.</p>
+  <button type="button" id="play">Show the light now</button>
+</header>
+
+<template id="cells">
+  <div class="grid">
+    <div><p class="cap">Computer, dark</p><div class="hero dark" data-k="en"></div></div>
+    <div><p class="cap">Phone, dark</p><div class="hero dark" data-k="en"></div></div>
+    <div><p class="cap">Computer, light</p><div class="hero light" data-k="en"></div></div>
+    <div><p class="cap">Phone, light</p><div class="hero light" data-k="en"></div></div>
+    <div><p class="cap">Persian, computer, dark</p><div class="hero dark" data-k="fa" dir="rtl" lang="fa"></div></div>
+    <div><p class="cap">Persian, phone, light</p><div class="hero light" data-k="fa" dir="rtl" lang="fa"></div></div>
+  </div>
+</template>
+
+<section class="v" data-v="a"><h2><b>A</b> The app's mark with the name</h2>
+  <p>Exactly the mark from the app, with "StarkLLM" under it (LLM in the same gold). Still, no light. On the light theme the mark gets a thin dark gold edge so it stands out.</p></section>
+<section class="v" data-v="b"><h2><b>B</b> Larger mark with a soft gold glow</h2>
+  <p>The mark alone, larger, over a warm gold glow and a faint shadow below, in the place of today's 3D knot. Still.</p></section>
+<section class="v" data-v="c"><h2><b>C</b> The app's light</h2>
+  <p>The mark with the app's own light: every 9 to 14 seconds a bright band crosses it and a small star flashes on the top. Same timing and drawing as in the app; nothing moves in between, and nothing at all with less motion. (The picture shows one moment of the light.)</p></section>
+<section class="v" data-v="d"><h2><b>D</b> Flat gold, minimal</h2>
+  <p>The same knot in one flat gold, no shading, with the small gaps where the band crosses (the one-colour drawing the site already uses). The lightest and calmest; on the light theme in the app's darker gold for contrast.</p></section>
+<section class="v" data-v="e"><h2><b>E</b> The app icon</h2>
+  <p>The gold mark on the dark tile of the app's icon (Windows, Android, iPhone), with the app's light. It looks the same on the dark and the light theme.</p></section>
+
+<script src="samples.js"></script>
+</body>
+</html>
