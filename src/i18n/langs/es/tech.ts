@@ -89,7 +89,7 @@ const pages = {
     title: 'Privacidad | StarkLLM', eyebrow: 'Privacidad',
     h1: 'Lo que se queda en su ordenador', lede: 'Los documentos, el índice, los chats y los modelos se quedan en su equipo. Algunas funciones opcionales se conectan a internet, y solo cuando usted las usa.',
     sections: [
-      { h: es.what, p: 'StarkLLM ejecuta su base de datos, su índice de búsqueda y su interfaz web en su ordenador (en su propio motor, sin Docker desde la v2.2) y el modelo de lenguaje en Ollama, también en su ordenador. No tiene telemetría ni una cuenta en línea.' },
+      { h: es.what, p: 'StarkLLM ejecuta su base de datos, su índice de búsqueda y su interfaz web en su ordenador (en su propio motor, sin Docker desde la v2.2) y el modelo de lenguaje en Ollama, también en su ordenador. No tiene analítica ni una cuenta en línea.' },
       { h: es.why, p: 'Los contratos, las historias clínicas o los datos de investigación no deberían enviarse a un servicio en la nube solo para hacerles una pregunta.' },
       { h: 'Funciones en línea opcionales', p: 'Estas se conectan a internet solo cuando usted las activa o las inicia. El chat avisa cuando una pregunta sale de su ordenador. Ajustes › Privacidad y red enumera cada conexión, y el nivel «Sin conexión» del interruptor de privacidad las rechaza todas.', list: [
         'Búsqueda web (interruptor en el chat): su pregunta va a DuckDuckGo; solo si no responde, a Startpage, después a Mojeek y, como último recurso, a la búsqueda pública de Wikipedia. De uno en uno.',

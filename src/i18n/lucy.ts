@@ -90,7 +90,7 @@ const lucyBase = {
         { sel: '#how', text: 'This is the path of a question: your files, split into passages, searched by meaning and by words, answered by a model on your computer, with the source page.' },
         { sel: '#letter', text: 'The app in action: a question about a letter, answered with the amount, the due date and the page it comes from.' },
         { sel: '#features-h', text: 'Here are the main features: the inbox for letters, deadlines, scans and photos, warnings for fake letters, workspaces and more.' },
-        { sel: '#priv-h', text: 'Privacy: no telemetry in the app. Online features are off until you switch them on.' },
+        { sel: '#priv-h', text: 'Privacy: no analytics in the app. Online features are off until you switch them on.' },
         { sel: '#download', text: 'And here you can download it. It is free and open source.' },
       ],
       download: [
@@ -197,7 +197,7 @@ const lucyBase = {
         { sel: '#how', text: 'So läuft eine Frage ab: Ihre Dateien, in Abschnitte geteilt, nach Bedeutung und nach Wörtern durchsucht, beantwortet von einem Modell auf Ihrem Computer, mit der Quellseite.' },
         { sel: '#letter', text: 'Die App in Aktion: eine Frage zu einem Brief, beantwortet mit Betrag, Fälligkeit und der Seite, aus der die Antwort stammt.' },
         { sel: '#features-h', text: 'Hier die wichtigsten Funktionen: der Posteingang für Briefe, Fristen, Scans und Fotos, Warnungen vor gefälschten Briefen, Arbeitsbereiche und mehr.' },
-        { sel: '#priv-h', text: 'Datenschutz: keine Telemetrie in der App. Online-Funktionen sind aus, bis Sie sie einschalten.' },
+        { sel: '#priv-h', text: 'Datenschutz: keine Analyse in der App. Online-Funktionen sind aus, bis Sie sie einschalten.' },
         { sel: '#download', text: 'Und hier können Sie es herunterladen. Es ist kostenlos und Open Source.' },
       ],
       download: [

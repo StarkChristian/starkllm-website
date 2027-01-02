@@ -62,7 +62,7 @@ export default {
       { sel: '#how', text: 'Este es el camino de una pregunta: sus archivos, divididos en pasajes, buscados por significado y por palabras, y respondidos por un modelo de su ordenador, con la página de origen.' },
       { sel: '#letter', text: 'La aplicación en acción: una pregunta sobre una carta, respondida con el importe, la fecha de vencimiento y la página de la que sale.' },
       { sel: '#features-h', text: 'Aquí están las funciones principales: la bandeja de entrada para cartas, los plazos, los escaneos y las fotos, los avisos de cartas falsas, los espacios de trabajo y más.' },
-      { sel: '#priv-h', text: 'Privacidad: sin telemetría en la aplicación. Las funciones en línea están desactivadas hasta que usted las active.' },
+      { sel: '#priv-h', text: 'Privacidad: sin analítica en la aplicación. Las funciones en línea están desactivadas hasta que usted las active.' },
       { sel: '#download', text: 'Y aquí puede descargarla. Es gratuita y de código abierto.' },
     ],
     download: [

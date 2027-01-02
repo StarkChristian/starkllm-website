@@ -49,7 +49,7 @@ export default {
       limits: '英语、德语、法语、西班牙语、意大利语、土耳其语、阿拉伯语、波斯语、中文和日语的信件可以识别出截止日期和金额；其他语言的信件会被归档并可搜索，但不提取这些信息。日期和金额由固定规则找出，而不是由模型猜测，但在采取行动之前请核对信件。',
     },
     {
-      id: 'safety', icon: 'shield', tag: '安全', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: '警告', shot: '05-scam-warning',
       h2: '假信件会被警告，写给AI的隐藏提示会被忽略',
       lede: 'StarkLLM会留意假账单的惯用伎俩，以及试图操纵AI助手的文档。',
       points: [

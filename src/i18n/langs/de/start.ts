@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Private KI für Ihre Dokumente, auf Ihrem Windows-PC',
-    description: 'StarkLLM liest Ihre Briefe und Dokumente auf Ihrem Windows-PC und antwortet mit der Fundstelle. Kostenlos, quelloffen, ohne Telemetrie.',
+    description: 'StarkLLM liest Ihre Briefe und Dokumente auf Ihrem Windows-PC und antwortet mit der Fundstelle. Kostenlos, quelloffen, ohne Analysefunktionen.',
   },
   hero: {
     news: 'Neu in 2.7.0',
@@ -15,7 +15,7 @@ export default {
   promises: {
     h2: 'Drei Versprechen, im Code gehalten.',
     items: [
-      { k: 'Lokal', title: 'Es läuft auf Ihrem Computer.', text: 'Dokumente, Chats, der Suchindex und die KI-Modelle bleiben auf Ihrer eigenen Festplatte und Ihrer eigenen Grafikkarte. Kein Konto auf einem Server, keine Telemetrie.' },
+      { k: 'Lokal', title: 'Es läuft auf Ihrem Computer.', text: 'Dokumente, Chats, der Suchindex und die KI-Modelle bleiben auf Ihrer eigenen Festplatte und Ihrer eigenen Grafikkarte. Kein Konto auf einem Server, keine Analyse.' },
       { k: 'Mit Quellen', title: 'Jede Antwort zeigt ihre Quelle.', text: 'Antworten zu Ihren Dokumenten nennen Datei und Seite. Ein Klick öffnet die Seite mit der markierten Textstelle, damit Sie prüfen können, bevor Sie handeln.' },
       { k: 'So gebaut, dass es zuerst fragt', title: 'So gebaut, dass es fragt, bevor es handelt.', text: 'Web-Aufgaben und das Terminal zeigen jeden Schritt. Das Terminal fragt vor jeder Änderung; Web-Aufgaben sind so gebaut, dass sie vor wichtigen Schritten fragen. Das ist keine Garantie: Beobachten Sie die Aufgabe und nutzen Sie „Stoppen“.' },
     ],
@@ -26,7 +26,7 @@ export default {
     items: [
       { tag: 'Posteingang', title: 'Briefe, gelesen und abgelegt', text: 'Rechnungen, Mahnungen, Bescheide und Verträge in zehn Sprachen: Absender, Beträge, Konten und Fristen, jeweils wörtlich auf einer Seite gefunden. Ein Vorgang je Absender, die nächste Frist zuerst.', shot: '02-inbox', size: 'w4' },
       { tag: 'Quellen', title: 'Quellen, die Sie öffnen können', text: 'Ein Klick auf eine Quelle unter der Antwort öffnet das Dokument auf dieser Seite, mit markierter Textstelle.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Sicherheit', title: 'Warnung vor gefälschten Briefen', text: 'Ein rotes Feld erscheint, wenn ein Brief Zahlung mit Geschenkkarten, Gutscheinen oder Kryptowährung, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Warnungen', title: 'Warnung vor gefälschten Briefen', text: 'Ein rotes Feld erscheint, wenn ein Brief Zahlung mit Geschenkkarten, Gutscheinen oder Kryptowährung, über einen Link oder auf ein neues Konto verlangt oder einen Hinweis an KI-Assistenten versteckt.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Bücher', title: 'Ganze Bücher', text: 'Für große Dokumente entstehen im Hintergrund Kapitelzusammenfassungen, damit auch „Wie endet es?“ beantwortet wird, mit Seitenangaben.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Bilder', title: 'Fotos, Scans und Screenshots', text: 'Text in Fotos und Scans wird auf Ihrem Computer gelesen. Fügen Sie einen Screenshot ein und fragen Sie danach: Ein Bildmodell auf Ihrem Computer antwortet.', shot: '07-image-question', size: 'w2' },
       { tag: 'Aufnahmen', title: 'Besprechungen als Dokument', text: 'Aufnahmen werden auf Ihrem Computer in Text mit Zeitmarken umgewandelt. Danach stellen Sie Fragen dazu wie zu jedem anderen Dokument.', shot: '08-recording', size: 'w3' },

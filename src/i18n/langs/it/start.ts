@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'StarkLLM · IA privata per i Suoi documenti, sul Suo PC Windows',
-    description: 'StarkLLM legge le Sue lettere e i Suoi documenti sul Suo PC Windows e risponde indicando la pagina. Gratuito e open source, senza telemetria.',
+    description: 'StarkLLM legge le Sue lettere e i Suoi documenti sul Suo PC Windows e risponde indicando la pagina. Gratuito e open source, senza strumenti di analisi.',
   },
   hero: {
     news: 'Novità della 2.7.0',
@@ -17,7 +17,7 @@ export default {
   promises: {
     h2: 'Tre promesse, mantenute nel codice.',
     items: [
-      { k: 'Locale', title: 'Gira sul Suo computer.', text: 'Documenti, chat, indice di ricerca e modelli di IA restano sul Suo disco e sulla Sua scheda grafica. Nessun account su un server, nessuna telemetria.' },
+      { k: 'Locale', title: 'Gira sul Suo computer.', text: 'Documenti, chat, indice di ricerca e modelli di IA restano sul Suo disco e sulla Sua scheda grafica. Nessun account su un server, nessuno strumento di analisi.' },
       { k: 'Con le fonti', title: 'Ogni risposta mostra la sua fonte.', text: 'Le risposte sui Suoi documenti indicano il file e la pagina. Con un clic si apre la pagina con il passaggio evidenziato, così può controllare prima di agire.' },
       { k: 'Fatto per chiedere prima', title: 'Fatto per chiedere prima di agire.', text: 'Le attività web e il Terminale mostrano ogni passaggio. Il Terminale chiede prima di ogni modifica; le attività web sono fatte per chiedere prima dei passaggi importanti. Non è una garanzia: segua l’attività e usi «Ferma».' },
     ],
@@ -28,7 +28,7 @@ export default {
     items: [
       { tag: 'Posta in arrivo', title: 'Lettere lette e archiviate', text: 'Bollette, solleciti, avvisi fiscali e contratti in dieci lingue: mittente, importi, conti e scadenze, ciascuno trovato parola per parola su una pagina. Una pratica per mittente, la scadenza più vicina in alto.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fonti', title: 'Fonti che può aprire', text: 'Clicchi su una fonte sotto una risposta e il documento si apre a quella pagina, con il passaggio evidenziato.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Sicurezza', title: 'Avvisi per le lettere false', text: 'Compare un avviso rosso quando una lettera chiede un pagamento con una carta regalo, un buono o criptovalute, tramite un link o su un nuovo conto, o nasconde una nota per gli assistenti IA.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Avvisi', title: 'Avvisi per le lettere false', text: 'Compare un avviso rosso quando una lettera chiede un pagamento con una carta regalo, un buono o criptovalute, tramite un link o su un nuovo conto, o nasconde una nota per gli assistenti IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libri', title: 'Libri interi', text: 'I documenti lunghi ricevono in background i riassunti dei capitoli, così anche «Come finisce?» ha una risposta, con le pagine.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Immagini', title: 'Foto, scansioni e screenshot', text: 'Il testo di foto e scansioni viene letto sul Suo computer. Incolli uno screenshot e faccia la Sua domanda: risponde un modello per immagini sul Suo computer.', shot: '07-image-question', size: 'w2' },
       { tag: 'Registrazioni', title: 'Riunioni come documenti', text: 'Le registrazioni vengono trasformate in testo con i tempi sul Suo computer. Poi può fare domande su di esse come su qualsiasi documento.', shot: '08-recording', size: 'w3' },

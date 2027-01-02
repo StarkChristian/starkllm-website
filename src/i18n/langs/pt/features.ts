@@ -47,7 +47,7 @@ export default {
       limits: 'Cartas em inglês, alemão, francês, espanhol, italiano, turco, árabe, persa, chinês e japonês são compreendidas com os seus prazos e valores; cartas em outros idiomas são arquivadas e podem ser pesquisadas, mas sem eles. Datas e valores são encontrados por regras fixas, não adivinhados por um modelo, mas confira a carta antes de agir.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Segurança', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Avisos', shot: '05-scam-warning',
       h2: 'Avisos para cartas falsas e notas ocultas para a IA',
       lede: 'O StarkLLM procura os truques de contas falsas e de documentos que tentam conduzir um assistente de IA.',
       points: [

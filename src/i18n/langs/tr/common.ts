@@ -35,7 +35,7 @@ export default {
   trust: [
     { icon: 'shield', k: 'İmzalı', v: '“Open Source Developer Christian Stark” adına' },
     { icon: 'check', k: 'Apache 2.0', v: 'Ücretsiz ve açık kaynaklı' },
-    { icon: 'eyeoff', k: 'Telemetri yok', v: 'Analiz yok, çevrimiçi hesap yok' },
+    { icon: 'eyeoff', k: 'Analiz yok', v: 'Kullanım istatistiği yok, reklam yok, çevrimiçi hesap yok' },
     { icon: 'list', k: 'SBOM', v: 'Her sürümle birlikte' },
     { icon: 'code', k: 'GitHub’da', v: 'Kaynak kodunun her satırı' },
   ],

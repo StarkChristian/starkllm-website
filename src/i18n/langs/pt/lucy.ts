@@ -62,7 +62,7 @@ export default {
       { sel: '#how', text: 'Este é o caminho de uma pergunta: seus arquivos, divididos em trechos, buscados por significado e por palavras, e respondidos por um modelo no seu computador, com a página de origem.' },
       { sel: '#letter', text: 'O aplicativo em ação: uma pergunta sobre uma carta, respondida com o valor, o vencimento e a página de onde vem.' },
       { sel: '#features-h', text: 'Aqui estão os principais recursos: a caixa de entrada para cartas, os prazos, as digitalizações e fotos, os avisos de cartas falsas, os espaços de trabalho e mais.' },
-      { sel: '#priv-h', text: 'Privacidade: sem telemetria no aplicativo. Os recursos online ficam desativados até você ativá-los.' },
+      { sel: '#priv-h', text: 'Privacidade: sem ferramentas de análise no aplicativo. Os recursos online ficam desativados até você ativá-los.' },
       { sel: '#download', text: 'E aqui você pode baixá-lo. É gratuito e de código aberto.' },
     ],
     download: [

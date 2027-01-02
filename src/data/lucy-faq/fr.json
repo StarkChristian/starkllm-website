@@ -304,7 +304,7 @@
     "Mes documents restent-ils chez moi ?"
    ],
    "page": "/fr/tech-privacy",
-   "match": "Il n’a ni télémétrie ni compte sur un serveur"
+   "match": "Il n’a ni outil d’analyse ni compte sur un serveur"
   },
   {
    "id": "online",

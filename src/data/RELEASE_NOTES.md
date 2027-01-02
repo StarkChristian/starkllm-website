@@ -227,7 +227,7 @@ Your documents, chats and search index stay as they are.
 - **Your calendar.** Gregorian, Solar Hijri or Islamic, in Settings → Language & Locale.
 - **Easier to see.** A gold logo and icon, stronger contrast on light themes, and the message box stays inside narrow windows.
 - **More space after deleting.** Deleting a document or workspace also frees its search-index files.
-- Many smaller fixes and safety improvements. A copy of your data is made before each update.
+- Many smaller fixes and improvements. A copy of your data is made before each update.
 
 Your documents, chats and search index stay as they are.
 
@@ -235,7 +235,7 @@ Your documents, chats and search index stay as they are.
 
 ## Version 2.7.2 — Web tasks you can rely on more, letters read more exactly, new voices
 
-- **Web tasks.** More reliable confirmations and form handling: a step that sends, orders or changes something waits for your yes and shows what would be sent. What the last answer says about a basket and about sending is checked against the page. Data about you that you did not give (a name, an e-mail address) is not typed: you fill such a field in the window yourself. Commands and file changes of the terminal are confirmed in a dialog of the app. Safety improvements and fixes.
+- **Web tasks.** More reliable confirmations and form handling: a step that sends, orders or changes something waits for your yes and shows what would be sent. What the last answer says about a basket and about sending is checked against the page. Data about you that you did not give (a name, an e-mail address) is not typed: you fill such a field in the window yourself. Commands and file changes of the terminal are confirmed in a dialog of the app. Improvements and fixes.
 - **Letters.** Dates, amounts and currencies, reference numbers (also in Chinese, Japanese, Persian and Arabic) and replaced letters are read more exactly; Solar Hijri dates are converted in code. Questions in Japanese find the letter in their own language.
 - **PDF files.** A new PDF reader. A PDF file that lost its end (a broken download) is reported as not readable instead of "ready".
 - **Reading aloud.** New voices: thorsten (German) and mike (English).
@@ -243,7 +243,7 @@ Your documents, chats and search index stay as they are.
 - **Language lists** are ordered by the number of speakers.
 - **Deleted documents.** Their text also leaves the files of the search index.
 - **Accounts.** On a PC with more than one account, the account "local" gets a password of its own before a second account is added. With Docker: set a `SECRET_KEY` of your own in `.env`; the first account is created with a command ([docs/docker.md](docs/docker.md)).
-- Many smaller fixes and safety improvements in the app, the engine and the relay.
+- Many smaller fixes and improvements in the app, the engine and the relay.
 
 Documents, chats and the search index stay as they are.
 
@@ -713,7 +713,7 @@ This is an official frozen research-beta snapshot of StarkLLM, designed for loca
 ### What Works
 
 - **Clean Docker Startup**: Automatic database initialization on clean volume creation without Alembic schema collision.
-- **Pre-Configured Environment**: Ready-to-run `.env` shipped directly in the distribution archive with secure research defaults.
+- **Pre-Configured Environment**: Ready-to-run `.env` shipped directly in the distribution archive with research defaults.
 - **Default Models**:
   - Chat / Completion: `qwen2.5:7b` (default; `qwen2.5:3b` for lightweight setups)
   - Document Embeddings: `nomic-embed-text` (default)

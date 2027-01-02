@@ -259,7 +259,7 @@
     "Sendet StarkLLM Telemetrie oder Nutzungsdaten?"
    ],
    "page": "/de/tech-privacy",
-   "match": "Es gibt keine Telemetrie und kein Konto auf einem Server"
+   "match": "Es gibt keine Analysefunktionen und kein Konto auf einem Server"
   },
   {
    "id": "online",

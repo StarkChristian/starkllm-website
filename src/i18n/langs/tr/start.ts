@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Belgeleriniz için gizliliğinizi koruyan yapay zekâ, Windows bilgisayarınızda',
-    description: 'StarkLLM mektuplarınızı ve belgelerinizi Windows bilgisayarınızda okur, yanıtı bulduğu sayfayla verir. Ücretsiz, açık kaynaklı, telemetrisiz.',
+    description: 'StarkLLM mektuplarınızı ve belgelerinizi Windows bilgisayarınızda okur, yanıtı bulduğu sayfayla verir. Ücretsiz, açık kaynaklı, analiz aracı yok.',
   },
   hero: {
     news: '2.7.0’da yeni',
@@ -17,7 +17,7 @@ export default {
   promises: {
     h2: 'Kodda tutulan üç söz.',
     items: [
-      { k: 'Yerel', title: 'Bilgisayarınızda çalışır.', text: 'Belgeler, sohbetler, arama dizini ve yapay zekâ modelleri kendi diskinizde ve kendi ekran kartınızda kalır. Bir sunucuda hesap yok, telemetri yok.' },
+      { k: 'Yerel', title: 'Bilgisayarınızda çalışır.', text: 'Belgeler, sohbetler, arama dizini ve yapay zekâ modelleri kendi diskinizde ve kendi ekran kartınızda kalır. Bir sunucuda hesap yok, analiz yok.' },
       { k: 'Kaynaklı', title: 'Her yanıt kaynağını gösterir.', text: 'Belgelerinizle ilgili yanıtlar dosyayı ve sayfayı belirtir. Tek tıklamayla sayfa, ilgili pasaj işaretlenmiş olarak açılır; böylece harekete geçmeden önce kontrol edebilirsiniz.' },
       { k: 'Önce sormak için tasarlandı', title: 'Harekete geçmeden önce sormak için tasarlandı.', text: 'Web görevleri ve terminal her adımı gösterir. Terminal her değişiklikten önce sorar; web görevleri önemli adımlardan önce sormak için tasarlanmıştır. Bu bir garanti değildir: görevi izleyin ve “Durdur”u kullanın.' },
     ],
@@ -28,7 +28,7 @@ export default {
     items: [
       { tag: 'Gelen kutusu', title: 'Mektuplar okunur ve dosyalanır', text: 'On dilde faturalar, ödeme hatırlatmaları, vergi bildirimleri ve sözleşmeler: gönderen, tutarlar, hesaplar ve son tarihler, her biri bir sayfada kelimesi kelimesine bulunur. Her gönderen için bir yazışma, en yakın son tarih en üstte.', shot: '02-inbox', size: 'w4' },
       { tag: 'Kaynaklar', title: 'Açabileceğiniz kaynaklar', text: 'Bir yanıtın altındaki kaynağa tıklayın; belge o sayfada, pasaj işaretlenmiş olarak açılır.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Güvenlik', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye kartıyla, kuponla veya kripto parayla, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir uyarı görünür.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Uyarılar', title: 'Sahte mektuplara karşı uyarılar', text: 'Bir mektup hediye kartıyla, kuponla veya kripto parayla, bir bağlantı üzerinden veya yeni bir hesaba ödeme istediğinde ya da yapay zekâ asistanlarına gizli bir not sakladığında kırmızı bir uyarı görünür.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Kitaplar', title: 'Bütün kitaplar', text: 'Büyük belgeler için arka planda bölüm özetleri yazılır; böylece “Sonu nasıl bitiyor?” sorusu da sayfalarıyla yanıt bulur.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Görseller', title: 'Fotoğraflar, taramalar ve ekran görüntüleri', text: 'Fotoğraflardaki ve taramalardaki metin bilgisayarınızda okunur. Bir ekran görüntüsü yapıştırıp sorunuzu sorun: bilgisayarınızdaki bir görsel modeli yanıt verir.', shot: '07-image-question', size: 'w2' },
       { tag: 'Ses kayıtları', title: 'Toplantılar belgeye dönüşür', text: 'Kayıtlar bilgisayarınızda zaman damgalarıyla metne dönüştürülür. Ardından onlar hakkında da her belgede olduğu gibi soru sorabilirsiniz.', shot: '08-recording', size: 'w3' },

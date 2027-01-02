@@ -1765,7 +1765,7 @@
     "Evine telefon ediyor mu, yani dışarıya bilgi sızdırıyor mu?"
    ],
    "page": "/tr/tech-privacy",
-   "match": "Telemetrisi yoktur ve bir sunucuda hesabı yoktur"
+   "match": "Analiz aracı ve bir sunucuda hesabı yoktur"
   },
   {
    "id": "online",

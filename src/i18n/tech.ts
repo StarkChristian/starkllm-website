@@ -110,7 +110,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       title: 'Privacy | StarkLLM', eyebrow: 'Privacy',
       h1: 'What stays on your computer', lede: 'Documents, index, chats and models stay on your computer. A few optional features go online, and only when you use them.',
       sections: [
-        { h: en.what, p: 'StarkLLM runs its database, search index and web interface on your computer (in its own engine, without Docker since v2.2) and the language model in Ollama, also on your computer. It has no telemetry and no account on a server.' },
+        { h: en.what, p: 'StarkLLM runs its database, search index and web interface on your computer (in its own engine, without Docker since v2.2) and the language model in Ollama, also on your computer. It has no analytics and no account on a server.' },
         { h: en.why, p: 'Contracts, patient files or research data should not be sent to a cloud service just to ask a question about them.' },
         { h: 'Optional online features', p: 'These connect to the internet only when you switch them on or start them. The chat says when a question leaves your computer. Settings › Privacy & network lists every connection, and the Offline level of the privacy switch refuses all of them.', list: [
           'Web search (switch in the chat): your question goes to DuckDuckGo; only if it does not answer, to Startpage, then Mojeek, and as the last resort to Wikipedia’s public search. One at a time.',
@@ -241,7 +241,7 @@ const techBase: Record<'en' | 'de', Record<TechSlug, Tech>> = {
       title: 'Datenschutz | StarkLLM', eyebrow: 'Datenschutz',
       h1: 'Was auf Ihrem Computer bleibt', lede: 'Dokumente, Index, Chats und Modelle bleiben auf Ihrem Computer. Einige optionale Funktionen gehen online, und zwar nur, wenn Sie sie nutzen.',
       sections: [
-        { h: de.what, p: 'StarkLLM betreibt Datenbank, Suchindex und Weboberfläche auf Ihrem Computer (in seiner eigenen Engine, seit v2.2 ohne Docker) und das Sprachmodell in Ollama, ebenfalls auf Ihrem Computer. Es gibt keine Telemetrie und kein Konto auf einem Server.' },
+        { h: de.what, p: 'StarkLLM betreibt Datenbank, Suchindex und Weboberfläche auf Ihrem Computer (in seiner eigenen Engine, seit v2.2 ohne Docker) und das Sprachmodell in Ollama, ebenfalls auf Ihrem Computer. Es gibt keine Analysefunktionen und kein Konto auf einem Server.' },
         { h: de.why, p: 'Verträge, Patientenakten oder Forschungsdaten sollten nicht an einen Clouddienst gehen, nur um eine Frage dazu zu stellen.' },
         { h: 'Optionale Online-Funktionen', p: 'Diese verbinden sich nur mit dem Internet, wenn Sie sie einschalten oder starten. Der Chat zeigt an, wenn eine Frage Ihren Computer verlässt. Einstellungen › Datenschutz & Netzwerk listet jede Verbindung auf, und die Stufe „Offline“ des Privatsphäre-Schalters lehnt sie alle ab.', list: [
           'Websuche (Schalter im Chat): Ihre Frage geht an DuckDuckGo; nur wenn dort keine Antwort kommt, an Startpage, dann an Mojeek und als letzte Möglichkeit an die öffentliche Suche von Wikipedia. Immer nur eine.',

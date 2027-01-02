@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'StarkLLM · IA privada para sus documentos, en su PC con Windows',
-    description: 'StarkLLM lee sus cartas y documentos en su PC con Windows y responde indicando la página. Gratuito y de código abierto, sin telemetría.',
+    description: 'StarkLLM lee sus cartas y documentos en su PC con Windows y responde indicando la página. Gratuito y de código abierto, sin analítica.',
   },
   hero: {
     news: 'Novedad en la 2.7.0',
@@ -15,7 +15,7 @@ export default {
   promises: {
     h2: 'Tres promesas, cumplidas en el código.',
     items: [
-      { k: 'Local', title: 'Se ejecuta en su ordenador.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en línea, sin telemetría.' },
+      { k: 'Local', title: 'Se ejecuta en su ordenador.', text: 'Los documentos, los chats, el índice de búsqueda y los modelos de IA se quedan en su propio disco y en su propia tarjeta gráfica. Sin cuenta en línea, sin analítica.' },
       { k: 'Con fuentes', title: 'Cada respuesta muestra su fuente.', text: 'Las respuestas sobre sus documentos indican el archivo y la página. Un clic abre la página con el pasaje resaltado, para que pueda comprobarlo antes de actuar.' },
       { k: 'Pensado para preguntar primero', title: 'Pensado para preguntar antes de actuar.', text: 'Las tareas web y el Terminal muestran cada paso. El Terminal pregunta antes de cada cambio; las tareas web están pensadas para preguntar antes de los pasos importantes. No es una garantía: vigile la tarea y use «Detener».' },
     ],
@@ -26,7 +26,7 @@ export default {
     items: [
       { tag: 'Bandeja de entrada', title: 'Cartas leídas y archivadas', text: 'Facturas, reclamaciones de pago, notificaciones de Hacienda y contratos en diez idiomas: remitente, importes, cuentas y plazos, cada dato encontrado palabra por palabra en una página. Un expediente por remitente, el plazo más próximo primero.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fuentes', title: 'Fuentes que puede abrir', text: 'Haga clic en una fuente debajo de una respuesta y el documento se abre en esa página, con el pasaje resaltado.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Seguridad', title: 'Avisos de cartas falsas', text: 'Aparece un aviso rojo cuando una carta pide el pago con tarjeta regalo, vale o criptomonedas, a través de un enlace o a una cuenta nueva, o esconde una nota para asistentes de IA.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Avisos', title: 'Avisos de cartas falsas', text: 'Aparece un aviso rojo cuando una carta pide el pago con tarjeta regalo, vale o criptomonedas, a través de un enlace o a una cuenta nueva, o esconde una nota para asistentes de IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Libros', title: 'Libros enteros', text: 'Los documentos grandes reciben resúmenes de capítulos en segundo plano, así que «¿Cómo termina?» obtiene respuesta, con las páginas.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Imágenes', title: 'Fotos, escaneos y capturas', text: 'El texto de fotos y escaneos se lee en su ordenador. Pegue una captura de pantalla y pregunte sobre ella: responde un modelo de imágenes en su ordenador.', shot: '07-image-question', size: 'w2' },
       { tag: 'Grabaciones', title: 'Reuniones como documentos', text: 'Las grabaciones se transcriben con marcas de tiempo en su ordenador. Después puede preguntar sobre ellas como sobre cualquier documento.', shot: '08-recording', size: 'w3' },

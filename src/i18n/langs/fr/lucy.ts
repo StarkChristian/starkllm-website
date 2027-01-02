@@ -63,7 +63,7 @@ export default {
       { sel: '#how', text: 'Voici le parcours d’une question : vos fichiers, découpés en passages, recherchés par le sens et par les mots, avec une réponse donnée par un modèle sur votre ordinateur, accompagnée de la page source.' },
       { sel: '#letter', text: 'L’application en action : une question sur un courrier, avec une réponse qui donne le montant, la date d’échéance et la page d’où elle vient.' },
       { sel: '#features-h', text: 'Voici les principales fonctionnalités : la boîte de réception des courriers, les échéances, les scans et les photos, les alertes contre les faux courriers, les espaces de travail et plus encore.' },
-      { sel: '#priv-h', text: 'Confidentialité : aucune télémétrie dans l’application. Les fonctions en ligne sont désactivées tant que vous ne les activez pas.' },
+      { sel: '#priv-h', text: 'Confidentialité : aucun outil d’analyse dans l’application. Les fonctions en ligne sont désactivées tant que vous ne les activez pas.' },
       { sel: '#download', text: 'Et c’est ici que vous pouvez le télécharger. Il est gratuit et open source.' },
     ],
     download: [

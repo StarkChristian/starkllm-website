@@ -21,7 +21,7 @@ export default {
       { icon: 'search', title: 'L’indice di ricerca', text: 'I passaggi e i vettori di ogni documento, e i riassunti di quelli lunghi.' },
       { icon: 'pc', title: 'I modelli di IA', text: 'Girano sul Suo computer tramite Ollama. Dopo il primo download, StarkLLM funziona senza internet.' },
       { icon: 'inbox', title: 'Posta in arrivo e scadenze', text: 'Mittenti, importi, conti e date vengono trovati con regole sul Suo computer.' },
-      { icon: 'eyeoff', title: 'Nulla su di Lei', text: 'StarkLLM non invia telemetria, segnalazioni di arresti anomali né statistiche d’uso. Nessuna pubblicità, nessun account su un server.' },
+      { icon: 'eyeoff', title: 'Nulla su di Lei', text: 'StarkLLM non ha strumenti di analisi, segnalazioni di arresti anomali, statistiche d’uso, pubblicità né account su un server.' },
     ],
   },
   asData: {

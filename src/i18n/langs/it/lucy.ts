@@ -62,7 +62,7 @@ export default {
       { sel: '#how', text: 'Questo è il percorso di una domanda: i Suoi file, divisi in passaggi, cercati per significato e per parole, con la risposta data da un modello sul Suo computer, insieme alla pagina di origine.' },
       { sel: '#letter', text: 'L\'app in azione: una domanda su una lettera, con risposta che indica l\'importo, la scadenza e la pagina da cui viene.' },
       { sel: '#features-h', text: 'Ecco le funzioni principali: la posta in arrivo per le lettere, le scadenze, scansioni e foto, gli avvisi per le lettere false, le aree di lavoro e altro.' },
-      { sel: '#priv-h', text: 'Privacy: nessuna telemetria nell\'app. Le funzioni online restano disattivate finché Lei non le attiva.' },
+      { sel: '#priv-h', text: 'Privacy: nessuno strumento di analisi nell\'app. Le funzioni online restano disattivate finché Lei non le attiva.' },
       { sel: '#download', text: 'E qui può scaricarlo. È gratuito e open source.' },
     ],
     download: [

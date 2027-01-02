@@ -50,7 +50,7 @@ export default {
       limits: 'Le lettere in inglese, tedesco, francese, spagnolo, italiano, turco, arabo, persiano, cinese e giapponese vengono comprese con scadenze e importi; le lettere in altre lingue vengono archiviate e sono ricercabili, ma senza questi dati. Date e importi vengono trovati con regole fisse, non indovinati da un modello; controlli comunque la lettera prima di agire.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Sicurezza', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Avvisi', shot: '05-scam-warning',
       h2: 'Avvisi per le lettere false e per le note nascoste all’IA',
       lede: 'StarkLLM cerca i trucchi delle bollette false e dei documenti che tentano di manovrare un assistente IA.',
       points: [
