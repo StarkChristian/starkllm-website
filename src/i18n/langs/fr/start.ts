@@ -2,7 +2,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Une IA privée pour vos documents, sur votre PC Windows',
-    description: 'StarkLLM lit vos courriers et vos documents sur votre PC Windows et répond en indiquant la page trouvée. Gratuit et open source, sans télémétrie.',
+    description: 'StarkLLM lit vos courriers et vos documents sur votre PC Windows et répond en indiquant la page trouvée. Gratuit et open source, sans outil d’analyse.',
   },
   hero: {
     news: 'Nouveau dans la 2.7.0',
@@ -16,7 +16,7 @@ export default {
   promises: {
     h2: 'Trois promesses, tenues dans le code.',
     items: [
-      { k: 'Local', title: 'Il tourne sur votre ordinateur.', text: 'Les documents, les conversations, l’index de recherche et les modèles d’IA restent sur votre propre disque et votre propre carte graphique. Pas de compte sur un serveur, aucune télémétrie.' },
+      { k: 'Local', title: 'Il tourne sur votre ordinateur.', text: 'Les documents, les conversations, l’index de recherche et les modèles d’IA restent sur votre propre disque et votre propre carte graphique. Pas de compte sur un serveur, aucun outil d’analyse.' },
       { k: 'Avec sources', title: 'Chaque réponse montre sa source.', text: 'Les réponses sur vos documents indiquent le fichier et la page. Un clic ouvre la page avec le passage mis en évidence : vous vérifiez avant d’agir.' },
       { k: 'Conçu pour demander d’abord', title: 'Conçu pour demander avant d’agir.', text: 'Les tâches web et le terminal affichent chaque étape. Le terminal demande avant chaque modification ; les tâches web sont conçues pour demander avant les étapes importantes. Ce n’est pas une garantie : surveillez la tâche et utilisez « Arrêter ».' },
     ],
@@ -27,7 +27,7 @@ export default {
     items: [
       { tag: 'Boîte de réception', title: 'Les courriers, lus et classés', text: 'Factures, rappels, avis d’imposition et contrats en dix langues : expéditeur, montants, comptes et échéances, chacun trouvé mot pour mot sur une page. Un dossier par expéditeur, l’échéance la plus proche en premier.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Des sources que vous pouvez ouvrir', text: 'Cliquez sur une source sous une réponse : le document s’ouvre à cette page, avec le passage mis en évidence.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Sécurité', title: 'Alerte aux faux courriers', text: 'Un avertissement rouge apparaît quand un courrier demande un paiement par carte cadeau, bon d’achat ou cryptomonnaie, via un lien ou vers un nouveau compte, ou cache une note destinée aux assistants IA.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Alertes', title: 'Alerte aux faux courriers', text: 'Un avertissement rouge apparaît quand un courrier demande un paiement par carte cadeau, bon d’achat ou cryptomonnaie, via un lien ou vers un nouveau compte, ou cache une note destinée aux assistants IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Livres', title: 'Des livres entiers', text: 'Les grands documents reçoivent des résumés de chapitres en arrière-plan : « Comment ça se termine ? » obtient une réponse, avec les pages.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Images', title: 'Photos, scans et captures d’écran', text: 'Le texte des photos et des scans est lu sur votre ordinateur. Collez une capture d’écran et posez votre question : un modèle d’images sur votre ordinateur répond.', shot: '07-image-question', size: 'w2' },
       { tag: 'Enregistrements', title: 'Les réunions deviennent des documents', text: 'Les enregistrements sont transcrits avec les horodatages sur votre ordinateur. Ensuite, vous les interrogez comme n’importe quel document.', shot: '08-recording', size: 'w3' },

@@ -49,7 +49,7 @@ export default {
       limits: 'Les courriers en anglais, allemand, français, espagnol, italien, turc, arabe, persan, chinois et japonais sont compris avec leurs échéances et leurs montants ; les courriers dans d’autres langues sont classés et consultables, mais sans ces informations. Les dates et les montants sont trouvés selon des règles fixes, pas devinés par un modèle ; vérifiez tout de même le courrier avant d’agir.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Sécurité', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Alertes', shot: '05-scam-warning',
       h2: 'Alerte aux faux courriers et aux notes cachées destinées à l’IA',
       lede: 'StarkLLM repère les ruses des fausses factures et des documents qui cherchent à manipuler un assistant IA.',
       points: [

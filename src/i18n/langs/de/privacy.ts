@@ -17,7 +17,7 @@ export default {
       { icon: 'search', title: 'Der Suchindex', text: 'Die Textstellen und Vektoren jedes Dokuments und die Zusammenfassungen großer Dokumente.' },
       { icon: 'pc', title: 'Die KI-Modelle', text: 'Sie laufen über Ollama auf Ihrem Computer. Nach dem ersten Download arbeitet StarkLLM ohne Internet.' },
       { icon: 'inbox', title: 'Posteingang und Fristen', text: 'Absender, Beträge, Konten und Termine findet ein Regelwerk auf Ihrem Computer.' },
-      { icon: 'eyeoff', title: 'Nichts über Sie', text: 'Keine Telemetrie, keine Absturzberichte, keine Nutzungsstatistik, keine Werbung, kein Konto auf einem Server.' },
+      { icon: 'eyeoff', title: 'Nichts über Sie', text: 'StarkLLM hat keine Analysefunktionen, keine Absturzberichte, keine Nutzungsstatistik, keine Werbung und kein Konto auf einem Server.' },
     ],
   },
   asData: {

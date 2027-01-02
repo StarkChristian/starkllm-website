@@ -90,7 +90,7 @@ const pages = {
     title: 'Privacy | StarkLLM', eyebrow: 'Privacy',
     h1: 'Che cosa resta sul Suo computer', lede: 'Documenti, indice, chat e modelli restano sul Suo computer. Alcune funzioni facoltative vanno online, e solo quando Lei le usa.',
     sections: [
-      { h: it.what, p: 'StarkLLM esegue il proprio database, l\'indice di ricerca e l\'interfaccia web sul Suo computer (nel proprio motore, senza Docker dalla v2.2) e il modello linguistico in Ollama, anch\'esso sul Suo computer. Non ha telemetria né un account su un server.' },
+      { h: it.what, p: 'StarkLLM esegue il proprio database, l\'indice di ricerca e l\'interfaccia web sul Suo computer (nel proprio motore, senza Docker dalla v2.2) e il modello linguistico in Ollama, anch\'esso sul Suo computer. Non ha strumenti di analisi né un account su un server.' },
       { h: it.why, p: 'Contratti, cartelle cliniche o dati di ricerca non dovrebbero essere inviati a un servizio cloud solo per fare una domanda su di essi.' },
       { h: 'Funzioni online facoltative', p: 'Si collegano a internet solo quando Lei le attiva o le avvia. La chat dice quando una domanda esce dal Suo computer. Impostazioni › Privacy e rete elenca ogni connessione, e il livello «Offline» dell’interruttore della privacy le rifiuta tutte.', list: [
         'Ricerca sul web (interruttore nella chat): la Sua domanda va a DuckDuckGo; solo se non risponde, a Startpage, poi a Mojeek e, come ultima risorsa, alla ricerca pubblica di Wikipedia. Uno alla volta.',

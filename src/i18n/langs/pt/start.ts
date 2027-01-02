@@ -1,7 +1,7 @@
 export default {
   meta: {
     title: 'StarkLLM · IA privada para os seus documentos, no seu PC com Windows',
-    description: 'O StarkLLM lê suas cartas e seus documentos no seu PC com Windows e responde indicando a página. Gratuito e de código aberto, sem telemetria.',
+    description: 'O StarkLLM lê suas cartas e seus documentos no seu PC com Windows e responde indicando a página. Gratuito e de código aberto, sem ferramentas de análise.',
   },
   hero: {
     news: 'Novidade na 2.7.0',
@@ -15,7 +15,7 @@ export default {
   promises: {
     h2: 'Três promessas, cumpridas no código.',
     items: [
-      { k: 'Local', title: 'Ele roda no seu computador.', text: 'Documentos, chats, o índice de busca e os modelos de IA ficam no seu próprio disco e na sua própria placa de vídeo. Sem conta em servidor, sem telemetria.' },
+      { k: 'Local', title: 'Ele roda no seu computador.', text: 'Documentos, chats, o índice de busca e os modelos de IA ficam no seu próprio disco e na sua própria placa de vídeo. Sem conta em servidor, sem ferramentas de análise.' },
       { k: 'Com fontes', title: 'Cada resposta mostra a sua fonte.', text: 'As respostas sobre os seus documentos indicam o arquivo e a página. Um clique abre a página com o trecho destacado, para você conferir antes de agir.' },
       { k: 'Feito para perguntar antes', title: 'Feito para perguntar antes de agir.', text: 'As tarefas na web e o terminal mostram cada passo. O terminal pergunta antes de cada alteração; as tarefas na web foram criadas para perguntar antes das etapas importantes. Isso não é uma garantia: acompanhe a tarefa e use Parar.' },
     ],
@@ -26,7 +26,7 @@ export default {
     items: [
       { tag: 'Caixa de entrada', title: 'Cartas lidas e organizadas', text: 'Contas, lembretes, notificações de imposto e contratos em dez idiomas: remetente, valores, contas e prazos, cada um encontrado literalmente em uma página. Um caso por remetente, o prazo mais próximo primeiro.', shot: '02-inbox', size: 'w4' },
       { tag: 'Fontes', title: 'Fontes que você pode abrir', text: 'Clique em uma fonte abaixo de uma resposta e o documento abre naquela página, com o trecho destacado.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Segurança', title: 'Avisos para cartas falsas', text: 'Um aviso vermelho aparece quando uma carta pede pagamento com cartão-presente, vale ou criptomoeda, por um link ou para uma conta nova, ou esconde uma nota para assistentes de IA.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Avisos', title: 'Avisos para cartas falsas', text: 'Um aviso vermelho aparece quando uma carta pede pagamento com cartão-presente, vale ou criptomoeda, por um link ou para uma conta nova, ou esconde uma nota para assistentes de IA.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Livros', title: 'Livros inteiros', text: 'Documentos grandes recebem resumos de capítulos em segundo plano, então «Como termina?» recebe uma resposta, com as páginas.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Imagens', title: 'Fotos, digitalizações e capturas de tela', text: 'O texto em fotos e digitalizações é lido no seu computador. Cole uma captura de tela e pergunte sobre ela: um modelo de imagem no seu computador responde.', shot: '07-image-question', size: 'w2' },
       { tag: 'Gravações', title: 'Reuniões como documentos', text: 'As gravações viram texto com marcações de tempo no seu computador. Depois você pode perguntar sobre elas como faria com qualquer documento.', shot: '08-recording', size: 'w3' },

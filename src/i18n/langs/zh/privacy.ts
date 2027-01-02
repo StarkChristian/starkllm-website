@@ -18,7 +18,7 @@ export default {
       { icon: 'search', title: '搜索索引', text: '每个文档的段落和向量，以及大型文档的摘要。' },
       { icon: 'pc', title: 'AI模型', text: '它们通过Ollama在您的电脑上运行。首次下载之后，StarkLLM无需联网即可工作。' },
       { icon: 'inbox', title: '收件箱和截止日期', text: '寄件人、金额、账户和日期由您电脑上的规则找出。' },
-      { icon: 'eyeoff', title: '不收集关于您的任何信息', text: '没有遥测，没有崩溃报告，没有使用统计，没有广告，也不需要在服务器上注册线上账户。' },
+      { icon: 'eyeoff', title: '不收集关于您的任何信息', text: 'StarkLLM没有分析功能，没有崩溃报告，没有使用统计，没有广告，也没有服务器上的账户。' },
     ],
   },
   asData: {

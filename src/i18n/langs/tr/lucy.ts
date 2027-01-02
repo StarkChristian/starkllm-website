@@ -63,7 +63,7 @@ export default {
       { sel: '#how', text: 'Bir sorunun yolu şöyle: dosyalarınız parçalara bölünür, anlama ve sözcüklere göre aranır, bilgisayarınızdaki bir model tarafından kaynak sayfayla birlikte yanıtlanır.' },
       { sel: '#letter', text: 'Uygulama iş başında: bir mektupla ilgili soru; tutarla, son ödeme tarihiyle ve geldiği sayfayla yanıtlanıyor.' },
       { sel: '#features-h', text: 'İşte ana özellikler: mektuplar için gelen kutusu, son tarihler, taramalar ve fotoğraflar, sahte mektup uyarıları, çalışma alanları ve daha fazlası.' },
-      { sel: '#priv-h', text: 'Gizlilik: uygulamada telemetri yok. Çevrimiçi özellikler siz açana kadar kapalıdır.' },
+      { sel: '#priv-h', text: 'Gizlilik: uygulamada analiz yok. Çevrimiçi özellikler siz açana kadar kapalıdır.' },
       { sel: '#download', text: 'Ve burada indirebilirsiniz. Ücretsiz ve açık kaynaklıdır.' },
     ],
     download: [

@@ -92,7 +92,7 @@ const pages = {
     title: 'Confidentialité | StarkLLM', eyebrow: 'Confidentialité',
     h1: 'Ce qui reste sur votre ordinateur', lede: 'Documents, index, discussions et modèles restent sur votre ordinateur. Quelques fonctions facultatives vont sur internet, seulement quand vous les utilisez.',
     sections: [
-      { h: fr.what, p: 'StarkLLM fait tourner sa base de données, son index de recherche et son interface web sur votre ordinateur (dans son propre moteur, sans Docker depuis la v2.2), et le modèle de langage dans Ollama, lui aussi sur votre ordinateur. Il n’a ni télémétrie ni compte sur un serveur.' },
+      { h: fr.what, p: 'StarkLLM fait tourner sa base de données, son index de recherche et son interface web sur votre ordinateur (dans son propre moteur, sans Docker depuis la v2.2), et le modèle de langage dans Ollama, lui aussi sur votre ordinateur. Il n’a ni outil d’analyse ni compte sur un serveur.' },
       { h: fr.why, p: 'Des contrats, des dossiers de patients ou des données de recherche ne devraient pas être envoyés à un service cloud juste pour poser une question à leur sujet.' },
       { h: 'Fonctions en ligne facultatives', p: 'Elles ne se connectent à internet que lorsque vous les activez ou les lancez. La discussion indique quand une question quitte votre ordinateur. Paramètres › Confidentialité et réseau liste chaque connexion, et le niveau « Hors ligne » de l’interrupteur de confidentialité les refuse toutes.', list: [
         'Recherche web (interrupteur dans la discussion) : votre question est envoyée à DuckDuckGo ; seulement s’il ne répond pas, à Startpage, puis à Mojeek, et en dernier recours à la recherche publique de Wikipedia. Un seul à la fois.',

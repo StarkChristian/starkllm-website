@@ -368,7 +368,7 @@
     "È sicuro per i miei documenti?"
    ],
    "page": "/it/tech-privacy",
-   "match": "Non ha telemetria né un account su un server"
+   "match": "Non ha strumenti di analisi né un account su un server"
   },
   {
    "id": "online",

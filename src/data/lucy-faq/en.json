@@ -221,7 +221,7 @@
     "Is it safe for confidential or sensitive documents?"
    ],
    "page": "/tech-privacy",
-   "match": "It has no telemetry and no account on a server"
+   "match": "It has no analytics and no account on a server"
   },
   {
    "id": "online",

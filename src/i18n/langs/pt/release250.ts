@@ -7,7 +7,7 @@ export default {
   },
   hero: {
     news: 'Tarefas e mais: tarefas na web, ajuda com código, o seu telefone',
-    chips: ['Roda no seu PC com Windows', 'Feito para perguntar antes de agir', 'Sem telemetria', 'Grátis · Apache 2.0'],
+    chips: ['Roda no seu PC com Windows', 'Feito para perguntar antes de agir', 'Sem ferramentas de análise', 'Grátis · Apache 2.0'],
   },
   news: {
     tag: 'Tarefas e mais',
@@ -78,7 +78,7 @@ export default {
     lede: 'O StarkLLM foi feito para que os seus documentos nunca precisem de uma nuvem. O que se conecta à internet quem decide é você, e você pode ver isso.',
     items: [
       { title: 'Os documentos e o modelo ficam no seu computador', text: 'Seus documentos, chats e o índice de busca ficam no seu próprio disco, e os modelos de linguagem rodam na sua própria CPU ou GPU por meio do Ollama. O aplicativo do telefone fala com o seu computador; fora de casa, só se você permitir, diretamente ou pelo relay do StarkLLM, que apenas repassa dados criptografados e não consegue lê-los.' },
-      { title: 'Sem telemetria', text: 'O aplicativo para Windows não tem telemetria nem nenhum SDK de análise. Este site também não usa ferramentas de análise nem cookies; veja a política de privacidade.' },
+      { title: 'Sem ferramentas de análise', text: 'O aplicativo para Windows não tem nenhum SDK de análise. Este site também não usa ferramentas de análise nem cookies; veja a política de privacidade.' },
       { title: 'Cada conexão, em uma lista', text: 'A busca na web, as tarefas na web, os provedores de modelos na nuvem, as importações da web (páginas da web, YouTube, GitHub), os preços de mercado, o telefone fora de casa (relay) e a verificação de atualizações só funcionam quando você os ativa ou inicia. Configurações › Privacidade e rede lista cada conexão que o StarkLLM faz; os comandos que você permite no Terminal e os servidores de ferramentas que você adiciona rodam como programas seus e não aparecem na lista. O chat mostra quando uma pergunta sai do seu computador.' },
       { title: 'Interruptor «Totalmente sem internet»', text: 'Um único interruptor deixa o StarkLLM totalmente sem internet: todo recurso online é recusado e o vínculo com o seu telefone é encerrado. Seus documentos, a caixa de entrada e os modelos locais continuam funcionando.' },
     ],

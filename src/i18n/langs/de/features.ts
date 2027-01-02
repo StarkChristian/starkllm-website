@@ -47,7 +47,7 @@ export default {
       limits: 'Briefe auf Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch werden mit Fristen und Beträgen verstanden; Briefe in anderen Sprachen werden ohne sie abgelegt und sind durchsuchbar. Daten und Beträge findet ein festes Regelwerk; kein KI-Modell rät sie. Prüfen Sie den Brief trotzdem, bevor Sie handeln.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Sicherheit', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Warnungen', shot: '05-scam-warning',
       h2: 'Warnung vor gefälschten Briefen und versteckten Hinweisen an KI',
       lede: 'StarkLLM sucht nach den Tricks gefälschter Rechnungen und nach Dokumenten, die einen KI-Assistenten lenken wollen.',
       points: [

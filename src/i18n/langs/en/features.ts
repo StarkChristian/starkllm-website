@@ -50,7 +50,7 @@ export default {
       limits: 'Letters in English, German, French, Spanish, Italian, Turkish, Arabic, Persian, Chinese and Japanese are understood with their deadlines and amounts; letters in other languages are filed and searchable without them. Dates and amounts are found by fixed rules, not guessed by a model, but check the letter before you act on it.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Safety', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Warnings', shot: '05-scam-warning',
       h2: 'Warnings for fake letters and hidden notes to AI',
       lede: 'StarkLLM looks for the tricks of fake bills and of documents that try to steer an AI assistant.',
       points: [

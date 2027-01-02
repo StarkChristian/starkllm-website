@@ -3,7 +3,7 @@
 export default {
   meta: {
     title: 'StarkLLM · Private AI for your documents, on your Windows PC',
-    description: 'StarkLLM reads your letters and documents on your own Windows PC and answers with the page it found. Free and open source, no telemetry.',
+    description: 'StarkLLM reads your letters and documents on your own Windows PC and answers with the page it found. Free and open source, no analytics.',
   },
   hero: {
     news: 'New in 2.7.0',
@@ -17,7 +17,7 @@ export default {
   promises: {
     h2: 'Three promises, kept in the code.',
     items: [
-      { k: 'Local', title: 'It runs on your computer.', text: 'Documents, chats, the search index and the AI models stay on your own disk and your own graphics card. No account on a server, no telemetry.' },
+      { k: 'Local', title: 'It runs on your computer.', text: 'Documents, chats, the search index and the AI models stay on your own disk and your own graphics card. No account on a server, no analytics.' },
       { k: 'With sources', title: 'Every answer shows its source.', text: 'Answers about your documents name the file and the page. One click opens the page with the passage marked, so you can check before you act.' },
       { k: 'Built to ask first', title: 'Built to ask before it acts.', text: 'Web tasks and the terminal show every step. The terminal asks before every change; web tasks are built to ask before important steps. This is no guarantee: watch the task and use Stop.' },
     ],
@@ -28,7 +28,7 @@ export default {
     items: [
       { tag: 'Inbox', title: 'Letters, read and filed', text: 'Bills, reminders, tax notices and contracts in ten languages: sender, amounts, accounts and deadlines, each found word for word on a page. One case per sender, the nearest deadline first.', shot: '02-inbox', size: 'w4' },
       { tag: 'Sources', title: 'Sources you can open', text: 'Click a source under an answer and the document opens at that page, with the passage marked.', shot: '04-source-page', size: 'w2' },
-      { tag: 'Safety', title: 'Warnings for fake letters', text: 'A red warning appears when a letter asks for payment by gift card, voucher or crypto, through a link or to a new account, or hides a note to AI assistants.', shot: '05-scam-warning', size: 'w2' },
+      { tag: 'Warnings', title: 'Warnings for fake letters', text: 'A red warning appears when a letter asks for payment by gift card, voucher or crypto, through a link or to a new account, or hides a note to AI assistants.', shot: '05-scam-warning', size: 'w2' },
       { tag: 'Books', title: 'Whole books', text: 'Large documents get chapter summaries in the background, so "How does it end?" gets an answer, with the pages.', shot: '06-book-summary', size: 'w2' },
       { tag: 'Images', title: 'Photos, scans and screenshots', text: 'Text in photos and scans is read on your computer. Paste a screenshot and ask about it: an image model on your computer answers.', shot: '07-image-question', size: 'w2' },
       { tag: 'Recordings', title: 'Meetings as documents', text: 'Recordings are turned into text with timestamps on your computer. Then you can ask about them as you would about any document.', shot: '08-recording', size: 'w3' },

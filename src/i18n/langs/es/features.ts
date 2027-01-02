@@ -47,7 +47,7 @@ export default {
       limits: 'Las cartas en inglés, alemán, francés, español, italiano, turco, árabe, persa, chino y japonés se entienden con sus plazos e importes; las cartas en otros idiomas se archivan y se pueden buscar, pero sin esos datos. Las fechas y los importes se encuentran con reglas fijas, no los adivina un modelo, pero compruebe la carta antes de actuar.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Seguridad', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Avisos', shot: '05-scam-warning',
       h2: 'Avisos de cartas falsas y de notas ocultas para la IA',
       lede: 'StarkLLM busca los trucos de las facturas falsas y de los documentos que intentan manipular a un asistente de IA.',
       points: [

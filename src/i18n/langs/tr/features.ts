@@ -50,7 +50,7 @@ export default {
       limits: 'İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Türkçe, Arapça, Farsça, Çince ve Japonca mektuplar son tarihleri ve tutarlarıyla birlikte anlaşılır; diğer dillerdeki mektuplar bunlar olmadan dosyalanır ve aranabilir. Tarihler ve tutarlar bir model tarafından tahmin edilmez, sabit kurallarla bulunur; yine de harekete geçmeden önce mektubu kontrol edin.',
     },
     {
-      id: 'safety', icon: 'shield', tag: 'Güvenlik', shot: '05-scam-warning',
+      id: 'safety', icon: 'shield', tag: 'Uyarılar', shot: '05-scam-warning',
       h2: 'Sahte mektuplara karşı uyarılar ve yapay zekâya gizlenmiş notlar',
       lede: 'StarkLLM, sahte faturaların ve bir yapay zekâ asistanını yönlendirmeye çalışan belgelerin hilelerini arar.',
       points: [

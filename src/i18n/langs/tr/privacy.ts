@@ -21,7 +21,7 @@ export default {
       { icon: 'search', title: 'Arama dizini', text: 'Her belgenin pasajları ve vektörleri ile büyük belgelerin özetleri.' },
       { icon: 'pc', title: 'Yapay zekâ modelleri', text: 'Ollama aracılığıyla bilgisayarınızda çalışırlar. İlk indirmeden sonra StarkLLM internetsiz çalışır.' },
       { icon: 'inbox', title: 'Gelen kutusu ve son tarihler', text: 'Göndericiler, tutarlar, hesaplar ve tarihler bilgisayarınızda sabit kurallarla çıkarılır.' },
-      { icon: 'eyeoff', title: 'Sizinle ilgili hiçbir şey', text: 'Telemetri yok, çökme raporu yok, kullanım istatistiği yok, reklam yok, bir sunucuda hesap yok.' },
+      { icon: 'eyeoff', title: 'Sizinle ilgili hiçbir şey', text: 'StarkLLM’de analiz aracı, çökme raporu, kullanım istatistiği, reklam ve bir sunucuda hesap yoktur.' },
     ],
   },
   asData: {

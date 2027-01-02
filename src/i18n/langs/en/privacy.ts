@@ -21,7 +21,7 @@ export default {
       { icon: 'search', title: 'The search index', text: 'The passages and vectors of every document, and the summaries of large ones.' },
       { icon: 'pc', title: 'The AI models', text: 'They run on your computer through Ollama. After the first download, StarkLLM works without internet.' },
       { icon: 'inbox', title: 'Inbox and deadlines', text: 'Senders, amounts, accounts and dates are found by rules on your computer.' },
-      { icon: 'eyeoff', title: 'Nothing about you', text: 'No telemetry, no crash reports, no usage statistics, no advertising, no account on a server.' },
+      { icon: 'eyeoff', title: 'Nothing about you', text: 'StarkLLM has no analytics, no crash reporting, no usage statistics, no advertising and no account on a server.' },
     ],
   },
   asData: {

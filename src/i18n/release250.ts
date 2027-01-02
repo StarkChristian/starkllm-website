@@ -12,7 +12,7 @@ type KV = { k: string; v: string };
 const en = {
   hero: {
     news: 'Tasks and more: web tasks, help with code, your phone',
-    chips: ['Runs on your Windows PC', 'Built to ask before it acts', 'No telemetry', 'Free · Apache 2.0'],
+    chips: ['Runs on your Windows PC', 'Built to ask before it acts', 'No analytics', 'Free · Apache 2.0'],
   },
   news: {
     tag: 'Tasks and more',
@@ -87,7 +87,7 @@ const en = {
 const de: typeof en = {
   hero: {
     news: 'Aufgaben und mehr: Web-Aufgaben, Hilfe beim Code, Ihr Handy',
-    chips: ['Läuft auf Ihrem Windows-PC', 'So gebaut, dass es vorher fragt', 'Keine Telemetrie', 'Kostenlos · Apache 2.0'],
+    chips: ['Läuft auf Ihrem Windows-PC', 'So gebaut, dass es vorher fragt', 'Keine Analyse', 'Kostenlos · Apache 2.0'],
   },
   news: {
     tag: 'Aufgaben und mehr',
@@ -176,7 +176,7 @@ const es: Rel = {
   },
   hero: {
     news: 'Tareas y más: tareas web, ayuda con código, su teléfono',
-    chips: ['Funciona en su PC con Windows', 'Pensado para preguntar antes de actuar', 'Sin telemetría', 'Gratis · Apache 2.0'],
+    chips: ['Funciona en su PC con Windows', 'Pensado para preguntar antes de actuar', 'Sin analítica', 'Gratis · Apache 2.0'],
   },
   news: {
     tag: 'Tareas y más',
@@ -247,7 +247,7 @@ const es: Rel = {
     lede: 'StarkLLM está hecho para que sus documentos nunca necesiten una nube. Lo que se conecta a internet lo decide usted, y puede verlo.',
     items: [
       { title: 'Los documentos y el modelo se quedan en su ordenador', text: 'Sus documentos, chats y el índice de búsqueda se guardan en su propio disco, y los modelos de lenguaje se ejecutan en su propia CPU o GPU mediante Ollama. La app del teléfono habla con su ordenador; fuera de casa, solo si usted lo permite, directamente o a través del relé de StarkLLM, que solo pasa datos cifrados y no puede leerlos.' },
-      { title: 'Sin telemetría', text: 'La app de Windows no tiene telemetría ni ningún SDK de analítica. Este sitio web tampoco usa analítica ni cookies; consulte la política de privacidad.' },
+      { title: 'Sin analítica', text: 'La app de Windows no tiene ningún SDK de analítica. Este sitio web tampoco usa analítica ni cookies; consulte la política de privacidad.' },
       { title: 'Cada conexión, en una lista', text: 'La búsqueda web, las tareas web, los proveedores de modelos en la nube, las importaciones desde la web (páginas web, YouTube, GitHub), los precios de mercado, el teléfono fuera de casa (relé) y la comprobación de actualizaciones solo funcionan cuando usted los activa o los inicia. Ajustes › Privacidad y red enumera cada conexión que hace StarkLLM; los comandos que usted permite en el Terminal y los servidores de herramientas que añade se ejecutan como sus propios programas y no aparecen en la lista. El chat muestra cuándo una pregunta sale de su ordenador.' },
       { title: 'Interruptor «Totalmente sin conexión»', text: 'Un interruptor deja StarkLLM totalmente sin conexión: se rechaza toda función en línea y se cierra el enlace con su teléfono. Sus documentos, la bandeja de entrada y los modelos locales siguen funcionando.' },
     ],
@@ -261,7 +261,7 @@ const fr: Rel = {
   },
   hero: {
     news: 'Tâches et plus : tâches web, aide pour le code, votre téléphone',
-    chips: ['Fonctionne sur votre PC Windows', 'Conçu pour demander avant d’agir', 'Aucune télémétrie', 'Gratuit · Apache 2.0'],
+    chips: ['Fonctionne sur votre PC Windows', 'Conçu pour demander avant d’agir', 'Aucun outil d’analyse', 'Gratuit · Apache 2.0'],
   },
   news: {
     tag: 'Tâches et plus',
@@ -332,7 +332,7 @@ const fr: Rel = {
     lede: 'StarkLLM est conçu pour que vos documents n’aient jamais besoin du cloud. Ce qui passe en ligne, c’est vous qui le décidez, et vous pouvez le voir.',
     items: [
       { title: 'Les documents et le modèle restent sur votre ordinateur', text: 'Vos documents, vos discussions et l’index de recherche sont stockés sur votre propre disque, et les modèles de langage tournent sur votre propre CPU ou GPU grâce à Ollama. L’application du téléphone parle à votre ordinateur ; hors de chez vous, seulement si vous l’autorisez, directement ou via le relais StarkLLM, qui ne transmet que des données chiffrées et ne peut pas les lire.' },
-      { title: 'Aucune télémétrie', text: 'L’application Windows n’a ni télémétrie ni SDK d’analyse. Ce site web n’utilise pas non plus d’outil d’analyse et ne dépose aucun cookie ; voir la politique de confidentialité.' },
+      { title: 'Aucun outil d’analyse', text: 'L’application Windows n’a aucun SDK d’analyse. Ce site web n’utilise pas non plus d’outil d’analyse et ne dépose aucun cookie ; voir la politique de confidentialité.' },
       { title: 'Chaque connexion est listée', text: 'La recherche web, les tâches web, les fournisseurs de modèles cloud, les imports depuis le web (pages web, YouTube, GitHub), les cours du marché, le téléphone hors de chez vous (relais) et la vérification des mises à jour ne fonctionnent que si vous les activez ou les lancez. Paramètres › Confidentialité et réseau liste chaque connexion établie par StarkLLM ; les commandes que vous autorisez dans le Terminal et les serveurs d’outils que vous ajoutez s’exécutent comme vos propres programmes et ne figurent pas dans la liste. La discussion indique quand une question quitte votre ordinateur.' },
       { title: 'Le bouton « Entièrement hors ligne »', text: 'Un seul bouton met StarkLLM entièrement hors ligne : toute fonction en ligne est refusée et la liaison avec votre téléphone est fermée. Vos documents, la boîte de réception et les modèles locaux continuent de fonctionner.' },
     ],
@@ -346,7 +346,7 @@ const it: Rel = {
   },
   hero: {
     news: 'Attività e altro: attività web, aiuto con il codice, il Suo telefono',
-    chips: ['Funziona sul Suo PC Windows', 'Fatto per chiedere prima di agire', 'Nessuna telemetria', 'Gratuito · Apache 2.0'],
+    chips: ['Funziona sul Suo PC Windows', 'Fatto per chiedere prima di agire', 'Nessuno strumento di analisi', 'Gratuito · Apache 2.0'],
   },
   news: {
     tag: 'Attività e altro',
@@ -417,7 +417,7 @@ const it: Rel = {
     lede: 'StarkLLM è fatto in modo che i Suoi documenti non abbiano mai bisogno del cloud. Che cosa va online lo decide Lei, e può vederlo.',
     items: [
       { title: 'Documenti e modello restano sul Suo computer', text: "I Suoi documenti, le chat e l'indice di ricerca sono salvati sul Suo disco, e i modelli linguistici girano sulla Sua CPU o GPU tramite Ollama. L'app del telefono parla con il Suo computer; fuori casa, solo se Lei lo consente, direttamente o tramite il relay di StarkLLM, che inoltra solo dati cifrati e non può leggerli." },
-      { title: 'Nessuna telemetria', text: "L'app per Windows non ha telemetria né SDK di analisi. Anche questo sito non usa strumenti di analisi e non imposta cookie; veda l'informativa sulla privacy." },
+      { title: 'Nessuno strumento di analisi', text: "L'app per Windows non ha SDK di analisi. Anche questo sito non usa strumenti di analisi e non imposta cookie; veda l'informativa sulla privacy." },
       { title: 'Ogni connessione in elenco', text: 'Ricerca web, attività web, fornitori di modelli cloud, importazioni dal web (pagine web, YouTube, GitHub), prezzi di mercato, telefono fuori casa (relay) e controllo degli aggiornamenti funzionano solo quando Lei li attiva o li avvia. Impostazioni › Privacy e rete elenca ogni connessione di StarkLLM; i comandi che Lei consente nel Terminale e i server di strumenti che aggiunge girano come Suoi programmi e non sono nell’elenco. La chat mostra quando una domanda lascia il Suo computer.' },
       { title: "L'interruttore «Completamente offline»", text: 'Un solo interruttore porta StarkLLM completamente offline: ogni funzione online viene rifiutata e il collegamento con il Suo telefono viene chiuso. I Suoi documenti, la posta in arrivo e i modelli locali continuano a funzionare.' },
     ],
@@ -431,7 +431,7 @@ const tr: Rel = {
   },
   hero: {
     news: 'Görevler ve daha fazlası: web görevleri, kod yardımı, telefonunuz',
-    chips: ['Windows bilgisayarınızda çalışır', 'Harekete geçmeden önce sormak için tasarlandı', 'Telemetri yok', 'Ücretsiz · Apache 2.0'],
+    chips: ['Windows bilgisayarınızda çalışır', 'Harekete geçmeden önce sormak için tasarlandı', 'Analiz yok', 'Ücretsiz · Apache 2.0'],
   },
   news: {
     tag: 'Görevler ve daha fazlası',
@@ -502,7 +502,7 @@ const tr: Rel = {
     lede: 'StarkLLM, belgelerinizin hiçbir zaman buluta ihtiyaç duymaması için tasarlandı. Neyin çevrimiçi olacağına siz karar verirsiniz ve bunu görebilirsiniz.',
     items: [
       { title: 'Belgeler ve model bilgisayarınızda kalır', text: 'Belgeleriniz, sohbetleriniz ve arama dizini kendi diskinizde saklanır; dil modelleri Ollama aracılığıyla kendi CPU veya GPU’nuzda çalışır. Telefon uygulaması bilgisayarınızla konuşur; evden uzakta yalnızca izin verirseniz, doğrudan veya yalnızca şifreli verileri ileten ve bunları okuyamayan StarkLLM aktarıcısı üzerinden.' },
-      { title: 'Telemetri yok', text: 'Windows uygulaması telemetri göndermez ve analiz SDK’sı içermez. Bu web sitesi de analiz aracı kullanmaz ve çerez yerleştirmez; gizlilik politikasına bakın.' },
+      { title: 'Analiz yok', text: 'Windows uygulaması analiz SDK’sı içermez. Bu web sitesi de analiz aracı kullanmaz ve çerez yerleştirmez; gizlilik politikasına bakın.' },
       { title: 'Her bağlantı listelenir', text: 'Web araması, web görevleri, bulut model sağlayıcıları, web’den içe aktarma (web sayfaları, YouTube, GitHub), piyasa fiyatları, evden uzaktaki telefon (aktarıcı) ve güncelleme denetimi yalnızca siz açtığınızda veya başlattığınızda çalışır. Ayarlar › Gizlilik ve ağ, StarkLLM’in kurduğu her bağlantıyı listeler; Terminal’de izin verdiğiniz komutlar ve eklediğiniz araç sunucuları sizin kendi programlarınız olarak çalışır ve listede yer almaz. Sohbet de bir soru bilgisayarınızdan çıktığında bunu gösterir.' },
       { title: '“Tamamen çevrimdışı” anahtarı', text: 'Tek bir anahtar StarkLLM’i tamamen çevrimdışı yapar: her çevrimiçi özellik reddedilir ve telefonunuzla bağlantı kapatılır. Belgeleriniz, gelen kutusu ve yerel modeller çalışmaya devam eder.' },
     ],
