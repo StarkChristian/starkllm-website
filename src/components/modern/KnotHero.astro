@@ -1,7 +1,7 @@
 ---
-// The hero of concepts C and D: headline on one side, the StarkLLM knot in 3D on the other (plain WebGL, loaded when
-// the page loads, over the same knot pre-rendered at frame 0; that picture is also the static version for reduced motion
-// and no JS; without WebGL the flat mark is shown).
+// The hero of concepts C and D: headline on one side, the app's gold StarkLLM mark on the other (the app's own
+// frontend/public/logo-gold.svg, owner's choice, Jan 2027: sample C). Now and then the app's light runs across it
+// (scripts/modern-c.ts, same drawing and timing as the app's BrandMark); with reduced motion or no JS it stays still.
 import Icon from '../Icon.astro';
 import { start, desk, fill } from '../../i18n/site';
 import { modern } from '../../i18n/modern';
@@ -57,8 +57,11 @@ if (mt) {
     <div class="c-knot" data-knot>
       <div class="c-halo" aria-hidden="true"></div>
       <div class="c-floor" aria-hidden="true"></div>
-      <img class="c-fallback" src="/assets/knot-3d-1240.webp?v=3" srcset="/assets/knot-3d-680.webp?v=3 680w, /assets/knot-3d-1240.webp?v=3 1196w" sizes="(max-width: 860px) 340px, 620px" width="1196" height="1196" alt={m.c.logo} fetchpriority="high" />
-      <canvas class="c-gl" aria-hidden="true"></canvas>
+      <div class="c-mark" data-mark>
+        <img src="/assets/logo-gold.svg?v=1" width="600" height="600" alt={m.c.logo} fetchpriority="high" />
+        <span class="c-glint" aria-hidden="true"></span>
+        <span class="c-star" aria-hidden="true"></span>
+      </div>
     </div>
   </div>
 </section>
